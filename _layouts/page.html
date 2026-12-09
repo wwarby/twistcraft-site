@@ -1,0 +1,16 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+    <article class="doc">
+      <div class="glow glow--soft" aria-hidden="true"></div>
+      <div class="wrap wrap--narrow">
+        <header class="doc__head">
+          <p class="eyebrow"><a href="{{ base }}/">{app}</a></p>
+          <h1 class="section__title">{{ page_title }}</h1>
+        </header>
+        <div class="doc__body card">
+{{ content }}
+        </div>
+      </div>
+    </article>

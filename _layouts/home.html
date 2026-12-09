@@ -1,0 +1,226 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+{%- assign demo = site.data.demo -%}{%- assign ph_n = '{n}' -%}{%- assign method_keys = "beginner,cfop,roux,zz" | split: "," -%}
+{%- assign near_n = demo.near_optimal | split: " " | size -%}
+    <!-- Hero: a live cube that scrambles itself and is solved by the engine's real solution -->
+    <section class="hero" id="top">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">{{ t.hero.eyebrow }}</p>
+          <h1 class="hero__title">{{ t.hero.title }}</h1>
+          <p class="hero__tagline">{{ t.hero.tagline }}</p>
+          <p class="hero__lede">{{ t.hero.lede }}</p>
+          <div class="hero__actions" id="get">
+            {% include store-button.html %}
+          </div>
+          <p class="hero__note">{{ t.hero.free_note }} · {{ t.store.platform }}</p>
+        </div>
+
+        <figure class="stage" data-hero
+                data-facelets="{{ demo.facelets }}" data-scramble="{{ demo.scramble }}" data-solution="{{ demo.near_optimal }}"
+                data-t-solved="{{ t.hero.status_solved }}" data-t-scrambling="{{ t.hero.status_scrambling }}"
+                data-t-scrambled="{{ t.hero.status_scrambled }}" data-t-solving="{{ t.hero.status_solving }}">
+          <div class="stage__cube" data-cube role="img" aria-label="{{ t.hero.cube_label }}"></div>
+          <figcaption class="hud">
+            <span class="hud__status" data-status aria-live="polite">{{ t.hero.status_solved }}</span>
+            <ol class="strip" data-strip aria-hidden="true"></ol>
+          </figcaption>
+          <p class="stage__hint" aria-hidden="true">{{ t.hero.drag_hint }}</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="numbers" aria-label="{app}">
+      <div class="wrap numbers__row">
+        {%- for n in t.numbers %}
+        <div class="number"><span class="number__value">{{ n.value }}</span><span class="number__label">{{ n.label }}</span></div>
+        {%- endfor %}
+      </div>
+    </section>
+
+    <!-- Scan -->
+    <section class="section" id="scan" aria-labelledby="scan-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--scan">{{ t.scan.eyebrow }}</p>
+          <h2 class="section__title" id="scan-title">{{ t.scan.title }}</h2>
+          <p class="section__intro">{{ t.scan.intro }}</p>
+        </header>
+        <div class="scan">
+          <ol class="steps">
+            {%- for s in t.scan.steps %}
+            <li class="step card">
+              <span class="step__n" aria-hidden="true">{{ forloop.index }}</span>
+              <h3>{{ s.title }}</h3>
+              <p>{{ s.body }}</p>
+            </li>
+            {%- endfor %}
+          </ol>
+          <div class="viewfinder" aria-hidden="true">
+            <div class="viewfinder__face">
+              {%- assign face = "F,F,U,R,F,F,D,F,B" | split: "," -%}
+              {%- for c in face %}<i class="tile tile--{{ c }}{% if forloop.index == 3 or forloop.index == 4 %} tile--doubt{% endif %}"></i>{% endfor %}
+            </div>
+            <div class="fix card">
+              <p class="fix__title">{{ t.scan.fix_title }}</p>
+              <p class="fix__body">{{ t.scan.fix_body }}</p>
+              <div class="fix__actions"><span class="btn btn--light btn--sm">{{ t.scan.fix_action }}</span><span class="btn btn--ghost btn--sm">{{ t.scan.fix_dismiss }}</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="note"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M6 10V8a6 6 0 1 1 12 0v2M5 10h14v11H5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>{{ t.scan.private }}</p>
+      </div>
+    </section>
+
+    <!-- Solve -->
+    <section class="section" id="solve" aria-labelledby="solve-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--solve">{{ t.solve.eyebrow }}</p>
+          <h2 class="section__title" id="solve-title">{{ t.solve.title }}</h2>
+          <p class="section__intro">{{ t.solve.intro }}</p>
+        </header>
+        <div class="solutions">
+          <article class="solution card">
+            <header><h3>{{ t.solve.near_label }}</h3><span class="pill">{{ t.solve.moves | replace: ph_n, near_n }}</span></header>
+            <p class="moves">{% assign ms = demo.near_optimal | split: " " %}{% for m in ms %}<span>{{ m }}</span>{% endfor %}</p>
+            <p class="solution__detail">{{ t.solve.near_detail }}</p>
+          </article>
+          <article class="solution solution--optimal card">
+            <header><h3>{{ t.solve.optimal_label }}</h3><span class="pill pill--glow">{{ t.solve.moves | replace: ph_n, demo.optimal_length }}</span></header>
+            <p class="moves">{% assign ms = demo.optimal | split: " " %}{% for m in ms %}<span>{{ m }}</span>{% endfor %}</p>
+            <p class="solution__detail">{%- assign below = demo.optimal_length | minus: 1 -%}{{ t.solve.optimal_detail | replace: ph_n, below }}</p>
+          </article>
+          <p class="solutions__scramble">{{ t.solve.same_cube }} <code>{{ demo.scramble }}</code></p>
+        </div>
+        <div class="player card">
+          <h3>{{ t.solve.player_title }}</h3>
+          <ul class="ticks">
+            {%- for p in t.solve.player %}<li>{{ p }}</li>{% endfor %}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learn: the same cube, solved with each method, stage by stage -->
+    <section class="section" id="learn" aria-labelledby="learn-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--learn">{{ t.learn.eyebrow }}</p>
+          <h2 class="section__title" id="learn-title">{{ t.learn.title }}</h2>
+          <p class="section__intro">{{ t.learn.intro }}</p>
+        </header>
+        <div class="learn" data-learn data-facelets="{{ demo.facelets }}">
+          <div class="tabs" role="tablist" aria-label="{{ t.learn.eyebrow }}">
+            {%- for key in method_keys %}
+            {%- assign m = t.learn.methods[key] %}
+            <button class="tab" role="tab" id="tab-{{ key }}" aria-controls="panel-{{ key }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" data-tab="{{ key }}">{{ m.name }}</button>
+            {%- endfor %}
+          </div>
+          <div class="learn__body">
+            <div class="learn__cube" data-cube aria-hidden="true"></div>
+            {%- for key in method_keys %}
+            {%- assign m = t.learn.methods[key] %}
+            {%- assign stages = demo.methods[key] %}
+            {%- assign total = 0 %}{% for s in stages %}{% assign total = total | plus: s.length %}{% endfor %}
+            <div class="panel" role="tabpanel" id="panel-{{ key }}" aria-labelledby="tab-{{ key }}" data-panel="{{ key }}"{% unless forloop.first %} hidden{% endunless %}>
+              <p class="panel__tag">{{ m.tag }}</p>
+              <p class="panel__blurb">{{ m.blurb }}</p>
+              <ol class="stages">
+                {%- for s in stages %}
+                <li class="stage-row" data-moves="{{ s.moves }}">
+                  <span class="stage-row__name">{{ t.learn.stages[s.kind] }}{% if s.case != "" %} <em>{{ s.case }}</em>{% endif %}</span>
+                  <span class="stage-row__moves">{% if s.moves == "" %}{{ t.learn.stage_skip }}{% else %}{{ s.moves }}{% endif %}</span>
+                  <span class="stage-row__n">{{ s.length }}</span>
+                </li>
+                {%- endfor %}
+              </ol>
+              <div class="panel__foot">
+                <button class="btn btn--light btn--sm" data-play data-t-play="{{ t.learn.play }}" data-t-playing="{{ t.learn.playing }}">{{ t.learn.play }}</button>
+                <span class="panel__total">{{ t.learn.total | replace: ph_n, total }}</span>
+              </div>
+            </div>
+            {%- endfor %}
+          </div>
+        </div>
+        <div class="extras">
+          {%- for e in t.learn.extras %}
+          <article class="extra card"><h3>{{ e.title }}</h3><p>{{ e.body }}</p></article>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Train -->
+    <section class="section" id="train" aria-labelledby="train-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--train">{{ t.train.eyebrow }}</p>
+          <h2 class="section__title" id="train-title">{{ t.train.title }}</h2>
+          <p class="section__intro">{{ t.train.intro }}</p>
+        </header>
+        <div class="timer card" aria-hidden="true">
+          <span class="timer__time" data-timer>8.41</span>
+          <span class="timer__stats"><b>ao5</b> 9.12 <b>ao12</b> 9.47 <b>PB</b> 7.88</span>
+        </div>
+        <div class="features">
+          {%- for f in t.train.items %}
+          <article class="feature card"><h3>{{ f.title }}</h3><p>{{ f.body }}</p></article>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section__head section__head--center">
+          <p class="eyebrow">{{ t.pricing.eyebrow }}</p>
+          <h2 class="section__title" id="pricing-title">{{ t.pricing.title }}</h2>
+          <p class="section__intro">{{ t.pricing.intro }}</p>
+        </header>
+        <div class="plans">
+          <article class="plan card">
+            <h3>{{ t.pricing.free_name }}</h3>
+            <p class="plan__price">{{ t.pricing.free_price }}</p>
+            <ul class="ticks">{% for i in t.pricing.free_items %}<li>{{ i }}</li>{% endfor %}</ul>
+          </article>
+          <article class="plan plan--pro card">
+            <h3>{{ t.pricing.pro_name }}</h3>
+            <p class="plan__price">{{ t.pricing.pro_price }}</p>
+            <p class="plan__note">{{ t.pricing.pro_price_note }}</p>
+            <ul class="ticks">{% for i in t.pricing.pro_items %}<li>{{ i }}</li>{% endfor %}</ul>
+            <p class="plan__family">{{ t.pricing.family }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap--narrow">
+        <header class="section__head section__head--center">
+          <p class="eyebrow">{{ t.faq.eyebrow }}</p>
+          <h2 class="section__title" id="faq-title">{{ t.faq.title }}</h2>
+        </header>
+        {%- for item in t.faq.items %}
+        <details class="qa"{% if forloop.first %} open{% endif %}>
+          <summary>{{ item.q }}</summary>
+          <p>{{ item.a }}</p>
+        </details>
+        {%- endfor %}
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="glow glow--low" aria-hidden="true"></div>
+      <div class="wrap closing__inner">
+        <img src="/assets/img/mark-256.png" width="128" height="128" alt="" loading="lazy" class="closing__mark">
+        <h2 class="section__title">{{ t.cta.title }}</h2>
+        <p class="section__intro">{{ t.cta.body }}</p>
+        {% include store-button.html %}
+      </div>
+    </section>

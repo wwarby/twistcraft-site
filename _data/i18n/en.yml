@@ -1,0 +1,261 @@
+# English (British spelling). Every other language file mirrors these keys.
+# Placeholders, filled in at build time from _config.yml so they never need translating:
+#   {app}              the product name
+#   {pro_price}        Pro's launch price
+#   {pro_price_later}  Pro's price after launch
+#   {free_price}       zero in the local currency
+# Cube notation (R, U', F2), algorithm set names (OLL, PLL, CMLL) and method names (CFOP, Roux,
+# ZZ) stay as they are in every language. Never write the original toy's brand name.
+# Text inside <em>, <strong> and <br> is allowed and kept as markup.
+
+meta:
+  locale: en_GB
+  # Search results show about 60 characters of the title and 155 of the description.
+  title: "{app}: 3x3 Cube Solver by Camera, Tutor and Timer"
+  description: "Scan your puzzle cube and watch it solved in 3D in 20 moves or fewer. Learn Beginner, CFOP, Roux and ZZ, and train with a pro timer. Free, no ads."
+  og_title: "{app} · Show it the cube. It shows you the way."
+  og_description: "Point your camera at a scrambled 3x3 cube and see the shortest solution in 3D. Then learn the methods and train like a speedcuber. Solving is free forever."
+  og_image_alt: "A puzzle cube with its top layer mid-twist and a violet glow coming out of the gap"
+
+nav:
+  skip: Skip to content
+  home: "{app} home"
+  sections: Sections
+  scan: Scan
+  solve: Solve
+  learn: Learn
+  train: Train
+  pricing: Pricing
+  faq: FAQ
+  get: Download
+
+store:
+  badge_alt: Download on the App Store
+  badge_alt_play: Get it on Google Play
+  platform: For iPhone, iPad, Mac and Android
+  language: Language
+
+hero:
+  eyebrow: Cube solver · Tutor · Timer
+  title: "Show it the cube.<br>It shows you the way."
+  tagline: The 3x3 cube companion that solves, teaches and trains.
+  lede: "Point your camera at any scrambled 3x3 cube. {app} reads every sticker, finds a solution of 20 moves or fewer in a blink and plays it in 3D, one turn at a time. When you want to solve it yourself, it teaches you how."
+  free_note: "Solving is free forever · No ads · No account"
+  cube_label: "A live 3D cube: it scrambles itself, then {app} solves it"
+  status_solved: Solved
+  status_scrambling: Scrambling
+  status_scrambled: "Scrambled. Finding a solution…"
+  status_solving: "Solving in {n} moves"
+  drag_hint: Drag to turn the cube
+
+numbers:
+  - { value: "20", label: "moves or fewer, every time" }
+  - { value: "≈20 ms", label: "to find them" }
+  - { value: "4", label: "methods taught in 3D" }
+  - { value: "61", label: "languages" }
+  - { value: "0", label: "ads, accounts or subscriptions" }
+
+scan:
+  eyebrow: Scan
+  title: Six photos. Every sticker. No guesswork.
+  intro: "A small 3D guide shows which face to hold up next. A grid locks onto the face and takes the picture by itself the moment it's sharp."
+  steps:
+    - { title: "Hold up each face", body: "Follow the guide around the cube: white centre facing you, blue on top, and so on. It takes about twenty seconds." }
+    - { title: "Colours, sorted out", body: "All 54 stickers are read together, so dim kitchens, warm lamps, stickerless cubes and custom colour schemes still come out right." }
+    - { title: "Mistakes caught", body: "If a cube can't exist, {app} tells you why: a twisted corner, a flipped edge, two pieces swapped. Then it offers the fix." }
+  fix_title: Check the cube
+  fix_body: These two stickers look swapped.
+  fix_action: Fix
+  fix_dismiss: Edit myself
+  private: "Everything happens on your device. No photo ever leaves it."
+
+solve:
+  eyebrow: Solve
+  title: The shortest way home, proved.
+  intro: "Most solvers stop at a good answer. {app} gives you one at once, then keeps going until it can prove nothing shorter exists."
+  near_label: Near-optimal
+  near_detail: "Found in about 20 milliseconds"
+  optimal_label: Proven optimal
+  optimal_detail: "Proof: no solution in {n} or fewer"
+  moves: "{n} moves"
+  same_cube: "Both solve the same real cube, scrambled with:"
+  player_title: A 3D player made for hands
+  player:
+    - "Play, pause, step and scrub, from quarter speed to four times faster"
+    - "An arrow on the turning face, and the next move shown ahead"
+    - "Hold guide: which colour faces you and which is on top"
+    - "Spoken moves, haptic ticks and a colour-blind mode with shapes"
+    - "Follow along with your own cube, or let a smart cube drive"
+
+learn:
+  eyebrow: Learn
+  title: From first solve to sub-20.
+  intro: "Pick a method and watch it solve the very cube above, stage by stage. In the app, each stage is an interactive 3D lesson with practice positions made fresh every time."
+  play: Play this method
+  playing: Playing…
+  total: "{n} moves in total"
+  stage_moves: "{n} moves"
+  stage_skip: Skip
+  methods:
+    beginner: { name: Beginner, tag: "Free · Layer by layer, four algorithms", blurb: "The classic first solve: a cross, the first layer, the middle edges, then the last layer with four short algorithms you repeat." }
+    cfop: { name: CFOP, tag: "Pro · The speedcubing standard", blurb: "Cross, then the four F2L pairs, then OLL and PLL from the full 78-case library. The method most top speedcubers use." }
+    roux: { name: Roux, tag: "Pro · Blocks and the M slice", blurb: "Two side blocks, the corners with CMLL, then the last six edges with M and U turns alone. Few moves, few rotations." }
+    zz: { name: ZZ, tag: "Pro · Orient first, then fly", blurb: "Fix every edge's orientation up front, then build both sides with just R, U and L. The last layer always starts with its edges oriented." }
+  stages:
+    cross: Cross
+    f2l: "F2L pair"
+    oll: OLL
+    pll: PLL
+    auf: Last turn
+    first_corner: First-layer corner
+    middle_edge: Middle-layer edge
+    ll_cross: Last-layer cross
+    ll_orient: Orient corners
+    ll_corners: Place corners
+    ll_edges: Place edges
+    eoline: EOLine
+    first_block: First block
+    second_block: Second block
+    cmll: CMLL
+    lse: Last six edges
+  extras:
+    - { title: "Check my cube", body: "Stuck halfway? Scan it and the tutor tells you which step you're on and what to do next." }
+    - { title: "Every algorithm", body: "OLL, PLL, CMLL, COLL and more, each with a recognition diagram, several algorithms and finger tricks. Mark them learning or learnt." }
+    - { title: "Notation, made obvious", body: "A short primer turns R, U' and F2 into second nature, with every move animated on a 3D cube." }
+
+train:
+  eyebrow: Train
+  title: Everything a speedcuber reaches for.
+  intro: "The timer, the numbers and the drills, all in one place and all offline."
+  items:
+    - { title: "Competition timer", body: "Hold to start, 15-second inspection with spoken warnings, and automatic +2 and DNF." }
+    - { title: "Real statistics", body: "Ao5 to Ao1000 with standard trimming, PB history, trends and distributions. Imports and exports csTimer sessions." }
+    - { title: "Random-state scrambles", body: "Fair scrambles like the ones used in competition, plus cross, last-slot and last-layer drills." }
+    - { title: "Algorithm trainer", body: "Spaced repetition, recognition drills and timed execution across every set you're learning." }
+    - { title: "Smart cubes", body: "Connect a Bluetooth smart cube for live 3D mirroring, auto-start and a full replay with splits and TPS." }
+    - { title: "Daily scramble", body: "One scramble for everyone each day. Beat it, then share your time." }
+    - { title: "Blindfolded and FMC", body: "Letter-scheme memo and tracing for blindfolded solving, and a one-hour fewest-moves practice mode." }
+    - { title: "More puzzles", body: "2x2 with optimal solves, plus timers, scrambles and virtual cubes for 4x4 and 5x5." }
+
+pricing:
+  eyebrow: Pricing
+  title: Solving is free. Forever.
+  intro: "No ads, no account and no subscription. Pro is one purchase that unlocks everything else, on every device you own, for your whole family."
+  free_name: Free
+  free_price: "{free_price}"
+  free_items:
+    - "Camera scan and manual entry"
+    - "Solutions in 20 moves or fewer, in 3D"
+    - "Beginner course and notation primer"
+    - "Browse the full algorithm library"
+    - "Timer, scrambles, Ao5 and Ao12"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Launch price, then {pro_price_later}. One purchase, yours to keep."
+  pro_items:
+    - "Proven optimal solutions"
+    - "Solve as Beginner, CFOP, Roux or ZZ, step by step"
+    - "CFOP, Roux, ZZ and 2x2 courses, and every trainer"
+    - "Unlimited sessions, full statistics, import and export"
+    - "Smart cubes, more puzzles and custom colour schemes"
+  family: Family Sharing included
+
+faq:
+  eyebrow: FAQ
+  title: Good questions
+  items:
+    - q: "Is solving really free?"
+      a: "Yes. Scanning, solving and the 3D player are free with no limits, no ads and no account. Pro adds optimal solving, method solving, the advanced courses and trainers, full statistics and smart cubes."
+    - q: "Will it work with my cube?"
+      a: "Any standard 3x3 with six distinct colours: stickered, stickerless or a custom colour scheme. Colours are read across all six photos together, so lighting and shades of plastic don't throw it off."
+    - q: "What does optimal mean?"
+      a: "Every 3x3 position can be solved in 20 moves or fewer. {app} finds a solution that short in milliseconds. Pro's optimal mode then searches until it proves no shorter solution exists, and shows you the proof."
+    - q: "Do I need an internet connection?"
+      a: "No. Scanning, solving, the courses and the timer all run on your device, and your photos never leave it."
+    - q: "Which smart cubes are supported?"
+      a: "The popular Bluetooth smart cubes from the major brands. The full list of supported models is shown in the app before you buy."
+    - q: "Which devices does it run on?"
+      a: "iPhone and iPad with iOS 18 or later, Macs with macOS 15 or later, and Android phones and tablets. Buy Pro once on the App Store and it works on your iPhone, iPad and Mac."
+    - q: "Does it teach me, or just solve it for me?"
+      a: "Both. Solve mode shows the shortest path. The courses teach Beginner, CFOP, Roux and ZZ step by step in 3D, and Check my cube tells you where you are in your own solve."
+
+cta:
+  title: Pick up your cube.
+  body: "{app} is free on iPhone, iPad, Mac and Android."
+
+footer:
+  privacy: Privacy
+  support: Support
+  more_by: More apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} is not affiliated with or endorsed by any puzzle cube brand."
+
+privacy:
+  title: Privacy
+  meta_description: "{app} needs no account, reads your cube on your device and never uploads photos. Here is exactly what it collects and why."
+  updated: "Last updated {date}"
+  contact: 'Questions about privacy? Use the <a href="{support_url}#contact">support form</a>.'
+  body: |
+    <p>{app} is made by one independent developer. It is built so that it needs as little of your data as possible.</p>
+    <h2>No account, no photos uploaded</h2>
+    <p>You never sign in. When you scan a cube, the camera images are analysed on your device and then discarded. They are never stored or sent anywhere.</p>
+    <h2>What stays on your device</h2>
+    <p>Your solve times, sessions, course progress and settings are kept on your device. On Apple devices they sync between your own devices through your private iCloud account, which only you can read.</p>
+    <h2>Anonymous usage counts</h2>
+    <p>{app} uses TelemetryDeck to count, anonymously, how features are used (for example, how many solves were started). It sends no personal information, no device identifiers that could identify you, and nothing about your cube photos.</p>
+    <h2>Support messages</h2>
+    <p>If you write to us through the support form on this site or in the app, your message, any files you attach and the email address you give (if any) are emailed to the developer so we can reply. Messages from the app also include the app version, device model, system version and language, to help with problems. Nothing else is sent.</p>
+    <h2>Crash reports</h2>
+    <p>If the app crashes, a report with technical details of the crash is sent to Sentry so the bug can be fixed. It contains no personal information.</p>
+    <h2>Purchases</h2>
+    <p>Pro is bought through the App Store or Google Play. The developer never sees your payment details.</p>
+    <h2>Smart cubes</h2>
+    <p>Bluetooth is used only to talk to a smart cube you choose to connect. No location is collected.</p>
+    <h2>Children</h2>
+    <p>{app} collects no personal information from anyone, including children.</p>
+
+support:
+  title: Support
+  meta_description: "Help with {app}: scanning tips, purchases and how to get in touch."
+  intro: "Questions, ideas or a cube that won't scan? Get in touch and you'll hear back from the developer."
+  contact_title: Contact
+  tips_title: Scanning tips
+  tips:
+    - "Hold each face square to the camera and fill most of the frame."
+    - "Even light works best: avoid a bright lamp reflecting off the stickers."
+    - "If a sticker is wrong, tap it to change it before solving."
+  restore_title: Restoring Pro
+  restore_body: "Open Settings in the app and tap Restore Purchase. On Apple devices, Pro also works for everyone in your Family Sharing group."
+  form:
+    kind: "What's it about?"
+    kind_question: Question
+    kind_bug: Problem
+    kind_idea: Idea
+    name: "Name (optional)"
+    email: Email
+    message: Message
+    message_hint: "What happened, which device you use, and what you expected. A photo of your cube helps with scanning questions."
+    files: "Photos or files (optional)"
+    files_add: "Add files"
+    files_drop: "or drop them here"
+    files_hint: "Up to 5 files, 10 MB in all: photos, screenshots, screen recordings or PDFs."
+    files_remove: Remove
+    send: Send message
+    sending: Sending…
+    privacy: "Your email is used only to reply to you."
+    sent: "Thanks, your message is on its way."
+    sent_body: "You'll get a reply by email, usually within a couple of days."
+    again: Send another message
+    err_required: "Please fill in your email and a message."
+    err_email: "That email address doesn't look right."
+    err_big: "That's too much: up to 5 files, 10 MB in all."
+    err_type: "That kind of file can't be attached. Photos, videos, PDFs, text and zip files are fine."
+    err_captcha: "We couldn't confirm you're a person. Please try again."
+    err_rate: "Too many messages at once. Please wait a minute and try again."
+    err_failed: "Your message couldn't be sent. Please try again in a moment."
+    err_offline: "You seem to be offline. Check your connection and try again."
+
+notfound:
+  title: Page not found
+  body: "That page doesn't exist. It may have moved."
+  home: Back to the home page

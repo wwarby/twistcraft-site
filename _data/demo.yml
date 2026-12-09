@@ -1,0 +1,50 @@
+# A real cube from the Twistcraft engine (random-state seed 2026): its near-optimal and proven
+# optimal solutions and the same cube solved stage by stage with each method. Regenerate with
+# the engine, never by hand.
+scramble: "F2 D F D2 R F2 U' F' D2 B' R' D' L2 F2 D F2 U F2 B2 D B2"
+facelets: "FDDUULFFRBBRBRFUFRDRDDFDBRLLBFLDDURBUBLULRBFDFLRUBLUUL"
+near_optimal: "B R L F L2 F' D' B' U L D' R L2 U R2 L2 F2 L2 U B2"
+optimal: "R2 B' U B R' F2 U2 L U B L2 U' R2 D L' U D' R"
+optimal_length: 18
+methods:
+  beginner:
+    - { kind: cross, slot: -1, case: "", moves: "U2 F2 L D' R'", length: 5 }
+    - { kind: first_corner, slot: 1, case: "", moves: "R2 F2 R2 F2", length: 4 }
+    - { kind: first_corner, slot: 2, case: "", moves: "U B' U' B", length: 4 }
+    - { kind: first_corner, slot: 3, case: "", moves: "R' U R", length: 3 }
+    - { kind: first_corner, slot: 0, case: "", moves: "U F' U' F", length: 4 }
+    - { kind: middle_edge, slot: 2, case: "", moves: "R2 U' D B2 D'", length: 5 }
+    - { kind: middle_edge, slot: 0, case: "", moves: "R F R F' U' R'", length: 6 }
+    - { kind: middle_edge, slot: 1, case: "", moves: "F U2 R U' R' U2 F'", length: 7 }
+    - { kind: middle_edge, slot: 3, case: "", moves: "R B' R' B R' U' R", length: 7 }
+    - { kind: ll_cross, slot: -1, case: "", moves: "F R U R' U' F' U F R U R' U' F'", length: 13 }
+    - { kind: ll_orient, slot: -1, case: "", moves: "U2 R U R' U R U2 R' U' R U R' U R U2 R'", length: 16 }
+    - { kind: ll_corners, slot: -1, case: "", moves: "", length: 0 }
+    - { kind: ll_edges, slot: -1, case: "", moves: "U R U' R U R U R U' R' U' R2 R U' R U R U R U' R' U' R2", length: 23 }
+    - { kind: auf, slot: -1, case: "", moves: "U", length: 1 }
+  cfop:
+    - { kind: cross, slot: -1, case: "", moves: "U2 F2 L D' R'", length: 5 }
+    - { kind: f2l, slot: 0, case: "", moves: "U L' U R L U' R'", length: 7 }
+    - { kind: f2l, slot: 1, case: "", moves: "U2 F' D' L' D F", length: 6 }
+    - { kind: f2l, slot: 2, case: "", moves: "U R B' R' U2 B", length: 6 }
+    - { kind: f2l, slot: 3, case: "", moves: "R2 U2 R2 U R2 U R2", length: 7 }
+    - { kind: oll, slot: -1, case: "OLL 24", moves: "r U R' U' r' F R F'", length: 8 }
+    - { kind: pll, slot: -1, case: "PLL Gc", moves: "R2 U' R U' R U R' U R2 U D' R U' R' D", length: 15 }
+    - { kind: auf, slot: -1, case: "", moves: "", length: 0 }
+  roux:
+    - { kind: first_block, slot: 2, case: "", moves: "U' L2 B", length: 3 }
+    - { kind: first_block, slot: 1, case: "", moves: "U' F2 U R' F", length: 5 }
+    - { kind: second_block, slot: 3, case: "", moves: "U2 r' U R2", length: 4 }
+    - { kind: second_block, slot: 0, case: "", moves: "r U' R' U r U' R'", length: 7 }
+    - { kind: cmll, slot: 0, case: "OLL 24", moves: "U' r U R' U' r' F R F'", length: 9 }
+    - { kind: cmll, slot: 1, case: "PLL V", moves: "R' U R' U' y R' F' R2 U' R' U R' F R F y'", length: 14 }
+    - { kind: lse, slot: -1, case: "", moves: "U' M U' M' U' M' U2 M U M' U2 M2", length: 18 }
+  zz:
+    - { kind: eoline, slot: -1, case: "", moves: "U' F2 B2 L B D'", length: 6 }
+    - { kind: f2l, slot: 0, case: "", moves: "U R U' R U R2", length: 6 }
+    - { kind: f2l, slot: 1, case: "", moves: "U L", length: 2 }
+    - { kind: f2l, slot: 3, case: "", moves: "U' R' U' R U R' U2 R", length: 8 }
+    - { kind: f2l, slot: 2, case: "", moves: "U' L U2 L' U2 L U' L'", length: 8 }
+    - { kind: oll, slot: -1, case: "OLL 27", moves: "U2 R U R' U R U2 R'", length: 8 }
+    - { kind: pll, slot: -1, case: "PLL Y", moves: "U F R U' R' U' R U R' F' R U R' U' R' F R F'", length: 18 }
+    - { kind: auf, slot: -1, case: "", moves: "U'", length: 1 }

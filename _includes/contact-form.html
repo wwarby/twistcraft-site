@@ -1,0 +1,68 @@
+{%- comment -%}
+  The support form. assets/js/contact.js posts it to the contact Worker (contact-worker/), which checks an
+  invisible Turnstile token and emails the message, so the support address never appears on the site.
+  Expects t (the page's language) from i18n.html.
+{%- endcomment -%}
+{%- assign f = t.support.form -%}
+<form class="contact" id="contact-form" novalidate>
+  <fieldset class="contact__kinds">
+    <legend>{{ f.kind }}</legend>
+    <label class="kind"><input type="radio" name="kind" value="question" checked><span>{{ f.kind_question }}</span></label>
+    <label class="kind"><input type="radio" name="kind" value="bug"><span>{{ f.kind_bug }}</span></label>
+    <label class="kind"><input type="radio" name="kind" value="idea"><span>{{ f.kind_idea }}</span></label>
+  </fieldset>
+  <div class="contact__row">
+    <div class="field">
+      <label for="contact-name">{{ f.name }}</label>
+      <input type="text" id="contact-name" name="name" autocomplete="name" maxlength="100">
+    </div>
+    <div class="field">
+      <label for="contact-email">{{ f.email }}</label>
+      <input type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" maxlength="254" required>
+    </div>
+  </div>
+  <div class="field">
+    <label for="contact-message">{{ f.message }}</label>
+    <textarea id="contact-message" name="message" rows="6" maxlength="10000" required placeholder="{{ f.message_hint | escape }}"></textarea>
+  </div>
+  <div class="field">
+    <span class="field__label" id="contact-files-label">{{ f.files }}</span>
+    <label class="drop" for="contact-files">
+      <input type="file" id="contact-files" multiple accept="image/*,video/mp4,video/quicktime,video/webm,.heic,.heif,.pdf,.txt,.log,.json,.zip" aria-describedby="contact-files-hint">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.4 11.1-8.5 8.5a5.5 5.5 0 0 1-7.8-7.8l8.5-8.5a3.7 3.7 0 0 1 5.2 5.2l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.8-7.8"/></svg>
+      <span><strong>{{ f.files_add }}</strong> {{ f.files_drop }}</span>
+    </label>
+    <p class="field__hint" id="contact-files-hint">{{ f.files_hint }}</p>
+    <ul class="files" id="contact-file-list" aria-labelledby="contact-files-label" hidden></ul>
+  </div>
+  <div class="honeypot" aria-hidden="true">
+    <label for="contact-website">Website</label>
+    <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+  </div>
+  <div id="contact-turnstile"></div>
+  <p class="contact__error" id="contact-error" role="alert" hidden></p>
+  <div class="contact__actions">
+    <button class="btn btn--light" type="submit" id="contact-send"><span>{{ f.send }}</span></button>
+    <p class="field__hint">{{ f.privacy }}</p>
+  </div>
+</form>
+<div class="contact__sent" id="contact-sent" tabindex="-1" hidden>
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+  <div>
+    <h3>{{ f.sent }}</h3>
+    <p>{{ f.sent_body }}</p>
+    <button class="linkish" type="button" id="contact-again">{{ f.again }}</button>
+  </div>
+</div>
+<div hidden id="contact-messages">
+  <span data-msg="required">{{ f.err_required }}</span>
+  <span data-msg="email">{{ f.err_email }}</span>
+  <span data-msg="too_big">{{ f.err_big }}</span>
+  <span data-msg="type">{{ f.err_type }}</span>
+  <span data-msg="captcha">{{ f.err_captcha }}</span>
+  <span data-msg="rate">{{ f.err_rate }}</span>
+  <span data-msg="failed">{{ f.err_failed }}</span>
+  <span data-msg="offline">{{ f.err_offline }}</span>
+  <span data-msg="sending">{{ f.sending }}</span>
+  <span data-msg="remove">{{ f.files_remove }}</span>
+</div>

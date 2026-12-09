@@ -1,0 +1,30 @@
+// The site's and the apps' support back end: a Cloudflare Worker at twistcraft-api.wwarby.com.
+//   POST /contact  the website's support form (multipart, invisible Turnstile)
+//   POST /app      the apps' in-app support form (JSON, optional screenshot)
+// Both email twistcraft@wwarby.com through Resend, with the sender as Reply-To, so the address is never shown.
+// Deploy with `npx wrangler deploy` from this folder; set the secrets once with
+// `npx wrangler secret put TURNSTILE_SECRET` and `... RESEND_API_KEY`.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "twistcraft-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  // Not api.twistcraft.wwarby.com: twistcraft.wwarby.com is a CNAME to GitHub Pages, so certificate authorities
+  // follow it to github.io's CAA records, which block Cloudflare's certificate. A first-level name works.
+  "routes": [{ "pattern": "twistcraft-api.wwarby.com", "custom_domain": true }],
+  "vars": {
+    "TO_EMAIL": "twistcraft@wwarby.com",
+    "FROM_EMAIL": "Twistcraft <twistcraft-site@wwarby.com>",
+    "APP_NAME": "Twistcraft",
+    // Pages allowed to post the website form (browsers send the Origin header), and the hostnames Turnstile must report
+    "ALLOWED_ORIGINS": "https://twistcraft.wwarby.com",
+    "TURNSTILE_HOSTNAMES": "twistcraft.wwarby.com"
+  },
+  "ratelimits": [
+    // At most 5 messages a minute from one IP address, on top of Turnstile (website) or the app key (apps)
+    { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "observability": { "enabled": true }
+}

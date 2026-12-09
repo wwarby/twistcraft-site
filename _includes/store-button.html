@@ -1,0 +1,15 @@
+{%- comment -%} width/height give the English aspect ratio; CSS keeps each localised badge's own width. {%- endcomment -%}
+{%- comment -%} The store badges, localised where Apple and Google make one (English otherwise): the App Store (iPhone, iPad, Mac) and Google Play (Android). {%- endcomment -%}
+{%- assign badge = '/assets/img/badges/app-store-en.svg' -%}
+{%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
+{%- assign play = '/assets/img/badges/google-play-en.png' -%}
+{%- assign play_localised = '/assets/img/badges/google-play-' | append: page.lang | append: '.png' -%}
+{%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- if f.path == play_localised -%}{%- assign play = play_localised -%}{%- endif -%}{%- endfor -%}
+<span class="store-badges">
+  <a class="store-badge" href="{{ site.store.url }}" rel="noopener" data-store-link>
+    <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" width="168" height="56">
+  </a>
+  <a class="store-badge store-badge--play" href="{{ site.store.play_url }}" rel="noopener">
+    <img src="{{ play }}" alt="{{ t.store.badge_alt_play }}" width="188" height="56">
+  </a>
+</span>

@@ -1,0 +1,43 @@
+# Twistcraft marketing site, served by GitHub Pages at twistcraft.wwarby.com.
+# GitHub Pages builds this with Jekyll on every push to main. Local preview:
+#   bundle install && bundle exec jekyll serve
+
+url: https://twistcraft.wwarby.com
+
+# The product name appears in every language through the {app} placeholder,
+# so a rename is a one-line change here (plus the CNAME if the domain moves).
+app:
+  name: Twistcraft
+  developer: William Warby
+  developer_url: https://wwarby.com
+  bundle_id: com.wwarby.twistcraft
+  launched: 2027
+
+# Store details. The download buttons link here: update url (and app_id, which turns on
+# Safari's Smart App Banner) once the app is live.
+store:
+  url: https://apps.apple.com/app/id0000000000   # placeholder until release
+  app_id:
+  currency: USD
+  play_url: https://play.google.com/store/apps/details?id=com.wwarby.twistcraft
+
+# Pro prices shown on the pricing card ({pro_price} launch, {pro_price_later} after).
+pro:
+  price: "$4.99"
+  price_later: "$7.99"
+  free: "$0"
+
+default_lang: en
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - contact-worker
+  - scratch
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }

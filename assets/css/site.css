@@ -355,3 +355,42 @@ button { font: inherit; color: inherit; }
 .contact__sent > svg { flex: none; color: var(--L); }
 .doc__body .contact__sent h3 { margin-block: 0 4px; }
 .linkish { padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--violet); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Smart cubes (in Train) */
+.smart { margin-block-start: 18px; padding: 28px 30px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px 36px; overflow: hidden; }
+.smart::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(60% 140% at 100% 0%, rgb(139 108 255 / .22), transparent 70%); pointer-events: none; }
+.smart h3 { font-size: 1.3rem; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-block-end: 8px; }
+.smart p { color: var(--text-2); }
+.smart__brands { margin-block-start: 12px; font-size: .94rem; }
+.smart__brands b { color: var(--text-3); font-weight: 600; text-transform: uppercase; font-size: .78rem; letter-spacing: .1em; margin-inline-end: 6px; }
+.smart__beta { position: relative; display: grid; align-content: start; gap: 14px; padding: 20px 22px; border-radius: 20px; background: rgb(255 255 255 / .04); box-shadow: inset 0 0 0 1px rgb(180 156 255 / .35); }
+.smart__beta p { font-size: .94rem; }
+.smart__beta .btn { justify-self: start; }
+.pill--beta { background: var(--gel-violet); color: var(--ink); box-shadow: var(--gel-edge); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; }
+.timer__streak { font-size: .9rem; font-weight: 800; padding: 6px 14px; border-radius: 999px; color: var(--ink); background: var(--gel-ember); box-shadow: var(--gel-edge), 0 8px 20px -6px rgb(255 107 44 / .6); }
+@media (max-width: 860px) { .smart { grid-template-columns: 1fr; } }
+
+/* More puzzles */
+.eyebrow--puzzles { color: #FFD866; } .eyebrow--looks { color: #FF8FA8; }
+.puzzles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.puzzle { padding: 24px; display: grid; align-content: start; gap: 8px; }
+.puzzle h3 { font-size: 1.1rem; margin-block-start: 10px; }
+.puzzle p { color: var(--text-2); font-size: .94rem; }
+.glyph { width: 96px; height: 96px; filter: drop-shadow(0 14px 22px rgb(0 0 0 / .45)); }
+.glyph--grid { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: calc(14% / var(--n)); padding: calc(18% / var(--n)); border-radius: 16px; background: var(--cube-body); transform: rotate(-5deg); }
+.glyph--grid .tile { border-radius: calc(30% - var(--n) * 2%); }
+.puzzle:nth-child(even) .glyph--grid { transform: rotate(4deg); }
+@media (max-width: 1040px) { .puzzles { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 680px) { .puzzles { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 680px) { .puzzle { padding: 20px; } .glyph { width: 72px; height: 72px; } }
+@media (max-width: 340px) { .puzzles { grid-template-columns: 1fr; } }
+
+/* Cube looks */
+.looks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.look { margin: 0; overflow: hidden; display: grid; }
+.look img { width: 100%; height: auto; aspect-ratio: 1; display: block; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+.look figcaption { margin-block-start: -28px; position: relative; }
+.look figcaption { padding: 18px 22px 22px; }
+.look h3 { font-size: 1.1rem; margin-block-end: 4px; }
+.look p { color: var(--text-2); font-size: .94rem; }
+@media (max-width: 1040px) { .looks { grid-template-columns: repeat(2, 1fr); } }

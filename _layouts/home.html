@@ -165,10 +165,61 @@ layout: base
         <div class="timer card" aria-hidden="true">
           <span class="timer__time" data-timer>8.41</span>
           <span class="timer__stats"><b>ao5</b> 9.12 <b>ao12</b> 9.47 <b>PB</b> 7.88</span>
+          <span class="timer__streak">{{ t.train.streak }}</span>
         </div>
         <div class="features">
           {%- for f in t.train.items %}
           <article class="feature card"><h3>{{ f.title }}</h3><p>{{ f.body }}</p></article>
+          {%- endfor %}
+        </div>
+        <article class="smart card" aria-labelledby="smart-title">
+          <div class="smart__main">
+            <h3 id="smart-title">{{ t.smart.title }} <span class="pill pill--beta">{{ t.smart.badge }}</span></h3>
+            <p>{{ t.smart.body }}</p>
+            <p class="smart__brands"><b>{{ t.smart.works_with }}</b> {{ t.smart.brands }}</p>
+          </div>
+          <div class="smart__beta">
+            <p>{{ t.smart.beta }}</p>
+            <a class="btn btn--ghost btn--sm" href="{{ support_url }}#contact">{{ t.smart.feedback }}</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- More puzzles -->
+    <section class="section" id="puzzles" aria-labelledby="puzzles-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--puzzles">{{ t.puzzles.eyebrow }}</p>
+          <h2 class="section__title" id="puzzles-title">{{ t.puzzles.title }}</h2>
+          <p class="section__intro">{{ t.puzzles.intro }}</p>
+        </header>
+        <div class="puzzles">
+          {%- for p in t.puzzles.items %}
+          <article class="puzzle card">
+            {% include puzzle-glyph.html key=p.key %}
+            <h3>{{ p.name }}</h3>
+            <p>{{ p.body }}</p>
+          </article>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Cube looks -->
+    <section class="section" id="looks" aria-labelledby="looks-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--looks">{{ t.looks.eyebrow }}</p>
+          <h2 class="section__title" id="looks-title">{{ t.looks.title }}</h2>
+          <p class="section__intro">{{ t.looks.intro }}</p>
+        </header>
+        <div class="looks">
+          {%- for l in t.looks.styles %}
+          <figure class="look card">
+            <img src="/assets/img/styles/{{ l.key }}.webp" width="360" height="360" alt="" loading="lazy" decoding="async">
+            <figcaption><h3>{{ l.name }}</h3><p>{{ l.body }}</p></figcaption>
+          </figure>
           {%- endfor %}
         </div>
       </div>

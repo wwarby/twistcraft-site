@@ -12,9 +12,9 @@ meta:
   locale: en_GB
   # Search results show about 60 characters of the title and 155 of the description.
   title: "{app}: 3x3 Cube Solver by Camera, Tutor and Timer"
-  description: "Scan your puzzle cube and watch it solved in 3D in 20 moves or fewer. Learn Beginner, CFOP, Roux and ZZ, and train with a pro timer. Free, no ads."
+  description: "Scan your puzzle cube and watch it solved in 3D in about 20 moves. Learn Beginner, CFOP, Roux and ZZ, and train with a pro timer. Free, no ads."
   og_title: "{app} · Show it the cube. It shows you the way."
-  og_description: "Point your camera at a scrambled 3x3 cube and see the shortest solution in 3D. Then learn the methods and train like a speedcuber. Solving is free forever."
+  og_description: "Point your camera at a scrambled 3x3 cube and see a short solution in 3D. Then learn the methods and train like a speedcuber. Solving is free forever."
   og_image_alt: "A puzzle cube with its top layer mid-twist and a violet glow coming out of the gap"
 
 nav:
@@ -25,6 +25,7 @@ nav:
   solve: Solve
   learn: Learn
   train: Train
+  puzzles: Puzzles
   pricing: Pricing
   faq: FAQ
   get: Download
@@ -39,7 +40,7 @@ hero:
   eyebrow: Cube solver · Tutor · Timer
   title: "Show it the cube.<br>It shows you the way."
   tagline: The 3x3 cube companion that solves, teaches and trains.
-  lede: "Point your camera at any scrambled 3x3 cube. {app} reads every sticker, finds a solution of 20 moves or fewer in a blink and plays it in 3D, one turn at a time. When you want to solve it yourself, it teaches you how."
+  lede: "Point your camera at any scrambled 3x3 cube. {app} reads every sticker, finds a solution of about 20 moves in a blink and plays it in 3D, one turn at a time. When you want to solve it yourself, it teaches you how."
   free_note: "Solving is free forever · No ads · No account"
   cube_label: "A live 3D cube: it scrambles itself, then {app} solves it"
   status_solved: Solved
@@ -49,30 +50,31 @@ hero:
   drag_hint: Drag to turn the cube
 
 numbers:
-  - { value: "20", label: "moves or fewer, every time" }
-  - { value: "≈20 ms", label: "to find them" }
+  - { value: "≈20 ms", label: "to find a solution of 21 moves or fewer" }
   - { value: "4", label: "methods taught in 3D" }
+  - { value: "6", label: "puzzles solved, from 2x2 to 5x5" }
   - { value: "61", label: "languages" }
   - { value: "0", label: "ads, accounts or subscriptions" }
 
 scan:
   eyebrow: Scan
-  title: Six photos. Every sticker. No guesswork.
-  intro: "A small 3D guide shows which face to hold up next. A grid locks onto the face and takes the picture by itself the moment it's sharp."
+  title: Six faces. Every sticker. No guesswork.
+  intro: "Fill the square on screen with a face of your cube. {app} finds the stickers, waits until you hold still and takes the face by itself, while a small 3D cube fills in with every colour it reads."
   steps:
-    - { title: "Hold up each face", body: "Follow the guide around the cube: white centre facing you, blue on top, and so on. It takes about twenty seconds." }
-    - { title: "Colours, sorted out", body: "All 54 stickers are read together, so dim kitchens, warm lamps, stickerless cubes and custom colour schemes still come out right." }
-    - { title: "Mistakes caught", body: "If a cube can't exist, {app} tells you why: a twisted corner, a flipped edge, two pieces swapped. Then it offers the fix." }
-  fix_title: Check the cube
-  fix_body: These two stickers look swapped.
-  fix_action: Fix
+    - { title: "Show it every face", body: "Start with any face, any way up. A little 3D cube shows which way to turn next, and a face it already has is never taken twice. It takes about twenty seconds." }
+    - { title: "Colours, sorted out", body: "All 54 stickers are read together, so warm lamps and dim rooms don't throw it. A thumb over a sticker or two is fine: another view fills them in." }
+    - { title: "Mistakes caught", body: "If a cube can't exist, {app} tells you why: a twisted corner, a flipped edge, two pieces swapped. When two stickers look swapped, one tap swaps them back." }
+    - { title: "Or paint it by hand", body: "No camera handy? Tap the colours onto the cube. Stickers that can only be one colour fill themselves in, so you paint far fewer than 54." }
+  fix_title: Swap two stickers?
+  fix_body: Exchanging these two colours makes it a real cube.
+  fix_action: Swap them
   fix_dismiss: Edit myself
   private: "Everything happens on your device. No photo ever leaves it."
 
 solve:
   eyebrow: Solve
   title: The shortest way home, proved.
-  intro: "Most solvers stop at a good answer. {app} gives you one at once, then keeps going until it can prove nothing shorter exists."
+  intro: "Most solvers stop at a good answer. {app} gives you one of 21 moves or fewer at once. With Pro, it keeps going until it can prove nothing shorter exists."
   near_label: Near-optimal
   near_detail: "Found in about 20 milliseconds"
   optimal_label: Proven optimal
@@ -81,23 +83,23 @@ solve:
   same_cube: "Both solve the same real cube, scrambled with:"
   player_title: A 3D player made for hands
   player:
-    - "Play, pause, step and scrub, from quarter speed to four times faster"
-    - "An arrow on the turning face, and the next move shown ahead"
-    - "Hold guide: which colour faces you and which is on top"
-    - "Spoken moves, haptic ticks and a colour-blind mode with shapes"
-    - "Follow along with your own cube, or let a smart cube drive"
+    - "Play, pause, step and scrub, from a slow walk-through to six times faster"
+    - "Turns stay smooth at every speed: slower simply means longer pauses between moves"
+    - "A hold guide: which colour faces you and which is on top"
+    - "Solve it stage by stage the Beginner, CFOP, Roux or ZZ way, with Pro"
+    - "Share the solution with a friend in one tap"
 
 learn:
   eyebrow: Learn
   title: From first solve to sub-20.
-  intro: "Pick a method and watch it solve the very cube above, stage by stage. In the app, each stage is an interactive 3D lesson with practice positions made fresh every time."
+  intro: "Pick a method and watch it solve the very cube above, stage by stage. In the app, each stage is an interactive 3D lesson with a fresh practice position every time, and ends with a checkpoint: scan your own cube to see if you've got it."
   play: Play this method
   playing: Playing…
   total: "{n} moves in total"
   stage_moves: "{n} moves"
   stage_skip: Skip
   methods:
-    beginner: { name: Beginner, tag: "Free · Layer by layer, four algorithms", blurb: "The classic first solve: a cross, the first layer, the middle edges, then the last layer with four short algorithms you repeat." }
+    beginner: { name: Beginner, tag: "Free · Layer by layer, seven steps", blurb: "The classic first solve: a cross, the first layer, the middle edges, then the last layer with a few short algorithms you repeat." }
     cfop: { name: CFOP, tag: "Pro · The speedcubing standard", blurb: "Cross, then the four F2L pairs, then OLL and PLL from the full 78-case library. The method most top speedcubers use." }
     roux: { name: Roux, tag: "Pro · Blocks and the M slice", blurb: "Two side blocks, the corners with CMLL, then the last six edges with M and U turns alone. Few moves, few rotations." }
     zz: { name: ZZ, tag: "Pro · Orient first, then fly", blurb: "Fix every edge's orientation up front, then build both sides with just R, U and L. The last layer always starts with its edges oriented." }
@@ -119,23 +121,54 @@ learn:
     cmll: CMLL
     lse: Last six edges
   extras:
+    - { title: "Solve it with me", body: "Never solved one? {app} walks you through your own cube with the beginner method, one short step at a time, asking “Does your cube look like this?” as you go. Went wrong? Scan it again and carry on." }
     - { title: "Check my cube", body: "Stuck halfway? Scan it and the tutor tells you which step you're on and what to do next." }
-    - { title: "Every algorithm", body: "OLL, PLL, CMLL, COLL and more, each with a recognition diagram, several algorithms and finger tricks. Mark them learning or learnt." }
-    - { title: "Notation, made obvious", body: "A short primer turns R, U' and F2 into second nature, with every move animated on a 3D cube." }
+    - { title: "Every algorithm", body: "F2L, OLL and PLL, plus the two-look sets. Each case shows how to spot it, what it does and other ways to solve it, with a drill. Mark them learning or learned." }
 
 train:
   eyebrow: Train
   title: Everything a speedcuber reaches for.
-  intro: "The timer, the numbers and the drills, all in one place and all offline."
+  intro: "The timer, your progress and the drills, all in one place."
+  streak: "12-day streak"
   items:
-    - { title: "Competition timer", body: "Hold to start, 15-second inspection with spoken warnings, and automatic +2 and DNF." }
-    - { title: "Real statistics", body: "Ao5 to Ao1000 with standard trimming, PB history, trends and distributions. Imports and exports csTimer sessions." }
-    - { title: "Random-state scrambles", body: "Fair scrambles like the ones used in competition, plus cross, last-slot and last-layer drills." }
-    - { title: "Algorithm trainer", body: "Spaced repetition, recognition drills and timed execution across every set you're learning." }
-    - { title: "Smart cubes", body: "Connect a Bluetooth smart cube for live 3D mirroring, auto-start and a full replay with splits and TPS." }
-    - { title: "Daily scramble", body: "One scramble for everyone each day. Beat it, then share your time." }
-    - { title: "Blindfolded and FMC", body: "Letter-scheme memo and tracing for blindfolded solving, and a one-hour fewest-moves practice mode." }
-    - { title: "More puzzles", body: "2x2 with optimal solves, plus timers, scrambles and virtual cubes for 4x4 and 5x5." }
+    - { title: "Competition timer", body: "Hold, let go, solve. Optional 15-second inspection with automatic +2 and DNF, and the space bar works too." }
+    - { title: "Streaks and personal bests", body: "Ao5, Ao12 and your bests, a practice streak that forgives one missed day a week, and achievements from your first solve to sub-20." }
+    - { title: "Random-state scrambles", body: "Fair scrambles like the ones used in competitions, a new one after every solve." }
+    - { title: "Daily Cube", body: "One scramble for everyone each day. Time it, then see where you stand on the Game Center leaderboard." }
+    - { title: "Algorithm trainer", body: "Watch each case once, then recall it with fewer hints each time. Cases you miss come back sooner." }
+    - { title: "Spot the case", body: "See a last layer, name the case. Fast recognition saves more time than fast hands." }
+    - { title: "Drill cases", body: "Random cases from a set, each from a random side. Spot it, solve it, time it." }
+    - { title: "Blindfolded memo", body: "Memorise the letters, then recall them with the cube hidden." }
+
+smart:
+  badge: Beta
+  title: Smart cubes
+  body: "Connect a Bluetooth smart cube and it turns on screen as you turn it. Follow the scramble move by move, the clock starts on your first turn, and every solve is saved with a replay, its steps and your turns per second. Part of Pro."
+  works_with: Built for
+  brands: "GAN (gen 2 to 4), MoYu AI and MoYu32, QiYi, Giiker and GoCube"
+  beta: "Smart cube support is brand new and hasn't been tried on real cubes yet. If yours won't connect or misses a turn, tap Send feedback in the app: it includes what your cube said, so we can fix it fast."
+  feedback: "Tried it with your cube? Tell us how it went"
+
+puzzles:
+  eyebrow: More puzzles
+  title: Not just the 3x3.
+  intro: "Type a scramble, pick a random one or paint the puzzle to look like yours, then watch it solved move by move. Each puzzle has its own timer and session. Part of Pro."
+  items:
+    - { key: "2", name: "2x2", body: "The shortest possible solution, never more than 11 moves." }
+    - { key: "4", name: "4x4", body: "Not the shortest, but always right: corners first, then centres, then the edges." }
+    - { key: "5", name: "5x5", body: "The same sure-footed way as the 4x4, however mixed up it is." }
+    - { key: "pyraminx", name: "Pyraminx", body: "The shortest possible solution, tips and all." }
+    - { key: "skewb", name: "Skewb", body: "The shortest possible solution, never more than 11 moves." }
+
+looks:
+  eyebrow: Make it yours
+  title: A cube that looks the part.
+  intro: "Every piece is modelled with rounded edges and raised stickers, and every turn has a little weight to it. Pick the look you like. With Pro, set your own sticker colours too."
+  styles:
+    - { key: studio, name: Studio, body: "Black plastic and satin stickers, like a classic cube" }
+    - { key: speed, name: Stickerless, body: "Rounded tiles of bright plastic, like a speed cube" }
+    - { key: toon, name: Cartoon, body: "Bold flat colours with a glossy shine" }
+    - { key: gel, name: Gel, body: "Jelly-like stickers in {app} colours" }
 
 pricing:
   eyebrow: Pricing
@@ -144,20 +177,21 @@ pricing:
   free_name: Free
   free_price: "{free_price}"
   free_items:
-    - "Camera scan and manual entry"
-    - "Solutions in 20 moves or fewer, in 3D"
-    - "Beginner course and notation primer"
-    - "Browse the full algorithm library"
-    - "Timer, scrambles, Ao5 and Ao12"
+    - "Camera scan and painting by hand"
+    - "Solutions of 21 moves or fewer, in 3D"
+    - "Solve it with me and the Beginner course"
+    - "The full algorithm library and two-look trainers"
+    - "Timer, Daily Cube, streaks and personal bests"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Launch price, then {pro_price_later}. One purchase, yours to keep."
   pro_items:
     - "Proven optimal solutions"
-    - "Solve as Beginner, CFOP, Roux or ZZ, step by step"
-    - "CFOP, Roux, ZZ and 2x2 courses, and every trainer"
-    - "Unlimited sessions, full statistics, import and export"
-    - "Smart cubes, more puzzles and custom colour schemes"
+    - "Solve stage by stage with Beginner, CFOP, Roux or ZZ"
+    - "CFOP, Roux and ZZ courses, and every trainer"
+    - "Charts, goals and your Daily Cube history"
+    - "2x2, 4x4, 5x5, Pyraminx and Skewb"
+    - "Smart cubes (Beta) and your own sticker colours"
   family: Family Sharing included
 
 faq:
@@ -165,19 +199,19 @@ faq:
   title: Good questions
   items:
     - q: "Is solving really free?"
-      a: "Yes. Scanning, solving and the 3D player are free with no limits, no ads and no account. Pro adds optimal solving, method solving, the advanced courses and trainers, full statistics and smart cubes."
+      a: "Yes. Scanning, painting, solving and the 3D player are free with no limits, no ads and no account. Pro adds optimal solving, method solving, the advanced courses and trainers, charts, other puzzles and smart cubes."
     - q: "Will it work with my cube?"
-      a: "Any standard 3x3 with six distinct colours: stickered, stickerless or a custom colour scheme. Colours are read across all six photos together, so lighting and shades of plastic don't throw it off."
+      a: "Any standard 3x3 with six distinct colours. Colours are read across all six faces together, so lighting and shades of plastic don't throw it off. On a stickerless cube, tap the shutter for each face, because there are no black lines between the colours for {app} to find. You can always paint it by hand instead."
     - q: "What does optimal mean?"
-      a: "Every 3x3 position can be solved in 20 moves or fewer. {app} finds a solution that short in milliseconds. Pro's optimal mode then searches until it proves no shorter solution exists, and shows you the proof."
+      a: "Every 3x3 position can be solved in 20 moves or fewer. {app} finds a solution of 21 moves or fewer in milliseconds. Pro's optimal mode then searches until it proves no shorter solution exists. It gets ready once on your device, which takes a few minutes."
     - q: "Do I need an internet connection?"
-      a: "No. Scanning, solving, the courses and the timer all run on your device, and your photos never leave it."
+      a: "No. Scanning, solving, the courses and the timer all run on your device, and your photos never leave it. Only the Daily Cube leaderboard goes online."
     - q: "Which smart cubes are supported?"
-      a: "The popular Bluetooth smart cubes from the major brands. The full list of supported models is shown in the app before you buy."
+      a: "{app} is built for GAN (gen 2 to 4), MoYu AI and MoYu32, QiYi, Giiker and GoCube smart cubes. Support is in beta: it hasn't been tested on real cubes yet, so if yours misbehaves, send feedback from the app and we'll fix it."
     - q: "Which devices does it run on?"
-      a: "iPhone and iPad with iOS 18 or later, Macs with macOS 15 or later, and Android phones and tablets. Buy Pro once on the App Store and it works on your iPhone, iPad and Mac."
+      a: "iPhone and iPad with iOS 18 or later, Macs with macOS 15 or later, and Android phones and tablets. Smart cubes and the other puzzles come to iPhone, iPad and Mac first. Buy Pro once on the App Store and it works on your iPhone, iPad and Mac."
     - q: "Does it teach me, or just solve it for me?"
-      a: "Both. Solve mode shows the shortest path. The courses teach Beginner, CFOP, Roux and ZZ step by step in 3D, and Check my cube tells you where you are in your own solve."
+      a: "Both. Solve mode shows a short path. Solve it with me walks you through your own cube step by step. The courses teach Beginner, CFOP, Roux and ZZ in 3D, and Check my cube tells you where you are in your own solve."
 
 cta:
   title: Pick up your cube.
@@ -200,7 +234,9 @@ privacy:
     <h2>No account, no photos uploaded</h2>
     <p>You never sign in. When you scan a cube, the camera images are analysed on your device and then discarded. They are never stored or sent anywhere.</p>
     <h2>What stays on your device</h2>
-    <p>Your solve times, sessions, course progress and settings are kept on your device. On Apple devices they sync between your own devices through your private iCloud account, which only you can read.</p>
+    <p>Your solve times, sessions, streaks, course progress and settings are kept on your device.</p>
+    <h2>Game Center</h2>
+    <p>If you are signed in to Game Center on an Apple device, your Daily Cube times are sent to its leaderboard under your Game Center name. That is handled by Apple.</p>
     <h2>Anonymous usage counts</h2>
     <p>{app} uses TelemetryDeck to count, anonymously, how features are used (for example, how many solves were started). It sends no personal information, no device identifiers that could identify you, and nothing about your cube photos.</p>
     <h2>Support messages</h2>
@@ -210,7 +246,7 @@ privacy:
     <h2>Purchases</h2>
     <p>Pro is bought through the App Store or Google Play. The developer never sees your payment details.</p>
     <h2>Smart cubes</h2>
-    <p>Bluetooth is used only to talk to a smart cube you choose to connect. No location is collected.</p>
+    <p>Bluetooth is used only to talk to a smart cube you choose to connect. No location is collected. If you send smart cube feedback, it includes the messages your cube sent, so we can make it work.</p>
     <h2>Children</h2>
     <p>{app} collects no personal information from anyone, including children.</p>
 
@@ -221,11 +257,12 @@ support:
   contact_title: Contact
   tips_title: Scanning tips
   tips:
-    - "Hold each face square to the camera and fill most of the frame."
+    - "Fill the square on screen with one face and hold still: the face is taken by itself."
+    - "On a stickerless cube, tap the shutter button for each face."
     - "Even light works best: avoid a bright lamp reflecting off the stickers."
     - "If a sticker is wrong, tap it to change it before solving."
   restore_title: Restoring Pro
-  restore_body: "Open Settings in the app and tap Restore Purchase. On Apple devices, Pro also works for everyone in your Family Sharing group."
+  restore_body: "In the app, open the You tab, then Pro, and tap Restore purchase. On Apple devices, Pro also works for everyone in your Family Sharing group."
   form:
     kind: "What's it about?"
     kind_question: Question

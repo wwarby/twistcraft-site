@@ -1,0 +1,291 @@
+# Deutsch. Spiegelt die Schlüssel von en.yml; nur die Werte sind übersetzt.
+# Platzhalter ({app}, {pro_price} …) und Markup (<br>, <em>) bleiben unverändert.
+# Würfelnotation (R, U', F2), Algorithmen- und Methodennamen (OLL, PLL, CMLL, CFOP, Roux, ZZ) bleiben stehen.
+
+meta:
+  locale: de_DE
+  title: "{app}: Cube-Löser per Kamera, Tutor und Timer"
+  description: "Scanne deinen 3x3-Würfel und sieh ihn in etwa 20 Zügen in 3D gelöst. Lerne Anfänger, CFOP, Roux und ZZ und trainiere mit Profi-Timer. Gratis, ohne Werbung."
+  og_title: "{app} · Zeig ihm den Würfel. Er zeigt dir den Weg."
+  og_description: "Richte die Kamera auf einen verdrehten 3x3-Würfel und sieh eine kurze Lösung in 3D. Dann lerne die Methoden und trainiere wie ein Speedcuber. Lösen bleibt für immer gratis."
+  og_image_alt: "Ein Zauberwürfel mit halb gedrehter oberer Ebene, aus dem Spalt strahlt ein violettes Leuchten"
+
+nav:
+  skip: Zum Inhalt springen
+  home: "{app} Startseite"
+  sections: Bereiche
+  scan: Scannen
+  solve: Lösen
+  learn: Lernen
+  train: Training
+  puzzles: Puzzles
+  pricing: Preis
+  faq: FAQ
+  get: Laden
+
+store:
+  badge_alt: Laden im App Store
+  badge_alt_play: Jetzt bei Google Play
+  platform: Für iPhone, iPad, Mac und Android
+  language: Sprache
+
+hero:
+  eyebrow: Cube-Löser · Tutor · Timer
+  title: "Zeig ihm den Würfel.<br>Er zeigt dir den Weg."
+  tagline: "Der Begleiter für deinen 3x3-Würfel: löst, lehrt und trainiert."
+  lede: "Richte die Kamera auf einen beliebigen verdrehten 3x3-Würfel. {app} liest jeden Sticker, findet im Handumdrehen eine Lösung mit etwa 20 Zügen und spielt sie in 3D ab, Drehung für Drehung. Willst du ihn selbst lösen, zeigt es dir, wie."
+  free_note: "Lösen bleibt für immer gratis · Keine Werbung · Kein Konto"
+  cube_label: "Ein lebendiger 3D-Würfel: Er verdreht sich selbst, dann löst {app} ihn"
+  status_solved: Gelöst
+  status_scrambling: Wird verdreht
+  status_scrambled: "Verdreht. Suche eine Lösung …"
+  status_solving: "Lösung in {n} Zügen"
+  drag_hint: Ziehen, um den Würfel zu drehen
+
+numbers:
+  - { value: "≈20 ms", label: "bis zu einer Lösung mit höchstens 21 Zügen" }
+  - { value: "4", label: "Methoden in 3D erklärt" }
+  - { value: "6", label: "Puzzles lösbar, von 2x2 bis 5x5" }
+  - { value: "61", label: "Sprachen" }
+  - { value: "0", label: "Werbung, Konten oder Abos" }
+
+scan:
+  eyebrow: Scannen
+  title: Sechs Seiten. Jeder Sticker. Kein Rätselraten.
+  intro: "Füll das Quadrat auf dem Bildschirm mit einer Seite deines Würfels. {app} findet die Sticker, wartet, bis du ruhig hältst, und nimmt die Seite von selbst auf. Dabei füllt sich ein kleiner 3D-Würfel mit jeder gelesenen Farbe."
+  steps:
+    - { title: "Zeig jede Seite", body: "Fang mit irgendeiner Seite an, egal wie herum. Ein kleiner 3D-Würfel zeigt, in welche Richtung du als Nächstes drehst, und eine Seite, die schon erfasst ist, wird nie doppelt aufgenommen. Das dauert etwa zwanzig Sekunden." }
+    - { title: "Farben, sauber sortiert", body: "Alle 54 Sticker werden gemeinsam gelesen, deshalb bringen warmes Lampenlicht und dunkle Räume nichts durcheinander. Ein Daumen auf ein, zwei Stickern ist kein Problem: Eine weitere Ansicht füllt sie auf." }
+    - { title: "Fehler werden erkannt", body: "Kann ein Würfel so gar nicht existieren, sagt dir {app}, warum: eine verdrehte Ecke, eine gekippte Kante, zwei vertauschte Teile. Sehen zwei Sticker vertauscht aus, genügt ein Tipp, um sie zurückzutauschen." }
+    - { title: "Oder von Hand ausmalen", body: "Keine Kamera zur Hand? Tipp die Farben einfach auf den Würfel. Sticker, die nur eine Farbe haben können, füllen sich von selbst, du malst also weit weniger als 54." }
+  fix_title: Zwei Sticker tauschen?
+  fix_body: Tauschst du diese beiden Farben, wird daraus ein echter Würfel.
+  fix_action: Tauschen
+  fix_dismiss: Selbst ändern
+  private: "Alles passiert auf deinem Gerät. Kein Foto verlässt es je."
+
+solve:
+  eyebrow: Lösen
+  title: Der kürzeste Weg nach Hause, bewiesen.
+  intro: "Die meisten Löser geben sich mit einer guten Antwort zufrieden. {app} liefert dir sofort eine mit höchstens 21 Zügen. Mit Pro sucht es weiter, bis es beweisen kann, dass es nichts Kürzeres gibt."
+  near_label: Fast optimal
+  near_detail: "Gefunden in etwa 20 Millisekunden"
+  optimal_label: Beweisbar optimal
+  optimal_detail: "Beweis: keine Lösung mit {n} oder weniger Zügen"
+  moves: "{n} Züge"
+  same_cube: "Beide lösen denselben echten Würfel, verdreht mit:"
+  player_title: Ein 3D-Player für deine Hände
+  player:
+    - "Abspielen, pausieren, Schritt für Schritt und vor- oder zurückspulen, vom langsamen Durchgehen bis zu sechsfachem Tempo"
+    - "Die Drehungen bleiben bei jedem Tempo flüssig: Langsamer heißt nur längere Pausen zwischen den Zügen"
+    - "Eine Haltehilfe: welche Farbe zu dir zeigt und welche oben liegt"
+    - "Mit Pro Stufe für Stufe lösen, nach der Anfänger-, CFOP-, Roux- oder ZZ-Methode"
+    - "Die Lösung mit einem Tipp an Freunde schicken"
+
+learn:
+  eyebrow: Lernen
+  title: Vom ersten Lösen bis unter 20 Sekunden.
+  intro: "Such dir eine Methode aus und sieh zu, wie sie genau den Würfel von oben löst, Stufe für Stufe. In der App ist jede Stufe eine interaktive 3D-Lektion mit jedes Mal neuer Übungsstellung und endet mit einem Checkpoint: Scanne deinen eigenen Würfel und sieh, ob du es drauf hast."
+  play: Diese Methode abspielen
+  playing: Läuft …
+  total: "Insgesamt {n} Züge"
+  stage_moves: "{n} Züge"
+  stage_skip: Überspringen
+  methods:
+    beginner: { name: Anfänger, tag: "Gratis · Ebene für Ebene, sieben Schritte", blurb: "Das klassische erste Lösen: ein Kreuz, die erste Ebene, die mittleren Kanten, dann die letzte Ebene mit ein paar kurzen Algorithmen, die du wiederholst." }
+    cfop: { name: CFOP, tag: "Pro · Der Speedcubing-Standard", blurb: "Kreuz, dann die vier F2L-Paare, dann OLL und PLL aus der vollständigen Bibliothek mit 78 Fällen. Die Methode der meisten Top-Speedcuber." }
+    roux: { name: Roux, tag: "Pro · Blöcke und die M-Scheibe", blurb: "Zwei Seitenblöcke, die Ecken mit CMLL, dann die letzten sechs Kanten nur mit M- und U-Drehungen. Wenige Züge, wenige Rotationen." }
+    zz: { name: ZZ, tag: "Pro · Erst orientieren, dann losfliegen", blurb: "Zuerst alle Kanten orientieren, dann beide Seiten nur mit R, U und L bauen. Die letzte Ebene beginnt immer mit orientierten Kanten." }
+  stages:
+    cross: Kreuz
+    f2l: "F2L-Paar"
+    oll: OLL
+    pll: PLL
+    auf: Letzte Drehung
+    first_corner: Ecke der ersten Ebene
+    middle_edge: Kante der mittleren Ebene
+    ll_cross: Kreuz der letzten Ebene
+    ll_orient: Ecken orientieren
+    ll_corners: Ecken platzieren
+    ll_edges: Kanten platzieren
+    eoline: EOLine
+    first_block: Erster Block
+    second_block: Zweiter Block
+    cmll: CMLL
+    lse: Letzte sechs Kanten
+  extras:
+    - { title: "Löse ihn mit mir", body: "Noch nie einen gelöst? {app} führt dich mit der Anfängermethode durch deinen eigenen Würfel, in kurzen Schritten, und fragt unterwegs: „Sieht dein Würfel so aus?“ Falsch gelaufen? Scanne ihn neu und mach weiter." }
+    - { title: "Würfel prüfen", body: "Mittendrin hängengeblieben? Scanne ihn, und der Tutor sagt dir, bei welchem Schritt du bist und was als Nächstes kommt." }
+    - { title: "Jeder Algorithmus", body: "F2L, OLL und PLL, dazu die 2-Look-Sets. Jeder Fall zeigt, woran du ihn erkennst, was er bewirkt und welche anderen Wege es gibt, mit Übungsmodus. Markiere sie als „Lerne ich“ oder „Gelernt“." }
+
+train:
+  eyebrow: Training
+  title: Alles, wonach ein Speedcuber greift.
+  intro: "Timer, Fortschritt und Übungen, alles an einem Ort."
+  streak: "12 Tage in Folge"
+  items:
+    - { title: "Wettkampf-Timer", body: "Halten, loslassen, lösen. Auf Wunsch mit 15 Sekunden Inspektion samt automatischem +2 und DNF, und die Leertaste funktioniert auch." }
+    - { title: "Serien und Bestleistungen", body: "Ao5, Ao12 und deine Bestzeiten, eine Übungsserie, die einen verpassten Tag pro Woche verzeiht, und Erfolge vom ersten Lösen bis unter 20 Sekunden." }
+    - { title: "Zufallszustand-Scrambles", body: "Faire Scrambles wie im Wettkampf, nach jeder Lösung ein neuer." }
+    - { title: "Tageswürfel", body: "Jeden Tag ein Scramble für alle. Stopp die Zeit und sieh in der Game-Center-Bestenliste, wo du stehst." }
+    - { title: "Algorithmen lernen", body: "Sieh dir jeden Fall einmal an und ruf ihn dann mit jedem Mal weniger Hinweisen ab. Fälle, die du verpasst, kommen früher wieder." }
+    - { title: "Erkenne den Fall", body: "Sieh eine letzte Ebene, nenn den Fall. Schnelles Erkennen spart mehr Zeit als schnelle Hände." }
+    - { title: "Fälle üben", body: "Zufällige Fälle aus einem Set, jeweils aus zufälliger Richtung. Erkennen, lösen, stoppen." }
+    - { title: "Blind-Memo", body: "Merk dir die Buchstaben und gib sie dann bei verdecktem Würfel wieder." }
+
+smart:
+  badge: Beta
+  title: Smart Cubes
+  body: "Verbinde einen Bluetooth-Smart-Cube, und er dreht sich auf dem Bildschirm mit, wenn du ihn drehst. Folge dem Scramble Zug für Zug, die Uhr startet bei deiner ersten Drehung, und jede Lösung wird mit Wiederholung, ihren Schritten und deinen Drehungen pro Sekunde gespeichert. Teil von Pro."
+  works_with: Gemacht für
+  brands: "GAN (Gen. 2 bis 4), MoYu AI und MoYu32, QiYi, Giiker und GoCube"
+  beta: "Die Unterstützung für Smart Cubes ist brandneu und noch nicht an echten Würfeln erprobt. Wenn deiner sich nicht verbindet oder eine Drehung verpasst, tippe in der App auf Feedback senden: Es enthält, was dein Würfel gemeldet hat, damit wir es schnell beheben können."
+  feedback: "Mit deinem Würfel ausprobiert? Sag uns, wie es lief"
+
+puzzles:
+  eyebrow: Weitere Puzzles
+  title: Nicht nur der 3x3.
+  intro: "Gib einen Scramble ein, wähle einen zufälligen oder male das Puzzle so an, dass es deinem gleicht, und sieh zu, wie es Zug für Zug gelöst wird. Jedes Puzzle hat seinen eigenen Timer und seine eigene Sitzung. Teil von Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Die kürzestmögliche Lösung, nie mehr als 11 Züge." }
+    - { key: "4", name: "4x4", body: "Nicht die kürzeste, aber immer richtig: erst die Ecken, dann die Mitten, dann die Kanten." }
+    - { key: "5", name: "5x5", body: "Derselbe sichere Weg wie beim 4x4, egal wie durcheinander er ist." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Die kürzestmögliche Lösung, samt Spitzen." }
+    - { key: "skewb", name: "Skewb", body: "Die kürzestmögliche Lösung, nie mehr als 11 Züge." }
+
+looks:
+  eyebrow: Mach ihn zu deinem
+  title: Ein Würfel, der was hermacht.
+  intro: "Jedes Teil ist mit abgerundeten Kanten und erhabenen Stickern modelliert, und jede Drehung hat ein bisschen Gewicht. Such dir den Look aus, der dir gefällt. Mit Pro legst du auch eigene Stickerfarben fest."
+  styles:
+    - { key: studio, name: Studio, body: "Schwarzer Kunststoff und seidenmatte Sticker, wie ein klassischer Würfel" }
+    - { key: speed, name: Ohne Sticker, body: "Abgerundete Kacheln aus leuchtendem Kunststoff wie bei einem Speedcube" }
+    - { key: toon, name: Comic, body: "Kräftige, flache Farben mit glänzendem Schimmer" }
+    - { key: gel, name: Gel, body: "Gelartige Sticker in den Farben von {app}" }
+
+pricing:
+  eyebrow: Preis
+  title: Lösen ist gratis. Für immer.
+  intro: "Keine Werbung, kein Konto, kein Abo. Pro ist ein einziger Kauf, der alles Weitere freischaltet, auf jedem deiner Geräte und für deine ganze Familie."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Kamerascan und Ausmalen von Hand"
+    - "Lösungen mit höchstens 21 Zügen, in 3D"
+    - "Löse ihn mit mir und der Anfängerkurs"
+    - "Die komplette Algorithmen-Bibliothek und die 2-Look-Trainer"
+    - "Timer, Tageswürfel, Serien und Bestleistungen"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Einführungspreis, danach {pro_price_later}. Ein Kauf, für immer deiner."
+  pro_items:
+    - "Beweisbar optimale Lösungen"
+    - "Stufe für Stufe lösen mit Anfänger, CFOP, Roux oder ZZ"
+    - "CFOP-, Roux- und ZZ-Kurse und alle Trainer"
+    - "Diagramme, Ziele und dein Verlauf im Tageswürfel"
+    - "2x2, 4x4, 5x5, Pyraminx und Skewb"
+    - "Smart Cubes (Beta) und eigene Stickerfarben"
+  family: Familienfreigabe inklusive
+
+faq:
+  eyebrow: FAQ
+  title: Gute Fragen
+  items:
+    - q: "Ist Lösen wirklich gratis?"
+      a: "Ja. Scannen, Ausmalen, Lösen und der 3D-Player sind gratis, ohne Limits, ohne Werbung und ohne Konto. Pro bringt optimales Lösen, Lösen nach Methode, die weiterführenden Kurse und Trainer, Diagramme, weitere Puzzles und Smart Cubes dazu."
+    - q: "Funktioniert es mit meinem Würfel?"
+      a: "Mit jedem Standard-3x3 mit sechs verschiedenen Farben. Die Farben werden über alle sechs Seiten zusammen gelesen, deshalb bringen Licht und Kunststofftöne es nicht aus dem Takt. Bei einem Würfel ohne Sticker tippst du für jede Seite auf den Auslöser, denn zwischen den Farben gibt es keine schwarzen Linien, die {app} finden könnte. Du kannst ihn immer auch von Hand ausmalen."
+    - q: "Was heißt optimal?"
+      a: "Jede Stellung des 3x3 lässt sich in höchstens 20 Zügen lösen. {app} findet in Millisekunden eine Lösung mit höchstens 21 Zügen. Der optimale Modus von Pro sucht dann weiter, bis er beweist, dass es keine kürzere gibt. Er wird einmalig auf deinem Gerät vorbereitet, das dauert ein paar Minuten."
+    - q: "Brauche ich eine Internetverbindung?"
+      a: "Nein. Scannen, Lösen, die Kurse und der Timer laufen alle auf deinem Gerät, und deine Fotos verlassen es nie. Nur die Bestenliste des Tageswürfels geht online."
+    - q: "Welche Smart Cubes werden unterstützt?"
+      a: "{app} ist für die Smart Cubes von GAN (Gen. 2 bis 4), MoYu AI und MoYu32, QiYi, Giiker und GoCube gemacht. Die Unterstützung ist in der Beta: Sie wurde noch nicht an echten Würfeln getestet. Wenn deiner Probleme macht, schick Feedback aus der App, dann beheben wir es."
+    - q: "Auf welchen Geräten läuft es?"
+      a: "iPhone und iPad mit iOS 18 oder neuer, Macs mit macOS 15 oder neuer sowie Android-Handys und -Tablets. Smart Cubes und die weiteren Puzzles kommen zuerst auf iPhone, iPad und Mac. Kauf Pro einmal im App Store, und es funktioniert auf deinem iPhone, iPad und Mac."
+    - q: "Bringt es mir etwas bei oder löst es nur für mich?"
+      a: "Beides. Der Lösen-Modus zeigt einen kurzen Weg. Löse ihn mit mir führt dich Schritt für Schritt durch deinen eigenen Würfel. Die Kurse lehren Anfänger, CFOP, Roux und ZZ in 3D, und Würfel prüfen sagt dir, wo du bei deiner eigenen Lösung stehst."
+
+cta:
+  title: Schnapp dir deinen Würfel.
+  body: "{app} ist gratis auf iPhone, iPad, Mac und Android."
+
+footer:
+  privacy: Datenschutz
+  support: Support
+  more_by: Weitere Apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} steht in keiner Verbindung zu einer Marke für Zauberwürfel und wird von keiner unterstützt."
+
+privacy:
+  title: Datenschutz
+  meta_description: "{app} braucht kein Konto, liest deinen Würfel auf deinem Gerät und lädt nie Fotos hoch. Hier steht genau, was erfasst wird und warum."
+  updated: "Zuletzt aktualisiert am {date}"
+  contact: 'Fragen zum Datenschutz? Nutze das <a href="{support_url}#contact">Support-Formular</a>.'
+  body: |
+    <p>{app} wird von einem unabhängigen Entwickler gemacht. Die App ist so gebaut, dass sie so wenig wie möglich von deinen Daten braucht.</p>
+    <h2>Kein Konto, keine hochgeladenen Fotos</h2>
+    <p>Du meldest dich nie an. Wenn du einen Würfel scannst, werden die Kamerabilder auf deinem Gerät analysiert und danach verworfen. Sie werden weder gespeichert noch irgendwohin gesendet.</p>
+    <h2>Was auf deinem Gerät bleibt</h2>
+    <p>Deine Lösungszeiten, Sitzungen, Serien, dein Kursfortschritt und deine Einstellungen werden auf deinem Gerät gespeichert.</p>
+    <h2>Game Center</h2>
+    <p>Wenn du auf einem Apple-Gerät in Game Center angemeldet bist, werden deine Zeiten im Tageswürfel unter deinem Game-Center-Namen an die Bestenliste gesendet. Das übernimmt Apple.</p>
+    <h2>Anonyme Nutzungszahlen</h2>
+    <p>{app} nutzt TelemetryDeck, um anonym zu zählen, wie Funktionen genutzt werden (zum Beispiel, wie viele Lösungen gestartet wurden). Es werden keine persönlichen Daten gesendet, keine Gerätekennungen, mit denen man dich identifizieren könnte, und nichts zu deinen Würfelfotos.</p>
+    <h2>Support-Nachrichten</h2>
+    <p>Wenn du uns über das Support-Formular auf dieser Website oder in der App schreibst, werden deine Nachricht, angehängte Dateien und die E-Mail-Adresse, die du angibst (falls du eine angibst), per E-Mail an den Entwickler gesendet, damit wir antworten können. Nachrichten aus der App enthalten außerdem App-Version, Gerätemodell, Systemversion und Sprache, um bei Problemen zu helfen. Sonst wird nichts gesendet.</p>
+    <h2>Absturzberichte</h2>
+    <p>Stürzt die App ab, wird ein Bericht mit den technischen Details des Absturzes an Sentry gesendet, damit der Fehler behoben werden kann. Er enthält keine persönlichen Daten.</p>
+    <h2>Käufe</h2>
+    <p>Pro wird über den App Store oder Google Play gekauft. Der Entwickler sieht deine Zahlungsdaten nie.</p>
+    <h2>Smart Cubes</h2>
+    <p>Bluetooth wird nur genutzt, um mit einem Smart Cube zu sprechen, den du selbst verbindest. Es wird kein Standort erfasst. Wenn du Feedback zu einem Smart Cube sendest, enthält es die Nachrichten, die dein Würfel gesendet hat, damit wir ihn zum Laufen bringen können.</p>
+    <h2>Kinder</h2>
+    <p>{app} erfasst von niemandem persönliche Daten, auch nicht von Kindern.</p>
+
+support:
+  title: Support
+  meta_description: "Hilfe zu {app}: Scan-Tipps, Käufe und wie du uns erreichst."
+  intro: "Fragen, Ideen oder ein Würfel, der sich nicht scannen lässt? Melde dich, und der Entwickler antwortet dir."
+  contact_title: Kontakt
+  tips_title: Scan-Tipps
+  tips:
+    - "Füll das Quadrat auf dem Bildschirm mit einer Seite und halte ruhig: Die Seite wird von selbst aufgenommen."
+    - "Bei einem Würfel ohne Sticker tippst du für jede Seite auf den Auslöser."
+    - "Gleichmäßiges Licht ist am besten: Vermeide eine helle Lampe, die sich in den Stickern spiegelt."
+    - "Ist ein Sticker falsch, tipp ihn vor dem Lösen an und ändere ihn."
+  restore_title: Pro wiederherstellen
+  restore_body: "Öffne in der App den Tab Du, dann Pro, und tippe auf Kauf wiederherstellen. Auf Apple-Geräten gilt Pro auch für alle in deiner Familienfreigabe."
+  form:
+    kind: "Worum geht es?"
+    kind_question: Frage
+    kind_bug: Problem
+    kind_idea: Idee
+    name: "Name (optional)"
+    email: E-Mail
+    message: Nachricht
+    message_hint: "Was passiert ist, welches Gerät du nutzt und was du erwartet hast. Bei Fragen zum Scannen hilft ein Foto deines Würfels."
+    files: "Fotos oder Dateien (optional)"
+    files_add: "Dateien hinzufügen"
+    files_drop: "oder hierher ziehen"
+    files_hint: "Bis zu 5 Dateien, insgesamt 10 MB: Fotos, Screenshots, Bildschirmaufnahmen oder PDFs."
+    files_remove: Entfernen
+    send: Nachricht senden
+    sending: Wird gesendet …
+    privacy: "Deine E-Mail-Adresse wird nur verwendet, um dir zu antworten."
+    sent: "Danke, deine Nachricht ist unterwegs."
+    sent_body: "Du bekommst eine Antwort per E-Mail, meist innerhalb weniger Tage."
+    again: Weitere Nachricht senden
+    err_required: "Bitte gib deine E-Mail-Adresse und eine Nachricht ein."
+    err_email: "Diese E-Mail-Adresse sieht nicht richtig aus."
+    err_big: "Das ist zu viel: bis zu 5 Dateien, insgesamt 10 MB."
+    err_type: "Diese Dateiart kann nicht angehängt werden. Fotos, Videos, PDFs, Text- und Zip-Dateien sind in Ordnung."
+    err_captcha: "Wir konnten nicht bestätigen, dass du ein Mensch bist. Bitte versuch es noch einmal."
+    err_rate: "Zu viele Nachrichten auf einmal. Bitte warte eine Minute und versuch es erneut."
+    err_failed: "Deine Nachricht konnte nicht gesendet werden. Bitte versuch es gleich noch einmal."
+    err_offline: "Du scheinst offline zu sein. Prüfe deine Verbindung und versuch es erneut."
+
+notfound:
+  title: Seite nicht gefunden
+  body: "Diese Seite gibt es nicht. Vielleicht ist sie umgezogen."
+  home: Zurück zur Startseite

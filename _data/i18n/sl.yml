@@ -1,0 +1,291 @@
+# Slovenščina. Zrcali ključe iz en.yml; prevedene so le vrednosti.
+# Označbe mest ({app}, {pro_price} …) in oznake (<br>, <em>) ostanejo nespremenjene.
+# Zapis vrtljajev kocke (R, U', F2) ter imena algoritmov in metod (OLL, PLL, CMLL, CFOP, Roux, ZZ) ostanejo.
+
+meta:
+  locale: sl_SI
+  title: "{app}: reševalec kocke 3x3 s kamero, učenje, štoparica"
+  description: "Skenirajte kocko in jo v 3D poglejte rešeno v približno 20 potezah. Naučite se Beginner, CFOP, Roux in ZZ ter vadite s štoparico. Brezplačno, brez oglasov."
+  og_title: "{app} · Pokažite ji kocko. Ona vam pokaže pot."
+  og_description: "Usmerite kamero na premešano kocko 3x3 in v 3D poglejte kratko rešitev. Nato se naučite metod in vadite kot hitrostni sestavljalci. Reševanje je za vedno brezplačno."
+  og_image_alt: "Kocka uganka z zgornjo plastjo sredi vrtenja in vijoličnim sijajem, ki prihaja iz reže"
+
+nav:
+  skip: Preskoči na vsebino
+  home: "{app}, domov"
+  sections: Razdelki
+  scan: Skeniranje
+  solve: Reševanje
+  learn: Učenje
+  train: Vadba
+  puzzles: Uganke
+  pricing: Cene
+  faq: Pogosta vprašanja
+  get: Prenesi
+
+store:
+  badge_alt: Prenesite iz trgovine App Store
+  badge_alt_play: Prenesite iz Googla Play
+  platform: Za iPhone, iPad, Mac in Android
+  language: Jezik
+
+hero:
+  eyebrow: Reševalec kocke · Učenje · Štoparica
+  title: "Pokažite ji kocko.<br>Ona vam pokaže pot."
+  tagline: Spremljevalec za kocko 3x3, ki sestavlja, uči in trenira.
+  lede: "Usmerite kamero na katero koli premešano kocko 3x3. {app} prebere vsako nalepko, v hipu najde rešitev v približno 20 potezah in jo predvaja v 3D, vrtljaj za vrtljajem. Ko jo želite sestaviti sami, vas to nauči."
+  free_note: "Reševanje je za vedno brezplačno · Brez oglasov · Brez računa"
+  cube_label: "Živa 3D kocka: sama se premeša, nato jo {app} reši"
+  status_solved: Rešeno
+  status_scrambling: Mešanje
+  status_scrambled: "Premešano. Iščem rešitev …"
+  status_solving: "Reševanje v {n} potezah"
+  drag_hint: Povlecite, da zavrtite kocko
+
+numbers:
+  - { value: "≈20 ms", label: "da najde rešitev z 21 ali manj potezami" }
+  - { value: "4", label: "metode, poučene v 3D" }
+  - { value: "6", label: "ugank za reševanje, od 2x2 do 5x5" }
+  - { value: "61", label: "jezikov" }
+  - { value: "0", label: "oglasov, računov ali naročnin" }
+
+scan:
+  eyebrow: Skeniranje
+  title: Šest ploskev. Vsaka nalepka. Brez ugibanja.
+  intro: "Kvadrat na zaslonu zapolnite s ploskvijo kocke. {app} poišče nalepke, počaka, da obmirujete, in ploskev zajame sama. Majhna 3D kocka se medtem polni z vsako prebrano barvo."
+  steps:
+    - { title: "Pokažite vse ploskve", body: "Začnite s katero koli ploskvijo, obrnjeno kakor koli. Majhna 3D kocka kaže, v katero smer zavrteti naslednjič, ploskev, ki jo že ima, pa ne zajame dvakrat. Traja približno dvajset sekund." }
+    - { title: "Barve brez skrbi", body: "Vseh 54 nalepk prebere skupaj, zato je ne zmotijo ne tople svetilke ne medla soba. Palec čez nalepko ali dve ni težava: manjkajoče dopolni drug pogled." }
+    - { title: "Napake ujete", body: "Če taka kocka ne more obstajati, {app} pove, zakaj: zavit vogal, obrnjen rob, zamenjana kosa. In kadar videti zamenjani dve nalepki, ju z enim dotikom zamenjate nazaj." }
+    - { title: "Ali jo pobarvajte ročno", body: "Nimate kamere pri roki? Z dotiki pobarvajte kocko. Nalepke, ki so lahko samo ene barve, se izpolnijo same, zato jih pobarvate precej manj kot 54." }
+  fix_title: Zamenjam dve nalepki?
+  fix_body: Z izmenjavo teh dveh barv dobite pravo kocko.
+  fix_action: Zamenjaj
+  fix_dismiss: Uredim sam
+  private: "Vse poteka v vaši napravi. Nobena fotografija je ne zapusti."
+
+solve:
+  eyebrow: Reševanje
+  title: Najkrajša pot domov, z dokazom.
+  intro: "Večina reševalcev se ustavi pri dobrem odgovoru. {app} vam takoj da rešitev z 21 ali manj potezami. S Pro išče naprej, dokler ne dokaže, da krajše ne obstaja."
+  near_label: Skoraj optimalno
+  near_detail: "Najdeno v približno 20 milisekundah"
+  optimal_label: Dokazano optimalno
+  optimal_detail: "Dokaz: nobene rešitve z {n} ali manj potezami"
+  moves: "{n} potez"
+  same_cube: "Obe rešujeta isto pravo kocko, premešano z:"
+  player_title: 3D predvajalnik, narejen za roke
+  player:
+    - "Predvajanje, premor, korak in drsenje, od počasnega vodenja do šestkrat hitreje"
+    - "Vrtljaji ostanejo gladki pri vsaki hitrosti: počasneje pomeni le daljše premore med potezami"
+    - "Vodič za držanje: katera barva je obrnjena k vam in katera je zgoraj"
+    - "S Pro kocko rešite po fazah po metodi Beginner, CFOP, Roux ali ZZ"
+    - "Rešitev z enim dotikom delite s prijateljem"
+
+learn:
+  eyebrow: Učenje
+  title: Od prve sestavljene kocke do časa pod 20 sekund.
+  intro: "Izberite metodo in poglejte, kako po fazah reši prav kocko zgoraj. V aplikaciji je vsaka faza interaktivna 3D lekcija z vsakič novo vadbeno postavitvijo, na koncu pa je kontrolna točka: skenirajte svojo kocko in preverite, ali ste si zapomnili."
+  play: Predvajaj to metodo
+  playing: Predvaja se …
+  total: "Skupaj {n} potez"
+  stage_moves: "{n} potez"
+  stage_skip: Preskoči
+  methods:
+    beginner: { name: Beginner, tag: "Brezplačno · Plast za plastjo, sedem korakov", blurb: "Klasično prvo sestavljanje: križ, prva plast, srednji robovi, nato zadnja plast z nekaj kratkimi algoritmi, ki jih ponavljate." }
+    cfop: { name: CFOP, tag: "Pro · Standard hitrostnega sestavljanja", blurb: "Križ, nato štirje pari F2L in na koncu OLL ter PLL iz polne knjižnice 78 primerov. Metoda, ki jo uporablja večina vrhunskih sestavljalcev." }
+    roux: { name: Roux, tag: "Pro · Bloki in rezina M", blurb: "Dva stranska bloka, vogali s CMLL in zadnjih šest robov samo z vrtljaji M in U. Malo potez, malo prijemov." }
+    zz: { name: ZZ, tag: "Pro · Najprej orientacija, nato hitrost", blurb: "Takoj uredite orientacijo vseh robov, nato zgradite obe strani le z R, U in L. Zadnja plast se vedno začne z orientiranimi robovi." }
+  stages:
+    cross: Križ
+    f2l: "Par F2L"
+    oll: OLL
+    pll: PLL
+    auf: Zadnji vrtljaj
+    first_corner: Vogal prve plasti
+    middle_edge: Rob srednje plasti
+    ll_cross: Križ zadnje plasti
+    ll_orient: Orientacija vogalov
+    ll_corners: Postavitev vogalov
+    ll_edges: Postavitev robov
+    eoline: EOLine
+    first_block: Prvi blok
+    second_block: Drugi blok
+    cmll: CMLL
+    lse: Zadnjih šest robov
+  extras:
+    - { title: "Sestaviva skupaj", body: "Še nikoli niste sestavili kocke? {app} vas z metodo za začetnike vodi skozi vašo kocko, po kratkih korakih, in vmes sprašuje: „Ali vaša kocka izgleda takole?“ Ste se zmotili? Znova jo skenirajte in nadaljujte." }
+    - { title: "Preveri mojo kocko", body: "Obtičali na pol poti? Skenirajte jo in učitelj vam pove, v katerem koraku ste in kaj storiti naprej." }
+    - { title: "Vsak algoritem", body: "F2L, OLL in PLL ter kompleti za dva pogleda. Pri vsakem primeru vidite, kako ga prepoznati, kaj naredi in kateri so drugi načini reševanja, na voljo pa je tudi vadba. Označite jih kot učim se ali znam." }
+
+train:
+  eyebrow: Vadba
+  title: Vse, po čemer seže hitrostni sestavljalec.
+  intro: "Štoparica, vaš napredek in vaje na enem mestu."
+  streak: "Niz 12 dni"
+  items:
+    - { title: "Tekmovalna štoparica", body: "Držite, spustite, sestavljajte. Izbirni 15-sekundni ogled z samodejnima +2 in DNF, deluje pa tudi preslednica." }
+    - { title: "Nizi in osebni rekordi", body: "Ao5, Ao12 in vaši najboljši časi, niz vadbe, ki odpusti en izpuščen dan na teden, in dosežki od prve sestavljene kocke do časa pod 20 sekund." }
+    - { title: "Premešanja naključnega stanja", body: "Poštena premešanja kot na tekmovanjih, po vsaki sestavi novo." }
+    - { title: "Kocka dneva", body: "Vsak dan eno premešanje za vse. Izmerite čas in poglejte, kje ste na lestvici Game Center." }
+    - { title: "Trener algoritmov", body: "Vsak primer si ogledate enkrat, nato ga obujate z vedno manj namigi. Primeri, ki jih zgrešite, se vrnejo prej." }
+    - { title: "Prepoznaj primer", body: "Vidite zadnjo plast, poimenujete primer. Hitro prepoznavanje prihrani več časa kot hitre roke." }
+    - { title: "Vadi primere", body: "Naključni primeri iz kompleta, vsak z naključne strani. Prepoznajte ga, rešite ga, izmerite čas." }
+    - { title: "Memo na slepo", body: "Zapomnite si črke in jih nato obudite s skrito kocko." }
+
+smart:
+  badge: Beta
+  title: Pametne kocke
+  body: "Povežite pametno kocko prek Bluetootha in na zaslonu se vrti, kakor jo vrtite vi. Sledite premešanju korak za korakom, ura steče ob prvem vrtljaju, vsaka rešitev pa se shrani s posnetkom, koraki in vrtljaji na sekundo. Del paketa Pro."
+  works_with: Narejeno za
+  brands: "GAN (gen 2 do 4), MoYu AI in MoYu32, QiYi, Giiker in GoCube"
+  beta: "Podpora za pametne kocke je povsem nova in še ni preizkušena na pravih kockah. Če se vaša ne poveže ali izpusti vrtljaj, v aplikaciji tapnite Pošlji povratne informacije: priložene so sporočila vaše kocke, da lahko hitro popravimo."
+  feedback: "Ste jo preizkusili s svojo kocko? Povejte nam, kako je šlo"
+
+puzzles:
+  eyebrow: Več ugank
+  title: Ne samo kocka 3x3.
+  intro: "Vnesite premešanje, izberite naključno ali pobarvajte uganko, da bo videti kot vaša, nato jo poglejte rešeno potezo za potezo. Vsaka uganka ima svojo štoparico in svoj niz. Del paketa Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Najkrajša možna rešitev, nikoli več kot 11 potez." }
+    - { key: "4", name: "4x4", body: "Ne najkrajša, a vedno prava: najprej vogali, nato središča, nazadnje robovi." }
+    - { key: "5", name: "5x5", body: "Enako zanesljiv postopek kot pri 4x4, ne glede na to, kako je premešana." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Najkrajša možna rešitev, vključno s konicami." }
+    - { key: "skewb", name: "Skewb", body: "Najkrajša možna rešitev, nikoli več kot 11 potez." }
+
+looks:
+  eyebrow: Naredite jo svojo
+  title: Kocka, ki je videti odlično.
+  intro: "Vsak kos je izdelan z zaobljenimi robovi in dvignjenimi nalepkami, vsak vrtljaj pa ima svojo težo. Izberite videz, ki vam je všeč. S Pro nastavite tudi lastne barve nalepk."
+  styles:
+    - { key: studio, name: Studio, body: "Črna plastika in satenaste nalepke kot pri klasični kocki" }
+    - { key: speed, name: Brez nalepk, body: "Zaobljene ploščice živahne plastike kot pri hitrostni kocki" }
+    - { key: toon, name: Risanka, body: "Krepke ploske barve z bleščečim sijajem" }
+    - { key: gel, name: Gel, body: "Želejaste nalepke v barvah {app}" }
+
+pricing:
+  eyebrow: Cene
+  title: Reševanje je brezplačno. Za vedno.
+  intro: "Brez oglasov, brez računa, brez naročnine. Pro je en sam nakup, ki odklene vse drugo, na vsaki vaši napravi in za vso družino."
+  free_name: Brezplačno
+  free_price: "{free_price}"
+  free_items:
+    - "Skeniranje s kamero in ročno barvanje"
+    - "Rešitve z 21 ali manj potezami v 3D"
+    - "Sestaviva skupaj in tečaj Beginner"
+    - "Celotna knjižnica algoritmov in trenerji za dva pogleda"
+    - "Štoparica, Kocka dneva, nizi in osebni rekordi"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Uvodna cena, nato {pro_price_later}. En nakup, za vedno vaš."
+  pro_items:
+    - "Dokazano optimalne rešitve"
+    - "Reševanje po fazah z metodo Beginner, CFOP, Roux ali ZZ"
+    - "Tečaji CFOP, Roux in ZZ ter vsi trenerji"
+    - "Grafi, cilji in zgodovina Kocke dneva"
+    - "2x2, 4x4, 5x5, Pyraminx in Skewb"
+    - "Pametne kocke (Beta) in lastne barve nalepk"
+  family: Vključeno družinsko deljenje
+
+faq:
+  eyebrow: Pogosta vprašanja
+  title: Dobra vprašanja
+  items:
+    - q: "Je reševanje res brezplačno?"
+      a: "Da. Skeniranje, barvanje, reševanje in 3D predvajalnik so brezplačni, brez omejitev, brez oglasov in brez računa. Pro doda optimalno reševanje, reševanje po metodah, napredne tečaje in trenerje, grafe, druge uganke in pametne kocke."
+    - q: "Bo delovalo z mojo kocko?"
+      a: "Z vsako navadno kocko 3x3 s šestimi različnimi barvami. Barve se berejo skupaj čez vseh šest ploskev, zato osvetlitev in odtenki plastike ne motijo. Pri kocki brez nalepk tapnite sprožilec za vsako ploskev, ker med barvami ni črnih črt, ki bi jih {app} lahko našla. Vedno jo lahko pobarvate tudi ročno."
+    - q: "Kaj pomeni optimalno?"
+      a: "Vsako postavitev kocke 3x3 je mogoče rešiti z 20 ali manj potezami. {app} najde rešitev z 21 ali manj potezami v milisekundah. Pro nato v optimalnem načinu išče, dokler ne dokaže, da krajša rešitev ne obstaja. V vaši napravi se pripravi enkrat, kar traja nekaj minut."
+    - q: "Ali potrebujem internetno povezavo?"
+      a: "Ne. Skeniranje, reševanje, tečaji in štoparica delujejo v vaši napravi, fotografije pa je nikoli ne zapustijo. Na spletu je samo lestvica Kocke dneva."
+    - q: "Katere pametne kocke so podprte?"
+      a: "{app} je narejena za pametne kocke GAN (gen 2 do 4), MoYu AI in MoYu32, QiYi, Giiker in GoCube. Podpora je v beta različici: še ni preizkušena na pravih kockah, zato nam, če se vaša čudno obnaša, pošljite povratne informacije iz aplikacije in bomo popravili."
+    - q: "Na katerih napravah deluje?"
+      a: "Na iPhonu in iPadu z iOS 18 ali novejšim, na Macih z macOS 15 ali novejšim ter na telefonih in tablicah z Androidom. Pametne kocke in druge uganke pridejo najprej na iPhone, iPad in Mac. Pro kupite enkrat v App Store in deluje na iPhonu, iPadu in Macu."
+    - q: "Me uči ali jo samo reši namesto mene?"
+      a: "Oboje. Način reševanja pokaže kratko pot. Sestaviva skupaj vas korak za korakom vodi skozi vašo kocko. Tečaji učijo Beginner, CFOP, Roux in ZZ v 3D, Preveri mojo kocko pa vam pove, kje ste pri svojem sestavljanju."
+
+cta:
+  title: Vzemite kocko v roke.
+  body: "{app} je brezplačna na iPhonu, iPadu, Macu in Androidu."
+
+footer:
+  privacy: Zasebnost
+  support: Podpora
+  more_by: Več aplikacij
+  copyright: "© {year} {developer}"
+  trademark: "{app} ni povezana z nobeno znamko kock ugank in je ta ne podpira."
+
+privacy:
+  title: Zasebnost
+  meta_description: "{app} ne potrebuje računa, bere vašo kocko v vaši napravi in nikoli ne nalaga fotografij. Tukaj je natanko, kaj zbira in zakaj."
+  updated: "Nazadnje posodobljeno {date}"
+  contact: 'Vprašanja o zasebnosti? Uporabite <a href="{support_url}#contact">obrazec za podporo</a>.'
+  body: |
+    <p>{app} ustvarja en neodvisen razvijalec. Zgrajena je tako, da potrebuje čim manj vaših podatkov.</p>
+    <h2>Brez računa, brez nalaganja fotografij</h2>
+    <p>Nikoli se ne prijavljate. Ko skenirate kocko, se slike kamere analizirajo v vaši napravi in nato zavržejo. Nikoli se ne shranijo ali pošljejo kam drugam.</p>
+    <h2>Kaj ostane v vaši napravi</h2>
+    <p>Vaši časi, seje, nizi, napredek pri tečajih in nastavitve se hranijo v vaši napravi.</p>
+    <h2>Game Center</h2>
+    <p>Če ste v napravi Apple prijavljeni v Game Center, se vaši časi Kocke dneva pošljejo na njegovo lestvico pod vašim imenom v Game Center. To ureja Apple.</p>
+    <h2>Anonimna štetja uporabe</h2>
+    <p>{app} uporablja TelemetryDeck, da anonimno šteje, kako se uporabljajo funkcije (na primer koliko reševanj se je začelo). Ne pošilja nobenih osebnih podatkov, nobenih identifikatorjev naprave, ki bi vas lahko identificirali, in ničesar o fotografijah vaše kocke.</p>
+    <h2>Sporočila podpori</h2>
+    <p>Če nam pišete prek obrazca za podporo na tem spletnem mestu ali v aplikaciji, se vaše sporočilo, vse priložene datoteke in e-poštni naslov, ki ga navedete (če sploh), po e-pošti pošljejo razvijalcu, da vam lahko odgovorimo. Sporočila iz aplikacije vsebujejo tudi različico aplikacije, model naprave, različico sistema in jezik, kar pomaga pri težavah. Nič drugega se ne pošlje.</p>
+    <h2>Poročila o zrušitvah</h2>
+    <p>Če se aplikacija zruši, se storitvi Sentry pošlje poročilo s tehničnimi podrobnostmi zrušitve, da je mogoče napako odpraviti. Ne vsebuje nobenih osebnih podatkov.</p>
+    <h2>Nakupi</h2>
+    <p>Pro kupite prek trgovine App Store ali Google Play. Razvijalec nikoli ne vidi vaših plačilnih podatkov.</p>
+    <h2>Pametne kocke</h2>
+    <p>Bluetooth se uporablja samo za povezavo s pametno kocko, ki jo izberete. Lokacija se ne zbira. Če pošljete povratne informacije o pametni kocki, vsebujejo sporočila, ki jih je poslala vaša kocka, da jo lahko spravimo do delovanja.</p>
+    <h2>Otroci</h2>
+    <p>{app} ne zbira osebnih podatkov nikogar, tudi otrok ne.</p>
+
+support:
+  title: Podpora
+  meta_description: "Pomoč za {app}: nasveti za skeniranje, nakupi in kako stopiti v stik z nami."
+  intro: "Vprašanja, ideje ali kocka, ki se noče skenirati? Pišite nam in odgovoril vam bo razvijalec sam."
+  contact_title: Stik
+  tips_title: Nasveti za skeniranje
+  tips:
+    - "Kvadrat na zaslonu zapolnite z eno ploskvijo in obmirujte: ploskev se zajame sama."
+    - "Pri kocki brez nalepk tapnite gumb sprožilca za vsako ploskev."
+    - "Najbolje deluje enakomerna svetloba: izogibajte se močni svetilki, ki se odbija od nalepk."
+    - "Če je nalepka napačna, jo pred reševanjem tapnite in spremenite."
+  restore_title: Obnovitev paketa Pro
+  restore_body: "V aplikaciji odprite zavihek Vi, nato Pro in tapnite Obnovi nakup. Na napravah Apple Pro deluje tudi za vse v vaši skupini družinskega deljenja."
+  form:
+    kind: "Za kaj gre?"
+    kind_question: Vprašanje
+    kind_bug: Težava
+    kind_idea: Ideja
+    name: "Ime (neobvezno)"
+    email: E-pošta
+    message: Sporočilo
+    message_hint: "Kaj se je zgodilo, katero napravo uporabljate in kaj ste pričakovali. Pri vprašanjih o skeniranju pomaga fotografija kocke."
+    files: "Fotografije ali datoteke (neobvezno)"
+    files_add: "Dodaj datoteke"
+    files_drop: "ali jih spustite sem"
+    files_hint: "Do 5 datotek, skupaj 10 MB: fotografije, posnetki zaslona, zaslonski posnetki ali PDF."
+    files_remove: Odstrani
+    send: Pošlji sporočilo
+    sending: Pošiljanje …
+    privacy: "Vaš e-poštni naslov se uporabi samo za odgovor."
+    sent: "Hvala, sporočilo je na poti."
+    sent_body: "Odgovor boste prejeli po e-pošti, običajno v nekaj dneh."
+    again: Pošlji novo sporočilo
+    err_required: "Izpolnite e-poštni naslov in sporočilo."
+    err_email: "E-poštni naslov ne izgleda pravilen."
+    err_big: "Preveč je: do 5 datotek, skupaj 10 MB."
+    err_type: "Te vrste datoteke ni mogoče priložiti. Fotografije, videi, PDF, besedilo in datoteke zip so v redu."
+    err_captcha: "Nismo mogli potrditi, da ste oseba. Poskusite znova."
+    err_rate: "Preveč sporočil naenkrat. Počakajte minuto in poskusite znova."
+    err_failed: "Sporočila ni bilo mogoče poslati. Čez trenutek poskusite znova."
+    err_offline: "Videti je, da ste brez povezave. Preverite povezavo in poskusite znova."
+
+notfound:
+  title: Strani ni mogoče najti
+  body: "Te strani ni. Morda je bila premaknjena."
+  home: Nazaj na domačo stran

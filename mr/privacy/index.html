@@ -1,0 +1,12 @@
+---
+layout: page
+lang: "mr"
+key: privacy
+path_suffix: privacy/
+updated: 2026-12-10
+---
+{%- include i18n.html -%}
+<p class="doc__updated">{%- assign updated = page.updated | date: '%-d %B %Y' -%}{{ t.privacy.updated | replace: ph_date, updated }}</p>
+{{ t.privacy.body }}
+<h2>{{ t.support.contact_title }}</h2>
+<p>{{ t.privacy.contact | replace: ph_support, support_url }}</p>

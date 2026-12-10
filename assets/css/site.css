@@ -394,3 +394,11 @@ button { font: inherit; color: inherit; }
 .look h3 { font-size: 1.1rem; margin-block-end: 4px; }
 .look p { color: var(--text-2); font-size: .94rem; }
 @media (max-width: 1040px) { .looks { grid-template-columns: repeat(2, 1fr); } }
+/* With every language on, the header picker shrinks to its globe on phones: the select covers it, invisible, so a tap opens the native list. */
+.lang select { max-width: 13em; text-overflow: ellipsis; }
+@media (max-width: 600px) { .lang--nav { padding: 8px; } .lang--nav select { position: absolute; inset: 0; width: 100%; opacity: 0; } }
+/* Long compound words (German, Afrikaans, Finnish…) wrap instead of widening the page. */
+h1, h2, h3, .doc__body, .card { overflow-wrap: break-word; hyphens: auto; }
+.solutions > *, .features > *, .puzzles > *, .looks > * { min-width: 0; }
+/* Cube notation always reads left to right, so R' keeps its prime after the letter in RTL pages. */
+.strip li, .moves span, .stage-row__moves, .solutions__scramble code, .stage-row__name em { direction: ltr; unicode-bidi: isolate; }

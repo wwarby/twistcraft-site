@@ -1,0 +1,291 @@
+# Français. Reprend les clés de en.yml ; seules les valeurs sont traduites.
+# Les espaces réservés ({app}, {pro_price} …) et le balisage (<br>, <em>) restent inchangés.
+# La notation du cube (R, U', F2) et les noms d'algorithmes et de méthodes (OLL, PLL, CMLL, CFOP, Roux, ZZ) restent tels quels.
+
+meta:
+  locale: fr_FR
+  title: "{app} : résolveur de cube par caméra, tuteur et chrono"
+  description: "Scannez votre cube 3x3 et regardez-le se résoudre en 3D en 20 mouvements environ. Apprenez Débutant, CFOP, Roux et ZZ, avec un chrono pro. Gratuit, sans pub."
+  og_title: "{app} · Montrez-lui le cube. Il vous montre le chemin."
+  og_description: "Pointez la caméra sur un cube 3x3 mélangé et voyez une solution courte en 3D. Puis apprenez les méthodes et entraînez-vous comme un speedcuber. Résoudre reste gratuit, pour toujours."
+  og_image_alt: "Un cube casse-tête dont la couche du haut est en plein pivot, avec une lueur violette qui s'échappe de l'interstice"
+
+nav:
+  skip: Aller au contenu
+  home: "Accueil {app}"
+  sections: Sections
+  scan: Scanner
+  solve: Résoudre
+  learn: Apprendre
+  train: S'entraîner
+  puzzles: Casse-têtes
+  pricing: Tarif
+  faq: FAQ
+  get: Télécharger
+
+store:
+  badge_alt: Télécharger dans l'App Store
+  badge_alt_play: Disponible sur Google Play
+  platform: Pour iPhone, iPad, Mac et Android
+  language: Langue
+
+hero:
+  eyebrow: Résolveur · Tuteur · Chrono
+  title: "Montrez-lui le cube.<br>Il vous montre le chemin."
+  tagline: "Le compagnon du cube 3x3 : il résout, enseigne et entraîne."
+  lede: "Pointez la caméra sur n'importe quel cube 3x3 mélangé. {app} lit chaque autocollant, trouve en un clin d'œil une solution d'environ 20 mouvements et la joue en 3D, un quart de tour après l'autre. Quand vous voulez le résoudre vous-même, il vous apprend comment."
+  free_note: "Résoudre reste gratuit, pour toujours · Aucune pub · Aucun compte"
+  cube_label: "Un cube 3D vivant : il se mélange tout seul, puis {app} le résout"
+  status_solved: Résolu
+  status_scrambling: Mélange en cours
+  status_scrambled: "Mélangé. Recherche d'une solution…"
+  status_solving: "Résolution en {n} mouvements"
+  drag_hint: Faites glisser pour tourner le cube
+
+numbers:
+  - { value: "≈20 ms", label: "pour trouver une solution de 21 mouvements ou moins" }
+  - { value: "4", label: "méthodes enseignées en 3D" }
+  - { value: "6", label: "casse-têtes résolus, du 2x2 au 5x5" }
+  - { value: "61", label: "langues" }
+  - { value: "0", label: "pub, compte ou abonnement" }
+
+scan:
+  eyebrow: Scanner
+  title: Six faces. Chaque autocollant. Zéro approximation.
+  intro: "Remplissez le carré à l'écran avec une face de votre cube. {app} repère les autocollants, attend que vous teniez bien en place et prend la face tout seul, pendant qu'un petit cube 3D se remplit de chaque couleur lue."
+  steps:
+    - { title: "Montrez chaque face", body: "Commencez par n'importe quelle face, dans n'importe quel sens. Un petit cube 3D indique de quel côté tourner ensuite, et une face déjà prise ne l'est jamais deux fois. Comptez une vingtaine de secondes." }
+    - { title: "Des couleurs bien triées", body: "Les 54 autocollants sont lus ensemble : une lampe chaude ou une pièce sombre ne le trompent pas. Un pouce sur un autocollant ou deux, ce n'est pas grave : une autre vue les complète." }
+    - { title: "Les erreurs repérées", body: "Si un cube ne peut pas exister, {app} vous dit pourquoi : un coin tordu, une arête retournée, deux pièces échangées. Quand deux autocollants semblent permutés, un toucher les remet en place." }
+    - { title: "Ou peignez-le à la main", body: "Pas de caméra sous la main ? Touchez les couleurs sur le cube. Les autocollants qui ne peuvent avoir qu'une couleur se remplissent seuls : vous en peignez bien moins que 54." }
+  fix_title: Échanger deux autocollants ?
+  fix_body: En échangeant ces deux couleurs, on obtient un vrai cube.
+  fix_action: Les échanger
+  fix_dismiss: Corriger moi-même
+  private: "Tout se passe sur votre appareil. Aucune photo ne le quitte."
+
+solve:
+  eyebrow: Résoudre
+  title: Le chemin le plus court, prouvé.
+  intro: "La plupart des résolveurs se contentent d'une bonne réponse. {app} vous en donne tout de suite une de 21 mouvements ou moins. Avec Pro, il continue jusqu'à prouver qu'il n'en existe aucune plus courte."
+  near_label: Quasi optimale
+  near_detail: "Trouvée en 20 millisecondes environ"
+  optimal_label: Optimale prouvée
+  optimal_detail: "Preuve : aucune solution en {n} mouvements ou moins"
+  moves: "{n} mouvements"
+  same_cube: "Les deux résolvent le même vrai cube, mélangé avec :"
+  player_title: Un lecteur 3D pensé pour les mains
+  player:
+    - "Lecture, pause, pas à pas et défilement, d'une visite au ralenti jusqu'à six fois plus vite"
+    - "Les rotations restent fluides à toute vitesse : plus lent, c'est simplement plus de pause entre les mouvements"
+    - "Un guide de tenue : quelle couleur est face à vous et laquelle est dessus"
+    - "Résolvez étape par étape selon la méthode Débutant, CFOP, Roux ou ZZ, avec Pro"
+    - "Partagez la solution avec un ami d'un seul geste"
+
+learn:
+  eyebrow: Apprendre
+  title: De la première résolution à moins de 20 secondes.
+  intro: "Choisissez une méthode et regardez-la résoudre le cube ci-dessus, étape par étape. Dans l'app, chaque étape est une leçon 3D interactive avec une nouvelle position d'entraînement à chaque fois, et se termine par un point de contrôle : scannez votre propre cube pour voir si vous y êtes."
+  play: Lire cette méthode
+  playing: Lecture…
+  total: "{n} mouvements au total"
+  stage_moves: "{n} mouvements"
+  stage_skip: Passer
+  methods:
+    beginner: { name: Débutant, tag: "Gratuit · Couche par couche, sept étapes", blurb: "La première résolution classique : une croix, la première couche, les arêtes du milieu, puis la dernière couche avec quelques algorithmes courts à répéter." }
+    cfop: { name: CFOP, tag: "Pro · La référence du speedcubing", blurb: "La croix, puis les quatre paires F2L, puis OLL et PLL de la bibliothèque complète de 78 cas. La méthode de la plupart des meilleurs speedcubers." }
+    roux: { name: Roux, tag: "Pro · Blocs et tranche M", blurb: "Deux blocs latéraux, les coins avec CMLL, puis les six dernières arêtes avec de simples rotations M et U. Peu de mouvements, peu de rotations du cube." }
+    zz: { name: ZZ, tag: "Pro · D'abord orienter, ensuite foncer", blurb: "On oriente d'emblée toutes les arêtes, puis on construit les deux côtés avec seulement R, U et L. La dernière couche commence toujours avec ses arêtes orientées." }
+  stages:
+    cross: Croix
+    f2l: "Paire F2L"
+    oll: OLL
+    pll: PLL
+    auf: Dernier quart de tour
+    first_corner: Coin de la première couche
+    middle_edge: Arête de la couche du milieu
+    ll_cross: Croix de la dernière couche
+    ll_orient: Orienter les coins
+    ll_corners: Placer les coins
+    ll_edges: Placer les arêtes
+    eoline: EOLine
+    first_block: Premier bloc
+    second_block: Second bloc
+    cmll: CMLL
+    lse: Six dernières arêtes
+  extras:
+    - { title: "Résolvons-le ensemble", body: "Vous n'en avez jamais résolu un ? {app} vous guide sur votre propre cube avec la méthode débutant, une petite étape à la fois, en demandant « Votre cube ressemble à ça ? » au fil de l'eau. Un faux pas ? Scannez à nouveau et reprenez." }
+    - { title: "Vérifier mon cube", body: "Bloqué à mi-chemin ? Scannez-le : le tuteur vous dit à quelle étape vous en êtes et quoi faire ensuite." }
+    - { title: "Tous les algorithmes", body: "F2L, OLL et PLL, plus les ensembles en deux temps. Chaque cas montre comment le repérer, ce qu'il fait et d'autres façons de le résoudre, avec un entraînement. Marquez-les « en cours » ou « appris »." }
+
+train:
+  eyebrow: S'entraîner
+  title: Tout ce dont un speedcuber a besoin.
+  intro: "Le chrono, vos progrès et les exercices, au même endroit."
+  streak: "Série de 12 jours"
+  items:
+    - { title: "Chrono de compétition", body: "Maintenez, relâchez, résolvez. Inspection de 15 secondes en option, avec +2 et DNF automatiques, et la barre d'espace fonctionne aussi." }
+    - { title: "Séries et records personnels", body: "Ao5, Ao12 et vos meilleurs temps, une série d'entraînement qui pardonne un jour manqué par semaine, et des succès de votre première résolution jusqu'à moins de 20 secondes." }
+    - { title: "Mélanges à état aléatoire", body: "Des mélanges équitables comme en compétition, un nouveau après chaque résolution." }
+    - { title: "Cube du jour", body: "Un mélange pour tout le monde, chaque jour. Chronométrez-le, puis voyez votre place au classement Game Center." }
+    - { title: "Apprendre des algorithmes", body: "Regardez chaque cas une fois, puis retrouvez-le avec de moins en moins d'indices. Les cas ratés reviennent plus vite." }
+    - { title: "Reconnaître le cas", body: "Voyez une dernière couche, nommez le cas. Reconnaître vite fait gagner plus de temps que des mains rapides." }
+    - { title: "S'entraîner sur des cas", body: "Des cas aléatoires d'un ensemble, chacun sous un angle aléatoire. Repérez-le, résolvez-le, chronométrez-le." }
+    - { title: "Mémo à l'aveugle", body: "Mémorisez les lettres, puis restituez-les cube masqué." }
+
+smart:
+  badge: Bêta
+  title: Cubes connectés
+  body: "Connectez un cube connecté Bluetooth et il tourne à l'écran quand vous le tournez. Suivez le mélange mouvement par mouvement, le chrono démarre à votre premier quart de tour, et chaque résolution est enregistrée avec son replay, ses étapes et vos tours par seconde. Inclus dans Pro."
+  works_with: Conçu pour
+  brands: "GAN (gén. 2 à 4), MoYu AI et MoYu32, QiYi, Giiker et GoCube"
+  beta: "La prise en charge des cubes connectés est toute nouvelle et n'a pas encore été essayée sur de vrais cubes. Si le vôtre ne se connecte pas ou rate un mouvement, touchez Envoyer un avis dans l'app : il inclut ce que votre cube a transmis, pour que nous puissions corriger vite."
+  feedback: "Essayé avec votre cube ? Dites-nous comment ça s'est passé"
+
+puzzles:
+  eyebrow: Plus de casse-têtes
+  title: Pas seulement le 3x3.
+  intro: "Saisissez un mélange, choisissez-en un au hasard ou peignez le casse-tête pour qu'il ressemble au vôtre, puis regardez-le se résoudre mouvement après mouvement. Chaque casse-tête a son propre chrono et sa propre session. Inclus dans Pro."
+  items:
+    - { key: "2", name: "2x2", body: "La solution la plus courte possible, jamais plus de 11 mouvements." }
+    - { key: "4", name: "4x4", body: "Pas la plus courte, mais toujours juste : les coins d'abord, puis les centres, puis les arêtes." }
+    - { key: "5", name: "5x5", body: "La même méthode sûre que pour le 4x4, quel que soit le désordre." }
+    - { key: "pyraminx", name: "Pyraminx", body: "La solution la plus courte possible, pointes comprises." }
+    - { key: "skewb", name: "Skewb", body: "La solution la plus courte possible, jamais plus de 11 mouvements." }
+
+looks:
+  eyebrow: Faites-le vôtre
+  title: Un cube qui a de l'allure.
+  intro: "Chaque pièce est modélisée avec des arêtes arrondies et des autocollants en relief, et chaque rotation a un peu de poids. Choisissez le style qui vous plaît. Avec Pro, définissez aussi vos propres couleurs d'autocollants."
+  styles:
+    - { key: studio, name: Studio, body: "Plastique noir et autocollants satinés, comme un cube classique" }
+    - { key: speed, name: Sans autocollants, body: "Tuiles arrondies en plastique vif, comme un speedcube" }
+    - { key: toon, name: Bande dessinée, body: "Des aplats francs avec un éclat brillant" }
+    - { key: gel, name: Gel, body: "Des autocollants façon gelée aux couleurs de {app}" }
+
+pricing:
+  eyebrow: Tarif
+  title: Résoudre est gratuit. Pour toujours.
+  intro: "Pas de pub, pas de compte, pas d'abonnement. Pro est un achat unique qui débloque tout le reste, sur tous vos appareils, pour toute votre famille."
+  free_name: Gratuit
+  free_price: "{free_price}"
+  free_items:
+    - "Scan par caméra et peinture à la main"
+    - "Solutions de 21 mouvements ou moins, en 3D"
+    - "Résolvons-le ensemble et le cours Débutant"
+    - "Toute la bibliothèque d'algorithmes et les entraîneurs en deux temps"
+    - "Chrono, Cube du jour, séries et records personnels"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Tarif de lancement, puis {pro_price_later}. Un seul achat, à vous pour toujours."
+  pro_items:
+    - "Solutions optimales prouvées"
+    - "Résolution étape par étape avec Débutant, CFOP, Roux ou ZZ"
+    - "Les cours CFOP, Roux et ZZ, et tous les entraîneurs"
+    - "Graphiques, objectifs et historique du Cube du jour"
+    - "2x2, 4x4, 5x5, Pyraminx et Skewb"
+    - "Cubes connectés (Bêta) et vos propres couleurs d'autocollants"
+  family: Partage familial inclus
+
+faq:
+  eyebrow: FAQ
+  title: Bonnes questions
+  items:
+    - q: "Résoudre est-il vraiment gratuit ?"
+      a: "Oui. Le scan, la peinture, la résolution et le lecteur 3D sont gratuits, sans limite, sans pub et sans compte. Pro ajoute la résolution optimale, la résolution par méthode, les cours avancés et les entraîneurs, les graphiques, les autres casse-têtes et les cubes connectés."
+    - q: "Fonctionnera-t-il avec mon cube ?"
+      a: "Avec tout 3x3 standard à six couleurs distinctes. Les couleurs sont lues sur les six faces à la fois : l'éclairage et les nuances du plastique ne le perturbent pas. Sur un cube sans autocollants, touchez le déclencheur pour chaque face, car il n'y a pas de lignes noires entre les couleurs que {app} puisse repérer. Vous pouvez toujours le peindre à la main."
+    - q: "Que veut dire optimal ?"
+      a: "Toute position du 3x3 se résout en 20 mouvements ou moins. {app} trouve en quelques millisecondes une solution de 21 mouvements ou moins. Le mode optimal de Pro cherche ensuite jusqu'à prouver qu'aucune solution plus courte n'existe. Il se prépare une seule fois sur votre appareil, ce qui prend quelques minutes."
+    - q: "Faut-il une connexion Internet ?"
+      a: "Non. Le scan, la résolution, les cours et le chrono fonctionnent sur votre appareil, et vos photos ne le quittent jamais. Seul le classement du Cube du jour passe par Internet."
+    - q: "Quels cubes connectés sont pris en charge ?"
+      a: "{app} est conçu pour les cubes connectés GAN (gén. 2 à 4), MoYu AI et MoYu32, QiYi, Giiker et GoCube. La prise en charge est en bêta : elle n'a pas encore été testée sur de vrais cubes, alors si le vôtre se comporte mal, envoyez un avis depuis l'app et nous le corrigerons."
+    - q: "Sur quels appareils fonctionne-t-il ?"
+      a: "iPhone et iPad sous iOS 18 ou ultérieur, Mac sous macOS 15 ou ultérieur, et téléphones et tablettes Android. Les cubes connectés et les autres casse-têtes arrivent d'abord sur iPhone, iPad et Mac. Achetez Pro une fois sur l'App Store et il fonctionne sur votre iPhone, votre iPad et votre Mac."
+    - q: "Est-ce qu'il m'apprend, ou il résout juste à ma place ?"
+      a: "Les deux. Le mode Résoudre montre un chemin court. Résolvons-le ensemble vous guide pas à pas sur votre propre cube. Les cours enseignent Débutant, CFOP, Roux et ZZ en 3D, et Vérifier mon cube vous dit où vous en êtes dans votre propre résolution."
+
+cta:
+  title: Prenez votre cube.
+  body: "{app} est gratuit sur iPhone, iPad, Mac et Android."
+
+footer:
+  privacy: Confidentialité
+  support: Assistance
+  more_by: Autres apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} n'est ni affilié à une marque de cube casse-tête ni approuvé par aucune."
+
+privacy:
+  title: Confidentialité
+  meta_description: "{app} n'exige aucun compte, lit votre cube sur votre appareil et n'envoie jamais de photos. Voici exactement ce qu'il collecte et pourquoi."
+  updated: "Dernière mise à jour : {date}"
+  contact: 'Des questions sur la confidentialité ? Utilisez le <a href="{support_url}#contact">formulaire d''assistance</a>.'
+  body: |
+    <p>{app} est conçu par un seul développeur indépendant. Il est fait pour avoir besoin d'aussi peu de vos données que possible.</p>
+    <h2>Aucun compte, aucune photo envoyée</h2>
+    <p>Vous ne vous connectez jamais. Quand vous scannez un cube, les images de la caméra sont analysées sur votre appareil, puis supprimées. Elles ne sont jamais conservées ni envoyées nulle part.</p>
+    <h2>Ce qui reste sur votre appareil</h2>
+    <p>Vos temps de résolution, sessions, séries, progression dans les cours et réglages restent sur votre appareil.</p>
+    <h2>Game Center</h2>
+    <p>Si vous êtes connecté à Game Center sur un appareil Apple, vos temps du Cube du jour sont envoyés à son classement sous votre nom Game Center. C'est Apple qui s'en charge.</p>
+    <h2>Statistiques d'usage anonymes</h2>
+    <p>{app} utilise TelemetryDeck pour compter, de façon anonyme, comment les fonctions sont utilisées (par exemple, combien de résolutions ont été lancées). Il n'envoie aucune information personnelle, aucun identifiant d'appareil permettant de vous identifier, et rien sur les photos de votre cube.</p>
+    <h2>Messages d'assistance</h2>
+    <p>Si vous nous écrivez par le formulaire d'assistance de ce site ou de l'app, votre message, les fichiers joints et l'adresse e-mail que vous indiquez (le cas échéant) sont envoyés par e-mail au développeur pour que nous puissions répondre. Les messages envoyés depuis l'app comprennent aussi la version de l'app, le modèle de l'appareil, la version du système et la langue, pour aider à résoudre les problèmes. Rien d'autre n'est envoyé.</p>
+    <h2>Rapports de plantage</h2>
+    <p>Si l'app plante, un rapport contenant les détails techniques du plantage est envoyé à Sentry pour que le bogue soit corrigé. Il ne contient aucune information personnelle.</p>
+    <h2>Achats</h2>
+    <p>Pro s'achète via l'App Store ou Google Play. Le développeur ne voit jamais vos informations de paiement.</p>
+    <h2>Cubes connectés</h2>
+    <p>Le Bluetooth sert uniquement à communiquer avec un cube connecté que vous choisissez de relier. Aucune position n'est collectée. Si vous envoyez un avis sur un cube connecté, il inclut les messages que votre cube a envoyés, pour que nous puissions le faire fonctionner.</p>
+    <h2>Enfants</h2>
+    <p>{app} ne collecte aucune information personnelle, de personne, enfants compris.</p>
+
+support:
+  title: Assistance
+  meta_description: "De l'aide pour {app} : conseils de scan, achats et façons de nous joindre."
+  intro: "Une question, une idée ou un cube qui ne veut pas se scanner ? Écrivez-nous et le développeur vous répondra."
+  contact_title: Contact
+  tips_title: Conseils de scan
+  tips:
+    - "Remplissez le carré à l'écran avec une face et ne bougez plus : la face est prise toute seule."
+    - "Sur un cube sans autocollants, touchez le bouton déclencheur pour chaque face."
+    - "Une lumière uniforme donne les meilleurs résultats : évitez qu'une lampe vive se reflète sur les autocollants."
+    - "Si un autocollant est faux, touchez-le pour le modifier avant de résoudre."
+  restore_title: Restaurer Pro
+  restore_body: "Dans l'app, ouvrez l'onglet Vous, puis Pro, et touchez Restaurer l'achat. Sur les appareils Apple, Pro fonctionne aussi pour tous les membres de votre groupe de partage familial."
+  form:
+    kind: "De quoi s'agit-il ?"
+    kind_question: Question
+    kind_bug: Problème
+    kind_idea: Idée
+    name: "Nom (facultatif)"
+    email: E-mail
+    message: Message
+    message_hint: "Ce qui s'est passé, quel appareil vous utilisez et ce que vous attendiez. Une photo de votre cube aide pour les questions de scan."
+    files: "Photos ou fichiers (facultatif)"
+    files_add: "Ajouter des fichiers"
+    files_drop: "ou déposez-les ici"
+    files_hint: "Jusqu'à 5 fichiers, 10 Mo en tout : photos, captures d'écran, enregistrements d'écran ou PDF."
+    files_remove: Retirer
+    send: Envoyer le message
+    sending: Envoi…
+    privacy: "Votre adresse e-mail sert uniquement à vous répondre."
+    sent: "Merci, votre message est en route."
+    sent_body: "Vous recevrez une réponse par e-mail, en général sous quelques jours."
+    again: Envoyer un autre message
+    err_required: "Veuillez indiquer votre adresse e-mail et un message."
+    err_email: "Cette adresse e-mail ne semble pas correcte."
+    err_big: "C'est trop : jusqu'à 5 fichiers, 10 Mo en tout."
+    err_type: "Ce type de fichier ne peut pas être joint. Les photos, vidéos, PDF, fichiers texte et zip sont acceptés."
+    err_captcha: "Nous n'avons pas pu confirmer que vous êtes une personne. Veuillez réessayer."
+    err_rate: "Trop de messages à la fois. Patientez une minute et réessayez."
+    err_failed: "Votre message n'a pas pu être envoyé. Veuillez réessayer dans un instant."
+    err_offline: "Vous semblez hors ligne. Vérifiez votre connexion et réessayez."
+
+notfound:
+  title: Page introuvable
+  body: "Cette page n'existe pas. Elle a peut-être été déplacée."
+  home: Retour à l'accueil

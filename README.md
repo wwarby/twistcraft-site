@@ -10,7 +10,8 @@ Yatzy site: one `_data/i18n/<code>.yml` per language, `{app}`-style placeholders
   solutions, and the same cube solved with each method). Regenerate it with the engine, never by hand.
 - `scripts/test-methods.cjs`: plays every method on the page's cube and checks it ends solved.
 - `scripts/og.html`: source of `assets/img/og.png`.
-- `scripts/new-language.sh <code>`: page stubs for a new language.
+- `scripts/new-language.sh <code>`: page stubs for a new language. `scripts/check-i18n.py [code…]`
+  checks every language against `en.yml` (keys, placeholders, HTML, text left in English).
 - `contact-worker/`: the support back end, a Cloudflare Worker at `twistcraft-api.wwarby.com`.
   `POST /contact` takes the support page's form (`_includes/contact-form.html`, `assets/js/contact.js`,
   invisible Turnstile); `POST /app` takes the apps' in-app form (JSON, `X-App-Token` header, optional

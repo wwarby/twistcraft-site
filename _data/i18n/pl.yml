@@ -1,0 +1,289 @@
+# Polski. Odzwierciedla klucze z en.yml.
+
+meta:
+  locale: pl_PL
+  title: "{app}: 3x3 z kamerą, nauka układania i stoper"
+  description: "Zeskanuj kostkę i zobacz, jak układa się ją w 3D w około 20 ruchach. Poznaj Beginner, CFOP, Roux i ZZ i trenuj ze stoperem. Za darmo, bez reklam."
+  og_title: "{app} · Pokaż jej kostkę. Ona pokaże ci drogę."
+  og_description: "Skieruj aparat na przemieszaną kostkę 3x3 i zobacz krótkie rozwiązanie w 3D. Potem poznaj metody i trenuj jak speedcuber. Układanie jest darmowe na zawsze."
+  og_image_alt: "Kostka logiczna z górną warstwą w połowie obrotu i fioletową poświatą wydobywającą się ze szczeliny"
+
+nav:
+  skip: Przejdź do treści
+  home: "{app}, strona główna"
+  sections: Sekcje
+  scan: Skan
+  solve: Rozwiąż
+  learn: Nauka
+  train: Trening
+  puzzles: Łamigłówki
+  pricing: Cena
+  faq: FAQ
+  get: Pobierz
+
+store:
+  badge_alt: Pobierz z App Store
+  badge_alt_play: Pobierz z Google Play
+  platform: Na iPhone'a, iPada, Maca i Androida
+  language: Język
+
+hero:
+  eyebrow: Układanie kostki · Nauka · Stoper
+  title: "Pokaż jej kostkę.<br>Ona pokaże ci drogę."
+  tagline: Towarzysz kostki 3x3, który układa, uczy i trenuje.
+  lede: "Skieruj aparat na dowolną przemieszaną kostkę 3x3. {app} odczytuje każdą naklejkę, w mgnieniu oka znajduje rozwiązanie w około 20 ruchach i odtwarza je w 3D, obrót po obrocie. Gdy zechcesz ułożyć kostkę samodzielnie, nauczy cię, jak to zrobić."
+  free_note: "Układanie darmowe na zawsze · Bez reklam · Bez konta"
+  cube_label: "Żywa kostka 3D: sama się miesza, a {app} ją układa"
+  status_solved: Ułożona
+  status_scrambling: Mieszanie
+  status_scrambled: "Przemieszana. Szukam rozwiązania…"
+  status_solving: "Układam w {n} ruchach"
+  drag_hint: Przeciągnij, aby obrócić kostkę
+
+numbers:
+  - { value: "≈20 ms", label: "na znalezienie rozwiązania w 21 ruchach lub mniej" }
+  - { value: "4", label: "metody uczone w 3D" }
+  - { value: "6", label: "łamigłówek do ułożenia, od 2x2 do 5x5" }
+  - { value: "61", label: "języków" }
+  - { value: "0", label: "reklam, kont ani subskrypcji" }
+
+scan:
+  eyebrow: Skan
+  title: Sześć ścianek. Każda naklejka. Żadnego zgadywania.
+  intro: "Wypełnij kwadrat na ekranie jedną ścianką kostki. {app} znajduje naklejki, czeka, aż przestaniesz się ruszać, i sam robi zdjęcie ścianki, a mała kostka 3D wypełnia się każdym odczytanym kolorem."
+  steps:
+    - { title: "Pokaż każdą ściankę", body: "Zacznij od dowolnej ścianki, ułożonej dowolnie. Mała kostka 3D pokazuje, w którą stronę obrócić kostkę dalej, a ścianka, którą aplikacja już ma, nigdy nie jest pobierana dwa razy. Zajmuje to około dwudziestu sekund." }
+    - { title: "Kolory poukładane", body: "Wszystkie 54 naklejki są odczytywane razem, więc ciepła lampa i przyćmione światło go nie mylą. Kciuk na jednej lub dwóch naklejkach nie szkodzi: kolejne ujęcie je uzupełni." }
+    - { title: "Błędy wychwycone", body: "Jeśli taka kostka nie może istnieć, {app} powie dlaczego: przekręcony narożnik, odwrócona krawędź albo zamienione dwa elementy. Gdy dwie naklejki wyglądają na zamienione, jedno dotknięcie zamieni je z powrotem." }
+    - { title: "Albo pomaluj ręcznie", body: "Nie masz pod ręką aparatu? Stukaj kolory na kostkę. Naklejki, które mogą mieć tylko jeden kolor, wypełniają się same, więc malujesz dużo mniej niż 54." }
+  fix_title: Zamienić dwie naklejki?
+  fix_body: Zamiana tych dwóch kolorów zrobi z tego prawdziwą kostkę.
+  fix_action: Zamień
+  fix_dismiss: Poprawię ręcznie
+  private: "Wszystko dzieje się na twoim urządzeniu. Żadne zdjęcie nigdy go nie opuszcza."
+
+solve:
+  eyebrow: Rozwiąż
+  title: Najkrótsza droga do celu, udowodniona.
+  intro: "Większość solverów poprzestaje na dobrej odpowiedzi. {app} od razu podaje rozwiązanie w 21 ruchach lub mniej. W wersji Pro szuka dalej, aż udowodni, że nie istnieje krótsze."
+  near_label: Prawie optymalne
+  near_detail: "Znalezione w około 20 milisekund"
+  optimal_label: Udowodnione jako optymalne
+  optimal_detail: "Dowód: brak rozwiązania w {n} ruchach lub mniej"
+  moves: "{n} ruchów"
+  same_cube: "Oba rozwiązują tę samą prawdziwą kostkę, przemieszaną tak:"
+  player_title: Odtwarzacz 3D stworzony dla dłoni
+  player:
+    - "Odtwarzaj, pauzuj, przechodź krok po kroku i przewijaj, od powolnego przejścia po tempo sześć razy szybsze"
+    - "Obroty pozostają płynne przy każdej prędkości: wolniej oznacza po prostu dłuższe przerwy między ruchami"
+    - "Podpowiedź chwytu: który kolor jest zwrócony ku tobie, a który na górze"
+    - "Układaj etap po etapie metodą Beginner, CFOP, Roux lub ZZ z wersją Pro"
+    - "Udostępnij rozwiązanie znajomemu jednym stuknięciem"
+
+learn:
+  eyebrow: Nauka
+  title: Od pierwszego ułożenia do wyniku poniżej 20 sekund.
+  intro: "Wybierz metodę i zobacz, jak etap po etapie układa dokładnie kostkę widoczną wyżej. W aplikacji każdy etap to interaktywna lekcja 3D z nową pozycją treningową za każdym razem, zakończona punktem kontrolnym: zeskanuj własną kostkę i sprawdź, czy już to masz."
+  play: Odtwórz tę metodę
+  playing: Odtwarzanie…
+  total: "Łącznie {n} ruchów"
+  stage_moves: "{n} ruchów"
+  stage_skip: Pomiń
+  methods:
+    beginner: { name: Beginner, tag: "Za darmo · Warstwa po warstwie, siedem kroków", blurb: "Klasyczne pierwsze ułożenie: krzyż, pierwsza warstwa, krawędzie środkowej warstwy, a potem ostatnia warstwa kilkoma krótkimi algorytmami, które powtarzasz." }
+    cfop: { name: CFOP, tag: "Pro · Standard speedcubingu", blurb: "Krzyż, potem cztery pary F2L, a na końcu OLL i PLL z pełnej biblioteki 78 przypadków. Metoda, której używa większość najlepszych speedcuberów." }
+    roux: { name: Roux, tag: "Pro · Bloki i warstwa M", blurb: "Dwa boczne bloki, narożniki z CMLL, a ostatnie sześć krawędzi samymi obrotami M i U. Mało ruchów, mało przekładania kostki." }
+    zz: { name: ZZ, tag: "Pro · Najpierw orientacja, potem szybkość", blurb: "Popraw orientację wszystkich krawędzi na samym początku, a potem zbuduj obie strony samymi obrotami R, U i L. Ostatnia warstwa zawsze zaczyna się z poprawnie zorientowanymi krawędziami." }
+  stages:
+    cross: Krzyż
+    f2l: "Para F2L"
+    oll: OLL
+    pll: PLL
+    auf: Ostatni obrót
+    first_corner: Narożnik pierwszej warstwy
+    middle_edge: Krawędź środkowej warstwy
+    ll_cross: Krzyż ostatniej warstwy
+    ll_orient: Orientacja narożników
+    ll_corners: Ustawienie narożników
+    ll_edges: Ustawienie krawędzi
+    eoline: EOLine
+    first_block: Pierwszy blok
+    second_block: Drugi blok
+    cmll: CMLL
+    lse: Ostatnie sześć krawędzi
+  extras:
+    - { title: "Ułóż ją ze mną", body: "Pierwszy raz z kostką? {app} przeprowadzi cię przez twoją własną kostkę metodą dla początkujących, krótki krok po kroku, pytając po drodze: „Czy twoja kostka wygląda tak?”. Coś poszło nie tak? Zeskanuj ją ponownie i kontynuuj." }
+    - { title: "Sprawdź moją kostkę", body: "Zacięło się w połowie drogi? Zeskanuj kostkę, a nauczyciel powie, na którym kroku jesteś i co zrobić dalej." }
+    - { title: "Wszystkie algorytmy", body: "F2L, OLL i PLL oraz zestawy dwuetapowe. Każdy przypadek pokazuje, jak go rozpoznać, co robi i jak jeszcze można go rozwiązać, razem z ćwiczeniem. Oznaczaj je jako w nauce lub opanowane." }
+
+train:
+  eyebrow: Trening
+  title: Wszystko, czego potrzebuje speedcuber.
+  intro: "Stoper, twoje postępy i ćwiczenia w jednym miejscu."
+  streak: "Seria 12 dni"
+  items:
+    - { title: "Stoper jak na zawodach", body: "Przytrzymaj, puść, układaj. Opcjonalna inspekcja 15 sekund z automatycznym +2 i DNF, a działa też spacja." }
+    - { title: "Serie i rekordy życiowe", body: "Ao5, Ao12 i twoje rekordy, seria treningowa, która wybacza jeden opuszczony dzień w tygodniu, i osiągnięcia od pierwszego ułożenia do wyniku poniżej 20 sekund." }
+    - { title: "Mieszania z losowego stanu", body: "Uczciwe mieszania jak na zawodach, nowe po każdym ułożeniu." }
+    - { title: "Kostka dnia", body: "Jedno mieszanie dla wszystkich każdego dnia. Zmierz czas i zobacz, na którym miejscu jesteś w rankingu Game Center." }
+    - { title: "Trener algorytmów", body: "Obejrzyj każdy przypadek raz, a potem przypominaj go sobie z coraz mniejszą liczbą podpowiedzi. Przypadki, w których się mylisz, wracają szybciej." }
+    - { title: "Rozpoznaj przypadek", body: "Zobacz ostatnią warstwę, nazwij przypadek. Szybkie rozpoznawanie oszczędza więcej czasu niż szybkie ręce." }
+    - { title: "Ćwicz przypadki", body: "Losowe przypadki z zestawu, każdy z losowej strony. Rozpoznaj, ułóż, zmierz czas." }
+    - { title: "Memo na ślepo", body: "Zapamiętaj litery, a potem przypomnij je sobie, gdy kostka jest ukryta." }
+
+smart:
+  badge: Beta
+  title: Inteligentne kostki
+  body: "Połącz kostkę inteligentną przez Bluetooth, a na ekranie obraca się razem z tobą. Śledź mieszanie ruch po ruchu, zegar rusza od pierwszego obrotu, a każde ułożenie zapisuje się z powtórką, krokami i liczbą obrotów na sekundę. Część wersji Pro."
+  works_with: Stworzone dla
+  brands: "GAN (gen 2–4), MoYu AI i MoYu32, QiYi, Giiker i GoCube"
+  beta: "Obsługa kostek inteligentnych jest zupełnie nowa i nie była jeszcze sprawdzana na prawdziwych kostkach. Jeśli twoja się nie łączy lub gubi obrót, stuknij w aplikacji Wyślij opinię: zawiera to, co kostka przekazała, więc możemy szybko to naprawić."
+  feedback: "Wypróbowanie na własnej kostce za tobą? Napisz, jak poszło"
+
+puzzles:
+  eyebrow: Więcej łamigłówek
+  title: Nie tylko 3x3.
+  intro: "Wpisz mieszanie, wylosuj je albo pomaluj łamigłówkę tak, by wyglądała jak twoja, i oglądaj, jak układa się ruch po ruchu. Każda łamigłówka ma własny stoper i sesję. Część wersji Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Najkrótsze możliwe rozwiązanie, nigdy więcej niż 11 ruchów." }
+    - { key: "4", name: "4x4", body: "Nie najkrótsze, ale zawsze dobre: najpierw narożniki, potem środki, a na końcu krawędzie." }
+    - { key: "5", name: "5x5", body: "Ta sama pewna droga co przy 4x4, choćby kostka była całkiem pomieszana." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Najkrótsze możliwe rozwiązanie, razem z wierzchołkami." }
+    - { key: "skewb", name: "Skewb", body: "Najkrótsze możliwe rozwiązanie, nigdy więcej niż 11 ruchów." }
+
+looks:
+  eyebrow: Zrób ją po swojemu
+  title: Kostka, która wygląda znakomicie.
+  intro: "Każdy element ma zaokrąglone krawędzie i wypukłe naklejki, a każdy obrót ma w sobie odrobinę ciężaru. Wybierz wygląd, który lubisz. W wersji Pro ustawisz też własne kolory naklejek."
+  styles:
+    - { key: studio, name: Studio, body: "Czarny plastik i satynowe naklejki, jak w klasycznej kostce" }
+    - { key: speed, name: Bez naklejek, body: "Zaokrąglone płytki z jaskrawego plastiku, jak w kostce speedcubingowej" }
+    - { key: toon, name: Komiks, body: "Odważne, płaskie kolory z lśniącym połyskiem" }
+    - { key: gel, name: Żel, body: "Galaretkowe naklejki w kolorach {app}" }
+
+pricing:
+  eyebrow: Cena
+  title: Układanie jest darmowe. Na zawsze.
+  intro: "Bez reklam, bez konta i bez subskrypcji. Pro to jednorazowy zakup, który odblokowuje całą resztę na każdym twoim urządzeniu, dla całej rodziny."
+  free_name: Za darmo
+  free_price: "{free_price}"
+  free_items:
+    - "Skanowanie aparatem i ręczne malowanie"
+    - "Rozwiązania w 21 ruchach lub mniej, w 3D"
+    - "Ułóż ją ze mną i kurs Beginner"
+    - "Pełna biblioteka algorytmów i trenerzy dwuetapowi"
+    - "Stoper, Kostka dnia, serie i rekordy życiowe"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Cena na start, potem {pro_price_later}. Jeden zakup, zostaje z tobą na zawsze."
+  pro_items:
+    - "Udowodnione optymalne rozwiązania"
+    - "Układanie etap po etapie metodą Beginner, CFOP, Roux lub ZZ"
+    - "Kursy CFOP, Roux i ZZ oraz wszyscy trenerzy"
+    - "Wykresy, cele i historia Kostki dnia"
+    - "2x2, 4x4, 5x5, Pyraminx i Skewb"
+    - "Kostki inteligentne (Beta) i własne kolory naklejek"
+  family: Udostępnianie rodzinne w cenie
+
+faq:
+  eyebrow: FAQ
+  title: Dobre pytania
+  items:
+    - q: "Czy układanie naprawdę jest darmowe?"
+      a: "Tak. Skanowanie, malowanie, układanie i odtwarzacz 3D są darmowe, bez limitów, reklam i konta. Pro dodaje optymalne rozwiązania, układanie metodami, zaawansowane kursy i trenerów, wykresy, inne łamigłówki i kostki inteligentne."
+    - q: "Czy zadziała z moją kostką?"
+      a: "Z każdą standardową kostką 3x3 o sześciu różnych kolorach. Kolory są odczytywane ze wszystkich sześciu ścianek razem, więc oświetlenie i odcienie plastiku go nie mylą. W kostce bez naklejek stuknij spust migawki przy każdej ściance, bo między kolorami nie ma czarnych linii, których {app} mógłby szukać. Zawsze możesz też pomalować ją ręcznie."
+    - q: "Co znaczy optymalne?"
+      a: "Każde ustawienie kostki 3x3 da się ułożyć w 20 ruchach lub mniej. {app} znajduje rozwiązanie w 21 ruchach lub mniej w milisekundy. Tryb optymalny w wersji Pro szuka dalej, aż udowodni, że krótsze rozwiązanie nie istnieje. Przygotowuje się raz na twoim urządzeniu, co zajmuje kilka minut."
+    - q: "Czy potrzebuję połączenia z internetem?"
+      a: "Nie. Skanowanie, układanie, kursy i stoper działają na twoim urządzeniu, a twoje zdjęcia nigdy go nie opuszczają. Online działa tylko ranking Kostki dnia."
+    - q: "Jakie kostki inteligentne są obsługiwane?"
+      a: "{app} powstał z myślą o kostkach inteligentnych GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker i GoCube. Obsługa jest w wersji beta: nie była jeszcze testowana na prawdziwych kostkach, więc jeśli twoja szwankuje, wyślij opinię z aplikacji, a to naprawimy."
+    - q: "Na jakich urządzeniach działa?"
+      a: "Na iPhonie i iPadzie z iOS 18 lub nowszym, Macu z macOS 15 lub nowszym oraz na telefonach i tabletach z Androidem. Kostki inteligentne i pozostałe łamigłówki trafiają najpierw na iPhone'a, iPada i Maca. Kup Pro raz w App Store, a będzie działać na twoim iPhonie, iPadzie i Macu."
+    - q: "Czy mnie uczy, czy tylko układa za mnie?"
+      a: "Jedno i drugie. Tryb rozwiązywania pokazuje krótką drogę. Ułóż ją ze mną prowadzi cię krok po kroku przez twoją własną kostkę. Kursy uczą metod Beginner, CFOP, Roux i ZZ w 3D, a Sprawdź moją kostkę mówi, w którym miejscu jesteś w swoim układaniu."
+
+cta:
+  title: Weź kostkę do ręki.
+  body: "{app} jest darmowy na iPhone'a, iPada, Maca i Androida."
+
+footer:
+  privacy: Prywatność
+  support: Pomoc
+  more_by: Więcej aplikacji
+  copyright: "© {year} {developer}"
+  trademark: "{app} nie jest powiązany z żadną marką kostek logicznych ani przez nią zatwierdzony."
+
+privacy:
+  title: Prywatność
+  meta_description: "{app} nie wymaga konta, odczytuje kostkę na twoim urządzeniu i nigdy nie wysyła zdjęć. Oto dokładnie, co zbiera i dlaczego."
+  updated: "Ostatnia aktualizacja: {date}"
+  contact: 'Pytania o prywatność? Skorzystaj z <a href="{support_url}#contact">formularza pomocy</a>.'
+  body: |
+    <p>{app} stworzył jeden niezależny programista. Aplikacja jest zbudowana tak, by potrzebowała jak najmniej twoich danych.</p>
+    <h2>Bez konta, bez wysyłania zdjęć</h2>
+    <p>Nigdy się nie logujesz. Gdy skanujesz kostkę, obrazy z aparatu są analizowane na twoim urządzeniu, a potem odrzucane. Nigdy nie są zapisywane ani nigdzie wysyłane.</p>
+    <h2>Co zostaje na twoim urządzeniu</h2>
+    <p>Twoje czasy układania, sesje, serie, postępy w kursach i ustawienia są przechowywane na twoim urządzeniu.</p>
+    <h2>Game Center</h2>
+    <p>Jeśli korzystasz z Game Center na urządzeniu Apple, twoje czasy Kostki dnia są wysyłane do jego rankingu pod twoją nazwą w Game Center. Zajmuje się tym Apple.</p>
+    <h2>Anonimowe liczniki użycia</h2>
+    <p>{app} używa TelemetryDeck, aby anonimowo liczyć, jak korzysta się z funkcji (na przykład ile ułożeń rozpoczęto). Nie wysyła żadnych danych osobowych, żadnych identyfikatorów urządzenia, które mogłyby cię zidentyfikować, ani niczego o zdjęciach twojej kostki.</p>
+    <h2>Wiadomości do pomocy</h2>
+    <p>Jeśli piszesz do nas przez formularz pomocy na tej stronie lub w aplikacji, twoja wiadomość, dołączone pliki i podany adres e-mail (jeśli go podasz) są wysyłane e-mailem do programisty, abyśmy mogli odpowiedzieć. Wiadomości z aplikacji zawierają też wersję aplikacji, model urządzenia, wersję systemu i język, aby pomóc w rozwiązywaniu problemów. Nic więcej nie jest wysyłane.</p>
+    <h2>Raporty o awariach</h2>
+    <p>Jeśli aplikacja ulegnie awarii, raport z technicznymi szczegółami awarii jest wysyłany do Sentry, aby można było naprawić błąd. Nie zawiera danych osobowych.</p>
+    <h2>Zakupy</h2>
+    <p>Pro kupuje się w App Store lub Google Play. Programista nigdy nie widzi twoich danych płatniczych.</p>
+    <h2>Kostki inteligentne</h2>
+    <p>Bluetooth służy wyłącznie do rozmowy z kostką inteligentną, którą wybierzesz do połączenia. Lokalizacja nie jest zbierana. Jeśli wyślesz opinię o kostce inteligentnej, zawiera ona wiadomości wysłane przez twoją kostkę, abyśmy mogli sprawić, by działała.</p>
+    <h2>Dzieci</h2>
+    <p>{app} nie zbiera danych osobowych od nikogo, także od dzieci.</p>
+
+support:
+  title: Pomoc
+  meta_description: "Pomoc z {app}: wskazówki dotyczące skanowania, zakupy i kontakt."
+  intro: "Pytania, pomysły albo kostka, która się nie skanuje? Napisz, a programista odpowie."
+  contact_title: Kontakt
+  tips_title: Wskazówki dotyczące skanowania
+  tips:
+    - "Wypełnij kwadrat na ekranie jedną ścianką i nie ruszaj się: ścianka zostanie pobrana sama."
+    - "W kostce bez naklejek stuknij przycisk migawki przy każdej ściance."
+    - "Najlepiej działa równe światło: unikaj jasnej lampy odbijającej się w naklejkach."
+    - "Jeśli naklejka jest błędna, stuknij ją i zmień przed układaniem."
+  restore_title: Przywracanie Pro
+  restore_body: "W aplikacji otwórz kartę Ty, potem Pro i stuknij Przywróć zakup. Na urządzeniach Apple Pro działa też dla wszystkich w twojej grupie Udostępniania rodzinnego."
+  form:
+    kind: "Czego to dotyczy?"
+    kind_question: Pytanie
+    kind_bug: Problem
+    kind_idea: Pomysł
+    name: "Imię (opcjonalnie)"
+    email: E-mail
+    message: Wiadomość
+    message_hint: "Co się stało, jakiego urządzenia używasz i czego się spodziewasz. Zdjęcie kostki pomaga przy pytaniach o skanowanie."
+    files: "Zdjęcia lub pliki (opcjonalnie)"
+    files_add: "Dodaj pliki"
+    files_drop: "albo upuść je tutaj"
+    files_hint: "Do 5 plików, łącznie 10 MB: zdjęcia, zrzuty ekranu, nagrania ekranu lub pliki PDF."
+    files_remove: Usuń
+    send: Wyślij wiadomość
+    sending: Wysyłanie…
+    privacy: "Twój e-mail służy tylko do odpowiedzi."
+    sent: "Dziękujemy, twoja wiadomość jest w drodze."
+    sent_body: "Odpowiedź dostaniesz e-mailem, zwykle w ciągu kilku dni."
+    again: Wyślij kolejną wiadomość
+    err_required: "Podaj swój e-mail i wiadomość."
+    err_email: "Ten adres e-mail wygląda niepoprawnie."
+    err_big: "To za dużo: do 5 plików, łącznie 10 MB."
+    err_type: "Tego rodzaju pliku nie można dołączyć. Zdjęcia, filmy, PDF-y, tekst i pliki zip są w porządku."
+    err_captcha: "Nie udało się potwierdzić, że jesteś człowiekiem. Spróbuj ponownie."
+    err_rate: "Zbyt wiele wiadomości naraz. Poczekaj minutę i spróbuj ponownie."
+    err_failed: "Nie udało się wysłać wiadomości. Spróbuj ponownie za chwilę."
+    err_offline: "Wygląda na to, że jesteś offline. Sprawdź połączenie i spróbuj ponownie."
+
+notfound:
+  title: Nie znaleziono strony
+  body: "Taka strona nie istnieje. Mogła zostać przeniesiona."
+  home: Wróć na stronę główną

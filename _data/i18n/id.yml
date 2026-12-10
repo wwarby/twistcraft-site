@@ -1,0 +1,291 @@
+# Bahasa Indonesia. Mencerminkan kunci en.yml; hanya nilainya yang diterjemahkan.
+# Placeholder ({app}, {pro_price} …) dan markup (<br>, <em>) tetap tidak berubah.
+# Notasi kubus (R, U', F2) dan nama algoritma serta metode (OLL, PLL, CMLL, CFOP, Roux, ZZ) tetap.
+
+meta:
+  locale: id_ID
+  title: "{app}: Penyelesai Kubus Kamera, Tutor, Timer"
+  description: "Pindai kubus 3x3 Anda dan lihat ia terselesaikan dalam 3D dengan sekitar 20 putaran. Pelajari empat metode, latihan dengan timer pro. Gratis, tanpa iklan."
+  og_title: "{app} · Tunjukkan kubusnya. Ia menunjukkan jalannya."
+  og_description: "Arahkan kamera ke kubus 3x3 yang teracak dan lihat solusi singkat dalam 3D. Lalu pelajari metodenya dan berlatih seperti speedcuber. Menyelesaikan kubus gratis selamanya."
+  og_image_alt: "Sebuah kubus puzzle dengan lapisan atas yang setengah berputar dan cahaya ungu yang keluar dari celahnya"
+
+nav:
+  skip: Langsung ke konten
+  home: "Beranda {app}"
+  sections: Bagian
+  scan: Pindai
+  solve: Selesaikan
+  learn: Belajar
+  train: Latihan
+  puzzles: Puzzle
+  pricing: Harga
+  faq: FAQ
+  get: Unduh
+
+store:
+  badge_alt: Unduh di App Store
+  badge_alt_play: Dapatkan di Google Play
+  platform: Untuk iPhone, iPad, Mac, dan Android
+  language: Bahasa
+
+hero:
+  eyebrow: Penyelesai kubus · Tutor · Timer
+  title: "Tunjukkan kubusnya.<br>Ia menunjukkan jalannya."
+  tagline: Teman kubus 3x3 yang menyelesaikan, mengajar, dan melatih.
+  lede: "Arahkan kamera ke kubus 3x3 yang teracak. {app} membaca setiap stiker, menemukan solusi sekitar 20 putaran dalam sekejap, lalu memainkannya dalam 3D, satu putaran demi satu putaran. Kalau Anda ingin menyelesaikannya sendiri, aplikasi ini mengajari caranya."
+  free_note: "Menyelesaikan gratis selamanya · Tanpa iklan · Tanpa akun"
+  cube_label: "Kubus 3D langsung: mengacak dirinya sendiri, lalu {app} menyelesaikannya"
+  status_solved: Selesai
+  status_scrambling: Mengacak
+  status_scrambled: "Teracak. Mencari solusi…"
+  status_solving: "Menyelesaikan dalam {n} putaran"
+  drag_hint: Seret untuk memutar kubus
+
+numbers:
+  - { value: "≈20 ms", label: "untuk menemukan solusi 21 putaran atau kurang" }
+  - { value: "4", label: "metode diajarkan dalam 3D" }
+  - { value: "6", label: "puzzle terselesaikan, dari 2x2 sampai 5x5" }
+  - { value: "61", label: "bahasa" }
+  - { value: "0", label: "iklan, akun, atau langganan" }
+
+scan:
+  eyebrow: Pindai
+  title: Enam sisi. Setiap stiker. Tanpa menebak.
+  intro: "Penuhi kotak di layar dengan satu sisi kubus Anda. {app} menemukan stikernya, menunggu sampai Anda menahannya diam, lalu mengambil sisi itu sendiri, sementara kubus 3D kecil terisi dengan setiap warna yang dibacanya."
+  steps:
+    - { title: "Tunjukkan setiap sisi", body: "Mulai dari sisi mana pun, dengan posisi apa pun. Kubus 3D kecil menunjukkan arah putaran berikutnya, dan sisi yang sudah diambil tidak akan diambil dua kali. Prosesnya sekitar dua puluh detik." }
+    - { title: "Warna, tertata rapi", body: "Seluruh 54 stiker dibaca bersamaan, jadi lampu hangat dan ruangan redup tidak mengecohnya. Jempol yang menutupi satu atau dua stiker tidak masalah: sudut pandang lain akan melengkapinya." }
+    - { title: "Kesalahan tertangkap", body: "Jika sebuah kubus tidak mungkin ada, {app} memberi tahu alasannya: sudut yang terpuntir, sisi yang terbalik, dua keping yang tertukar. Saat dua stiker tampak tertukar, satu ketukan menukarnya kembali." }
+    - { title: "Atau warnai dengan tangan", body: "Tidak ada kamera? Ketuk warnanya ke kubus. Stiker yang hanya bisa satu warna terisi sendiri, jadi yang perlu Anda warnai jauh lebih sedikit dari 54." }
+  fix_title: Tukar dua stiker?
+  fix_body: Menukar dua warna ini menjadikannya kubus yang nyata.
+  fix_action: Tukar
+  fix_dismiss: Edit sendiri
+  private: "Semuanya terjadi di perangkat Anda. Tidak ada foto yang pernah keluar darinya."
+
+solve:
+  eyebrow: Selesaikan
+  title: Jalan pulang tersingkat, terbukti.
+  intro: "Kebanyakan penyelesai berhenti di jawaban yang bagus. {app} langsung memberi Anda satu solusi 21 putaran atau kurang. Dengan Pro, aplikasi terus mencari sampai bisa membuktikan tidak ada yang lebih singkat."
+  near_label: Hampir optimal
+  near_detail: "Ditemukan dalam sekitar 20 milidetik"
+  optimal_label: Terbukti optimal
+  optimal_detail: "Bukti: tidak ada solusi {n} putaran atau kurang"
+  moves: "{n} putaran"
+  same_cube: "Keduanya menyelesaikan kubus nyata yang sama, yang diacak dengan:"
+  player_title: Pemutar 3D yang dibuat untuk tangan
+  player:
+    - "Putar, jeda, maju selangkah demi selangkah, dan geser lini masa, dari penelusuran lambat sampai enam kali lebih cepat"
+    - "Putaran tetap mulus di setiap kecepatan: lebih lambat hanya berarti jeda antar putaran lebih panjang"
+    - "Panduan memegang: warna mana yang menghadap Anda dan mana yang di atas"
+    - "Selesaikan tahap demi tahap dengan cara Pemula, CFOP, Roux, atau ZZ, dengan Pro"
+    - "Bagikan solusinya ke teman dengan satu ketukan"
+
+learn:
+  eyebrow: Belajar
+  title: Dari penyelesaian pertama sampai di bawah 20.
+  intro: "Pilih metode dan tonton ia menyelesaikan kubus di atas, tahap demi tahap. Di aplikasi, setiap tahap adalah pelajaran 3D interaktif dengan posisi latihan baru setiap kali, dan diakhiri titik periksa: pindai kubus Anda sendiri untuk melihat apakah Anda sudah paham."
+  play: Putar metode ini
+  playing: Memutar…
+  total: "Total {n} putaran"
+  stage_moves: "{n} putaran"
+  stage_skip: Lewati
+  methods:
+    beginner: { name: Pemula, tag: "Gratis · Lapisan demi lapisan, tujuh langkah", blurb: "Penyelesaian pertama yang klasik: sebuah salib, lapisan pertama, sisi tengah, lalu lapisan terakhir dengan beberapa algoritma pendek yang Anda ulang." }
+    cfop: { name: CFOP, tag: "Pro · Standar speedcubing", blurb: "Salib, lalu empat pasangan F2L, kemudian OLL dan PLL dari pustaka lengkap 78 kasus. Metode yang dipakai kebanyakan speedcuber papan atas." }
+    roux: { name: Roux, tag: "Pro · Blok dan irisan M", blurb: "Dua blok samping, sudut dengan CMLL, lalu enam sisi terakhir hanya dengan putaran M dan U. Putaran sedikit, ganti pegangan sedikit." }
+    zz: { name: ZZ, tag: "Pro · Orientasikan dulu, lalu melesat", blurb: "Benahi orientasi setiap sisi di awal, lalu bangun kedua sisi hanya dengan R, U, dan L. Lapisan terakhir selalu dimulai dengan sisi yang sudah berorientasi." }
+  stages:
+    cross: Salib
+    f2l: "Pasangan F2L"
+    oll: OLL
+    pll: PLL
+    auf: Putaran terakhir
+    first_corner: Sudut lapisan pertama
+    middle_edge: Sisi lapisan tengah
+    ll_cross: Salib lapisan terakhir
+    ll_orient: Orientasikan sudut
+    ll_corners: Tempatkan sudut
+    ll_edges: Tempatkan sisi
+    eoline: EOLine
+    first_block: Blok pertama
+    second_block: Blok kedua
+    cmll: CMLL
+    lse: Enam sisi terakhir
+  extras:
+    - { title: "Selesaikan bersama saya", body: "Belum pernah menyelesaikannya? {app} memandu Anda di kubus Anda sendiri dengan metode pemula, satu langkah pendek demi satu, sambil bertanya “Apakah kubus Anda terlihat seperti ini?” Salah jalan? Pindai ulang dan lanjutkan." }
+    - { title: "Periksa kubus saya", body: "Macet di tengah jalan? Pindai, dan tutor memberi tahu Anda sedang di langkah mana dan apa yang harus dilakukan berikutnya." }
+    - { title: "Setiap algoritma", body: "F2L, OLL, dan PLL, plus set dua tahap. Setiap kasus menunjukkan cara mengenalinya, fungsinya, dan cara lain menyelesaikannya, lengkap dengan drill. Tandai sebagai sedang dipelajari atau sudah dipelajari." }
+
+train:
+  eyebrow: Latihan
+  title: Semua yang dicari seorang speedcuber.
+  intro: "Timer, progres Anda, dan drill, semuanya di satu tempat."
+  streak: "Streak 12 hari"
+  items:
+    - { title: "Timer kompetisi", body: "Tahan, lepas, selesaikan. Inspeksi 15 detik opsional dengan +2 dan DNF otomatis, dan bilah spasi juga berfungsi." }
+    - { title: "Streak dan rekor pribadi", body: "Ao5, Ao12, dan rekor terbaik Anda, streak latihan yang memaafkan satu hari terlewat dalam seminggu, serta pencapaian dari penyelesaian pertama sampai di bawah 20." }
+    - { title: "Acakan status acak", body: "Acakan yang adil seperti yang dipakai dalam kompetisi, yang baru setelah setiap penyelesaian." }
+    - { title: "Kubus Harian", body: "Satu acakan untuk semua orang setiap hari. Catat waktunya, lalu lihat posisi Anda di papan peringkat Game Center." }
+    - { title: "Pelatih algoritma", body: "Tonton setiap kasus sekali, lalu ingat kembali dengan petunjuk yang makin sedikit setiap kali. Kasus yang terlewat akan kembali lebih cepat." }
+    - { title: "Tebak kasusnya", body: "Lihat lapisan terakhir, sebutkan kasusnya. Pengenalan cepat menghemat lebih banyak waktu daripada tangan cepat." }
+    - { title: "Latih kasus", body: "Kasus acak dari satu set, masing-masing dari sisi acak. Kenali, selesaikan, catat waktunya." }
+    - { title: "Memo blindfold", body: "Hafalkan hurufnya, lalu ingat kembali saat kubus disembunyikan." }
+
+smart:
+  badge: Beta
+  title: Kubus pintar
+  body: "Hubungkan kubus pintar Bluetooth dan ia berputar di layar saat Anda memutarnya. Ikuti acakan putaran demi putaran, jam mulai pada putaran pertama Anda, dan setiap penyelesaian disimpan dengan tayangan ulang, langkah-langkahnya, dan putaran per detik Anda. Bagian dari Pro."
+  works_with: Dibuat untuk
+  brands: "GAN (gen 2 sampai 4), MoYu AI dan MoYu32, QiYi, Giiker, dan GoCube"
+  beta: "Dukungan kubus pintar masih sangat baru dan belum dicoba pada kubus sungguhan. Jika kubus Anda tidak terhubung atau melewatkan putaran, ketuk Kirim masukan di aplikasi: isinya mencakup apa yang dikatakan kubus Anda, agar kami bisa memperbaikinya dengan cepat."
+  feedback: "Sudah mencobanya dengan kubus Anda? Ceritakan bagaimana hasilnya"
+
+puzzles:
+  eyebrow: Puzzle lainnya
+  title: Tidak hanya 3x3.
+  intro: "Ketik acakan, pilih yang acak, atau warnai puzzle agar mirip milik Anda, lalu tonton ia diselesaikan putaran demi putaran. Setiap puzzle punya timer dan sesinya sendiri. Bagian dari Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Solusi tersingkat yang mungkin, tidak pernah lebih dari 11 putaran." }
+    - { key: "4", name: "4x4", body: "Bukan yang tersingkat, tetapi selalu benar: sudut dulu, lalu pusat, lalu sisi." }
+    - { key: "5", name: "5x5", body: "Cara yang sama andalnya seperti 4x4, seberantakan apa pun." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Solusi tersingkat yang mungkin, termasuk ujung-ujungnya." }
+    - { key: "skewb", name: "Skewb", body: "Solusi tersingkat yang mungkin, tidak pernah lebih dari 11 putaran." }
+
+looks:
+  eyebrow: Jadikan milik Anda
+  title: Kubus yang tampil memukau.
+  intro: "Setiap keping dimodelkan dengan tepi membulat dan stiker timbul, dan setiap putaran terasa punya bobot. Pilih tampilan yang Anda suka. Dengan Pro, atur juga warna stiker Anda sendiri."
+  styles:
+    - { key: studio, name: Studio, body: "Plastik hitam dan stiker satin, seperti kubus klasik" }
+    - { key: speed, name: Tanpa stiker, body: "Ubin bulat dari plastik cerah, seperti kubus speed" }
+    - { key: toon, name: Kartun, body: "Warna datar yang berani dengan kilau mengilap" }
+    - { key: gel, name: Gel, body: "Stiker seperti jeli dalam warna {app}" }
+
+pricing:
+  eyebrow: Harga
+  title: Menyelesaikan itu gratis. Selamanya.
+  intro: "Tanpa iklan, tanpa akun, dan tanpa langganan. Pro adalah satu kali pembelian yang membuka semua yang lain, di setiap perangkat yang Anda miliki, untuk seluruh keluarga."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Pindai kamera dan mewarnai dengan tangan"
+    - "Solusi 21 putaran atau kurang, dalam 3D"
+    - "Selesaikan bersama saya dan kursus Pemula"
+    - "Pustaka algoritma lengkap dan pelatih dua tahap"
+    - "Timer, Kubus Harian, streak, dan rekor pribadi"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Harga peluncuran, lalu {pro_price_later}. Sekali beli, milik Anda selamanya."
+  pro_items:
+    - "Solusi optimal yang terbukti"
+    - "Selesaikan tahap demi tahap dengan Pemula, CFOP, Roux, atau ZZ"
+    - "Kursus CFOP, Roux, dan ZZ, serta setiap pelatih"
+    - "Grafik, target, dan riwayat Kubus Harian Anda"
+    - "2x2, 4x4, 5x5, Pyraminx, dan Skewb"
+    - "Kubus pintar (Beta) dan warna stiker buatan Anda sendiri"
+  family: Termasuk Berbagi Keluarga
+
+faq:
+  eyebrow: FAQ
+  title: Pertanyaan yang bagus
+  items:
+    - q: "Apakah menyelesaikan kubus benar-benar gratis?"
+      a: "Ya. Memindai, mewarnai, menyelesaikan, dan pemutar 3D gratis tanpa batas, tanpa iklan, dan tanpa akun. Pro menambahkan penyelesaian optimal, penyelesaian dengan metode, kursus dan pelatih tingkat lanjut, grafik, puzzle lain, dan kubus pintar."
+    - q: "Apakah cocok dengan kubus saya?"
+      a: "Kubus 3x3 standar mana pun dengan enam warna berbeda. Warna dibaca di keenam sisi sekaligus, jadi cahaya dan perbedaan nuansa plastik tidak mengecohnya. Pada kubus tanpa stiker, ketuk tombol rana untuk setiap sisi, karena tidak ada garis hitam di antara warna yang bisa ditemukan {app}. Anda selalu bisa mewarnainya dengan tangan."
+    - q: "Apa arti optimal?"
+      a: "Setiap posisi 3x3 bisa diselesaikan dalam 20 putaran atau kurang. {app} menemukan solusi 21 putaran atau kurang dalam hitungan milidetik. Mode optimal Pro kemudian mencari sampai terbukti tidak ada solusi yang lebih singkat. Ia disiapkan satu kali di perangkat Anda, yang memakan waktu beberapa menit."
+    - q: "Apakah saya perlu koneksi internet?"
+      a: "Tidak. Memindai, menyelesaikan, kursus, dan timer semuanya berjalan di perangkat Anda, dan foto Anda tidak pernah keluar darinya. Hanya papan peringkat Kubus Harian yang memakai internet."
+    - q: "Kubus pintar apa saja yang didukung?"
+      a: "{app} dibuat untuk kubus pintar GAN (gen 2 sampai 4), MoYu AI dan MoYu32, QiYi, Giiker, dan GoCube. Dukungannya masih beta: belum diuji pada kubus sungguhan, jadi jika kubus Anda bermasalah, kirim masukan dari aplikasi dan kami akan memperbaikinya."
+    - q: "Berjalan di perangkat apa saja?"
+      a: "iPhone dan iPad dengan iOS 18 atau lebih baru, Mac dengan macOS 15 atau lebih baru, serta ponsel dan tablet Android. Kubus pintar dan puzzle lainnya hadir lebih dulu di iPhone, iPad, dan Mac. Beli Pro sekali di App Store dan ia berfungsi di iPhone, iPad, dan Mac Anda."
+    - q: "Apakah aplikasi ini mengajari saya, atau hanya menyelesaikannya untuk saya?"
+      a: "Keduanya. Mode Selesaikan menunjukkan jalur singkat. Selesaikan bersama saya memandu Anda langkah demi langkah di kubus Anda sendiri. Kursus mengajarkan Pemula, CFOP, Roux, dan ZZ dalam 3D, dan Periksa kubus saya memberi tahu Anda sudah sampai di mana dalam penyelesaian Anda sendiri."
+
+cta:
+  title: Ambil kubus Anda.
+  body: "{app} gratis di iPhone, iPad, Mac, dan Android."
+
+footer:
+  privacy: Privasi
+  support: Dukungan
+  more_by: Aplikasi lainnya
+  copyright: "© {year} {developer}"
+  trademark: "{app} tidak berafiliasi dengan, dan tidak didukung oleh, merek kubus puzzle mana pun."
+
+privacy:
+  title: Privasi
+  meta_description: "{app} tidak memerlukan akun, membaca kubus Anda di perangkat Anda, dan tidak pernah mengunggah foto. Inilah yang dikumpulkannya dan alasannya."
+  updated: "Terakhir diperbarui {date}"
+  contact: 'Pertanyaan soal privasi? Gunakan <a href="{support_url}#contact">formulir dukungan</a>.'
+  body: |
+    <p>{app} dibuat oleh satu pengembang independen. Aplikasi ini dibangun agar membutuhkan data Anda sesedikit mungkin.</p>
+    <h2>Tanpa akun, tanpa unggah foto</h2>
+    <p>Anda tidak perlu masuk. Saat memindai kubus, gambar kamera dianalisis di perangkat Anda lalu dibuang. Gambar itu tidak pernah disimpan atau dikirim ke mana pun.</p>
+    <h2>Yang tetap ada di perangkat Anda</h2>
+    <p>Waktu penyelesaian, sesi, streak, progres kursus, dan pengaturan Anda disimpan di perangkat Anda.</p>
+    <h2>Game Center</h2>
+    <p>Jika Anda masuk ke Game Center di perangkat Apple, waktu Kubus Harian Anda dikirim ke papan peringkatnya dengan nama Game Center Anda. Itu ditangani oleh Apple.</p>
+    <h2>Penghitungan penggunaan anonim</h2>
+    <p>{app} memakai TelemetryDeck untuk menghitung secara anonim bagaimana fitur digunakan (misalnya, berapa banyak penyelesaian yang dimulai). Aplikasi ini tidak mengirim informasi pribadi, tidak ada pengenal perangkat yang dapat mengidentifikasi Anda, dan tidak ada apa pun tentang foto kubus Anda.</p>
+    <h2>Pesan dukungan</h2>
+    <p>Jika Anda menulis kepada kami melalui formulir dukungan di situs ini atau di aplikasi, pesan Anda, file yang Anda lampirkan, dan alamat email yang Anda berikan (jika ada) dikirim lewat email kepada pengembang agar kami bisa membalas. Pesan dari aplikasi juga menyertakan versi aplikasi, model perangkat, versi sistem, dan bahasa, untuk membantu mengatasi masalah. Tidak ada yang lain yang dikirim.</p>
+    <h2>Laporan error</h2>
+    <p>Jika aplikasi mengalami crash, laporan berisi detail teknis crash tersebut dikirim ke Sentry agar bug-nya bisa diperbaiki. Laporan itu tidak berisi informasi pribadi.</p>
+    <h2>Pembelian</h2>
+    <p>Pro dibeli melalui App Store atau Google Play. Pengembang tidak pernah melihat detail pembayaran Anda.</p>
+    <h2>Kubus pintar</h2>
+    <p>Bluetooth hanya dipakai untuk berkomunikasi dengan kubus pintar yang Anda pilih untuk dihubungkan. Tidak ada lokasi yang dikumpulkan. Jika Anda mengirim masukan kubus pintar, isinya menyertakan pesan yang dikirim kubus Anda, agar kami bisa membuatnya berfungsi.</p>
+    <h2>Anak-anak</h2>
+    <p>{app} tidak mengumpulkan informasi pribadi dari siapa pun, termasuk anak-anak.</p>
+
+support:
+  title: Dukungan
+  meta_description: "Bantuan untuk {app}: tips memindai, pembelian, dan cara menghubungi kami."
+  intro: "Punya pertanyaan, ide, atau kubus yang tidak mau terpindai? Hubungi kami dan Anda akan mendapat balasan dari pengembang."
+  contact_title: Kontak
+  tips_title: Tips memindai
+  tips:
+    - "Penuhi kotak di layar dengan satu sisi dan tahan diam: sisi itu diambil sendiri."
+    - "Pada kubus tanpa stiker, ketuk tombol rana untuk setiap sisi."
+    - "Cahaya yang merata paling baik: hindari lampu terang yang memantul di stiker."
+    - "Jika ada stiker yang salah, ketuk untuk mengubahnya sebelum menyelesaikan."
+  restore_title: Memulihkan Pro
+  restore_body: "Di aplikasi, buka tab Anda, lalu Pro, dan ketuk Pulihkan Pembelian. Di perangkat Apple, Pro juga berlaku untuk semua orang di grup Berbagi Keluarga Anda."
+  form:
+    kind: "Tentang apa?"
+    kind_question: Pertanyaan
+    kind_bug: Masalah
+    kind_idea: Ide
+    name: "Nama (opsional)"
+    email: Email
+    message: Pesan
+    message_hint: "Apa yang terjadi, perangkat apa yang Anda pakai, dan apa yang Anda harapkan. Foto kubus Anda membantu untuk pertanyaan soal pemindaian."
+    files: "Foto atau file (opsional)"
+    files_add: "Tambah file"
+    files_drop: "atau jatuhkan di sini"
+    files_hint: "Maksimal 5 file, total 10 MB: foto, tangkapan layar, rekaman layar, atau PDF."
+    files_remove: Hapus
+    send: Kirim pesan
+    sending: Mengirim…
+    privacy: "Email Anda hanya dipakai untuk membalas Anda."
+    sent: "Terima kasih, pesan Anda sedang dalam perjalanan."
+    sent_body: "Anda akan menerima balasan lewat email, biasanya dalam beberapa hari."
+    again: Kirim pesan lain
+    err_required: "Silakan isi email Anda dan sebuah pesan."
+    err_email: "Alamat email itu tampaknya tidak benar."
+    err_big: "Terlalu banyak: maksimal 5 file, total 10 MB."
+    err_type: "Jenis file itu tidak bisa dilampirkan. Foto, video, PDF, file teks, dan zip boleh."
+    err_captcha: "Kami tidak dapat memastikan Anda manusia. Silakan coba lagi."
+    err_rate: "Terlalu banyak pesan sekaligus. Tunggu semenit lalu coba lagi."
+    err_failed: "Pesan Anda tidak dapat dikirim. Silakan coba lagi sebentar lagi."
+    err_offline: "Anda tampaknya sedang offline. Periksa koneksi Anda dan coba lagi."
+
+notfound:
+  title: Halaman tidak ditemukan
+  body: "Halaman itu tidak ada. Mungkin sudah dipindahkan."
+  home: Kembali ke beranda

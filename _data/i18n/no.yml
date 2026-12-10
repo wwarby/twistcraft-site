@@ -1,0 +1,289 @@
+# Norsk bokmål. Speiler nøklene i en.yml.
+
+meta:
+  locale: nb_NO
+  title: "{app}: løs 3x3-kuben med kameraet"
+  description: "Skann kuben og se den løst i 3D på rundt 20 trekk. Lær Nybegynner, CFOP, Roux og ZZ, og tren med en proff-timer. Gratis, uten reklame."
+  og_title: "{app} · Vis den kuben. Den viser deg veien."
+  og_description: "Pek kameraet mot en blandet 3x3-kube og se en kort løsning i 3D. Lær deretter metodene og tren som en speedcuber. Å løse er gratis for alltid."
+  og_image_alt: "En kube med øverste lag midt i en vri og et fiolett skjær som kommer ut av gliden"
+
+nav:
+  skip: Hopp til innholdet
+  home: "{app}, startside"
+  sections: Seksjoner
+  scan: Skann
+  solve: Løs
+  learn: Lær
+  train: Tren
+  puzzles: Puslespill
+  pricing: Pris
+  faq: FAQ
+  get: Last ned
+
+store:
+  badge_alt: Last ned fra App Store
+  badge_alt_play: Hent den på Google Play
+  platform: For iPhone, iPad, Mac og Android
+  language: Språk
+
+hero:
+  eyebrow: Kubeløser · Veileder · Timer
+  title: "Vis den kuben.<br>Den viser deg veien."
+  tagline: Kubekompisen som løser, lærer bort og trener.
+  lede: "Pek kameraet mot en hvilken som helst blandet 3x3-kube. {app} leser hvert klistremerke, finner en løsning på rundt 20 trekk på et blunk og spiller den av i 3D, ett vri om gangen. Når du vil løse den selv, lærer den deg hvordan."
+  free_note: "Å løse er gratis for alltid · Ingen reklame · Ingen konto"
+  cube_label: "En levende 3D-kube: den blander seg selv, og så løser {app} den"
+  status_solved: Løst
+  status_scrambling: Blander
+  status_scrambled: "Blandet. Leter etter en løsning…"
+  status_solving: "Løser på {n} trekk"
+  drag_hint: Dra for å vri kuben
+
+numbers:
+  - { value: "≈20 ms", label: "for å finne en løsning på 21 trekk eller færre" }
+  - { value: "4", label: "metoder som læres bort i 3D" }
+  - { value: "6", label: "puslespill som løses, fra 2x2 til 5x5" }
+  - { value: "61", label: "språk" }
+  - { value: "0", label: "annonser, kontoer eller abonnementer" }
+
+scan:
+  eyebrow: Skann
+  title: Seks sider. Hvert klistremerke. Ingen gjetting.
+  intro: "Fyll firkanten på skjermen med én side av kuben. {app} finner klistremerkene, venter til du holder stille og tar siden av seg selv, mens en liten 3D-kube fylles opp med hver farge den leser."
+  steps:
+    - { title: "Vis hver side", body: "Begynn med en hvilken som helst side, med en hvilken som helst side opp. En liten 3D-kube viser hvilken vei du skal vri neste gang, og en side den allerede har, tas aldri to ganger. Det tar rundt tjue sekunder." }
+    - { title: "Fargene sortert", body: "Alle 54 klistremerkene leses sammen, så varme lamper og dunkle rom forvirrer den ikke. En tommel over et par klistremerker går fint: en ny vinkel fyller dem inn." }
+    - { title: "Feil fanges opp", body: "Hvis en kube ikke kan finnes, sier {app} hvorfor: et vridd hjørne, en snudd kant, to byttede brikker. Når to klistremerker ser ut til å være byttet, bytter ett trykk dem tilbake." }
+    - { title: "Eller mal for hånd", body: "Ikke noe kamera for hånden? Trykk fargene inn på kuben. Klistremerker som bare kan ha én farge, fylles ut av seg selv, så du maler langt færre enn 54." }
+  fix_title: Bytte to klistremerker?
+  fix_body: Hvis du bytter disse to fargene, blir det en ekte kube.
+  fix_action: Bytt
+  fix_dismiss: Rett selv
+  private: "Alt skjer på enheten din. Ingen bilder forlater den."
+
+solve:
+  eyebrow: Løs
+  title: Den korteste veien hjem, bevist.
+  intro: "De fleste løsere stopper ved et godt svar. {app} gir deg med én gang en løsning på 21 trekk eller færre. Med Pro fortsetter den til den kan bevise at ingenting kortere finnes."
+  near_label: Nesten optimal
+  near_detail: "Funnet på rundt 20 millisekunder"
+  optimal_label: Bevist optimal
+  optimal_detail: "Bevis: ingen løsning på {n} trekk eller færre"
+  moves: "{n} trekk"
+  same_cube: "Begge løser den samme ekte kuben, blandet med:"
+  player_title: En 3D-spiller laget for hender
+  player:
+    - "Spill av, pause, gå steg for steg og dra i tidslinjen, fra en rolig gjennomgang til seks ganger raskere"
+    - "Vridene holder seg myke i alle hastigheter: tregere betyr bare lengre pauser mellom trekkene"
+    - "En holdeguide: hvilken farge som vender mot deg og hvilken som er øverst"
+    - "Løs steg for steg på Nybegynner-, CFOP-, Roux- eller ZZ-måten, med Pro"
+    - "Del løsningen med en venn med ett trykk"
+
+learn:
+  eyebrow: Lær
+  title: Fra første løsning til under 20 sekunder.
+  intro: "Velg en metode og se den løse akkurat kuben ovenfor, steg for steg. I appen er hvert steg en interaktiv 3D-leksjon med en ny øvingsposisjon hver gang, og det avsluttes med et sjekkpunkt: skann din egen kube for å se om du har fått det til."
+  play: Spill av denne metoden
+  playing: Spiller av…
+  total: "{n} trekk til sammen"
+  stage_moves: "{n} trekk"
+  stage_skip: Hopp over
+  methods:
+    beginner: { name: Nybegynner, tag: "Gratis · Lag for lag, sju steg", blurb: "Den klassiske første løsningen: et kors, det første laget, de midterste kantene og så siste lag med noen få korte algoritmer du gjentar." }
+    cfop: { name: CFOP, tag: "Pro · Speedcubingens standard", blurb: "Kors, så de fire F2L-parene, så OLL og PLL fra hele biblioteket med 78 tilfeller. Metoden de fleste av de beste speedcuberne bruker." }
+    roux: { name: Roux, tag: "Pro · Blokker og M-laget", blurb: "To sideblokker, hjørnene med CMLL og så de seks siste kantene med bare M- og U-vri. Få trekk, få rotasjoner." }
+    zz: { name: ZZ, tag: "Pro · Orienter først, så flyr du", blurb: "Rett opp orienteringen til alle kanter på forhånd, og bygg så begge sider med bare R, U og L. Siste lag starter alltid med orienterte kanter." }
+  stages:
+    cross: Kors
+    f2l: "F2L-par"
+    oll: OLL
+    pll: PLL
+    auf: Siste vri
+    first_corner: Hjørne i første lag
+    middle_edge: Kant i midtlaget
+    ll_cross: Kors i siste lag
+    ll_orient: Orienter hjørnene
+    ll_corners: Plasser hjørnene
+    ll_edges: Plasser kantene
+    eoline: EOLine
+    first_block: Første blokk
+    second_block: Andre blokk
+    cmll: CMLL
+    lse: De seks siste kantene
+  extras:
+    - { title: "Løs den med meg", body: "Aldri løst en? {app} tar deg gjennom din egen kube med nybegynnermetoden, ett kort steg om gangen, og spør «Ser kuben din slik ut?» underveis. Gikk noe galt? Skann på nytt og fortsett." }
+    - { title: "Sjekk kuben min", body: "Står du fast halvveis? Skann den, så forteller veilederen deg hvilket steg du er på og hva du skal gjøre videre." }
+    - { title: "Alle algoritmer", body: "F2L, OLL og PLL, pluss 2-look-settene. Hvert tilfelle viser hvordan du kjenner det igjen, hva det gjør og andre måter å løse det på, med en øvelse. Merk dem som under læring eller lært." }
+
+train:
+  eyebrow: Tren
+  title: Alt en speedcuber trenger.
+  intro: "Timeren, fremgangen din og øvelsene, alt på ett sted."
+  streak: "12 dager på rad"
+  items:
+    - { title: "Konkurransetimer", body: "Hold inne, slipp, løs. Valgfri inspeksjon på 15 sekunder med automatisk +2 og DNF, og mellomromstasten fungerer også." }
+    - { title: "Rekker og personlige rekorder", body: "Ao5, Ao12 og dine beste, en treningsrekke som tilgir én glemt dag i uken, og prestasjoner fra første løsning til under 20 sekunder." }
+    - { title: "Scrambles med tilfeldig stilling", body: "Rettferdige scrambles som de på konkurranser, en ny etter hver løsning." }
+    - { title: "Dagens kube", body: "Én scramble til alle, hver dag. Ta tiden og se hvor du ligger på Game Center-topplisten." }
+    - { title: "Algoritmetrener", body: "Se hvert tilfelle én gang, og husk det så med færre hint for hver gang. Tilfeller du bommer på, kommer raskere tilbake." }
+    - { title: "Kjenn igjen tilfellet", body: "Se et siste lag og si hvilket tilfelle det er. Rask gjenkjenning sparer mer tid enn raske hender." }
+    - { title: "Tren på tilfeller", body: "Tilfeldige tilfeller fra et sett, hvert fra en tilfeldig side. Kjenn igjen, løs, ta tiden." }
+    - { title: "Blindmemo", body: "Memorer bokstavene og husk dem så med kuben skjult." }
+
+smart:
+  badge: Beta
+  title: Smarte kuber
+  body: "Koble til en smart kube med Bluetooth, så vris den på skjermen mens du vrir den. Følg scramblen trekk for trekk, klokken starter ved første vri, og hver løsning lagres med reprise, steg og vri per sekund. En del av Pro."
+  works_with: Laget for
+  brands: "GAN (gen 2 til 4), MoYu AI og MoYu32, QiYi, Giiker og GoCube"
+  beta: "Støtten for smarte kuber er helt ny og har ikke vært prøvd på ekte kuber ennå. Hvis din ikke kobler til eller går glipp av en vri, trykk på Send tilbakemelding i appen: den inneholder det kuben din sa, så vi kan rette det raskt."
+  feedback: "Prøvd med kuben din? Fortell oss hvordan det gikk"
+
+puzzles:
+  eyebrow: Flere puslespill
+  title: Ikke bare 3x3.
+  intro: "Skriv en scramble, velg en tilfeldig, eller mal puslespillet slik at det ser ut som ditt, og se det løst trekk for trekk. Hvert puslespill har sin egen timer og økt. En del av Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Kortest mulig løsning, aldri mer enn 11 trekk." }
+    - { key: "4", name: "4x4", body: "Ikke den korteste, men alltid riktig: hjørnene først, så midtbrikkene, så kantene." }
+    - { key: "5", name: "5x5", body: "Samme trygge vei som for 4x4, uansett hvor rotete det er." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Kortest mulig løsning, spissene inkludert." }
+    - { key: "skewb", name: "Skewb", body: "Kortest mulig løsning, aldri mer enn 11 trekk." }
+
+looks:
+  eyebrow: Gjør den til din
+  title: En kube som ser riktig ut.
+  intro: "Hver brikke er modellert med avrundede kanter og hevede klistremerker, og hver vri har litt tyngde. Velg utseendet du liker. Med Pro velger du også egne farger på klistremerkene."
+  styles:
+    - { key: studio, name: Studio, body: "Svart plast og satengklistremerker, som en klassisk kube" }
+    - { key: speed, name: Uten klistremerker, body: "Avrundede fliser av klar plast, som en speedcube" }
+    - { key: toon, name: Tegneserie, body: "Kraftige flate farger med blank glans" }
+    - { key: gel, name: Gel, body: "Gelélignende klistremerker i {app}-farger" }
+
+pricing:
+  eyebrow: Pris
+  title: Å løse er gratis. For alltid.
+  intro: "Ingen reklame, ingen konto og intet abonnement. Pro er ett kjøp som låser opp alt det andre, på alle enhetene dine, for hele familien."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Kameraskanning og maling for hånd"
+    - "Løsninger på 21 trekk eller færre, i 3D"
+    - "Løs den med meg og nybegynnerkurset"
+    - "Hele algoritmebiblioteket og 2-look-trenerne"
+    - "Timer, Dagens kube, rekker og personlige rekorder"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Lanseringspris, deretter {pro_price_later}. Ett kjøp, ditt for alltid."
+  pro_items:
+    - "Bevist optimale løsninger"
+    - "Løs steg for steg med Nybegynner, CFOP, Roux eller ZZ"
+    - "CFOP-, Roux- og ZZ-kurs, og alle trenerne"
+    - "Diagrammer, mål og historikken din fra Dagens kube"
+    - "2x2, 4x4, 5x5, Pyraminx og Skewb"
+    - "Smarte kuber (Beta) og egne farger på klistremerkene"
+  family: Familiedeling er inkludert
+
+faq:
+  eyebrow: FAQ
+  title: Gode spørsmål
+  items:
+    - q: "Er det virkelig gratis å løse?"
+      a: "Ja. Skanning, maling, løsning og 3D-spilleren er gratis uten grenser, reklame eller konto. Pro legger til optimal løsning, løsning etter metode, de avanserte kursene og trenerne, diagrammer, andre puslespill og smarte kuber."
+    - q: "Fungerer det med kuben min?"
+      a: "Med en hvilken som helst vanlig 3x3 med seks ulike farger. Fargene leses på tvers av alle seks sider samlet, så lys og plastens nyanser forvirrer den ikke. På en kube uten klistremerker trykker du på utløseren for hver side, fordi det ikke er svarte linjer mellom fargene som {app} kan finne. Du kan alltid male den for hånd i stedet."
+    - q: "Hva betyr optimal?"
+      a: "Enhver 3x3-stilling kan løses på 20 trekk eller færre. {app} finner en løsning på 21 trekk eller færre på millisekunder. Pros optimale modus søker deretter videre til den har bevist at ingen kortere løsning finnes. Den gjør seg klar én gang på enheten din, noe som tar noen minutter."
+    - q: "Trenger jeg internett?"
+      a: "Nei. Skanning, løsning, kursene og timeren kjører på enheten din, og bildene dine forlater den aldri. Bare topplisten for Dagens kube bruker internett."
+    - q: "Hvilke smarte kuber støttes?"
+      a: "{app} er laget for smarte kuber fra GAN (gen 2 til 4), MoYu AI og MoYu32, QiYi, Giiker og GoCube. Støtten er i beta: den er ikke testet på ekte kuber ennå, så hvis din oppfører seg rart, send tilbakemelding fra appen, så fikser vi det."
+    - q: "Hvilke enheter fungerer den på?"
+      a: "iPhone og iPad med iOS 18 eller nyere, Mac med macOS 15 eller nyere, og Android-telefoner og -nettbrett. Smarte kuber og de andre puslespillene kommer først til iPhone, iPad og Mac. Kjøp Pro én gang i App Store, så fungerer det på iPhone, iPad og Mac."
+    - q: "Lærer den meg det, eller løser den det bare for meg?"
+      a: "Begge deler. Løsemodusen viser en kort vei. Løs den med meg tar deg gjennom din egen kube steg for steg. Kursene lærer bort Nybegynner, CFOP, Roux og ZZ i 3D, og Sjekk kuben min forteller deg hvor du er i din egen løsning."
+
+cta:
+  title: Ta fram kuben din.
+  body: "{app} er gratis på iPhone, iPad, Mac og Android."
+
+footer:
+  privacy: Personvern
+  support: Support
+  more_by: Flere apper
+  copyright: "© {year} {developer}"
+  trademark: "{app} er ikke tilknyttet eller godkjent av noe kubemerke."
+
+privacy:
+  title: Personvern
+  meta_description: "{app} trenger ingen konto, leser kuben din på enheten og laster aldri opp bilder. Her ser du nøyaktig hva den samler inn, og hvorfor."
+  updated: "Sist oppdatert {date}"
+  contact: 'Spørsmål om personvern? Bruk <a href="{support_url}#contact">supportskjemaet</a>.'
+  body: |
+    <p>{app} er laget av én uavhengig utvikler. Den er bygget for å trenge så lite av dataene dine som mulig.</p>
+    <h2>Ingen konto, ingen opplastede bilder</h2>
+    <p>Du logger aldri inn. Når du skanner en kube, analyseres kamerabildene på enheten din og forkastes deretter. De lagres aldri og sendes ikke noe sted.</p>
+    <h2>Hva som blir på enheten din</h2>
+    <p>Løsningstidene dine, øktene, rekkene, kursfremgangen og innstillingene lagres på enheten din.</p>
+    <h2>Game Center</h2>
+    <p>Hvis du er logget inn på Game Center på en Apple-enhet, sendes tidene dine fra Dagens kube til topplisten under Game Center-navnet ditt. Det håndteres av Apple.</p>
+    <h2>Anonyme bruksteller</h2>
+    <p>{app} bruker TelemetryDeck til å telle anonymt hvordan funksjoner brukes (for eksempel hvor mange løsninger som er startet). Den sender ingen personlig informasjon, ingen enhetsidentifikatorer som kan identifisere deg og ingenting om kubebildene dine.</p>
+    <h2>Supportmeldinger</h2>
+    <p>Hvis du skriver til oss via supportskjemaet på dette nettstedet eller i appen, sendes meldingen din, eventuelle vedlagte filer og e-postadressen du oppgir (hvis du oppgir en) på e-post til utvikleren, slik at vi kan svare. Meldinger fra appen inneholder også appversjon, enhetsmodell, systemversjon og språk, som hjelp ved problemer. Ingenting annet sendes.</p>
+    <h2>Krasjrapporter</h2>
+    <p>Hvis appen krasjer, sendes en rapport med tekniske detaljer om krasjet til Sentry, slik at feilen kan rettes. Den inneholder ingen personlig informasjon.</p>
+    <h2>Kjøp</h2>
+    <p>Pro kjøpes via App Store eller Google Play. Utvikleren ser aldri betalingsopplysningene dine.</p>
+    <h2>Smarte kuber</h2>
+    <p>Bluetooth brukes bare for å snakke med en smart kube du selv velger å koble til. Ingen posisjon samles inn. Hvis du sender tilbakemelding om en smart kube, inneholder den meldingene kuben din sendte, slik at vi kan få den til å fungere.</p>
+    <h2>Barn</h2>
+    <p>{app} samler ikke inn personlig informasjon fra noen, heller ikke fra barn.</p>
+
+support:
+  title: Support
+  meta_description: "Hjelp med {app}: skannetips, kjøp og hvordan du tar kontakt."
+  intro: "Spørsmål, ideer eller en kube som ikke vil skannes? Ta kontakt, så hører du fra utvikleren."
+  contact_title: Kontakt
+  tips_title: Skannetips
+  tips:
+    - "Fyll firkanten på skjermen med én side og hold stille: siden tas av seg selv."
+    - "På en kube uten klistremerker trykker du på utløserknappen for hver side."
+    - "Jevnt lys fungerer best: unngå en sterk lampe som speiler seg i klistremerkene."
+    - "Hvis et klistremerke er feil, trykk på det for å endre det før du løser."
+  restore_title: Gjenopprett Pro
+  restore_body: "Åpne fanen Deg i appen, deretter Pro, og trykk på Gjenopprett kjøp. På Apple-enheter gjelder Pro også for alle i Familiedeling-gruppen din."
+  form:
+    kind: "Hva gjelder det?"
+    kind_question: Spørsmål
+    kind_bug: Problem
+    kind_idea: Idé
+    name: "Navn (valgfritt)"
+    email: E-post
+    message: Melding
+    message_hint: "Hva som skjedde, hvilken enhet du bruker og hva du forventet. Et bilde av kuben din hjelper ved spørsmål om skanning."
+    files: "Bilder eller filer (valgfritt)"
+    files_add: "Legg til filer"
+    files_drop: "eller slipp dem her"
+    files_hint: "Opptil 5 filer, 10 MB til sammen: bilder, skjermbilder, skjermopptak eller PDF-filer."
+    files_remove: Fjern
+    send: Send melding
+    sending: Sender…
+    privacy: "E-postadressen din brukes bare til å svare deg."
+    sent: "Takk, meldingen din er på vei."
+    sent_body: "Du får svar på e-post, vanligvis i løpet av et par dager."
+    again: Send en melding til
+    err_required: "Fyll inn e-postadressen din og en melding."
+    err_email: "Den e-postadressen ser ikke riktig ut."
+    err_big: "Det er for mye: opptil 5 filer, 10 MB til sammen."
+    err_type: "Den typen fil kan ikke legges ved. Bilder, videoer, PDF-filer, tekst og zip-filer går fint."
+    err_captcha: "Vi kunne ikke bekrefte at du er et menneske. Prøv igjen."
+    err_rate: "For mange meldinger samtidig. Vent ett minutt og prøv igjen."
+    err_failed: "Meldingen din kunne ikke sendes. Prøv igjen om litt."
+    err_offline: "Du ser ut til å være frakoblet. Sjekk tilkoblingen og prøv igjen."
+
+notfound:
+  title: Siden ble ikke funnet
+  body: "Den siden finnes ikke. Den kan ha blitt flyttet."
+  home: Tilbake til startsiden

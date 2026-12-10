@@ -1,0 +1,291 @@
+# Català. Reflecteix les claus d'en.yml; només s'han traduït els valors.
+# Els marcadors ({app}, {pro_price} …) i el marcatge (<br>, <em>) es mantenen tal qual.
+# La notació del cub (R, U', F2) i els noms d'algorismes i mètodes (OLL, PLL, CMLL, CFOP, Roux, ZZ) es mantenen.
+
+meta:
+  locale: ca_ES
+  title: "{app}: resolutor de cubs amb càmera, tutor i cronòmetre"
+  description: "Escaneja el cub 3x3 i mira com es resol en 3D en unes 20 jugades. Aprèn Principiant, CFOP, Roux i ZZ i entrena amb un cronòmetre pro. Gratis, sense anuncis."
+  og_title: "{app} · Ensenya-li el cub. Ell t'ensenya el camí."
+  og_description: "Apunta la càmera a un cub 3x3 barrejat i veges una solució curta en 3D. Després aprèn els mètodes i entrena com un speedcuber. Resoldre és gratis per sempre."
+  og_image_alt: "Un cub de trencaclosques amb la capa superior a mig girar i un resplendor violeta que surt de l'escletxa"
+
+nav:
+  skip: Salta al contingut
+  home: "Inici de {app}"
+  sections: Seccions
+  scan: Escaneja
+  solve: Resol
+  learn: Aprèn
+  train: Entrena
+  puzzles: Trencaclosques
+  pricing: Preus
+  faq: Preguntes
+  get: Descarrega
+
+store:
+  badge_alt: Descarrega'l a l'App Store
+  badge_alt_play: Disponible a Google Play
+  platform: Per a iPhone, iPad, Mac i Android
+  language: Idioma
+
+hero:
+  eyebrow: Resolutor de cubs · Tutor · Cronòmetre
+  title: "Ensenya-li el cub.<br>Ell t'ensenya el camí."
+  tagline: El company del cub 3x3 que resol, ensenya i entrena.
+  lede: "Apunta la càmera a qualsevol cub 3x3 barrejat. {app} llegeix tots els adhesius, troba en un tres i no res una solució d'unes 20 jugades i la reprodueix en 3D, un gir rere l'altre. Quan el vulguis resoldre tu mateix, t'ensenya com fer-ho."
+  free_note: "Resoldre és gratis per sempre · Sense anuncis · Sense compte"
+  cube_label: "Un cub 3D en directe: es barreja sol i després {app} el resol"
+  status_solved: Resolt
+  status_scrambling: Barrejant
+  status_scrambled: "Barrejat. Cercant una solució…"
+  status_solving: "Resolent en {n} jugades"
+  drag_hint: Arrossega per girar el cub
+
+numbers:
+  - { value: "≈20 ms", label: "per trobar una solució de 21 jugades o menys" }
+  - { value: "4", label: "mètodes ensenyats en 3D" }
+  - { value: "6", label: "trencaclosques resolts, del 2x2 al 5x5" }
+  - { value: "61", label: "idiomes" }
+  - { value: "0", label: "anuncis, comptes ni subscripcions" }
+
+scan:
+  eyebrow: Escaneja
+  title: Sis cares. Cada adhesiu. Sense endevinar.
+  intro: "Omple el quadrat de la pantalla amb una cara del cub. {app} troba els adhesius, espera que el sostinguis quiet i agafa la cara sol, mentre un petit cub 3D s'omple amb cada color que llegeix."
+  steps:
+    - { title: "Ensenya-li cada cara", body: "Comença per qualsevol cara, en qualsevol posició. Un petit cub 3D t'indica cap on has de girar després, i una cara que ja té no la torna a agafar mai. Triga uns vint segons." }
+    - { title: "Colors ben triats", body: "Els 54 adhesius es llegeixen alhora, així que les llums càlides i les habitacions fosques no el confonen. Un polze sobre un adhesiu o dos no passa res: una altra vista els completa." }
+    - { title: "Errors detectats", body: "Si un cub no pot existir, {app} t'explica per què: una cantonada girada, una aresta capgirada, dues peces intercanviades. Quan dos adhesius semblen intercanviats, un toc els torna al lloc." }
+    - { title: "O pinta'l a mà", body: "No tens la càmera a mà? Toca els colors sobre el cub. Els adhesius que només poden ser d'un color s'omplen sols, així que en pintes molts menys de 54." }
+  fix_title: Intercanviar dos adhesius?
+  fix_body: Si intercanvies aquests dos colors, passa a ser un cub real.
+  fix_action: Intercanvia'ls
+  fix_dismiss: Ho edito jo
+  private: "Tot passa al teu dispositiu. Cap foto no en surt mai."
+
+solve:
+  eyebrow: Resol
+  title: El camí més curt a casa, demostrat.
+  intro: "La majoria de resolutors s'aturen en una bona resposta. {app} te'n dona una de 21 jugades o menys a l'instant. Amb Pro, continua fins que pot demostrar que no n'hi ha cap de més curta."
+  near_label: Gairebé òptima
+  near_detail: "Trobada en uns 20 mil·lisegons"
+  optimal_label: Òptima demostrada
+  optimal_detail: "Demostració: no hi ha cap solució de {n} jugades o menys"
+  moves: "{n} jugades"
+  same_cube: "Totes dues resolen el mateix cub real, barrejat amb:"
+  player_title: Un reproductor 3D fet per a les mans
+  player:
+    - "Reprodueix, pausa, avança pas a pas i recorre la línia de temps, d'un recorregut lent a sis vegades més ràpid"
+    - "Els girs es mantenen suaus a qualsevol velocitat: anar més lent només allarga les pauses entre jugades"
+    - "Una guia per agafar el cub: quin color tens al davant i quin a dalt"
+    - "Resol-lo etapa per etapa amb el mètode Principiant, CFOP, Roux o ZZ, amb Pro"
+    - "Comparteix la solució amb un amic amb un sol toc"
+
+learn:
+  eyebrow: Aprèn
+  title: De la primera resolució a menys de 20 segons.
+  intro: "Tria un mètode i mira com resol el cub de dalt, etapa per etapa. A l'app, cada etapa és una lliçó 3D interactiva amb una posició de pràctica nova cada vegada, i acaba amb un punt de control: escaneja el teu cub i comprova si ho has après."
+  play: Reprodueix aquest mètode
+  playing: Reproduint…
+  total: "{n} jugades en total"
+  stage_moves: "{n} jugades"
+  stage_skip: Omet
+  methods:
+    beginner: { name: Principiant, tag: "Gratis · Capa per capa, set passos", blurb: "La primera resolució clàssica: una creu, la primera capa, les arestes del mig i després l'última capa amb uns quants algorismes curts que repeteixes." }
+    cfop: { name: CFOP, tag: "Pro · L'estàndard del speedcubing", blurb: "Creu, després els quatre parells F2L i, al final, OLL i PLL de la biblioteca completa de 78 casos. El mètode que fan servir la majoria dels millors speedcubers." }
+    roux: { name: Roux, tag: "Pro · Blocs i la capa M", blurb: "Dos blocs laterals, les cantonades amb CMLL i després les sis últimes arestes només amb girs M i U. Poques jugades, pocs canvis de mà." }
+    zz: { name: ZZ, tag: "Pro · Orienta primer, vola després", blurb: "Orienta bé totes les arestes al principi i després construeix els dos costats només amb R, U i L. L'última capa sempre comença amb les arestes orientades." }
+  stages:
+    cross: Creu
+    f2l: "Parell F2L"
+    oll: OLL
+    pll: PLL
+    auf: Últim gir
+    first_corner: Cantonada de la primera capa
+    middle_edge: Aresta de la capa del mig
+    ll_cross: Creu de l'última capa
+    ll_orient: Orienta les cantonades
+    ll_corners: Col·loca les cantonades
+    ll_edges: Col·loca les arestes
+    eoline: EOLine
+    first_block: Primer bloc
+    second_block: Segon bloc
+    cmll: CMLL
+    lse: Últimes sis arestes
+  extras:
+    - { title: "Resol-lo amb mi", body: "Mai n'has resolt cap? {app} t'acompanya amb el teu propi cub amb el mètode per a principiants, un pas curt cada vegada, preguntant-te «El teu cub s'assembla a això?» pel camí. T'has equivocat? Escaneja'l un altre cop i continua." }
+    - { title: "Revisa el meu cub", body: "T'has encallat a mig camí? Escaneja'l i el tutor t'explica en quin pas ets i què has de fer després." }
+    - { title: "Tots els algorismes", body: "F2L, OLL i PLL, a més dels conjunts de dos passos. Cada cas mostra com reconèixer-lo, què fa i altres maneres de resoldre'l, amb un exercici. Marca'ls com a en procés o apresos." }
+
+train:
+  eyebrow: Entrena
+  title: Tot el que busca un speedcuber.
+  intro: "El cronòmetre, el teu progrés i els exercicis, tot en un sol lloc."
+  streak: "Ratxa de 12 dies"
+  items:
+    - { title: "Cronòmetre de competició", body: "Mantén premut, deixa anar, resol. Inspecció opcional de 15 segons amb +2 i DNF automàtics, i la barra espaiadora també funciona." }
+    - { title: "Ratxes i millors marques", body: "Ao5, Ao12 i les teves millors marques, una ratxa de pràctica que perdona un dia fallat a la setmana i fites des de la primera resolució fins a menys de 20 segons." }
+    - { title: "Barreges d'estat aleatori", body: "Barreges justes, com les de les competicions, una de nova després de cada resolució." }
+    - { title: "Cub diari", body: "Una barreja per a tothom cada dia. Cronometra-la i mira quina posició tens a la classificació de Game Center." }
+    - { title: "Entrenador d'algorismes", body: "Mira cada cas una vegada i després recorda'l amb menys pistes cada cop. Els casos que falles tornen abans." }
+    - { title: "Reconeix el cas", body: "Mira una última capa i digues el cas. Reconèixer ràpid estalvia més temps que tenir mans ràpides." }
+    - { title: "Practica casos", body: "Casos a l'atzar d'un conjunt, cadascun des d'un costat a l'atzar. Reconeix-lo, resol-lo, cronometra'l." }
+    - { title: "Memo a cegues", body: "Memoritza les lletres i després recorda-les amb el cub amagat." }
+
+smart:
+  badge: Beta
+  title: Cubs intel·ligents
+  body: "Connecta un cub intel·ligent Bluetooth i es mou a la pantalla a mesura que el gires. Segueix la barreja jugada a jugada, el rellotge arrenca amb el primer gir i cada resolució es desa amb una repetició, els seus passos i els teus girs per segon. Forma part de Pro."
+  works_with: Fet per a
+  brands: "GAN (gen. 2 a 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube"
+  beta: "La compatibilitat amb cubs intel·ligents és molt recent i encara no s'ha provat amb cubs reals. Si el teu no es connecta o es perd algun gir, toca Envia comentaris a l'app: inclou el que ha dit el teu cub, i així ho podem arreglar ràpid."
+  feedback: "L'has provat amb el teu cub? Explica'ns com t'ha anat"
+
+puzzles:
+  eyebrow: Més trencaclosques
+  title: No només el 3x3.
+  intro: "Escriu una barreja, tria'n una a l'atzar o pinta el trencaclosques perquè s'assembli al teu, i mira com es resol jugada a jugada. Cada trencaclosques té el seu propi cronòmetre i sessió. Forma part de Pro."
+  items:
+    - { key: "2", name: "2x2", body: "La solució més curta possible, mai de més d'11 jugades." }
+    - { key: "4", name: "4x4", body: "No la més curta, però sempre correcta: primer les cantonades, després els centres i al final les arestes." }
+    - { key: "5", name: "5x5", body: "Aquest mateix camí segur del 4x4, per molt barrejat que estigui." }
+    - { key: "pyraminx", name: "Pyraminx", body: "La solució més curta possible, puntes incloses." }
+    - { key: "skewb", name: "Skewb", body: "La solució més curta possible, mai de més d'11 jugades." }
+
+looks:
+  eyebrow: Fes-lo teu
+  title: Un cub amb tota la planta.
+  intro: "Cada peça està modelada amb arestes arrodonides i adhesius en relleu, i cada gir té un petit pes. Tria l'aspecte que més t'agradi. Amb Pro, també pots posar els teus propis colors als adhesius."
+  styles:
+    - { key: studio, name: Estudi, body: "Plàstic negre i adhesius setinats, com un cub clàssic" }
+    - { key: speed, name: Sense adhesius, body: "Peces arrodonides de plàstic viu, com un cub de velocitat" }
+    - { key: toon, name: Còmic, body: "Colors plans i intensos amb una brillantor lluent" }
+    - { key: gel, name: Gel, body: "Adhesius com de gelatina amb els colors de {app}" }
+
+pricing:
+  eyebrow: Preus
+  title: Resoldre és gratis. Per sempre.
+  intro: "Sense anuncis, sense compte i sense subscripció. Pro és una sola compra que desbloqueja tota la resta, a tots els teus dispositius, per a tota la teva família."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Escaneig amb càmera i pintat a mà"
+    - "Solucions de 21 jugades o menys, en 3D"
+    - "Resol-lo amb mi i el curs Principiant"
+    - "La biblioteca d'algorismes completa i els entrenadors de dos passos"
+    - "Cronòmetre, Cub diari, ratxes i millors marques"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Preu de llançament, després {pro_price_later}. Una sola compra, teva per sempre."
+  pro_items:
+    - "Solucions òptimes demostrades"
+    - "Resolució etapa per etapa amb Principiant, CFOP, Roux o ZZ"
+    - "Cursos de CFOP, Roux i ZZ, i tots els entrenadors"
+    - "Gràfics, objectius i l'historial del Cub diari"
+    - "2x2, 4x4, 5x5, Pyraminx i Skewb"
+    - "Cubs intel·ligents (Beta) i colors d'adhesiu propis"
+  family: Inclou Compartir en família
+
+faq:
+  eyebrow: Preguntes
+  title: Bones preguntes
+  items:
+    - q: "Resoldre és realment gratis?"
+      a: "Sí. L'escaneig, el pintat, la resolució i el reproductor 3D són gratuïts, sense límits, sense anuncis i sense compte. Pro afegeix la resolució òptima, la resolució per mètodes, els cursos avançats i els entrenadors, els gràfics, altres trencaclosques i els cubs intel·ligents."
+    - q: "Funcionarà amb el meu cub?"
+      a: "Amb qualsevol 3x3 estàndard amb sis colors diferents. Els colors es llegeixen a les sis cares alhora, així que la llum i els matisos del plàstic no el despisten. En un cub sense adhesius, toca l'obturador a cada cara, perquè no hi ha línies negres entre els colors que {app} pugui trobar. Sempre el pots pintar a mà."
+    - q: "Què vol dir òptima?"
+      a: "Qualsevol posició del 3x3 es pot resoldre en 20 jugades o menys. {app} troba una solució de 21 jugades o menys en mil·lisegons. Després, el mode òptim de Pro cerca fins que demostra que no n'hi ha cap de més curta. Es prepara una sola vegada al teu dispositiu, i triga uns minuts."
+    - q: "Necessito connexió a internet?"
+      a: "No. L'escaneig, la resolució, els cursos i el cronòmetre funcionen al teu dispositiu, i les fotos no en surten mai. Només la classificació del Cub diari es connecta a internet."
+    - q: "Quins cubs intel·ligents són compatibles?"
+      a: "{app} està pensada per als cubs intel·ligents GAN (gen. 2 a 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube. La compatibilitat és en beta: encara no s'ha provat amb cubs reals, així que si el teu falla, envia comentaris des de l'app i ho arreglarem."
+    - q: "En quins dispositius funciona?"
+      a: "iPhone i iPad amb iOS 18 o posterior, Mac amb macOS 15 o posterior, i telèfons i tauletes Android. Els cubs intel·ligents i els altres trencaclosques arriben primer a iPhone, iPad i Mac. Compra Pro una vegada a l'App Store i funciona a l'iPhone, l'iPad i el Mac."
+    - q: "M'ensenya o només el resol per mi?"
+      a: "Totes dues coses. El mode Resol et mostra un camí curt. Resol-lo amb mi t'acompanya pas a pas amb el teu propi cub. Els cursos t'ensenyen Principiant, CFOP, Roux i ZZ en 3D, i Revisa el meu cub t'explica en quin punt ets de la teva pròpia resolució."
+
+cta:
+  title: Agafa el cub.
+  body: "{app} és gratis a iPhone, iPad, Mac i Android."
+
+footer:
+  privacy: Privadesa
+  support: Assistència
+  more_by: Més apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} no té cap vinculació amb cap marca de cubs de trencaclosques ni compta amb el seu aval."
+
+privacy:
+  title: Privadesa
+  meta_description: "{app} no necessita compte, llegeix el cub al teu dispositiu i no puja mai cap foto. Aquí tens exactament què recull i per què."
+  updated: "Última actualització: {date}"
+  contact: 'Preguntes sobre privadesa? Fes servir el <a href="{support_url}#contact">formulari d''assistència</a>.'
+  body: |
+    <p>{app} la fa un únic desenvolupador independent. Està pensada perquè necessiti les mínimes dades teves possibles.</p>
+    <h2>Sense compte, sense pujar fotos</h2>
+    <p>Mai no has d'iniciar la sessió. Quan escanegis un cub, les imatges de la càmera s'analitzen al teu dispositiu i després es descarten. No es desen ni s'envien enlloc.</p>
+    <h2>El que es queda al teu dispositiu</h2>
+    <p>Els temps de les teves resolucions, les sessions, les ratxes, el progrés als cursos i els ajustos es guarden al teu dispositiu.</p>
+    <h2>Game Center</h2>
+    <p>Si has iniciat la sessió a Game Center en un dispositiu Apple, els temps del Cub diari s'envien a la seva classificació amb el teu nom de Game Center. Això ho gestiona Apple.</p>
+    <h2>Recomptes d'ús anònims</h2>
+    <p>{app} fa servir TelemetryDeck per comptar, de manera anònima, com s'utilitzen les funcions (per exemple, quantes resolucions s'han iniciat). No envia cap informació personal, cap identificador de dispositiu que et pugui identificar ni res de les fotos del teu cub.</p>
+    <h2>Missatges d'assistència</h2>
+    <p>Si ens escrius amb el formulari d'assistència d'aquest lloc o de l'app, el teu missatge, els fitxers que adjuntis i l'adreça electrònica que ens donis (si és el cas) s'envien per correu al desenvolupador perquè et puguem respondre. Els missatges de l'app també inclouen la versió de l'app, el model del dispositiu, la versió del sistema i l'idioma, per ajudar a resoldre problemes. No s'envia res més.</p>
+    <h2>Informes d'error</h2>
+    <p>Si l'app falla, s'envia a Sentry un informe amb els detalls tècnics de l'error perquè es pugui corregir. No conté cap informació personal.</p>
+    <h2>Compres</h2>
+    <p>Pro es compra a l'App Store o a Google Play. El desenvolupador no veu mai les teves dades de pagament.</p>
+    <h2>Cubs intel·ligents</h2>
+    <p>El Bluetooth només s'utilitza per comunicar-se amb el cub intel·ligent que decideixes connectar. No es recull cap ubicació. Si envies comentaris sobre un cub intel·ligent, inclouen els missatges que ha enviat el cub, perquè el puguem fer funcionar.</p>
+    <h2>Infants</h2>
+    <p>{app} no recull informació personal de ningú, tampoc dels infants.</p>
+
+support:
+  title: Assistència
+  meta_description: "Ajuda amb {app}: consells d'escaneig, compres i com posar-te en contacte amb nosaltres."
+  intro: "Preguntes, idees o un cub que no s'escaneja? Posa't en contacte amb nosaltres i et respondrà el desenvolupador."
+  contact_title: Contacte
+  tips_title: Consells d'escaneig
+  tips:
+    - "Omple el quadrat de la pantalla amb una cara i mantén-lo quiet: la cara es captura sola."
+    - "En un cub sense adhesius, toca el botó de l'obturador a cada cara."
+    - "Una llum uniforme va millor: evita que una llum forta es reflecteixi als adhesius."
+    - "Si un adhesiu és incorrecte, toca'l per canviar-lo abans de resoldre."
+  restore_title: Restaurar Pro
+  restore_body: "A l'app, obre la pestanya Tu, després Pro, i toca Restaura la compra. En dispositius Apple, Pro també funciona per a tothom del teu grup de Compartir en família."
+  form:
+    kind: "De què es tracta?"
+    kind_question: Pregunta
+    kind_bug: Problema
+    kind_idea: Idea
+    name: "Nom (opcional)"
+    email: Correu electrònic
+    message: Missatge
+    message_hint: "Què ha passat, quin dispositiu fas servir i què esperaves. Una foto del cub ajuda en les preguntes sobre l'escaneig."
+    files: "Fotos o fitxers (opcional)"
+    files_add: "Afegeix fitxers"
+    files_drop: "o deixa'ls anar aquí"
+    files_hint: "Fins a 5 fitxers, 10 MB en total: fotos, captures de pantalla, gravacions de pantalla o PDF."
+    files_remove: Elimina
+    send: Envia el missatge
+    sending: Enviant…
+    privacy: "El teu correu només serveix per respondre't."
+    sent: "Gràcies, el teu missatge és en camí."
+    sent_body: "Rebràs la resposta per correu, normalment en un parell de dies."
+    again: Envia un altre missatge
+    err_required: "Omple el teu correu electrònic i un missatge."
+    err_email: "Aquesta adreça electrònica no sembla correcta."
+    err_big: "Això és massa: fins a 5 fitxers, 10 MB en total."
+    err_type: "Aquest tipus de fitxer no es pot adjuntar. Les fotos, els vídeos, els PDF, els fitxers de text i els zip van bé."
+    err_captcha: "No hem pogut confirmar que ets una persona. Torna-ho a provar."
+    err_rate: "Massa missatges alhora. Espera un minut i torna-ho a provar."
+    err_failed: "No s'ha pogut enviar el missatge. Torna-ho a provar d'aquí a un moment."
+    err_offline: "Sembla que no tens connexió. Comprova la connexió i torna-ho a provar."
+
+notfound:
+  title: No s'ha trobat la pàgina
+  body: "Aquesta pàgina no existeix. Potser l'han canviat de lloc."
+  home: Torna a l'inici

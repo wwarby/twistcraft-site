@@ -1,0 +1,289 @@
+# Dansk. Afspejler nøglerne i en.yml.
+
+meta:
+  locale: da_DK
+  title: "{app}: løs 3x3-terningen med kameraet"
+  description: "Scan din terning og se den løst i 3D på cirka 20 træk. Lær Begynder, CFOP, Roux og ZZ, og træn med et pro-ur. Gratis og uden reklamer."
+  og_title: "{app} · Vis den terningen. Den viser dig vejen."
+  og_description: "Ret kameraet mod en blandet 3x3-terning, og se en kort løsning i 3D. Lær så metoderne, og træn som en speedcuber. Det er gratis at løse, for altid."
+  og_image_alt: "En terning med det øverste lag midt i en drejning og et violet skær, der kommer ud af sprækken"
+
+nav:
+  skip: Gå til indholdet
+  home: "{app}, startside"
+  sections: Afsnit
+  scan: Scan
+  solve: Løs
+  learn: Lær
+  train: Træn
+  puzzles: Puslespil
+  pricing: Pris
+  faq: FAQ
+  get: Hent
+
+store:
+  badge_alt: Hent i App Store
+  badge_alt_play: Hent på Google Play
+  platform: Til iPhone, iPad, Mac og Android
+  language: Sprog
+
+hero:
+  eyebrow: Terningløser · Underviser · Ur
+  title: "Vis den terningen.<br>Den viser dig vejen."
+  tagline: Terningmakkeren, der løser, underviser og træner.
+  lede: "Ret kameraet mod en hvilken som helst blandet 3x3-terning. {app} læser hvert klistermærke, finder en løsning på cirka 20 træk på et øjeblik og spiller den af i 3D, ét drej ad gangen. Når du vil løse den selv, lærer den dig hvordan."
+  free_note: "Det er gratis at løse, for altid · Ingen reklamer · Ingen konto"
+  cube_label: "En levende 3D-terning: den blander sig selv, og så løser {app} den"
+  status_solved: Løst
+  status_scrambling: Blander
+  status_scrambled: "Blandet. Leder efter en løsning…"
+  status_solving: "Løser på {n} træk"
+  drag_hint: Træk for at dreje terningen
+
+numbers:
+  - { value: "≈20 ms", label: "til at finde en løsning på 21 træk eller færre" }
+  - { value: "4", label: "metoder undervist i 3D" }
+  - { value: "6", label: "puslespil løst, fra 2x2 til 5x5" }
+  - { value: "61", label: "sprog" }
+  - { value: "0", label: "reklamer, konti eller abonnementer" }
+
+scan:
+  eyebrow: Scan
+  title: Seks sider. Hvert klistermærke. Ingen gætterier.
+  intro: "Fyld firkanten på skærmen med en side af din terning. {app} finder klistermærkerne, venter, til du holder stille, og tager siden af sig selv, mens en lille 3D-terning fyldes op med hver farve, den læser."
+  steps:
+    - { title: "Vis hver side", body: "Start med en vilkårlig side, med en vilkårlig side opad. En lille 3D-terning viser, hvilken vej du skal dreje næste gang, og en side, den allerede har, bliver aldrig taget to gange. Det tager omkring tyve sekunder." }
+    - { title: "Farverne sorteret", body: "Alle 54 klistermærker læses samlet, så varmt lampelys og dunkle rum forvirrer den ikke. En tommelfinger over et par klistermærker er ikke noget problem: et andet kig udfylder dem." }
+    - { title: "Fejl fanges", body: "Hvis en terning ikke kan eksistere, fortæller {app} hvorfor: et drejet hjørne, en vendt kant, to byttede brikker. Når to klistermærker ser ud til at være byttet, bytter ét tryk dem tilbage." }
+    - { title: "Eller mal den i hånden", body: "Intet kamera ved hånden? Tryk farverne ind på terningen. Klistermærker, der kun kan have én farve, udfyldes af sig selv, så du maler langt færre end 54." }
+  fix_title: Byt to klistermærker?
+  fix_body: Hvis du bytter de to farver, bliver det en rigtig terning.
+  fix_action: Byt dem
+  fix_dismiss: Ret selv
+  private: "Alt sker på din enhed. Intet foto forlader den."
+
+solve:
+  eyebrow: Løs
+  title: Den korteste vej hjem, bevist.
+  intro: "De fleste løsere stopper ved et godt svar. {app} giver dig med det samme en løsning på 21 træk eller færre. Med Pro fortsætter den, til den kan bevise, at der ikke findes noget kortere."
+  near_label: Næsten optimal
+  near_detail: "Fundet på cirka 20 millisekunder"
+  optimal_label: Bevist optimal
+  optimal_detail: "Bevis: ingen løsning på {n} træk eller færre"
+  moves: "{n} træk"
+  same_cube: "De løser begge den samme rigtige terning, blandet med:"
+  player_title: En 3D-afspiller lavet til hænder
+  player:
+    - "Afspil, sæt på pause, gå trin for trin og skrub gennem tidslinjen, fra en rolig gennemgang til seks gange hurtigere"
+    - "Drejene forbliver bløde ved enhver hastighed: langsommere betyder blot længere pauser mellem trækkene"
+    - "En holdeguide: hvilken farve der vender mod dig, og hvilken der er øverst"
+    - "Løs trin for trin på Begynder-, CFOP-, Roux- eller ZZ-måden, med Pro"
+    - "Del løsningen med en ven med ét tryk"
+
+learn:
+  eyebrow: Lær
+  title: Fra din første løsning til under 20 sekunder.
+  intro: "Vælg en metode, og se den løse netop terningen ovenfor, trin for trin. I appen er hvert trin en interaktiv 3D-lektion med en ny øvestilling hver gang, og det slutter med et kontrolpunkt: scan din egen terning for at se, om du har styr på det."
+  play: Afspil denne metode
+  playing: Afspiller…
+  total: "{n} træk i alt"
+  stage_moves: "{n} træk"
+  stage_skip: Spring over
+  methods:
+    beginner: { name: Begynder, tag: "Gratis · Lag for lag, syv trin", blurb: "Den klassiske første løsning: et kors, det første lag, de midterste kanter og så det sidste lag med nogle få korte algoritmer, du gentager." }
+    cfop: { name: CFOP, tag: "Pro · Speedcubingens standard", blurb: "Kors, så de fire F2L-par, så OLL og PLL fra hele biblioteket med 78 tilfælde. Den metode, de fleste topspeedcubere bruger." }
+    roux: { name: Roux, tag: "Pro · Blokke og M-laget", blurb: "To sideblokke, hjørnerne med CMLL og så de sidste seks kanter med kun M- og U-drej. Få træk, få rotationer." }
+    zz: { name: ZZ, tag: "Pro · Orienter først, så flyv", blurb: "Ret orienteringen af alle kanter fra start, og byg så begge sider med kun R, U og L. Det sidste lag starter altid med orienterede kanter." }
+  stages:
+    cross: Kors
+    f2l: "F2L-par"
+    oll: OLL
+    pll: PLL
+    auf: Sidste drej
+    first_corner: Hjørne i det første lag
+    middle_edge: Kant i mellemlaget
+    ll_cross: Kors i det sidste lag
+    ll_orient: Orienter hjørnerne
+    ll_corners: Placer hjørnerne
+    ll_edges: Placer kanterne
+    eoline: EOLine
+    first_block: Første blok
+    second_block: Anden blok
+    cmll: CMLL
+    lse: De sidste seks kanter
+  extras:
+    - { title: "Løs den med mig", body: "Aldrig løst en? {app} fører dig gennem din egen terning med begyndermetoden, ét kort trin ad gangen, og spørger «Ser din terning sådan ud?» undervejs. Gik noget galt? Scan igen, og fortsæt." }
+    - { title: "Tjek min terning", body: "Kørt fast halvvejs? Scan den, så fortæller underviseren dig, hvilket trin du er på, og hvad du skal gøre nu." }
+    - { title: "Alle algoritmer", body: "F2L, OLL og PLL samt 2-look-sættene. Hvert tilfælde viser, hvordan du genkender det, hvad det gør og andre måder at løse det på, med en øvelse. Markér dem som i gang eller lært." }
+
+train:
+  eyebrow: Træn
+  title: Alt, en speedcuber har brug for.
+  intro: "Uret, dine fremskridt og øvelserne, alt samlet ét sted."
+  streak: "12 dage i træk"
+  items:
+    - { title: "Konkurrenceur", body: "Hold nede, slip, løs. Valgfri inspektion på 15 sekunder med automatisk +2 og DNF, og mellemrumstasten virker også." }
+    - { title: "Stribe og personlige rekorder", body: "Ao5, Ao12 og dine bedste, en træningsstribe der tilgiver én misset dag om ugen, og præstationer fra din første løsning til under 20 sekunder." }
+    - { title: "Scrambles med tilfældig stilling", body: "Fair scrambles som dem til konkurrencer, en ny efter hver løsning." }
+    - { title: "Dagens terning", body: "Én scramble til alle, hver dag. Tag tid, og se, hvor du ligger på Game Center-ranglisten." }
+    - { title: "Algoritmetræner", body: "Se hvert tilfælde én gang, og husk det så med færre hints hver gang. Tilfælde, du misser, kommer tilbage hurtigere." }
+    - { title: "Genkend tilfældet", body: "Se et sidste lag, og navngiv tilfældet. Hurtig genkendelse sparer mere tid end hurtige hænder." }
+    - { title: "Træn tilfælde", body: "Tilfældige tilfælde fra et sæt, hvert fra en tilfældig side. Genkend, løs, tag tid." }
+    - { title: "Blindfold-memo", body: "Husk bogstaverne, og genkald dem så med terningen skjult." }
+
+smart:
+  badge: Beta
+  title: Smarte terninger
+  body: "Forbind en smart terning med Bluetooth, så drejer den på skærmen, mens du drejer den. Følg scramblen træk for træk, uret starter ved dit første drej, og hver løsning gemmes med en genafspilning, sine trin og dine drej i sekundet. Del af Pro."
+  works_with: Lavet til
+  brands: "GAN (gen 2 til 4), MoYu AI og MoYu32, QiYi, Giiker og GoCube"
+  beta: "Understøttelsen af smarte terninger er splinterny og er endnu ikke prøvet på rigtige terninger. Hvis din ikke vil forbinde, eller den misser et drej, så tryk på Send feedback i appen: den indeholder, hvad din terning sagde, så vi hurtigt kan rette det."
+  feedback: "Prøvet med din terning? Fortæl os, hvordan det gik"
+
+puzzles:
+  eyebrow: Flere puslespil
+  title: Ikke kun 3x3.
+  intro: "Skriv en scramble, vælg en tilfældig, eller mal puslespillet, så det ligner dit, og se det løst træk for træk. Hvert puslespil har sit eget ur og sin egen session. Del af Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Den kortest mulige løsning, aldrig mere end 11 træk." }
+    - { key: "4", name: "4x4", body: "Ikke den korteste, men altid rigtig: hjørnerne først, så midterne, så kanterne." }
+    - { key: "5", name: "5x5", body: "Samme sikre vej som 4x4, uanset hvor rodet det er." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Den kortest mulige løsning, spidserne medregnet." }
+    - { key: "skewb", name: "Skewb", body: "Den kortest mulige løsning, aldrig mere end 11 træk." }
+
+looks:
+  eyebrow: Gør den til din
+  title: En terning, der ser godt ud.
+  intro: "Hver brik er modelleret med afrundede kanter og hævede klistermærker, og hvert drej har lidt tyngde. Vælg det udseende, du kan lide. Med Pro kan du også vælge dine egne klistermærkefarver."
+  styles:
+    - { key: studio, name: Studie, body: "Sort plastik og satinklistermærker som en klassisk terning" }
+    - { key: speed, name: Uden klistermærker, body: "Afrundede felter af klar plastik som en speedcube" }
+    - { key: toon, name: Tegneserie, body: "Kraftige flade farver med en blank glans" }
+    - { key: gel, name: Gel, body: "Gelé-agtige klistermærker i {app}s farver" }
+
+pricing:
+  eyebrow: Pris
+  title: Det er gratis at løse. For altid.
+  intro: "Ingen reklamer, ingen konto og intet abonnement. Pro er ét køb, der låser alt det andet op, på alle dine enheder, for hele familien."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Kamerascan og maling i hånden"
+    - "Løsninger på 21 træk eller færre, i 3D"
+    - "Løs den med mig og begynderkurset"
+    - "Hele algoritmebiblioteket og 2-look-trænerne"
+    - "Ur, Dagens terning, striber og personlige rekorder"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Lanceringspris, derefter {pro_price_later}. Ét køb, dit for altid."
+  pro_items:
+    - "Bevist optimale løsninger"
+    - "Løs trin for trin med Begynder, CFOP, Roux eller ZZ"
+    - "CFOP-, Roux- og ZZ-kurser og alle trænere"
+    - "Diagrammer, mål og din historik fra Dagens terning"
+    - "2x2, 4x4, 5x5, Pyraminx og Skewb"
+    - "Smarte terninger (Beta) og dine egne klistermærkefarver"
+  family: Familiedeling inkluderet
+
+faq:
+  eyebrow: FAQ
+  title: Gode spørgsmål
+  items:
+    - q: "Er det virkelig gratis at løse?"
+      a: "Ja. Scan, maling, løsning og 3D-afspilleren er gratis uden grænser, reklamer eller konto. Pro tilføjer optimal løsning, løsning efter metode, de avancerede kurser og trænere, diagrammer, andre puslespil og smarte terninger."
+    - q: "Virker den med min terning?"
+      a: "Med enhver almindelig 3x3 med seks forskellige farver. Farverne læses på tværs af alle seks sider samlet, så lys og plastikkens nuancer forvirrer den ikke. På en terning uden klistermærker trykker du på udløseren for hver side, fordi der ikke er sorte streger mellem farverne, som {app} kan finde. Du kan altid male den i hånden i stedet."
+    - q: "Hvad betyder optimal?"
+      a: "Enhver 3x3-stilling kan løses på 20 træk eller færre. {app} finder en løsning på 21 træk eller færre på millisekunder. Pros optimale tilstand søger så videre, til den har bevist, at der ikke findes en kortere. Den gør sig klar én gang på din enhed, hvilket tager nogle minutter."
+    - q: "Skal jeg have internet?"
+      a: "Nej. Scan, løsning, kurserne og uret kører på din enhed, og dine fotos forlader den aldrig. Kun ranglisten for Dagens terning bruger internettet."
+    - q: "Hvilke smarte terninger understøttes?"
+      a: "{app} er lavet til smarte terninger fra GAN (gen 2 til 4), MoYu AI og MoYu32, QiYi, Giiker og GoCube. Understøttelsen er i beta: den er ikke afprøvet på rigtige terninger endnu, så hvis din driller, så send feedback fra appen, så retter vi det."
+    - q: "Hvilke enheder kører den på?"
+      a: "iPhone og iPad med iOS 18 eller nyere, Mac med macOS 15 eller nyere samt Android-telefoner og -tablets. Smarte terninger og de andre puslespil kommer først til iPhone, iPad og Mac. Køb Pro én gang i App Store, så virker det på din iPhone, iPad og Mac."
+    - q: "Lærer den mig det, eller løser den det bare for mig?"
+      a: "Begge dele. Løs-tilstanden viser en kort vej. Løs den med mig fører dig gennem din egen terning trin for trin. Kurserne underviser i Begynder, CFOP, Roux og ZZ i 3D, og Tjek min terning fortæller dig, hvor du er i din egen løsning."
+
+cta:
+  title: Tag din terning frem.
+  body: "{app} er gratis på iPhone, iPad, Mac og Android."
+
+footer:
+  privacy: Privatliv
+  support: Support
+  more_by: Flere apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} er hverken tilknyttet eller godkendt af noget terningmærke."
+
+privacy:
+  title: Privatliv
+  meta_description: "{app} kræver ingen konto, læser din terning på din enhed og uploader aldrig fotos. Her ser du præcis, hvad den indsamler, og hvorfor."
+  updated: "Sidst opdateret {date}"
+  contact: 'Spørgsmål om privatliv? Brug <a href="{support_url}#contact">supportformularen</a>.'
+  body: |
+    <p>{app} er lavet af én uafhængig udvikler. Den er bygget, så den har brug for så lidt af dine data som muligt.</p>
+    <h2>Ingen konto, ingen uploadede fotos</h2>
+    <p>Du logger aldrig ind. Når du scanner en terning, analyseres kamerabillederne på din enhed og kasseres derefter. De gemmes aldrig og sendes ikke nogen steder hen.</p>
+    <h2>Hvad der bliver på din enhed</h2>
+    <p>Dine løsningstider, sessioner, striber, kursusfremskridt og indstillinger gemmes på din enhed.</p>
+    <h2>Game Center</h2>
+    <p>Hvis du er logget ind på Game Center på en Apple-enhed, sendes dine tider fra Dagens terning til ranglisten under dit Game Center-navn. Det håndteres af Apple.</p>
+    <h2>Anonyme brugstællinger</h2>
+    <p>{app} bruger TelemetryDeck til anonymt at tælle, hvordan funktioner bruges (for eksempel hvor mange løsninger der er startet). Den sender ingen personlige oplysninger, ingen enhedsidentifikatorer, der kan identificere dig, og intet om dine terningfotos.</p>
+    <h2>Supportbeskeder</h2>
+    <p>Hvis du skriver til os via supportformularen på dette websted eller i appen, bliver din besked, eventuelle vedhæftede filer og den e-mailadresse, du angiver (hvis du angiver en), sendt med mail til udvikleren, så vi kan svare. Beskeder fra appen indeholder også appversion, enhedsmodel, systemversion og sprog som hjælp til problemer. Intet andet sendes.</p>
+    <h2>Nedbrudsrapporter</h2>
+    <p>Hvis appen går ned, sendes en rapport med tekniske detaljer om nedbruddet til Sentry, så fejlen kan rettes. Den indeholder ingen personlige oplysninger.</p>
+    <h2>Køb</h2>
+    <p>Pro købes via App Store eller Google Play. Udvikleren ser aldrig dine betalingsoplysninger.</p>
+    <h2>Smarte terninger</h2>
+    <p>Bluetooth bruges kun til at tale med en smart terning, du selv vælger at forbinde. Der indsamles ingen lokation. Hvis du sender feedback om en smart terning, indeholder den de beskeder, din terning sendte, så vi kan få den til at virke.</p>
+    <h2>Børn</h2>
+    <p>{app} indsamler ikke personlige oplysninger fra nogen, heller ikke fra børn.</p>
+
+support:
+  title: Support
+  meta_description: "Hjælp til {app}: scantips, køb og hvordan du kommer i kontakt med os."
+  intro: "Spørgsmål, idéer eller en terning, der ikke vil scannes? Kontakt os, så hører du fra udvikleren."
+  contact_title: Kontakt
+  tips_title: Scantips
+  tips:
+    - "Fyld firkanten på skærmen med én side, og hold stille: siden tages af sig selv."
+    - "På en terning uden klistermærker trykker du på udløserknappen for hver side."
+    - "Jævnt lys virker bedst: undgå en skarp lampe, der spejler sig i klistermærkerne."
+    - "Hvis et klistermærke er forkert, så tryk på det for at ændre det, før du løser."
+  restore_title: Gendan Pro
+  restore_body: "Åbn fanen Dig i appen, derefter Pro, og tryk på Gendan køb. På Apple-enheder gælder Pro også for alle i din Familiedeling-gruppe."
+  form:
+    kind: "Hvad drejer det sig om?"
+    kind_question: Spørgsmål
+    kind_bug: Problem
+    kind_idea: Idé
+    name: "Navn (valgfrit)"
+    email: E-mail
+    message: Besked
+    message_hint: "Hvad der skete, hvilken enhed du bruger, og hvad du forventede. Et foto af din terning hjælper ved spørgsmål om scan."
+    files: "Fotos eller filer (valgfrit)"
+    files_add: "Tilføj filer"
+    files_drop: "eller slip dem her"
+    files_hint: "Op til 5 filer, 10 MB i alt: fotos, skærmbilleder, skærmoptagelser eller pdf-filer."
+    files_remove: Fjern
+    send: Send besked
+    sending: Sender…
+    privacy: "Din e-mail bruges kun til at svare dig."
+    sent: "Tak, din besked er på vej."
+    sent_body: "Du får svar på e-mail, som regel inden for et par dage."
+    again: Send en besked mere
+    err_required: "Udfyld din e-mail og en besked."
+    err_email: "Den e-mailadresse ser ikke rigtig ud."
+    err_big: "Det er for meget: op til 5 filer, 10 MB i alt."
+    err_type: "Den slags fil kan ikke vedhæftes. Fotos, videoer, pdf-filer, tekst og zip-filer er fine."
+    err_captcha: "Vi kunne ikke bekræfte, at du er et menneske. Prøv igen."
+    err_rate: "For mange beskeder på én gang. Vent et minut, og prøv igen."
+    err_failed: "Din besked kunne ikke sendes. Prøv igen om lidt."
+    err_offline: "Du ser ud til at være offline. Tjek din forbindelse, og prøv igen."
+
+notfound:
+  title: Siden blev ikke fundet
+  body: "Den side findes ikke. Måske er den flyttet."
+  home: Tilbage til forsiden

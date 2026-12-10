@@ -1,0 +1,291 @@
+# Magyar. Az en.yml kulcsait tükrözi; csak az értékek vannak lefordítva.
+# A helyőrzők ({app}, {pro_price} …) és a jelölők (<br>, <em>) változatlanok maradnak.
+# A kockajelölések (R, U', F2), az algoritmus- és módszernevek (OLL, PLL, CMLL, CFOP, Roux, ZZ) maradnak.
+
+meta:
+  locale: hu_HU
+  title: "{app}: kockakirakó kamerával, oktató és időmérő"
+  description: "Szkenneld be a 3x3-as kockát, és nézd 3D-ben kirakódni nagyjából 20 lépésben. Tanulj négy módszert, edzz profi időmérővel. Ingyen, reklám nélkül."
+  og_title: "{app} · Mutasd meg neki a kockát. Ő megmutatja az utat."
+  og_description: "Irányítsd a kamerát egy összekevert 3x3-as kockára, és nézd meg a rövid megoldást 3D-ben. Aztán tanuld meg a módszereket, és edzz úgy, mint egy speedcuber. A kirakás örökre ingyenes."
+  og_image_alt: "Egy logikai kocka félig elforgatott felső réteggel, a résből lila fény szűrődik ki"
+
+nav:
+  skip: Ugrás a tartalomra
+  home: "{app} kezdőlap"
+  sections: Szakaszok
+  scan: Szkennelés
+  solve: Kirakás
+  learn: Tanulás
+  train: Edzés
+  puzzles: Puzzle-k
+  pricing: Árak
+  faq: GYIK
+  get: Letöltés
+
+store:
+  badge_alt: Letöltés az App Store-ból
+  badge_alt_play: Szerezd meg a Google Play-en
+  platform: iPhone-ra, iPadre, Macre és Androidra
+  language: Nyelv
+
+hero:
+  eyebrow: Kockakirakó · Oktató · Időmérő
+  title: "Mutasd meg neki a kockát.<br>Ő megmutatja az utat."
+  tagline: A 3x3-as kocka társa, amely kirak, tanít és edz.
+  lede: "Irányítsd a kamerát bármelyik összekevert 3x3-as kockára. A(z) {app} beolvassa az összes matricát, egy szempillantás alatt talál egy nagyjából 20 lépéses megoldást, és 3D-ben lejátssza, forgatásról forgatásra. Ha magad szeretnéd kirakni, megtanítja, hogyan."
+  free_note: "A kirakás örökre ingyenes · Reklám nélkül · Fiók nélkül"
+  cube_label: "Élő 3D kocka: magától összekeveredik, aztán a(z) {app} kirakja"
+  status_solved: Kirakva
+  status_scrambling: Keverés
+  status_scrambled: "Összekeverve. Megoldás keresése…"
+  status_solving: "Kirakás {n} lépésben"
+  drag_hint: Húzással forgathatod a kockát
+
+numbers:
+  - { value: "≈20 ms", label: "alatt megvan a legfeljebb 21 lépéses megoldás" }
+  - { value: "4", label: "módszer, 3D-ben tanítva" }
+  - { value: "6", label: "kirakható puzzle, a 2x2-től az 5x5-ig" }
+  - { value: "61", label: "nyelv" }
+  - { value: "0", label: "reklám, fiók vagy előfizetés" }
+
+scan:
+  eyebrow: Szkennelés
+  title: Hat oldal. Minden matrica. Találgatás nélkül.
+  intro: "Töltsd ki a képernyőn lévő négyzetet a kocka egyik oldalával. A(z) {app} megkeresi a matricákat, megvárja, amíg nyugodtan tartod, és magától elkészíti a felvételt, miközben egy kis 3D kocka megtelik az összes leolvasott színnel."
+  steps:
+    - { title: "Mutasd meg minden oldalát", body: "Kezdd bármelyik oldallal, bárhogy fordítva. Egy kis 3D kocka megmutatja, merre forgasd tovább, és az már meglévő oldalt soha nem veszi fel kétszer. Nagyjából húsz másodpercig tart." }
+    - { title: "A színek rendben", body: "Mind az 54 matricát együtt olvassa le, ezért a meleg fényű lámpa és a félhomály sem téveszti meg. Egy-két matricára tett hüvelykujj nem baj: egy másik nézet kipótolja őket." }
+    - { title: "A hibák kiderülnek", body: "Ha egy kocka nem létezhet, a(z) {app} megmondja, miért: megcsavarodott sarok, megfordult él, két felcserélt darab. Ha két matrica felcserélődni látszik, egyetlen koppintással visszacseréled őket." }
+    - { title: "Vagy színezd ki kézzel", body: "Nincs kéznél kamera? Koppintsd rá a színeket a kockára. Azok a matricák, amelyek csak egyféle színűek lehetnek, maguktól kitöltődnek, így sokkal kevesebbet kell kiszínezned 54-nél." }
+  fix_title: Felcseréled a két matricát?
+  fix_body: Ha felcseréled ezt a két színt, valódi kocka lesz belőle.
+  fix_action: Felcserélem
+  fix_dismiss: Magam javítom
+  private: "Minden az eszközödön történik. Egyetlen fotó sem hagyja el."
+
+solve:
+  eyebrow: Kirakás
+  title: A legrövidebb út hazafelé, bizonyítva.
+  intro: "A legtöbb kirakóprogram megáll egy jó válasznál. A(z) {app} azonnal ad egy legfeljebb 21 lépésest. A Pro-val addig keres tovább, amíg be nem bizonyítja, hogy nincs rövidebb."
+  near_label: Közel optimális
+  near_detail: "Nagyjából 20 ezredmásodperc alatt meglett"
+  optimal_label: Bizonyítottan optimális
+  optimal_detail: "Bizonyítás: nincs {n} vagy kevesebb lépéses megoldás"
+  moves: "{n} lépés"
+  same_cube: "Mindkettő ugyanazt a valódi kockát rakja ki, amelyet így kevertünk össze:"
+  player_title: Kézre szabott 3D lejátszó
+  player:
+    - "Lejátszás, szünet, lépésenkénti haladás és tekerés, a lassú végigvezetéstől a hatszoros sebességig"
+    - "A forgatások minden sebességnél símák maradnak: a lassabb csak hosszabb szüneteket jelent a lépések között"
+    - "Fogási segítség: melyik szín néz feléd, és melyik van felül"
+    - "Rakd ki lépcsőnként a Kezdő, CFOP, Roux vagy ZZ módszerrel, a Pro-val"
+    - "Oszd meg a megoldást egy barátoddal egyetlen koppintással"
+
+learn:
+  eyebrow: Tanulás
+  title: Az első kirakástól a 20 másodperc alattiig.
+  intro: "Válassz módszert, és nézd, ahogy szakaszról szakaszra kirakja a fenti kockát. Az appban minden szakasz egy interaktív 3D lecke, minden alkalommal új gyakorlópozícióval, és egy ellenőrzőponttal zárul: szkenneld be a saját kockádat, és megtudod, menni-e már."
+  play: Módszer lejátszása
+  playing: Lejátszás…
+  total: "Összesen {n} lépés"
+  stage_moves: "{n} lépés"
+  stage_skip: Kihagyás
+  methods:
+    beginner: { name: Kezdő, tag: "Ingyenes · Rétegről rétegre, hét lépésben", blurb: "A klasszikus első kirakás: egy kereszt, az első réteg, a középső élek, majd az utolsó réteg néhány rövid, ismételgetett algoritmussal." }
+    cfop: { name: CFOP, tag: "Pro · A speedcubing alapmódszere", blurb: "Kereszt, majd a négy F2L pár, végül OLL és PLL a teljes, 78 esetes könyvtárból. A legtöbb élversenyző ezt használja." }
+    roux: { name: Roux, tag: "Pro · Blokkok és az M réteg", blurb: "Két oldalsó blokk, a sarkok CMLL-lel, majd az utolsó hat él csupa M és U forgatással. Kevés lépés, kevés átfogás." }
+    zz: { name: ZZ, tag: "Pro · Előbb irányítsd, aztán repülj", blurb: "Először minden él orientációját rendezd, aztán építsd fel mindkét oldalt csak R, U és L forgatással. Az utolsó réteg mindig orientált élekkel indul." }
+  stages:
+    cross: Kereszt
+    f2l: "F2L pár"
+    oll: OLL
+    pll: PLL
+    auf: Utolsó fordítás
+    first_corner: Első réteg sarka
+    middle_edge: Középső réteg éle
+    ll_cross: Utolsó réteg keresztje
+    ll_orient: Sarkok orientálása
+    ll_corners: Sarkok helyre tétele
+    ll_edges: Élek helyre tétele
+    eoline: EOLine
+    first_block: Első blokk
+    second_block: Második blokk
+    cmll: CMLL
+    lse: Utolsó hat él
+  extras:
+    - { title: "Rakjuk ki együtt", body: "Még sosem raktál ki kockát? A(z) {app} a saját kockádon vezet végig a kezdő módszerrel, egy rövid lépésenként, és közben megkérdezi: „Így néz ki a kockád?” Elrontottad? Szkenneld be újra, és folytasd." }
+    - { title: "Kockám ellenőrzése", body: "Félúton elakadtál? Szkenneld be, és az oktató megmondja, melyik lépésnél jársz, és mit tegyél legközelebb." }
+    - { title: "Minden algoritmus", body: "F2L, OLL és PLL, plusz a two-look készletek. Minden eset megmutatja, hogyan ismerheted fel, mit csinál, és milyen más módon oldható meg, gyakorlással együtt. Jelöld meg őket tanulás alattiként vagy megtanultként." }
+
+train:
+  eyebrow: Edzés
+  title: Minden, amihez egy speedcuber nyúl.
+  intro: "Az időmérő, a haladásod és a gyakorlatok egy helyen."
+  streak: "12 napos sorozat"
+  items:
+    - { title: "Versenyidőmérő", body: "Tartsd, engedd el, rakd ki. Opcionális 15 másodperces inspekció automatikus +2-vel és DNF-fel, és a szóköz is működik." }
+    - { title: "Sorozatok és egyéni csúcsok", body: "Ao5, Ao12 és a csúcsaid, egy gyakorlási sorozat, amely heti egy kihagyott napot megbocsát, és eredmények az első kirakástól a 20 másodperc alattiig." }
+    - { title: "Véletlen állapotú keverések", body: "Tisztességes keverések, olyanok, mint a versenyeken, minden kirakás után egy új." }
+    - { title: "Napi kocka", body: "Minden nap egy keverés mindenkinek. Mérd le az idődet, aztán nézd meg, hol állsz a Game Center ranglistáján." }
+    - { title: "Algoritmusedző", body: "Nézd meg az egyes eseteket egyszer, aztán idézd fel egyre kevesebb segítséggel. Az elrontott esetek hamarabb visszatérnek." }
+    - { title: "Ismerd fel az esetet", body: "Nézz egy utolsó réteget, és nevezd meg az esetet. A gyors felismerés több időt spórol, mint a gyors kéz." }
+    - { title: "Esetek gyakorlása", body: "Véletlen esetek egy készletből, mindegyik véletlen oldalról. Ismerd fel, old meg, mérd az időt." }
+    - { title: "Vak memo", body: "Jegyezd meg a betűket, aztán idézd fel őket rejtett kockával." }
+
+smart:
+  badge: Béta
+  title: Okoskockák
+  body: "Csatlakoztass egy Bluetooth-os okoskockát, és a képernyőn pont úgy forog, ahogy te forgatod. Kövesd a keverést lépésről lépésre, az óra az első forgatásnál elindul, és minden kirakást elmentünk visszajátszással, lépésekkel és a másodpercenkénti forgatások számával. A Pro része."
+  works_with: Ezekkel működik
+  brands: "GAN (2–4. generáció), MoYu AI és MoYu32, QiYi, Giiker és GoCube"
+  beta: "Az okoskockák támogatása vadonatúj, és valódi kockákon még nem próbáltuk ki. Ha a tiéd nem csatlakozik, vagy kihagy egy forgatást, koppints az appban a Visszajelzés küldése gombra: az tartalmazza, mit üzent a kockád, így gyorsan megjavíthatjuk."
+  feedback: "Kipróbáltad a kockáddal? Írd meg, hogy ment"
+
+puzzles:
+  eyebrow: További puzzle-k
+  title: Nem csak a 3x3.
+  intro: "Írj be egy keverést, válassz véletlenszerűt, vagy fesd ki a puzzle-t a tiédhez hasonlóra, aztán nézd, ahogy lépésről lépésre kirakódik. Minden puzzle-nek saját időmérője és menete van. A Pro része."
+  items:
+    - { key: "2", name: "2x2", body: "A lehető legrövidebb megoldás, soha nem több 11 lépésnél." }
+    - { key: "4", name: "4x4", body: "Nem a legrövidebb, de mindig helyes: először a sarkok, aztán a középpontok, végül az élek." }
+    - { key: "5", name: "5x5", body: "Ugyanaz a biztos kezű módszer, mint a 4x4-nél, bármilyen összekeveredett is." }
+    - { key: "pyraminx", name: "Pyraminx", body: "A lehető legrövidebb megoldás, a csúcsokkal együtt." }
+    - { key: "skewb", name: "Skewb", body: "A lehető legrövidebb megoldás, soha nem több 11 lépésnél." }
+
+looks:
+  eyebrow: Tedd a magadévá
+  title: Kocka, amely úgy néz ki, ahogy kell.
+  intro: "Minden darab lekerekített élekkel és kiemelkedő matricákkal van modellezve, és minden forgatásnak van egy kis súlya. Válaszd ki a tetszőt. A Pro-val a matricák színeit is te állíthatod be."
+  styles:
+    - { key: studio, name: Stúdió, body: "Fekete műanyag és szatén matricák, mint egy klasszikus kockán" }
+    - { key: speed, name: Matrica nélküli, body: "Lekerekített, élénk műanyag lapok, mint egy speedcube-on" }
+    - { key: toon, name: Rajzfilm, body: "Merész, egyszínű lapok fényes csillogással" }
+    - { key: gel, name: Zselé, body: "Zseléhez hasonló matricák a(z) {app} színeiben" }
+
+pricing:
+  eyebrow: Árak
+  title: A kirakás ingyenes. Örökre.
+  intro: "Reklám, fiók és előfizetés nélkül. A Pro egyetlen vásárlás, amely mindent kinyit, minden eszközödön, az egész családodnak."
+  free_name: Ingyenes
+  free_price: "{free_price}"
+  free_items:
+    - "Kameraszkennelés és kézi színezés"
+    - "Legfeljebb 21 lépéses megoldások 3D-ben"
+    - "Rakjuk ki együtt és a Kezdő tanfolyam"
+    - "A teljes algoritmuskönyvtár és a two-look edzők"
+    - "Időmérő, Napi kocka, sorozatok és egyéni csúcsok"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Bevezető ár, utána {pro_price_later}. Egyetlen vásárlás, örökre a tiéd."
+  pro_items:
+    - "Bizonyítottan optimális megoldások"
+    - "Lépcsőnkénti kirakás Kezdő, CFOP, Roux vagy ZZ módszerrel"
+    - "CFOP, Roux és ZZ tanfolyamok, és minden edző"
+    - "Grafikonok, célok és a Napi kocka előzményei"
+    - "2x2, 4x4, 5x5, Pyraminx és Skewb"
+    - "Okoskockák (Béta) és saját matricaszínek"
+  family: Családi megosztással együtt
+
+faq:
+  eyebrow: GYIK
+  title: Jó kérdések
+  items:
+    - q: "Tényleg ingyenes a kirakás?"
+      a: "Igen. A szkennelés, a színezés, a kirakás és a 3D lejátszó korlátok, reklám és fiók nélkül ingyenes. A Pro az optimális kirakást, a módszeres kirakást, a haladó tanfolyamokat és edzőket, a grafikonokat, a további puzzle-ket és az okoskockákat adja hozzá."
+    - q: "Működik az én kockámmal?"
+      a: "Bármelyik szabványos 3x3-assal, amelyen hat különböző szín van. A színeket mind a hat oldalról együtt olvassa le, így a fény és a műanyag árnyalata nem téveszti meg. Matrica nélküli kockánál minden oldalnál koppints a zárra, mert nincsenek fekete vonalak a színek között, amelyeket a(z) {app} megtalálhatna. Mindig kiszínezheted kézzel is."
+    - q: "Mit jelent az optimális?"
+      a: "Minden 3x3-as állás kirakható 20 vagy kevesebb lépésben. A(z) {app} ezredmásodpercek alatt talál egy legfeljebb 21 lépéses megoldást. A Pro optimális módja ezután addig keres, amíg be nem bizonyítja, hogy nincs rövidebb. Egyszer felkészül az eszközödön, ami néhány percig tart."
+    - q: "Kell internetkapcsolat?"
+      a: "Nem. A szkennelés, a kirakás, a tanfolyamok és az időmérő mind az eszközödön fut, és a fotóid sosem hagyják el. Csak a Napi kocka ranglistája megy online."
+    - q: "Mely okoskockákat támogatja?"
+      a: "A(z) {app} a GAN (2–4. generáció), MoYu AI és MoYu32, QiYi, Giiker és GoCube okoskockákhoz készült. A támogatás béta: valódi kockákon még nem teszteltük, ezért ha a tiéd rosszul viselkedik, küldj visszajelzést az appból, és kijavítjuk."
+    - q: "Min fut?"
+      a: "iOS 18 vagy újabb rendszerű iPhone-on és iPaden, macOS 15 vagy újabb rendszerű Macen, valamint Android-telefonokon és -táblagépeken. Az okoskockák és a további puzzle-k először iPhone-ra, iPadre és Macre érkeznek. Vedd meg a Pro-t egyszer az App Store-ban, és működik az iPhone-odon, iPaden és Macen is."
+    - q: "Tanít is, vagy csak kirakja helyettem?"
+      a: "Mindkettőt. A kirakás mód egy rövid utat mutat. A Rakjuk ki együtt lépésről lépésre végigvezet a saját kockádon. A tanfolyamok 3D-ben tanítják a Kezdő, CFOP, Roux és ZZ módszert, a Kockám ellenőrzése pedig megmondja, hol tartasz a saját kirakásodban."
+
+cta:
+  title: Fogd a kezedbe a kockád.
+  body: "A(z) {app} ingyenes iPhone-on, iPaden, Macen és Androidon."
+
+footer:
+  privacy: Adatvédelem
+  support: Támogatás
+  more_by: További appok
+  copyright: "© {year} {developer}"
+  trademark: "A(z) {app} nem áll kapcsolatban egyetlen logikaikocka-márkával sem, és egyik sem támogatja."
+
+privacy:
+  title: Adatvédelem
+  meta_description: "A(z) {app}-hoz nem kell fiók, az eszközödön olvassa le a kockádat, és soha nem tölt fel fotót. Itt olvashatod pontosan, mit gyűjt és miért."
+  updated: "Utoljára frissítve: {date}"
+  contact: 'Kérdésed van az adatvédelemről? Használd a <a href="{support_url}#contact">támogatási űrlapot</a>.'
+  body: |
+    <p>A(z) {app}-ot egyetlen független fejlesztő készíti. Úgy építettük, hogy a lehető legkevesebb adatodra legyen szüksége.</p>
+    <h2>Nincs fiók, nincs feltöltött fotó</h2>
+    <p>Soha nem kell bejelentkezned. Amikor beszkennelsz egy kockát, a kamera képeit az eszközödön elemezzük, majd eldobjuk. Sehol nem tároljuk, és sehová nem küldjük őket.</p>
+    <h2>Ami az eszközödön marad</h2>
+    <p>A kirakási időid, a menetek, a sorozatok, a tanfolyamok haladása és a beállításaid az eszközödön maradnak.</p>
+    <h2>Game Center</h2>
+    <p>Ha be vagy jelentkezve a Game Centerbe egy Apple-eszközön, a Napi kocka időidet a Game Center-neveddel elküldjük a ranglistára. Ezt az Apple kezeli.</p>
+    <h2>Névtelen használati számlálók</h2>
+    <p>A(z) {app} a TelemetryDeck szolgáltatást használja, hogy névtelenül megszámolja, hogyan használják a funkciókat (például hány kirakást indítottak el). Nem küld személyes adatot, olyan eszközazonosítót, amely azonosíthatna téged, és semmit a kockafotóidról.</p>
+    <h2>Támogatási üzenetek</h2>
+    <p>Ha az oldalon vagy az appban lévő támogatási űrlapon keresztül írsz nekünk, az üzeneted, a csatolt fájlok és a megadott e-mail-cím (ha van) e-mailben eljut a fejlesztőhöz, hogy válaszolhassunk. Az appból küldött üzenetek tartalmazzák az app verzióját, az eszköz típusát, a rendszer verzióját és a nyelvet is, hogy segítsenek a hibák felderítésében. Mást nem küldünk.</p>
+    <h2>Összeomlási jelentések</h2>
+    <p>Ha az app összeomlik, az összeomlás technikai részleteit tartalmazó jelentést küldünk a Sentrynek, hogy a hibát ki lehessen javítani. Nem tartalmaz személyes adatot.</p>
+    <h2>Vásárlások</h2>
+    <p>A Pro-t az App Store-on vagy a Google Play-en keresztül veheted meg. A fejlesztő soha nem látja a fizetési adataidat.</p>
+    <h2>Okoskockák</h2>
+    <p>A Bluetooth csak arra szolgál, hogy az általad kiválasztott okoskockával kommunikáljon. Helyadatot nem gyűjtünk. Ha okoskocka-visszajelzést küldesz, az tartalmazza a kockád üzeneteit, hogy működésre bírhassuk.</p>
+    <h2>Gyerekek</h2>
+    <p>A(z) {app} senkitől, a gyerekeket is beleértve, nem gyűjt személyes adatot.</p>
+
+support:
+  title: Támogatás
+  meta_description: "Segítség a(z) {app}-hoz: szkennelési tippek, vásárlások és elérhetőség."
+  intro: "Kérdésed, ötleted van, vagy egy kocka nem akar beszkennelődni? Írj nekünk, és a fejlesztő válaszol."
+  contact_title: Kapcsolat
+  tips_title: Szkennelési tippek
+  tips:
+    - "Töltsd ki a képernyőn lévő négyzetet egy oldallal, és tartsd nyugodtan: az oldalt magától felveszi."
+    - "Matrica nélküli kockánál minden oldalnál koppints a zárgombra."
+    - "Az egyenletes fény a legjobb: kerüld, hogy egy erős lámpa tükröződjön a matricákon."
+    - "Ha egy matrica rossz, koppints rá, és javítsd ki kirakás előtt."
+  restore_title: A Pro visszaállítása
+  restore_body: "Az appban nyisd meg a Te lapot, majd a Pro-t, és koppints a Vásárlás visszaállítása gombra. Apple-eszközökön a Pro a Családi megosztási csoportod minden tagjának is működik."
+  form:
+    kind: "Miről van szó?"
+    kind_question: Kérdés
+    kind_bug: Probléma
+    kind_idea: Ötlet
+    name: "Név (nem kötelező)"
+    email: E-mail
+    message: Üzenet
+    message_hint: "Mi történt, milyen eszközt használsz, és mit vártál. Szkennelési kérdéseknél segít egy fotó a kockádról."
+    files: "Fotók vagy fájlok (nem kötelező)"
+    files_add: "Fájlok hozzáadása"
+    files_drop: "vagy húzd ide őket"
+    files_hint: "Legfeljebb 5 fájl, összesen 10 MB: fotók, képernyőképek, képernyőfelvételek vagy PDF-ek."
+    files_remove: Eltávolítás
+    send: Üzenet küldése
+    sending: Küldés…
+    privacy: "Az e-mail-címedet csak arra használjuk, hogy válaszoljunk."
+    sent: "Köszönjük, az üzeneted úton van."
+    sent_body: "E-mailben kapsz választ, általában pár napon belül."
+    again: Újabb üzenet küldése
+    err_required: "Kérjük, add meg az e-mail-címedet és egy üzenetet."
+    err_email: "Ez az e-mail-cím nem tűnik érvényesnek."
+    err_big: "Ez túl sok: legfeljebb 5 fájl, összesen 10 MB."
+    err_type: "Ilyen típusú fájl nem csatolható. Fotók, videók, PDF-ek, szöveges és zip fájlok rendben vannak."
+    err_captcha: "Nem tudtuk megerősíteni, hogy ember vagy. Kérjük, próbáld újra."
+    err_rate: "Túl sok üzenet egyszerre. Kérjük, várj egy percet, és próbáld újra."
+    err_failed: "Az üzenetet nem sikerült elküldeni. Kérjük, próbáld újra egy pillanat múlva."
+    err_offline: "Úgy tűnik, nincs internetkapcsolatod. Ellenőrizd a kapcsolatot, és próbáld újra."
+
+notfound:
+  title: Az oldal nem található
+  body: "Ez az oldal nem létezik. Lehet, hogy áthelyezték."
+  home: Vissza a kezdőlapra

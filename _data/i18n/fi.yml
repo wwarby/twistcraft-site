@@ -1,0 +1,289 @@
+# Suomi. Peilaa en.yml:n avaimia.
+
+meta:
+  locale: fi_FI
+  title: "{app}: 3x3-kuution ratkaisija, opettaja ja ajastin"
+  description: "Skannaa pulmakuutiosi ja katso se ratkaistuna 3D:nä noin 20 siirrolla. Opettele Beginner, CFOP, Roux ja ZZ ja harjoittele ajastimella. Ilmainen, ei mainoksia."
+  og_title: "{app} · Näytä sille kuutio. Se näyttää tien."
+  og_description: "Osoita kameralla sekoitettua 3x3-kuutiota ja näe lyhyt ratkaisu 3D:nä. Opettele sitten menetelmät ja harjoittele kuin nopeuskuutioilija. Ratkaiseminen on ilmaista aina."
+  og_image_alt: "Pulmakuutio, jonka ylin kerros on kesken kääntöä ja raosta hohtaa violetti valo"
+
+nav:
+  skip: Siirry sisältöön
+  home: "{app}, etusivu"
+  sections: Osiot
+  scan: Skannaus
+  solve: Ratkaisu
+  learn: Opi
+  train: Harjoittele
+  puzzles: Pulmat
+  pricing: Hinta
+  faq: UKK
+  get: Lataa
+
+store:
+  badge_alt: Lataa App Storesta
+  badge_alt_play: Hanki Google Playsta
+  platform: iPhonelle, iPadille, Macille ja Androidille
+  language: Kieli
+
+hero:
+  eyebrow: Kuution ratkaisija · Opettaja · Ajastin
+  title: "Näytä sille kuutio.<br>Se näyttää tien."
+  tagline: 3x3-kuution kumppani, joka ratkaisee, opettaa ja valmentaa.
+  lede: "Osoita kameralla mitä tahansa sekoitettua 3x3-kuutiota. {app} lukee jokaisen tarran, löytää noin 20 siirron ratkaisun silmänräpäyksessä ja näyttää sen 3D:nä, yksi käännös kerrallaan. Kun haluat ratkaista kuution itse, se opettaa sinulle miten."
+  free_note: "Ratkaiseminen on ilmaista aina · Ei mainoksia · Ei tiliä"
+  cube_label: "Elävä 3D-kuutio: se sekoittaa itsensä ja {app} ratkaisee sen"
+  status_solved: Ratkaistu
+  status_scrambling: Sekoitetaan
+  status_scrambled: "Sekaisin. Etsitään ratkaisua…"
+  status_solving: "Ratkaisu {n} siirrolla"
+  drag_hint: Käännä kuutiota vetämällä
+
+numbers:
+  - { value: "≈20 ms", label: "aikaa löytää enintään 21 siirron ratkaisu" }
+  - { value: "4", label: "menetelmää opetetaan 3D:nä" }
+  - { value: "6", label: "pulmaa ratkeaa, 2x2:sta 5x5:een" }
+  - { value: "61", label: "kieltä" }
+  - { value: "0", label: "mainosta, tiliä tai tilausta" }
+
+scan:
+  eyebrow: Skannaus
+  title: Kuusi sivua. Jokainen tarra. Ei arvailua.
+  intro: "Täytä näytön ruutu kuution sivulla. {app} löytää tarrat, odottaa kunnes pidät kuution paikallaan ja ottaa sivun itse, kun pieni 3D-kuutio täyttyy jokaisella lukemallaan värillä."
+  steps:
+    - { title: "Näytä jokainen sivu", body: "Aloita miltä sivulta tahansa, mikä puoli ylöspäin tahansa. Pieni 3D-kuutio näyttää, mihin suuntaan käännät seuraavaksi, eikä jo otettua sivua oteta kahdesti. Siihen menee noin kaksikymmentä sekuntia." }
+    - { title: "Värit selvitetty", body: "Kaikki 54 tarraa luetaan yhdessä, joten lämmin lamppu tai himmeä huone ei hämää. Peukalo yhden tai kahden tarran päällä ei haittaa: toinen kuvakulma täydentää ne." }
+    - { title: "Virheet kiinni", body: "Jos kuutio ei voi olla olemassa, {app} kertoo miksi: kierretty kulma, käännetty särmä tai kaksi vaihtanutta paikkaa. Kun kaksi tarraa näyttää vaihtuneen, yksi napautus vaihtaa ne takaisin." }
+    - { title: "Tai väritä käsin", body: "Ei kameraa mukana? Napauta värit kuutioon. Tarrat, joilla on vain yksi mahdollinen väri, täyttyvät itsestään, joten värität paljon alle 54." }
+  fix_title: Vaihdetaanko kaksi tarraa?
+  fix_body: Näiden kahden värin vaihto tekee kuutiosta oikean.
+  fix_action: Vaihda
+  fix_dismiss: Muokkaan itse
+  private: "Kaikki tapahtuu laitteellasi. Mikään kuva ei koskaan poistu sieltä."
+
+solve:
+  eyebrow: Ratkaisu
+  title: Lyhin tie kotiin, todistettu.
+  intro: "Useimmat ratkaisijat tyytyvät hyvään vastaukseen. {app} antaa heti enintään 21 siirron ratkaisun. Prolla se jatkaa, kunnes voi todistaa, ettei lyhyempää ole."
+  near_label: Lähes optimaalinen
+  near_detail: "Löytyy noin 20 millisekunnissa"
+  optimal_label: Todistetusti optimaalinen
+  optimal_detail: "Todiste: ei ratkaisua {n} siirrolla tai alle"
+  moves: "{n} siirtoa"
+  same_cube: "Molemmat ratkaisevat saman oikean kuution, joka on sekoitettu näin:"
+  player_title: 3D-soitin, joka on tehty käsille
+  player:
+    - "Toista, tauota, askella ja selaa, hitaasta läpikäynnistä kuusi kertaa nopeampaan"
+    - "Käännöt pysyvät sulavina joka nopeudella: hitaampi tarkoittaa vain pidempiä taukoja siirtojen välillä"
+    - "Pitoapu: mikä väri on sinua kohti ja mikä päällä"
+    - "Ratkaise vaihe vaiheelta Beginner-, CFOP-, Roux- tai ZZ-tyylillä Prolla"
+    - "Jaa ratkaisu ystävälle yhdellä napautuksella"
+
+learn:
+  eyebrow: Opi
+  title: Ensimmäisestä ratkaisusta alle 20 sekuntiin.
+  intro: "Valitse menetelmä ja katso, kuinka se ratkaisee juuri tuon ylläolevan kuution vaihe vaiheelta. Sovelluksessa jokainen vaihe on interaktiivinen 3D-oppitunti, jossa on joka kerta uusi harjoitusasento, ja se päättyy tarkistuspisteeseen: skannaa oma kuutiosi ja katso, onko homma hallussa."
+  play: Toista tämä menetelmä
+  playing: Toistetaan…
+  total: "{n} siirtoa yhteensä"
+  stage_moves: "{n} siirtoa"
+  stage_skip: Ohita
+  methods:
+    beginner: { name: Beginner, tag: "Ilmainen · Kerros kerrallaan, seitsemän vaihetta", blurb: "Klassinen ensimmäinen ratkaisu: risti, ensimmäinen kerros, keskikerroksen särmät ja lopuksi viimeinen kerros muutamalla lyhyellä algoritmilla, joita toistat." }
+    cfop: { name: CFOP, tag: "Pro · Nopeuskuutioilun vakiomenetelmä", blurb: "Risti, sitten neljä F2L-paria ja lopuksi OLL ja PLL koko 78 tapauksen kirjastosta. Menetelmä, jota useimmat huiput käyttävät." }
+    roux: { name: Roux, tag: "Pro · Lohkot ja M-viipale", blurb: "Kaksi sivulohkoa, kulmat CMLL:llä ja viimeiset kuusi särmää pelkillä M- ja U-käännöillä. Vähän siirtoja, vähän kääntelyä." }
+    zz: { name: ZZ, tag: "Pro · Ensin suuntaus, sitten vauhtia", blurb: "Korjaa jokaisen särmän suunta heti alussa ja rakenna sitten molemmat sivut pelkillä R-, U- ja L-käännöillä. Viimeisen kerroksen särmät ovat aina valmiiksi oikein päin." }
+  stages:
+    cross: Risti
+    f2l: "F2L-pari"
+    oll: OLL
+    pll: PLL
+    auf: Viimeinen käännös
+    first_corner: Ensimmäisen kerroksen kulma
+    middle_edge: Keskikerroksen särmä
+    ll_cross: Viimeisen kerroksen risti
+    ll_orient: Kulmien suuntaus
+    ll_corners: Kulmien paikoitus
+    ll_edges: Särmien paikoitus
+    eoline: EOLine
+    first_block: Ensimmäinen lohko
+    second_block: Toinen lohko
+    cmll: CMLL
+    lse: Viimeiset kuusi särmää
+  extras:
+    - { title: "Ratkaise se kanssani", body: "Etkö ole koskaan ratkaissut kuutiota? {app} opastaa sinua oman kuutiosi kanssa aloittelijan menetelmällä, yksi lyhyt vaihe kerrallaan, ja kysyy matkan varrella ”Näyttääkö kuutiosi tältä?” Meni pieleen? Skannaa se uudelleen ja jatka." }
+    - { title: "Tarkista kuutioni", body: "Jäitkö kesken? Skannaa kuutio, niin opettaja kertoo, missä vaiheessa olet ja mitä tehdä seuraavaksi." }
+    - { title: "Kaikki algoritmit", body: "F2L, OLL ja PLL sekä kahden katsauksen sarjat. Jokainen tapaus näyttää, miten sen tunnistaa, mitä se tekee ja millä muilla tavoilla sen voi ratkaista, ja siihen on harjoitus. Merkitse ne opeteltaviksi tai opituiksi." }
+
+train:
+  eyebrow: Harjoittele
+  title: Kaikki, mitä nopeuskuutioilija tarvitsee.
+  intro: "Ajastin, edistymisesi ja harjoitukset samassa paikassa."
+  streak: "12 päivän putki"
+  items:
+    - { title: "Kisaajastin", body: "Pidä, päästä irti, ratkaise. Valinnainen 15 sekunnin tarkastus, jossa +2 ja DNF tulevat automaattisesti, ja myös välilyönti toimii." }
+    - { title: "Putket ja ennätykset", body: "Ao5, Ao12 ja ennätyksesi, harjoitusputki, joka antaa anteeksi yhden väliin jääneen päivän viikossa, ja saavutuksia ensimmäisestä ratkaisusta alle 20 sekuntiin." }
+    - { title: "Satunnaistilan sekoitukset", body: "Reiluja sekoituksia, kuten kilpailuissa, uusi jokaisen ratkaisun jälkeen." }
+    - { title: "Päivän kuutio", body: "Päivittäin yksi sekoitus kaikille. Ota aika ja katso sijasi Game Centerin tulostaulussa." }
+    - { title: "Algoritmiharjoittelija", body: "Katso jokainen tapaus kerran ja palauta se mieleen joka kerta vähemmillä vihjeillä. Missatut tapaukset palaavat pian." }
+    - { title: "Tunnista tapaus", body: "Katso viimeistä kerrosta ja nimeä tapaus. Nopea tunnistaminen säästää enemmän aikaa kuin nopeat kädet." }
+    - { title: "Harjoittele tapauksia", body: "Satunnaisia tapauksia sarjasta, kukin satunnaiselta puolelta. Tunnista, ratkaise, ota aika." }
+    - { title: "Sokkomemo", body: "Opettele kirjaimet ulkoa ja palauta ne mieleen kuution ollessa piilossa." }
+
+smart:
+  badge: Beta
+  title: Älykuutiot
+  body: "Yhdistä Bluetooth-älykuutio, ja se kääntyy näytöllä samalla kun käännät sitä. Seuraa sekoitusta siirto siirrolta, kello käynnistyy ensimmäisestä käännöstäsi, ja jokainen ratkaisu tallentuu toistoineen, vaiheineen ja käännöksiä sekunnissa. Osa Proa."
+  works_with: Tehty näille
+  brands: "GAN (gen 2–4), MoYu AI ja MoYu32, QiYi, Giiker ja GoCube"
+  beta: "Älykuutioiden tuki on aivan uusi, eikä sitä ole vielä kokeiltu oikeilla kuutioilla. Jos omasi ei yhdistä tai jättää käännöksen huomaamatta, napauta sovelluksessa Lähetä palautetta: se sisältää kuutiosi viestit, jotta voimme korjata asian nopeasti."
+  feedback: "Kokeilitko kuutiollasi? Kerro, miten meni"
+
+puzzles:
+  eyebrow: Lisää pulmia
+  title: Ei pelkkä 3x3.
+  intro: "Kirjoita sekoitus, valitse satunnainen tai väritä pulma omasi näköiseksi, ja katso sen ratkeavan siirto siirrolta. Jokaisella pulmalla on oma ajastimensa ja istuntonsa. Osa Proa."
+  items:
+    - { key: "2", name: "2x2", body: "Lyhin mahdollinen ratkaisu, enintään 11 siirtoa." }
+    - { key: "4", name: "4x4", body: "Ei lyhin, mutta aina oikea: ensin kulmat, sitten keskukset ja lopuksi särmät." }
+    - { key: "5", name: "5x5", body: "Sama varma tapa kuin 4x4:ssä, olipa kuutio kuinka sekaisin tahansa." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Lyhin mahdollinen ratkaisu, kärkineen kaikkineen." }
+    - { key: "skewb", name: "Skewb", body: "Lyhin mahdollinen ratkaisu, enintään 11 siirtoa." }
+
+looks:
+  eyebrow: Tee siitä omasi
+  title: Kuutio, joka näyttää hyvältä.
+  intro: "Jokainen pala on mallinnettu pyöristetyin reunoin ja kohotetuin tarroin, ja jokaisessa käännössä on pientä painoa. Valitse ulkoasu, josta pidät. Prolla voit asettaa myös omat tarrojen värit."
+  styles:
+    - { key: studio, name: Studio, body: "Musta muovi ja satiinipintaiset tarrat, kuten klassisessa kuutiossa" }
+    - { key: speed, name: Tarraton, body: "Pyöristetyt laatat kirkasta muovia, kuten nopeuskuutiossa" }
+    - { key: toon, name: Sarjakuva, body: "Rohkeat tasaiset värit kiiltävällä pinnalla" }
+    - { key: gel, name: Geeli, body: "Hyytelömäiset tarrat {app}-väreissä" }
+
+pricing:
+  eyebrow: Hinta
+  title: Ratkaiseminen on ilmaista. Aina.
+  intro: "Ei mainoksia, ei tiliä eikä tilausta. Pro on kertaostos, joka avaa kaiken muun jokaisella omistamallasi laitteella koko perheellesi."
+  free_name: Ilmainen
+  free_price: "{free_price}"
+  free_items:
+    - "Kameraskannaus ja käsin väritys"
+    - "Enintään 21 siirron ratkaisut 3D:nä"
+    - "Ratkaise se kanssani ja Beginner-kurssi"
+    - "Koko algoritmikirjasto ja kahden katsauksen harjoittelijat"
+    - "Ajastin, Päivän kuutio, putket ja ennätykset"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Julkaisuhinta, sen jälkeen {pro_price_later}. Kertaostos, jonka pidät."
+  pro_items:
+    - "Todistetusti optimaaliset ratkaisut"
+    - "Ratkaisu vaihe vaiheelta Beginner-, CFOP-, Roux- tai ZZ-menetelmällä"
+    - "CFOP-, Roux- ja ZZ-kurssit sekä kaikki harjoittelijat"
+    - "Kaaviot, tavoitteet ja Päivän kuution historia"
+    - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
+    - "Älykuutiot (Beta) ja omat tarrojen värit"
+  family: Perhejako mukana
+
+faq:
+  eyebrow: UKK
+  title: Hyviä kysymyksiä
+  items:
+    - q: "Onko ratkaiseminen oikeasti ilmaista?"
+      a: "Kyllä. Skannaus, väritys, ratkaisu ja 3D-soitin ovat ilmaisia ilman rajoja, mainoksia tai tiliä. Pro lisää optimaalisen ratkaisun, menetelmäratkaisun, edistyneet kurssit ja harjoittelijat, kaaviot, muut pulmat ja älykuutiot."
+    - q: "Toimiiko se minun kuutioni kanssa?"
+      a: "Kaikilla tavallisilla 3x3-kuutioilla, joissa on kuusi erillistä väriä. Värit luetaan kaikilta kuudelta sivulta yhdessä, joten valo ja muovin sävyt eivät hämää. Tarrattomassa kuutiossa napauta suljinta jokaisen sivun kohdalla, koska väreistä ei löydy mustia viivoja, joita {app} voisi etsiä. Voit aina värittää kuution myös käsin."
+    - q: "Mitä optimaalinen tarkoittaa?"
+      a: "Jokainen 3x3-asento voidaan ratkaista 20 siirrolla tai vähemmällä. {app} löytää enintään 21 siirron ratkaisun millisekunneissa. Pron optimaalinen tila etsii sitten, kunnes se todistaa, ettei lyhyempää ratkaisua ole. Se valmistellaan laitteellasi kerran, mihin menee muutama minuutti."
+    - q: "Tarvitsenko internetyhteyden?"
+      a: "Et. Skannaus, ratkaisu, kurssit ja ajastin toimivat laitteellasi, eivätkä kuvasi poistu sieltä koskaan. Vain Päivän kuution tulostaulu käyttää verkkoa."
+    - q: "Mitä älykuutioita tuetaan?"
+      a: "{app} on tehty GAN-älykuutioille (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ja GoCube. Tuki on betavaiheessa: sitä ei ole vielä testattu oikeilla kuutioilla, joten jos omasi temppuilee, lähetä palautetta sovelluksesta, niin korjaamme asian."
+    - q: "Millä laitteilla se toimii?"
+      a: "iPhonella ja iPadilla, joissa on iOS 18 tai uudempi, Macilla, jossa on macOS 15 tai uudempi, sekä Android-puhelimilla ja -tableteilla. Älykuutiot ja muut pulmat tulevat ensin iPhonelle, iPadille ja Macille. Osta Pro kerran App Storesta, niin se toimii iPhonella, iPadilla ja Macilla."
+    - q: "Opettaako se vai ratkaiseeko se vain puolestani?"
+      a: "Molempia. Ratkaisutila näyttää lyhyen reitin. Ratkaise se kanssani opastaa sinua oman kuutiosi kanssa askel askeleelta. Kurssit opettavat Beginner-, CFOP-, Roux- ja ZZ-menetelmät 3D:nä, ja Tarkista kuutioni kertoo, missä olet omassa ratkaisussasi."
+
+cta:
+  title: Tartu kuutioosi.
+  body: "{app} on ilmainen iPhonella, iPadilla, Macilla ja Androidilla."
+
+footer:
+  privacy: Tietosuoja
+  support: Tuki
+  more_by: Lisää sovelluksia
+  copyright: "© {year} {developer}"
+  trademark: "{app} ei ole sidoksissa mihinkään pulmakuutiomerkkiin eikä sen hyväksymä."
+
+privacy:
+  title: Tietosuoja
+  meta_description: "{app} ei tarvitse tiliä, lukee kuutiosi laitteellasi eikä koskaan lähetä kuvia. Tässä tarkalleen, mitä se kerää ja miksi."
+  updated: "Päivitetty viimeksi {date}"
+  contact: 'Kysyttävää tietosuojasta? Käytä <a href="{support_url}#contact">tukilomaketta</a>.'
+  body: |
+    <p>{app}n on tehnyt yksi itsenäinen kehittäjä. Se on rakennettu niin, että se tarvitsee mahdollisimman vähän tietojasi.</p>
+    <h2>Ei tiliä, ei kuvien lähetystä</h2>
+    <p>Et koskaan kirjaudu sisään. Kun skannaat kuution, kamerakuvat analysoidaan laitteellasi ja hylätään sen jälkeen. Niitä ei koskaan tallenneta eikä lähetetä minnekään.</p>
+    <h2>Mikä pysyy laitteellasi</h2>
+    <p>Ratkaisuaikasi, istuntosi, putkesi, kurssien edistymisesi ja asetuksesi tallennetaan laitteellesi.</p>
+    <h2>Game Center</h2>
+    <p>Jos olet kirjautunut Game Centeriin Apple-laitteella, Päivän kuution aikasi lähetetään sen tulostaulukkoon Game Center -nimelläsi. Sen hoitaa Apple.</p>
+    <h2>Anonyymit käyttömäärät</h2>
+    <p>{app} käyttää TelemetryDeckiä laskeakseen anonyymisti, miten ominaisuuksia käytetään (esimerkiksi kuinka monta ratkaisua aloitettiin). Se ei lähetä henkilötietoja, ei laitetunnisteita, joilla sinut voisi tunnistaa, eikä mitään kuutiosi kuvista.</p>
+    <h2>Tukiviestit</h2>
+    <p>Jos kirjoitat meille tämän sivuston tai sovelluksen tukilomakkeella, viestisi, liittämäsi tiedostot ja antamasi sähköpostiosoite (jos annat) lähetetään sähköpostilla kehittäjälle, jotta voimme vastata. Sovelluksesta lähetettyihin viesteihin kuuluvat myös sovelluksen versio, laitemalli, järjestelmäversio ja kieli ongelmien selvittämiseksi. Muuta ei lähetetä.</p>
+    <h2>Kaatumisraportit</h2>
+    <p>Jos sovellus kaatuu, kaatumisen tekniset tiedot sisältävä raportti lähetetään Sentrylle, jotta vika voidaan korjata. Se ei sisällä henkilötietoja.</p>
+    <h2>Ostokset</h2>
+    <p>Pro ostetaan App Storesta tai Google Playsta. Kehittäjä ei koskaan näe maksutietojasi.</p>
+    <h2>Älykuutiot</h2>
+    <p>Bluetoothia käytetään vain yhteyteen valitsemasi älykuution kanssa. Sijaintia ei kerätä. Jos lähetät älykuutiopalautetta, se sisältää kuutiosi lähettämät viestit, jotta saamme sen toimimaan.</p>
+    <h2>Lapset</h2>
+    <p>{app} ei kerää henkilötietoja keneltäkään, lapset mukaan lukien.</p>
+
+support:
+  title: Tuki
+  meta_description: "Apua {app}n käyttöön: skannausvinkkejä, ostoksia ja yhteydenotto."
+  intro: "Kysyttävää, ideoita tai kuutio, joka ei skannaudu? Ota yhteyttä, niin kehittäjä vastaa."
+  contact_title: Yhteystiedot
+  tips_title: Skannausvinkit
+  tips:
+    - "Täytä näytön ruutu yhdellä sivulla ja pysy paikallaan: sivu otetaan itsestään."
+    - "Tarrattomassa kuutiossa napauta suljinpainiketta jokaisen sivun kohdalla."
+    - "Tasainen valo toimii parhaiten: vältä kirkasta lamppua, joka heijastuu tarroista."
+    - "Jos jokin tarra on väärin, napauta sitä ja muuta ennen ratkaisua."
+  restore_title: Pron palauttaminen
+  restore_body: "Avaa sovelluksessa Sinä-välilehti, sitten Pro, ja napauta Palauta osto. Apple-laitteilla Pro toimii myös kaikille perhejaon ryhmäsi jäsenille."
+  form:
+    kind: "Mistä on kyse?"
+    kind_question: Kysymys
+    kind_bug: Ongelma
+    kind_idea: Idea
+    name: "Nimi (valinnainen)"
+    email: Sähköposti
+    message: Viesti
+    message_hint: "Mitä tapahtui, mitä laitetta käytät ja mitä odotit. Kuva kuutiostasi auttaa skannaukseen liittyvissä kysymyksissä."
+    files: "Kuvat tai tiedostot (valinnainen)"
+    files_add: "Lisää tiedostoja"
+    files_drop: "tai pudota ne tähän"
+    files_hint: "Enintään 5 tiedostoa, yhteensä 10 Mt: kuvia, kuvakaappauksia, näytön tallenteita tai PDF-tiedostoja."
+    files_remove: Poista
+    send: Lähetä viesti
+    sending: Lähetetään…
+    privacy: "Sähköpostiosoitettasi käytetään vain vastaamiseen."
+    sent: "Kiitos, viestisi on matkalla."
+    sent_body: "Saat vastauksen sähköpostiin, yleensä parissa päivässä."
+    again: Lähetä toinen viesti
+    err_required: "Täytä sähköpostiosoitteesi ja viesti."
+    err_email: "Sähköpostiosoite ei näytä oikealta."
+    err_big: "Liikaa: enintään 5 tiedostoa, yhteensä 10 Mt."
+    err_type: "Tällaista tiedostoa ei voi liittää. Kuvat, videot, PDF-, teksti- ja zip-tiedostot käyvät."
+    err_captcha: "Emme voineet varmistaa, että olet ihminen. Yritä uudelleen."
+    err_rate: "Liian monta viestiä kerralla. Odota hetki ja yritä uudelleen."
+    err_failed: "Viestiäsi ei voitu lähettää. Yritä hetken kuluttua uudelleen."
+    err_offline: "Näytät olevan offline-tilassa. Tarkista yhteytesi ja yritä uudelleen."
+
+notfound:
+  title: Sivua ei löytynyt
+  body: "Sivua ei ole olemassa. Se on ehkä siirretty."
+  home: Takaisin etusivulle

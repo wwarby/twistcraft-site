@@ -1,0 +1,289 @@
+# Nederlands. Spiegelt de sleutels van en.yml.
+
+meta:
+  locale: nl_NL
+  title: "{app}: los de 3x3-kubus op met je camera"
+  description: "Scan je kubus en zie hem in 3D opgelost worden in ongeveer 20 zetten. Leer Beginner, CFOP, Roux en ZZ en train met een pro-timer. Gratis, zonder advertenties."
+  og_title: "{app} · Laat hem de kubus zien. Hij wijst je de weg."
+  og_description: "Richt je camera op een door elkaar gedraaide 3x3-kubus en zie een korte oplossing in 3D. Leer daarna de methoden en train als een speedcuber. Oplossen blijft altijd gratis."
+  og_image_alt: "Een kubus met de bovenste laag halverwege een draai en een paarse gloed die uit de spleet komt"
+
+nav:
+  skip: Naar de inhoud
+  home: "{app}, startpagina"
+  sections: Secties
+  scan: Scannen
+  solve: Oplossen
+  learn: Leren
+  train: Trainen
+  puzzles: Puzzels
+  pricing: Prijzen
+  faq: FAQ
+  get: Downloaden
+
+store:
+  badge_alt: Download in de App Store
+  badge_alt_play: Ontdek het op Google Play
+  platform: Voor iPhone, iPad, Mac en Android
+  language: Taal
+
+hero:
+  eyebrow: Oplosser · Tutor · Timer
+  title: "Laat hem de kubus zien.<br>Hij wijst je de weg."
+  tagline: Je 3x3-kubusmaatje dat oplost, uitlegt en traint.
+  lede: "Richt je camera op elke door elkaar gedraaide 3x3-kubus. {app} leest elke sticker, vindt in een oogwenk een oplossing van ongeveer 20 zetten en speelt die in 3D af, draai voor draai. Wil je het zelf kunnen, dan leert hij het je."
+  free_note: "Oplossen is altijd gratis · Geen advertenties · Geen account"
+  cube_label: "Een levende 3D-kubus: hij schudt zichzelf door elkaar en {app} lost hem op"
+  status_solved: Opgelost
+  status_scrambling: Door elkaar draaien
+  status_scrambled: "Door elkaar. Oplossing zoeken…"
+  status_solving: "Oplossen in {n} zetten"
+  drag_hint: Sleep om de kubus te draaien
+
+numbers:
+  - { value: "≈20 ms", label: "om een oplossing van 21 zetten of minder te vinden" }
+  - { value: "4", label: "methoden in 3D uitgelegd" }
+  - { value: "6", label: "puzzels opgelost, van 2x2 tot 5x5" }
+  - { value: "61", label: "talen" }
+  - { value: "0", label: "advertenties, accounts of abonnementen" }
+
+scan:
+  eyebrow: Scannen
+  title: Zes zijden. Elke sticker. Geen giswerk.
+  intro: "Vul het vierkant op het scherm met een zijde van je kubus. {app} vindt de stickers, wacht tot je stilhoudt en neemt de zijde zelf op, terwijl een kleine 3D-kubus zich vult met elke kleur die hij leest."
+  steps:
+    - { title: "Laat elke zijde zien", body: "Begin bij een willekeurige zijde, in elke stand. Een kleine 3D-kubus laat zien welke kant je daarna op moet draaien, en een zijde die hij al heeft, wordt nooit twee keer genomen. Het duurt ongeveer twintig seconden." }
+    - { title: "Kleuren netjes uit elkaar", body: "Alle 54 stickers worden samen gelezen, dus warm lamplicht en donkere kamers brengen hem niet in de war. Een duim over een of twee stickers is geen probleem: een andere kijk vult ze aan." }
+    - { title: "Fouten opgespoord", body: "Als een kubus niet kan bestaan, zegt {app} waarom: een gedraaide hoek, een omgeklapte rand, twee verwisselde stukjes. Lijken twee stickers verwisseld, dan zet één tik ze terug." }
+    - { title: "Of kleur hem zelf in", body: "Geen camera bij de hand? Tik de kleuren op de kubus. Stickers die maar één kleur kunnen hebben, vullen zichzelf in, dus je kleurt er veel minder dan 54." }
+  fix_title: Twee stickers verwisselen?
+  fix_body: Als je deze twee kleuren verwisselt, is het een echte kubus.
+  fix_action: Verwissel
+  fix_dismiss: Zelf aanpassen
+  private: "Alles gebeurt op je apparaat. Er verlaat nooit een foto je apparaat."
+
+solve:
+  eyebrow: Oplossen
+  title: De kortste weg naar huis, bewezen.
+  intro: "De meeste oplossers stoppen bij een goed antwoord. {app} geeft je meteen een oplossing van 21 zetten of minder. Met Pro zoekt hij door tot hij kan bewijzen dat er niets korters bestaat."
+  near_label: Bijna optimaal
+  near_detail: "Gevonden in ongeveer 20 milliseconden"
+  optimal_label: Bewezen optimaal
+  optimal_detail: "Bewijs: geen oplossing in {n} zetten of minder"
+  moves: "{n} zetten"
+  same_cube: "Beide lossen dezelfde echte kubus op, door elkaar gedraaid met:"
+  player_title: Een 3D-speler gemaakt voor je handen
+  player:
+    - "Afspelen, pauzeren, stap voor stap en door de tijdlijn slepen, van een rustige wandeling tot zes keer sneller"
+    - "Draaien blijft soepel op elke snelheid: langzamer betekent alleen langere pauzes tussen de zetten"
+    - "Een houdgids: welke kleur naar je toe wijst en welke boven zit"
+    - "Los hem fase voor fase op met Beginner, CFOP, Roux of ZZ, met Pro"
+    - "Deel de oplossing met een vriend met één tik"
+
+learn:
+  eyebrow: Leren
+  title: Van je eerste oplossing tot sub-20.
+  intro: "Kies een methode en zie hoe die precies de kubus hierboven oplost, fase voor fase. In de app is elke fase een interactieve 3D-les met telkens een nieuwe oefenpositie, en ze eindigt met een checkpoint: scan je eigen kubus om te zien of je het snapt."
+  play: Speel deze methode af
+  playing: Afspelen…
+  total: "{n} zetten in totaal"
+  stage_moves: "{n} zetten"
+  stage_skip: Overslaan
+  methods:
+    beginner: { name: Beginner, tag: "Gratis · Laag voor laag, zeven stappen", blurb: "De klassieke eerste oplossing: een kruis, de eerste laag, de middelste randen en dan de laatste laag met een paar korte algoritmes die je herhaalt." }
+    cfop: { name: CFOP, tag: "Pro · De standaard van het speedcuben", blurb: "Kruis, dan de vier F2L-paren, dan OLL en PLL uit de volledige bibliotheek van 78 gevallen. De methode die de meeste topspeedcubers gebruiken." }
+    roux: { name: Roux, tag: "Pro · Blokken en de M-laag", blurb: "Twee zijblokken, de hoeken met CMLL en dan de laatste zes randen met alleen M- en U-draaien. Weinig zetten, weinig rotaties." }
+    zz: { name: ZZ, tag: "Pro · Eerst oriënteren, dan vliegen", blurb: "Corrigeer vooraf de oriëntatie van elke rand en bouw dan beide kanten met alleen R, U en L. De laatste laag begint altijd met georiënteerde randen." }
+  stages:
+    cross: Kruis
+    f2l: "F2L-paar"
+    oll: OLL
+    pll: PLL
+    auf: Laatste draai
+    first_corner: Hoek van de eerste laag
+    middle_edge: Rand van de middelste laag
+    ll_cross: Kruis van de laatste laag
+    ll_orient: Hoeken oriënteren
+    ll_corners: Hoeken plaatsen
+    ll_edges: Randen plaatsen
+    eoline: EOLine
+    first_block: Eerste blok
+    second_block: Tweede blok
+    cmll: CMLL
+    lse: Laatste zes randen
+  extras:
+    - { title: "Los hem samen met mij op", body: "Nog nooit een kubus opgelost? {app} loopt met je door je eigen kubus met de beginnersmethode, steeds één korte stap, en vraagt onderweg: “Ziet je kubus er zo uit?” Fout gegaan? Scan opnieuw en ga verder." }
+    - { title: "Controleer mijn kubus", body: "Halverwege vast? Scan hem en de tutor vertelt je bij welke stap je bent en wat je nu moet doen." }
+    - { title: "Elk algoritme", body: "F2L, OLL en PLL, plus de 2-look-sets. Elk geval laat zien hoe je het herkent, wat het doet en welke andere manieren er zijn om het op te lossen, met een oefenronde. Markeer ze als aan het leren of geleerd." }
+
+train:
+  eyebrow: Trainen
+  title: Alles wat een speedcuber nodig heeft.
+  intro: "De timer, je voortgang en de oefeningen, allemaal op één plek."
+  streak: "Reeks van 12 dagen"
+  items:
+    - { title: "Wedstrijdtimer", body: "Houd vast, laat los, los op. Optionele inspectie van 15 seconden met automatisch +2 en DNF, en de spatiebalk werkt ook." }
+    - { title: "Reeksen en persoonlijke records", body: "Ao5, Ao12 en je besten, een oefenreeks die één gemiste dag per week vergeeft, en prestaties van je eerste oplossing tot sub-20." }
+    - { title: "Scrambles met willekeurige stand", body: "Eerlijke scrambles zoals op wedstrijden, na elke oplossing een nieuwe." }
+    - { title: "Dagelijkse kubus", body: "Elke dag één scramble voor iedereen. Neem de tijd op en zie waar je staat op het Game Center-klassement." }
+    - { title: "Algoritmetrainer", body: "Bekijk elk geval één keer en haal het daarna op met steeds minder hints. Gevallen die je mist, komen sneller terug." }
+    - { title: "Herken de case", body: "Zie een laatste laag, noem de case. Snel herkennen bespaart meer tijd dan snelle handen." }
+    - { title: "Train gevallen", body: "Willekeurige gevallen uit een set, elk vanaf een willekeurige kant. Herken, los op, neem de tijd op." }
+    - { title: "Blindfold-memo", body: "Onthoud de letters en haal ze daarna op terwijl de kubus verborgen is." }
+
+smart:
+  badge: Bèta
+  title: Smart cubes
+  body: "Koppel een smart cube via Bluetooth en hij draait op het scherm mee terwijl jij draait. Volg de scramble zet voor zet, de klok start bij je eerste draai en elke oplossing wordt bewaard met een herhaling, de stappen en je draaien per seconde. Onderdeel van Pro."
+  works_with: Gemaakt voor
+  brands: "GAN (gen 2 tot 4), MoYu AI en MoYu32, QiYi, Giiker en GoCube"
+  beta: "Ondersteuning voor smart cubes is gloednieuw en nog niet op echte kubussen uitgeprobeerd. Wil de jouwe niet verbinden of mist hij een draai, tik dan in de app op Feedback sturen: daarin staat wat je kubus doorgaf, zodat we het snel kunnen oplossen."
+  feedback: "Met jouw kubus geprobeerd? Vertel ons hoe het ging"
+
+puzzles:
+  eyebrow: Meer puzzels
+  title: Niet alleen de 3x3.
+  intro: "Typ een scramble, kies een willekeurige of kleur de puzzel in zoals die van jou, en zie hem zet voor zet opgelost worden. Elke puzzel heeft zijn eigen timer en sessie. Onderdeel van Pro."
+  items:
+    - { key: "2", name: "2x2", body: "De kortst mogelijke oplossing, nooit meer dan 11 zetten." }
+    - { key: "4", name: "4x4", body: "Niet de kortste, maar altijd goed: eerst de hoeken, dan de middens, dan de randen." }
+    - { key: "5", name: "5x5", body: "Dezelfde zekere aanpak als bij de 4x4, hoe door elkaar hij ook zit." }
+    - { key: "pyraminx", name: "Pyraminx", body: "De kortst mogelijke oplossing, inclusief de topjes." }
+    - { key: "skewb", name: "Skewb", body: "De kortst mogelijke oplossing, nooit meer dan 11 zetten." }
+
+looks:
+  eyebrow: Maak hem de jouwe
+  title: Een kubus die er goed uitziet.
+  intro: "Elk stukje is gemodelleerd met afgeronde randen en verhoogde stickers, en elke draai heeft een beetje gewicht. Kies de look die je mooi vindt. Met Pro stel je ook je eigen stickerkleuren in."
+  styles:
+    - { key: studio, name: Studio, body: "Zwart plastic en satijnen stickers, zoals een klassieke kubus" }
+    - { key: speed, name: Stickerloos, body: "Afgeronde tegels van fel plastic, zoals een speedcube" }
+    - { key: toon, name: Cartoon, body: "Felle egale kleuren met een glanzende glans" }
+    - { key: gel, name: Gel, body: "Stickers als gelei in de kleuren van {app}" }
+
+pricing:
+  eyebrow: Prijzen
+  title: Oplossen is gratis. Altijd.
+  intro: "Geen advertenties, geen account en geen abonnement. Pro is één aankoop die al het andere ontgrendelt, op al je apparaten, voor je hele gezin."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Camerascan en met de hand inkleuren"
+    - "Oplossingen van 21 zetten of minder, in 3D"
+    - "Los hem samen met mij op en de cursus voor beginners"
+    - "De volledige algoritmebibliotheek en de 2-look-trainers"
+    - "Timer, Dagelijkse kubus, reeksen en persoonlijke records"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Introductieprijs, daarna {pro_price_later}. Eén aankoop, voor altijd van jou."
+  pro_items:
+    - "Bewezen optimale oplossingen"
+    - "Fase voor fase oplossen met Beginner, CFOP, Roux of ZZ"
+    - "CFOP-, Roux- en ZZ-cursussen en alle trainers"
+    - "Grafieken, doelen en je geschiedenis van de Dagelijkse kubus"
+    - "2x2, 4x4, 5x5, Pyraminx en Skewb"
+    - "Smart cubes (bèta) en je eigen stickerkleuren"
+  family: Delen met gezin inbegrepen
+
+faq:
+  eyebrow: FAQ
+  title: Goede vragen
+  items:
+    - q: "Is oplossen echt gratis?"
+      a: "Ja. Scannen, inkleuren, oplossen en de 3D-speler zijn gratis, zonder limieten, advertenties of account. Pro voegt optimaal oplossen toe, oplossen per methode, de gevorderde cursussen en trainers, grafieken, andere puzzels en smart cubes."
+    - q: "Werkt het met mijn kubus?"
+      a: "Met elke standaard 3x3 met zes verschillende kleuren. Kleuren worden over alle zes de zijden samen gelezen, dus licht en tinten plastic brengen hem niet in de war. Tik bij een stickerloze kubus bij elke zijde op de sluiterknop, want er zijn geen zwarte lijnen tussen de kleuren die {app} kan vinden. Je kunt hem altijd met de hand inkleuren."
+    - q: "Wat betekent optimaal?"
+      a: "Elke 3x3-stand is op te lossen in 20 zetten of minder. {app} vindt in milliseconden een oplossing van 21 zetten of minder. De optimale modus van Pro zoekt daarna door tot hij bewijst dat er geen kortere bestaat. Hij maakt zich eenmalig klaar op je apparaat, wat een paar minuten duurt."
+    - q: "Heb ik internet nodig?"
+      a: "Nee. Scannen, oplossen, de cursussen en de timer draaien op je apparaat en je foto's verlaten het nooit. Alleen het klassement van de Dagelijkse kubus gebruikt internet."
+    - q: "Welke smart cubes worden ondersteund?"
+      a: "{app} is gemaakt voor de smart cubes van GAN (gen 2 tot 4), MoYu AI en MoYu32, QiYi, Giiker en GoCube. De ondersteuning is in bèta: ze is nog niet op echte kubussen getest, dus als de jouwe raar doet, stuur dan feedback vanuit de app, dan lossen we het op."
+    - q: "Op welke apparaten werkt het?"
+      a: "iPhone en iPad met iOS 18 of nieuwer, Macs met macOS 15 of nieuwer, en Android-telefoons en -tablets. Smart cubes en de andere puzzels komen eerst naar iPhone, iPad en Mac. Koop Pro één keer in de App Store en het werkt op je iPhone, iPad en Mac."
+    - q: "Leert het me iets, of lost het alleen voor me op?"
+      a: "Allebei. De oplosmodus toont een kort pad. Los hem samen met mij loopt met je door je eigen kubus, stap voor stap. De cursussen leren je Beginner, CFOP, Roux en ZZ in 3D, en Controleer mijn kubus vertelt je waar je staat in je eigen oplossing."
+
+cta:
+  title: Pak je kubus erbij.
+  body: "{app} is gratis op iPhone, iPad, Mac en Android."
+
+footer:
+  privacy: Privacy
+  support: Support
+  more_by: Meer apps
+  copyright: "© {year} {developer}"
+  trademark: "{app} is niet verbonden aan of goedgekeurd door een kubusmerk."
+
+privacy:
+  title: Privacy
+  meta_description: "{app} heeft geen account nodig, leest je kubus op je apparaat en uploadt nooit foto's. Zo precies verzamelt het gegevens en waarom."
+  updated: "Laatst bijgewerkt: {date}"
+  contact: 'Vragen over privacy? Gebruik het <a href="{support_url}#contact">supportformulier</a>.'
+  body: |
+    <p>{app} is gemaakt door één onafhankelijke ontwikkelaar. Het is zo gebouwd dat het zo weinig mogelijk van je gegevens nodig heeft.</p>
+    <h2>Geen account, geen foto's geüpload</h2>
+    <p>Je hoeft nooit in te loggen. Als je een kubus scant, worden de camerabeelden op je apparaat geanalyseerd en daarna weggegooid. Ze worden nooit opgeslagen of ergens naartoe gestuurd.</p>
+    <h2>Wat op je apparaat blijft</h2>
+    <p>Je oplostijden, sessies, reeksen, voortgang in de cursussen en instellingen worden op je apparaat bewaard.</p>
+    <h2>Game Center</h2>
+    <p>Als je op een Apple-apparaat bent ingelogd bij Game Center, worden je tijden van de Dagelijkse kubus onder je Game Center-naam naar het klassement gestuurd. Dat wordt door Apple afgehandeld.</p>
+    <h2>Anonieme gebruikstellingen</h2>
+    <p>{app} gebruikt TelemetryDeck om anoniem te tellen hoe functies worden gebruikt (bijvoorbeeld hoeveel oplossingen zijn gestart). Het verstuurt geen persoonlijke gegevens, geen apparaat-ID's waarmee je te herleiden bent en niets over je kubusfoto's.</p>
+    <h2>Supportberichten</h2>
+    <p>Als je ons schrijft via het supportformulier op deze site of in de app, worden je bericht, eventuele bijlagen en het e-mailadres dat je opgeeft (als je er een opgeeft) naar de ontwikkelaar gemaild, zodat we kunnen antwoorden. Berichten uit de app bevatten ook de appversie, het apparaatmodel, de systeemversie en de taal, om bij problemen te helpen. Er wordt niets anders verstuurd.</p>
+    <h2>Crashrapporten</h2>
+    <p>Als de app crasht, wordt een rapport met technische details van de crash naar Sentry gestuurd, zodat de fout kan worden verholpen. Het bevat geen persoonlijke gegevens.</p>
+    <h2>Aankopen</h2>
+    <p>Pro koop je via de App Store of Google Play. De ontwikkelaar ziet nooit je betaalgegevens.</p>
+    <h2>Smart cubes</h2>
+    <p>Bluetooth wordt alleen gebruikt om te praten met een smart cube die je zelf koppelt. Er wordt geen locatie verzameld. Als je feedback over een smart cube stuurt, bevat die de berichten die je kubus heeft verstuurd, zodat we hem aan de praat kunnen krijgen.</p>
+    <h2>Kinderen</h2>
+    <p>{app} verzamelt van niemand persoonlijke gegevens, ook niet van kinderen.</p>
+
+support:
+  title: Support
+  meta_description: "Hulp bij {app}: scantips, aankopen en hoe je contact opneemt."
+  intro: "Vragen, ideeën of een kubus die niet wil scannen? Neem contact op en je hoort van de ontwikkelaar."
+  contact_title: Contact
+  tips_title: Scantips
+  tips:
+    - "Vul het vierkant op het scherm met één zijde en houd stil: de zijde wordt vanzelf genomen."
+    - "Tik bij een stickerloze kubus bij elke zijde op de sluiterknop."
+    - "Gelijkmatig licht werkt het best: vermijd een felle lamp die op de stickers weerkaatst."
+    - "Staat een sticker verkeerd, tik er dan op om hem te wijzigen voordat je oplost."
+  restore_title: Pro herstellen
+  restore_body: "Open in de app het tabblad Jij, dan Pro, en tik op Aankoop herstellen. Op Apple-apparaten werkt Pro ook voor iedereen in je groep voor Delen met gezin."
+  form:
+    kind: "Waar gaat het over?"
+    kind_question: Vraag
+    kind_bug: Probleem
+    kind_idea: Idee
+    name: "Naam (optioneel)"
+    email: E-mail
+    message: Bericht
+    message_hint: "Wat er gebeurde, welk apparaat je gebruikt en wat je verwachtte. Een foto van je kubus helpt bij vragen over scannen."
+    files: "Foto's of bestanden (optioneel)"
+    files_add: "Bestanden toevoegen"
+    files_drop: "of sleep ze hierheen"
+    files_hint: "Tot 5 bestanden, samen 10 MB: foto's, screenshots, schermopnames of pdf's."
+    files_remove: Verwijderen
+    send: Bericht versturen
+    sending: Versturen…
+    privacy: "Je e-mailadres wordt alleen gebruikt om je te antwoorden."
+    sent: "Bedankt, je bericht is onderweg."
+    sent_body: "Je krijgt per e-mail antwoord, meestal binnen een paar dagen."
+    again: Nog een bericht versturen
+    err_required: "Vul je e-mailadres en een bericht in."
+    err_email: "Dat e-mailadres klopt niet."
+    err_big: "Dat is te veel: tot 5 bestanden, samen 10 MB."
+    err_type: "Dat soort bestand kan niet worden bijgevoegd. Foto's, video's, pdf's, tekst- en zipbestanden zijn prima."
+    err_captcha: "We konden niet bevestigen dat je een mens bent. Probeer het opnieuw."
+    err_rate: "Te veel berichten tegelijk. Wacht een minuut en probeer het opnieuw."
+    err_failed: "Je bericht kon niet worden verstuurd. Probeer het zo meteen opnieuw."
+    err_offline: "Je lijkt offline te zijn. Controleer je verbinding en probeer het opnieuw."
+
+notfound:
+  title: Pagina niet gevonden
+  body: "Die pagina bestaat niet. Misschien is hij verplaatst."
+  home: Terug naar de startpagina

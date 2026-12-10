@@ -1,0 +1,289 @@
+# Lietuvių kalba. Atkartoja en.yml raktus.
+
+meta:
+  locale: lt_LT
+  title: "{app}: 3x3 kubo sprendėjas, mokytojas ir laikmatis"
+  description: "Nuskaitykite kubą ir pamatykite 3D sprendimą maždaug per 20 ėjimų. Mokykitės Beginner, CFOP, Roux ir ZZ, treniruokitės su laikmačiu. Nemokamai, be reklamų."
+  og_title: "{app} · Parodykite jam kubą. Jis parodys kelią."
+  og_description: "Nukreipkite kamerą į sumaišytą 3x3 kubą ir pamatykite trumpą sprendimą 3D. Tada išmokite metodus ir treniruokitės kaip greitasis kubininkas. Dėlioti visada nemokamai."
+  og_image_alt: "Galvosūkio kubas, kurio viršutinis sluoksnis pusiaukelėje sukimo, o iš plyšio sklinda violetinis švytėjimas"
+
+nav:
+  skip: Eiti į turinį
+  home: "{app}, pradžia"
+  sections: Skyriai
+  scan: Skenuoti
+  solve: Spręsti
+  learn: Mokytis
+  train: Treniruotis
+  puzzles: Galvosūkiai
+  pricing: Kaina
+  faq: DUK
+  get: Atsisiųsti
+
+store:
+  badge_alt: Atsisiųskite iš App Store
+  badge_alt_play: Gaukite per Google Play
+  platform: iPhone, iPad, Mac ir Android
+  language: Kalba
+
+hero:
+  eyebrow: Kubo sprendėjas · Mokytojas · Laikmatis
+  title: "Parodykite jam kubą.<br>Jis parodys kelią."
+  tagline: 3x3 kubo palydovas, kuris sprendžia, moko ir treniruoja.
+  lede: "Nukreipkite kamerą į bet kurį sumaišytą 3x3 kubą. {app} perskaito kiekvieną lipduką, akimirksniu randa maždaug 20 ėjimų sprendimą ir parodo jį 3D, po vieną posūkį. Kai norėsite išdėlioti patys, jis išmokys, kaip."
+  free_note: "Dėlioti visada nemokamai · Be reklamų · Be paskyros"
+  cube_label: "Gyvas 3D kubas: jis pats susimaišo, o {app} jį išdėlioja"
+  status_solved: Išdėliotas
+  status_scrambling: Maišoma
+  status_scrambled: "Sumaišytas. Ieškoma sprendimo…"
+  status_solving: "Dėliojama {n} ėjimų"
+  drag_hint: Vilkite, kad pasuktumėte kubą
+
+numbers:
+  - { value: "≈20 ms", label: "rasti sprendimą iš 21 ėjimo ar mažiau" }
+  - { value: "4", label: "metodai, mokomi 3D" }
+  - { value: "6", label: "galvosūkiai, nuo 2x2 iki 5x5" }
+  - { value: "61", label: "kalba" }
+  - { value: "0", label: "reklamų, paskyrų ar prenumeratų" }
+
+scan:
+  eyebrow: Skenuoti
+  title: Šeši šonai. Kiekvienas lipdukas. Jokio spėliojimo.
+  intro: "Užpildykite ekrane rodomą kvadratą viena kubo puse. {app} suranda lipdukus, palaukia, kol laikote ramiai, ir pats paima pusę, o mažas 3D kubas pildosi kiekviena perskaityta spalva."
+  steps:
+    - { title: "Parodykite kiekvieną pusę", body: "Pradėkite nuo bet kurios pusės, bet kuria kryptimi. Mažas 3D kubas rodo, kur sukti toliau, o jau paimta pusė niekada neimama du kartus. Tai užtrunka maždaug dvidešimt sekundžių." }
+    - { title: "Spalvos sutvarkytos", body: "Visi 54 lipdukai skaitomi kartu, todėl šiltos lempos ar prieblanda jo nesuklaidina. Nykštys ant vieno ar dviejų lipdukų netrukdo: kitas vaizdas juos užpildo." }
+    - { title: "Klaidos pagautos", body: "Jei toks kubas neegzistuoja, {app} pasako kodėl: pasuktas kampas, apverstas kraštas ar sukeisti du elementai. Kai du lipdukai atrodo sukeisti, vienas palietimas sukeičia juos atgal." }
+    - { title: "Arba nuspalvinkite ranka", body: "Nėra po ranka kameros? Paliesdami uždėkite spalvas ant kubo. Lipdukai, galintys būti tik vienos spalvos, užsipildo patys, tad nuspalvinti tereikia daug mažiau nei 54." }
+  fix_title: Sukeisti du lipdukus?
+  fix_body: Sukeitus šias dvi spalvas, tai taps tikru kubu.
+  fix_action: Sukeisti
+  fix_dismiss: Taisysiu ranka
+  private: "Viskas vyksta jūsų įrenginyje. Nė viena nuotrauka jo niekada nepalieka."
+
+solve:
+  eyebrow: Spręsti
+  title: Trumpiausias kelias namo, įrodytas.
+  intro: "Dauguma sprendėjų sustoja ties geru atsakymu. {app} iškart pateikia sprendimą iš 21 ėjimo ar mažiau. Su Pro jis tęsia, kol įrodo, kad trumpesnio nėra."
+  near_label: Beveik optimalus
+  near_detail: "Randamas maždaug per 20 milisekundžių"
+  optimal_label: Įrodytai optimalus
+  optimal_detail: "Įrodymas: nėra sprendimo iš {n} ėjimų ar mažiau"
+  moves: "{n} ėjimų"
+  same_cube: "Abu išdėlioja tą patį tikrą kubą, sumaišytą taip:"
+  player_title: 3D grotuvas, sukurtas rankoms
+  player:
+    - "Groti, pristabdyti, žengti po žingsnį ir vartyti, nuo lėto perėjimo iki šešis kartus greitesnio tempo"
+    - "Posūkiai išlieka sklandūs bet kokiu greičiu: lėčiau reiškia tik ilgesnes pauzes tarp ėjimų"
+    - "Laikymo vadovas: kuri spalva atsukta į jus ir kuri viršuje"
+    - "Spręskite etapais Beginner, CFOP, Roux ar ZZ metodu su Pro"
+    - "Pasidalykite sprendimu su draugu vienu palietimu"
+
+learn:
+  eyebrow: Mokytis
+  title: Nuo pirmo išdėliojimo iki mažiau nei 20 sekundžių.
+  intro: "Pasirinkite metodą ir stebėkite, kaip jis etapas po etapo išdėlioja būtent aukščiau rodomą kubą. Programėlėje kiekvienas etapas yra interaktyvi 3D pamoka su nauja treniruotės padėtimi kiekvieną kartą ir baigiasi kontroliniu tašku: nuskaitykite savo kubą ir pažiūrėkite, ar supratote."
+  play: Groti šį metodą
+  playing: Grojama…
+  total: "Iš viso {n} ėjimų"
+  stage_moves: "{n} ėjimų"
+  stage_skip: Praleisti
+  methods:
+    beginner: { name: Beginner, tag: "Nemokamai · Sluoksnis po sluoksnio, septyni žingsniai", blurb: "Klasikinis pirmas išdėliojimas: kryžius, pirmas sluoksnis, vidurinio sluoksnio kraštai, o tada paskutinis sluoksnis keliais trumpais algoritmais, kuriuos kartojate." }
+    cfop: { name: CFOP, tag: "Pro · Greitojo kubo standartas", blurb: "Kryžius, tada keturios F2L poros ir galiausiai OLL bei PLL iš pilnos 78 atvejų bibliotekos. Metodas, kurį naudoja dauguma geriausių kubininkų." }
+    roux: { name: Roux, tag: "Pro · Blokai ir M sluoksnis", blurb: "Du šoniniai blokai, kampai su CMLL, o paskutiniai šeši kraštai vien M ir U posūkiais. Mažai ėjimų, mažai kubo vartymo." }
+    zz: { name: ZZ, tag: "Pro · Pirmiausia orientacija, paskui greitis", blurb: "Iškart sutvarkykite kiekvieno krašto orientaciją, tada sudėkite abi puses vien R, U ir L posūkiais. Paskutinis sluoksnis visada prasideda su tinkamai orientuotais kraštais." }
+  stages:
+    cross: Kryžius
+    f2l: "F2L pora"
+    oll: OLL
+    pll: PLL
+    auf: Paskutinis posūkis
+    first_corner: Pirmo sluoksnio kampas
+    middle_edge: Vidurinio sluoksnio kraštas
+    ll_cross: Paskutinio sluoksnio kryžius
+    ll_orient: Kampų orientavimas
+    ll_corners: Kampų išdėstymas
+    ll_edges: Kraštų išdėstymas
+    eoline: EOLine
+    first_block: Pirmas blokas
+    second_block: Antras blokas
+    cmll: CMLL
+    lse: Paskutiniai šeši kraštai
+  extras:
+    - { title: "Dėliokime kartu", body: "Niekada nedėliojote kubo? {app} žingsnis po žingsnio veda per jūsų pačių kubą pradedančiųjų metodu ir pakeliui klausia: „Ar jūsų kubas atrodo taip?“ Kažkas nepavyko? Nuskaitykite jį iš naujo ir tęskite." }
+    - { title: "Patikrinti mano kubą", body: "Užstrigote pusiaukelėje? Nuskaitykite jį, ir mokytojas pasakys, kuriame žingsnyje esate ir ką daryti toliau." }
+    - { title: "Visi algoritmai", body: "F2L, OLL ir PLL, taip pat dviejų žvilgsnių rinkiniai. Kiekvienas atvejis rodo, kaip jį atpažinti, ką jis daro ir kaip dar galima jį išspręsti, su treniruote. Pažymėkite juos kaip mokomus ar išmoktus." }
+
+train:
+  eyebrow: Treniruotis
+  title: Viskas, ko reikia greitajam kubininkui.
+  intro: "Laikmatis, jūsų pažanga ir treniruotės, viskas vienoje vietoje."
+  streak: "12 dienų serija"
+  items:
+    - { title: "Varžybų laikmatis", body: "Laikykite, paleiskite, spręskite. Pasirenkama 15 sekundžių apžiūra su automatiniu +2 ir DNF, o veikia ir tarpo klavišas." }
+    - { title: "Serijos ir asmeniniai rekordai", body: "Ao5, Ao12 ir jūsų rekordai, treniruočių serija, kuri atleidžia vieną praleistą dieną per savaitę, ir pasiekimai nuo pirmo išdėliojimo iki mažiau nei 20 sekundžių." }
+    - { title: "Atsitiktinės būsenos maišymai", body: "Sąžiningi maišymai kaip varžybose, naujas po kiekvieno išdėliojimo." }
+    - { title: "Dienos kubas", body: "Kiekvieną dieną vienas maišymas visiems. Pamatuokite laiką ir pažiūrėkite, kur esate Game Center lyderių lentelėje." }
+    - { title: "Algoritmų treniruoklis", body: "Kiekvieną atvejį pažiūrėkite vieną kartą, tada prisiminkite jį su vis mažiau užuominų. Klaidingi atvejai grįžta greičiau." }
+    - { title: "Atpažinkite atvejį", body: "Pažiūrėkite į paskutinį sluoksnį, įvardykite atvejį. Greitas atpažinimas sutaupo daugiau laiko nei greitos rankos." }
+    - { title: "Treniruoti atvejus", body: "Atsitiktiniai rinkinio atvejai, kiekvienas iš atsitiktinės pusės. Atpažinkite, išspręskite, išmatuokite laiką." }
+    - { title: "Aklasis memo", body: "Įsiminkite raides ir prisiminkite jas su paslėptu kubu." }
+
+smart:
+  badge: Beta
+  title: Išmanieji kubai
+  body: "Prijunkite „Bluetooth“ išmanųjį kubą, ir jis ekrane sukasi, kai jį sukate. Sekite maišymą ėjimas po ėjimo, laikrodis pradeda eiti nuo pirmo posūkio, o kiekvienas išdėliojimas išsaugomas su pakartojimu, žingsniais ir posūkiais per sekundę. Pro dalis."
+  works_with: Skirta
+  brands: "GAN (gen 2–4), MoYu AI ir MoYu32, QiYi, Giiker ir GoCube"
+  beta: "Išmaniųjų kubų palaikymas visiškai naujas ir dar neišbandytas su tikrais kubais. Jei jūsiškis neprisijungia ar praleidžia posūkį, programėlėje palieskite Siųsti atsiliepimą: jame yra tai, ką pranešė jūsų kubas, kad galėtume greitai pataisyti."
+  feedback: "Išbandėte su savo kubu? Papasakokite, kaip sekėsi"
+
+puzzles:
+  eyebrow: Daugiau galvosūkių
+  title: Ne tik 3x3.
+  intro: "Įveskite maišymą, pasirinkite atsitiktinį arba nuspalvinkite galvosūkį kaip savo ir stebėkite, kaip jis dėliojamas ėjimas po ėjimo. Kiekvienas galvosūkis turi savo laikmatį ir seansą. Pro dalis."
+  items:
+    - { key: "2", name: "2x2", body: "Trumpiausias įmanomas sprendimas, niekada ne daugiau kaip 11 ėjimų." }
+    - { key: "4", name: "4x4", body: "Ne trumpiausias, bet visada teisingas: pirmiausia kampai, tada centrai, tada kraštai." }
+    - { key: "5", name: "5x5", body: "Tas pats patikimas kelias kaip su 4x4, kad ir kaip būtų sumaišytas." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Trumpiausias įmanomas sprendimas, kartu su smaigaliais." }
+    - { key: "skewb", name: "Skewb", body: "Trumpiausias įmanomas sprendimas, niekada ne daugiau kaip 11 ėjimų." }
+
+looks:
+  eyebrow: Padarykite savo
+  title: Kubas, kuris gražiai atrodo.
+  intro: "Kiekviena detalė sumodeliuota su suapvalintais kraštais ir iškiliais lipdukais, o kiekvienas posūkis turi šiek tiek svorio. Pasirinkite patinkantį vaizdą. Su Pro galite nustatyti ir savo lipdukų spalvas."
+  styles:
+    - { key: studio, name: Studija, body: "Juodas plastikas ir satininiai lipdukai kaip klasikiniame kube" }
+    - { key: speed, name: Be lipdukų, body: "Suapvalintos ryškaus plastiko plytelės kaip greitajame kube" }
+    - { key: toon, name: Animacinis, body: "Drąsios plokščios spalvos su blizgesiu" }
+    - { key: gel, name: Gelis, body: "Drebučių pavidalo lipdukai {app} spalvomis" }
+
+pricing:
+  eyebrow: Kaina
+  title: Dėlioti nemokamai. Visada.
+  intro: "Jokių reklamų, jokios paskyros ir jokios prenumeratos. Pro yra vienas pirkinys, atrakinantis visa kita visuose jūsų įrenginiuose visai šeimai."
+  free_name: Nemokama
+  free_price: "{free_price}"
+  free_items:
+    - "Nuskaitymas kamera ir spalvinimas ranka"
+    - "Sprendimai iš 21 ėjimo ar mažiau, 3D"
+    - "Dėliokime kartu ir Beginner kursas"
+    - "Visa algoritmų biblioteka ir dviejų žvilgsnių treniruokliai"
+    - "Laikmatis, Dienos kubas, serijos ir asmeniniai rekordai"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Pradinė kaina, vėliau {pro_price_later}. Vienas pirkinys, jūsų visam laikui."
+  pro_items:
+    - "Įrodytai optimalūs sprendimai"
+    - "Spręskite etapais Beginner, CFOP, Roux ar ZZ metodu"
+    - "CFOP, Roux ir ZZ kursai bei visi treniruokliai"
+    - "Diagramos, tikslai ir Dienos kubo istorija"
+    - "2x2, 4x4, 5x5, Pyraminx ir Skewb"
+    - "Išmanieji kubai (Beta) ir jūsų pačių lipdukų spalvos"
+  family: Šeimos dalijimasis įskaičiuotas
+
+faq:
+  eyebrow: DUK
+  title: Geri klausimai
+  items:
+    - q: "Ar dėlioti tikrai nemokamai?"
+      a: "Taip. Nuskaitymas, spalvinimas, sprendimas ir 3D grotuvas nemokami, be apribojimų, reklamų ir paskyros. Pro prideda optimalų sprendimą, sprendimą pagal metodą, pažengusiųjų kursus ir treniruoklius, diagramas, kitus galvosūkius ir išmaniuosius kubus."
+    - q: "Ar tai veiks su mano kubu?"
+      a: "Su bet kuriuo standartiniu 3x3 su šešiomis skirtingomis spalvomis. Spalvos skaitomos visuose šešiuose šonuose kartu, todėl apšvietimas ir plastiko atspalviai nesuklaidina. Kubui be lipdukų palieskite užraktą kiekvienai pusei, nes tarp spalvų nėra juodų linijų, kurių galėtų ieškoti {app}. Visada galite jį nuspalvinti ir ranka."
+    - q: "Ką reiškia optimalus?"
+      a: "Kiekvieną 3x3 padėtį galima išspręsti per 20 ėjimų ar mažiau. {app} randa sprendimą iš 21 ėjimo ar mažiau per milisekundes. Pro optimalus režimas toliau ieško, kol įrodo, kad trumpesnio sprendimo nėra. Jis jūsų įrenginyje paruošiamas vieną kartą, tai užtrunka kelias minutes."
+    - q: "Ar reikia interneto ryšio?"
+      a: "Ne. Nuskaitymas, sprendimas, kursai ir laikmatis veikia jūsų įrenginyje, o nuotraukos jo niekada nepalieka. Internetą naudoja tik Dienos kubo lyderių lentelė."
+    - q: "Kurie išmanieji kubai palaikomi?"
+      a: "{app} sukurta išmaniesiems kubams GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ir GoCube. Palaikymas yra beta: jis dar neišbandytas su tikrais kubais, tad jei jūsiškis elgiasi keistai, atsiųskite atsiliepimą iš programėlės ir mes pataisysime."
+    - q: "Kuriuose įrenginiuose tai veikia?"
+      a: "iPhone ir iPad su iOS 18 ar naujesne, Mac su macOS 15 ar naujesne bei Android telefonuose ir planšetėse. Išmanieji kubai ir kiti galvosūkiai pirmiausia atkeliauja į iPhone, iPad ir Mac. Nusipirkite Pro vieną kartą App Store, ir jis veiks jūsų iPhone, iPad ir Mac."
+    - q: "Ar tai mane moko, ar tiesiog išsprendžia už mane?"
+      a: "Abu. Sprendimo režimas parodo trumpą kelią. Dėliokime kartu žingsnis po žingsnio veda per jūsų pačių kubą. Kursai moko Beginner, CFOP, Roux ir ZZ 3D, o Patikrinti mano kubą pasako, kur esate savo išdėliojime."
+
+cta:
+  title: Pasiimkite savo kubą.
+  body: "{app} nemokama iPhone, iPad, Mac ir Android."
+
+footer:
+  privacy: Privatumas
+  support: Pagalba
+  more_by: Daugiau programėlių
+  copyright: "© {year} {developer}"
+  trademark: "{app} nesusijusi su jokiu galvosūkio kubo prekių ženklu ir nėra jo patvirtinta."
+
+privacy:
+  title: Privatumas
+  meta_description: "{app} nereikia paskyros, ji skaito jūsų kubą jūsų įrenginyje ir niekada neįkelia nuotraukų. Štai tiksliai, ką ji renka ir kodėl."
+  updated: "Paskutinį kartą atnaujinta {date}"
+  contact: 'Klausimų dėl privatumo? Naudokite <a href="{support_url}#contact">pagalbos formą</a>.'
+  body: |
+    <p>{app} sukūrė vienas nepriklausomas kūrėjas. Ji sukurta taip, kad jai reikėtų kuo mažiau jūsų duomenų.</p>
+    <h2>Jokios paskyros, jokių įkeltų nuotraukų</h2>
+    <p>Niekada neprisijungiate. Kai skenuojate kubą, kameros vaizdai analizuojami jūsų įrenginyje ir tada išmetami. Jie niekada neišsaugomi ir niekur nesiunčiami.</p>
+    <h2>Kas lieka jūsų įrenginyje</h2>
+    <p>Jūsų sprendimo laikai, seansai, serijos, kursų pažanga ir nustatymai laikomi jūsų įrenginyje.</p>
+    <h2>Game Center</h2>
+    <p>Jei Apple įrenginyje esate prisijungę prie Game Center, jūsų Dienos kubo laikai siunčiami į jo lyderių lentelę su jūsų Game Center vardu. Tuo rūpinasi Apple.</p>
+    <h2>Anoniminiai naudojimo skaičiai</h2>
+    <p>{app} naudoja TelemetryDeck, kad anonimiškai suskaičiuotų, kaip naudojamos funkcijos (pavyzdžiui, kiek sprendimų buvo pradėta). Ji nesiunčia jokios asmeninės informacijos, jokių įrenginio identifikatorių, pagal kuriuos galėtumėte būti atpažinti, ir nieko apie jūsų kubo nuotraukas.</p>
+    <h2>Pagalbos žinutės</h2>
+    <p>Jei rašote mums per pagalbos formą šioje svetainėje ar programėlėje, jūsų žinutė, prisegti failai ir nurodytas el. pašto adresas (jei nurodote) siunčiami kūrėjui el. paštu, kad galėtume atsakyti. Žinutėse iš programėlės taip pat yra programėlės versija, įrenginio modelis, sistemos versija ir kalba, kad padėtų spręsti problemas. Daugiau nieko nesiunčiama.</p>
+    <h2>Strigčių ataskaitos</h2>
+    <p>Jei programėlė sugenda, ataskaita su techninėmis strigties detalėmis siunčiama Sentry, kad klaidą būtų galima ištaisyti. Joje nėra asmeninės informacijos.</p>
+    <h2>Pirkiniai</h2>
+    <p>Pro perkamas per App Store arba Google Play. Kūrėjas niekada nemato jūsų mokėjimo duomenų.</p>
+    <h2>Išmanieji kubai</h2>
+    <p>„Bluetooth“ naudojamas tik bendrauti su išmaniuoju kubu, kurį pasirenkate prijungti. Vieta nerenkama. Jei siunčiate atsiliepimą apie išmanųjį kubą, jame yra žinutės, kurias atsiuntė jūsų kubas, kad galėtume priversti jį veikti.</p>
+    <h2>Vaikai</h2>
+    <p>{app} nerenka asmeninės informacijos iš nieko, įskaitant vaikus.</p>
+
+support:
+  title: Pagalba
+  meta_description: "Pagalba su {app}: nuskaitymo patarimai, pirkiniai ir kaip susisiekti."
+  intro: "Klausimai, idėjos ar kubas, kuris nenuskaitomas? Susisiekite, ir kūrėjas jums atsakys."
+  contact_title: Kontaktai
+  tips_title: Nuskaitymo patarimai
+  tips:
+    - "Užpildykite ekrane rodomą kvadratą viena puse ir laikykite ramiai: pusė paimama pati."
+    - "Kubui be lipdukų palieskite užrakto mygtuką kiekvienai pusei."
+    - "Vienodas apšvietimas veikia geriausiai: venkite ryškios lempos atspindžių nuo lipdukų."
+    - "Jei lipdukas klaidingas, palieskite jį ir pakeiskite prieš sprendžiant."
+  restore_title: Pro atkūrimas
+  restore_body: "Programėlėje atidarykite skirtuką Jūs, tada Pro ir palieskite Atkurti pirkinį. Apple įrenginiuose Pro veikia ir visiems jūsų šeimos dalijimosi grupėje."
+  form:
+    kind: "Dėl ko rašote?"
+    kind_question: Klausimas
+    kind_bug: Problema
+    kind_idea: Idėja
+    name: "Vardas (neprivaloma)"
+    email: El. paštas
+    message: Žinutė
+    message_hint: "Kas nutiko, kokį įrenginį naudojate ir ko tikėjotės. Kubo nuotrauka padeda sprendžiant nuskaitymo klausimus."
+    files: "Nuotraukos ar failai (neprivaloma)"
+    files_add: "Pridėti failų"
+    files_drop: "arba numeskite juos čia"
+    files_hint: "Iki 5 failų, iš viso 10 MB: nuotraukos, ekrano kopijos, ekrano įrašai ar PDF."
+    files_remove: Pašalinti
+    send: Siųsti žinutę
+    sending: Siunčiama…
+    privacy: "Jūsų el. paštas naudojamas tik atsakyti jums."
+    sent: "Ačiū, jūsų žinutė jau pakeliui."
+    sent_body: "Atsakymą gausite el. paštu, dažniausiai per porą dienų."
+    again: Siųsti kitą žinutę
+    err_required: "Įveskite savo el. paštą ir žinutę."
+    err_email: "Šis el. pašto adresas atrodo neteisingas."
+    err_big: "Per daug: iki 5 failų, iš viso 10 MB."
+    err_type: "Tokio tipo failo prisegti negalima. Tinka nuotraukos, vaizdo įrašai, PDF, tekstas ir zip failai."
+    err_captcha: "Nepavyko patvirtinti, kad esate žmogus. Bandykite dar kartą."
+    err_rate: "Per daug žinučių iš karto. Palaukite minutę ir bandykite dar kartą."
+    err_failed: "Jūsų žinutės nepavyko išsiųsti. Po akimirkos bandykite dar kartą."
+    err_offline: "Atrodo, esate neprisijungę. Patikrinkite ryšį ir bandykite dar kartą."
+
+notfound:
+  title: Puslapis nerastas
+  body: "Šio puslapio nėra. Gali būti, kad jis perkeltas."
+  home: Atgal į pradžią

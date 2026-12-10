@@ -1,0 +1,27 @@
+---
+layout: page
+lang: "kk"
+key: support
+path_suffix: support/
+---
+{%- include i18n.html -%}
+<p class="doc__lede">{{ t.support.intro }}</p>
+
+<h2 id="contact">{{ t.support.contact_title }}</h2>
+{% include contact-form.html %}
+
+<h2>{{ t.support.tips_title }}</h2>
+<ul>
+{%- for tip in t.support.tips %}
+  <li>{{ tip }}</li>
+{%- endfor %}
+</ul>
+
+<h2>{{ t.support.restore_title }}</h2>
+<p>{{ t.support.restore_body }}</p>
+
+<h2>{{ t.faq.title }}</h2>
+{%- for item in t.faq.items %}
+<h3>{{ item.q }}</h3>
+<p>{{ item.a }}</p>
+{%- endfor %}

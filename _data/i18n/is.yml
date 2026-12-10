@@ -1,0 +1,289 @@
+# Íslenska. Speglar lyklana í en.yml.
+
+meta:
+  locale: is_IS
+  title: "{app}: 3x3 kubbaleysir með myndavél, kennari og klukka"
+  description: "Skannaðu þrautakubbinn og horfðu á hann leysast í 3D á um 20 hreyfingum. Lærðu Beginner, CFOP, Roux og ZZ og æfðu með skeiðklukku. Ókeypis, engar auglýsingar."
+  og_title: "{app} · Sýndu honum kubbinn. Hann sýnir þér leiðina."
+  og_description: "Beindu myndavélinni að ruglaðum 3x3 kubbi og sjáðu stutta lausn í 3D. Lærðu svo aðferðirnar og æfðu eins og hraðkubbari. Það er alltaf ókeypis að leysa."
+  og_image_alt: "Þrautakubbur með efsta lagið í miðjum snúningi og fjólubláan bjarma í rifunni"
+
+nav:
+  skip: Fara í efnið
+  home: "{app}, forsíða"
+  sections: Kaflar
+  scan: Skanna
+  solve: Leysa
+  learn: Læra
+  train: Æfa
+  puzzles: Þrautir
+  pricing: Verð
+  faq: Spurt og svarað
+  get: Sækja
+
+store:
+  badge_alt: Sæktu í App Store
+  badge_alt_play: Fáðu það á Google Play
+  platform: Fyrir iPhone, iPad, Mac og Android
+  language: Tungumál
+
+hero:
+  eyebrow: Kubbaleysir · Kennari · Skeiðklukka
+  title: "Sýndu honum kubbinn.<br>Hann sýnir þér leiðina."
+  tagline: Förunautur 3x3 kubbsins sem leysir, kennir og þjálfar.
+  lede: "Beindu myndavélinni að hvaða ruglaða 3x3 kubbi sem er. {app} les hvern límmiða, finnur lausn á um 20 hreyfingum á augabragði og spilar hana í 3D, einn snúning í einu. Þegar þú vilt leysa kubbinn upp á eigin spýtur kennir hann þér hvernig."
+  free_note: "Alltaf ókeypis að leysa · Engar auglýsingar · Enginn aðgangur"
+  cube_label: "Lifandi 3D kubbur: hann ruglar sjálfan sig og {app} leysir hann"
+  status_solved: Leystur
+  status_scrambling: Ruglaður
+  status_scrambled: "Ruglaður. Leita að lausn…"
+  status_solving: "Leysi á {n} hreyfingum"
+  drag_hint: Dragðu til að snúa kubbnum
+
+numbers:
+  - { value: "≈20 ms", label: "að finna lausn á 21 hreyfingu eða færri" }
+  - { value: "4", label: "aðferðir kenndar í 3D" }
+  - { value: "6", label: "þrautir leystar, frá 2x2 upp í 5x5" }
+  - { value: "61", label: "tungumál" }
+  - { value: "0", label: "auglýsingar, aðgangar eða áskriftir" }
+
+scan:
+  eyebrow: Skanna
+  title: Sex hliðar. Hver límmiði. Engar getgátur.
+  intro: "Fylltu ferninginn á skjánum með einni hlið kubbsins. {app} finnur límmiðana, bíður þar til þú heldur kyrru fyrir og tekur hliðina sjálfkrafa á meðan lítill 3D kubbur fyllist af hverjum lit sem hann les."
+  steps:
+    - { title: "Sýndu allar hliðar", body: "Byrjaðu á hvaða hlið sem er, hvernig sem hún snýr. Lítill 3D kubbur sýnir í hvaða átt á að snúa næst og hlið sem þegar er skönnuð er aldrei tekin tvisvar. Þetta tekur um tuttugu sekúndur." }
+    - { title: "Litirnir greindir", body: "Allir 54 límmiðarnir eru lesnir saman, svo hlý ljós og dauf birta rugla hann ekki. Þumall yfir einum eða tveimur límmiðum er í lagi: önnur sýn fyllir í eyðurnar." }
+    - { title: "Mistök gripin", body: "Ef kubbur getur ekki verið til segir {app} þér hvers vegna: snúið horn, snúin kantur eða tveir hlutir víxlaðir. Þegar tveir límmiðar virðast víxlaðir víxlar eitt högg þeim aftur." }
+    - { title: "Eða málaðu með hendinni", body: "Engin myndavél við höndina? Pikkaðu litina á kubbinn. Límmiðar sem geta aðeins verið einn litur fyllast sjálfir út, svo þú málar miklu færri en 54." }
+  fix_title: Víxla tveimur límmiðum?
+  fix_body: Ef þessir tveir litir skipta um stað verður þetta alvöru kubbur.
+  fix_action: Víxla þeim
+  fix_dismiss: Laga handvirkt
+  private: "Allt gerist í tækinu þínu. Engin mynd fer nokkurn tíma úr því."
+
+solve:
+  eyebrow: Leysa
+  title: Stysta leiðin heim, sönnuð.
+  intro: "Flestir leysarar láta gott svar nægja. {app} gefur þér strax lausn á 21 hreyfingu eða færri. Með Pro heldur hann áfram þar til hann getur sannað að engin styttri sé til."
+  near_label: Næstum bestun
+  near_detail: "Fundin á um 20 millisekúndum"
+  optimal_label: Sannanlega best
+  optimal_detail: "Sönnun: engin lausn á {n} hreyfingum eða færri"
+  moves: "{n} hreyfingar"
+  same_cube: "Báðar leysa sama alvöru kubbinn, ruglaðan með:"
+  player_title: 3D spilari gerður fyrir hendur
+  player:
+    - "Spila, gera hlé, stíga og skruna, frá hægri yfirferð upp í sexfaldan hraða"
+    - "Snúningar haldast mjúkir á öllum hraða: hægara þýðir einfaldlega lengri hlé milli hreyfinga"
+    - "Haldleiðbeining: hvaða litur snýr að þér og hver er efst"
+    - "Leystu stig fyrir stig með Beginner, CFOP, Roux eða ZZ, með Pro"
+    - "Deildu lausninni með vini með einu pikki"
+
+learn:
+  eyebrow: Læra
+  title: Frá fyrstu lausn niður fyrir 20 sekúndur.
+  intro: "Veldu aðferð og horfðu á hana leysa nákvæmlega kubbinn hér fyrir ofan, stig fyrir stig. Í appinu er hvert stig gagnvirk 3D kennslustund með nýrri æfingastöðu í hvert skipti og henni lýkur með prófpunkti: skannaðu þinn eigin kubb og sjáðu hvort þú hafir náð þessu."
+  play: Spila þessa aðferð
+  playing: Spila…
+  total: "{n} hreyfingar alls"
+  stage_moves: "{n} hreyfingar"
+  stage_skip: Sleppa
+  methods:
+    beginner: { name: Beginner, tag: "Ókeypis · Lag fyrir lag, sjö skref", blurb: "Klassíska fyrsta lausnin: kross, fyrsta lagið, miðkantarnir og svo síðasta lagið með fáeinum stuttum reikniritum sem þú endurtekur." }
+    cfop: { name: CFOP, tag: "Pro · Staðall hraðkubbara", blurb: "Kross, svo fjögur F2L-pör og loks OLL og PLL úr safninu með öllum 78 tilvikunum. Aðferðin sem flestir bestu hraðkubbarar nota." }
+    roux: { name: Roux, tag: "Pro · Blokkir og M-sneiðin", blurb: "Tvær hliðarblokkir, hornin með CMLL og svo síðustu sex kantarnir með M- og U-snúningum einum saman. Fáar hreyfingar, fáir snúningar á kubbnum." }
+    zz: { name: ZZ, tag: "Pro · Fyrst stefna, svo hraði", blurb: "Lagaðu stefnu allra kanta strax í upphafi og byggðu svo báðar hliðar með R, U og L einum saman. Síðasta lagið byrjar alltaf með kantana rétt snúna." }
+  stages:
+    cross: Kross
+    f2l: "F2L-par"
+    oll: OLL
+    pll: PLL
+    auf: Síðasti snúningur
+    first_corner: Horn fyrsta lags
+    middle_edge: Kantur miðlags
+    ll_cross: Kross síðasta lags
+    ll_orient: Snúa hornum
+    ll_corners: Raða hornum
+    ll_edges: Raða köntum
+    eoline: EOLine
+    first_block: Fyrsta blokk
+    second_block: Önnur blokk
+    cmll: CMLL
+    lse: Síðustu sex kantarnir
+  extras:
+    - { title: "Leystu hann með mér", body: "Hefurðu aldrei leyst kubb? {app} leiðir þig í gegnum þinn eigin kubb með byrjendaaðferðinni, eitt stutt skref í einu, og spyr „Lítur kubburinn þinn svona út?“ á leiðinni. Fór eitthvað úrskeiðis? Skannaðu hann aftur og haltu áfram." }
+    - { title: "Athuga kubbinn minn", body: "Fastur á miðri leið? Skannaðu hann og kennarinn segir þér á hvaða skrefi þú ert og hvað á að gera næst." }
+    - { title: "Öll reiknirit", body: "F2L, OLL og PLL, auk tveggja þrepa safnanna. Hvert tilvik sýnir hvernig á að þekkja það, hvað það gerir og aðrar leiðir til að leysa það, með æfingu. Merktu þau í námi eða lærð." }
+
+train:
+  eyebrow: Æfa
+  title: Allt sem hraðkubbari þarf.
+  intro: "Skeiðklukkan, framfarirnar og æfingarnar, allt á einum stað."
+  streak: "12 daga runa"
+  items:
+    - { title: "Keppnisklukka", body: "Haltu, slepptu, leystu. Valfrjáls 15 sekúndna skoðun með sjálfvirku +2 og DNF, og bilstöngin virkar líka." }
+    - { title: "Runur og persónuleg met", body: "Ao5, Ao12 og metin þín, æfingaruna sem fyrirgefur einn dag sem þú missir úr í viku, og afrek frá fyrstu lausn niður fyrir 20 sekúndur." }
+    - { title: "Ruglanir með slembistöðu", body: "Sanngjarnar ruglanir eins og í keppnum, ný eftir hverja lausn." }
+    - { title: "Kubbur dagsins", body: "Ein rugling fyrir alla á hverjum degi. Taktu tímann og sjáðu hvar þú stendur á stigatöflu Game Center." }
+    - { title: "Reikniritaþjálfi", body: "Horfðu á hvert tilvik einu sinni og rifjaðu það svo upp með færri vísbendingum í hvert skipti. Tilvik sem þú klikkar á koma fyrr aftur." }
+    - { title: "Þekktu tilvikið", body: "Sjáðu síðasta lag, nefndu tilvikið. Hröð greining sparar meiri tíma en fljótar hendur." }
+    - { title: "Æfa tilvik", body: "Slembitilvik úr safni, hvert frá slembihlið. Þekktu það, leystu það, taktu tímann." }
+    - { title: "Blindmemo", body: "Leggðu stafina á minnið og rifjaðu þá svo upp með kubbinn falinn." }
+
+smart:
+  badge: Beta
+  title: Snjallkubbar
+  body: "Tengdu Bluetooth-snjallkubb og hann snýst á skjánum um leið og þú snýrð honum. Fylgdu ruglingunni hreyfingu fyrir hreyfingu, klukkan fer í gang við fyrsta snúning og hver lausn vistast með endursýningu, skrefum og snúningum á sekúndu. Hluti af Pro."
+  works_with: Gert fyrir
+  brands: "GAN (gen 2–4), MoYu AI og MoYu32, QiYi, Giiker og GoCube"
+  beta: "Stuðningur við snjallkubba er glænýr og hefur ekki enn verið prófaður á alvöru kubbum. Ef kubburinn þinn tengist ekki eða missir af snúningi skaltu pikka á Senda ábendingu í appinu: hún inniheldur það sem kubburinn sagði, svo við getum lagað þetta fljótt."
+  feedback: "Prófaðir þú þinn kubb? Segðu okkur hvernig gekk"
+
+puzzles:
+  eyebrow: Fleiri þrautir
+  title: Ekki bara 3x3.
+  intro: "Sláðu inn ruglingu, veldu slembiruglingu eða málaðu þrautina eins og þín lítur út og horfðu svo á hana leysast hreyfingu fyrir hreyfingu. Hver þraut hefur sína eigin skeiðklukku og lotu. Hluti af Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Stysta mögulega lausn, aldrei fleiri en 11 hreyfingar." }
+    - { key: "4", name: "4x4", body: "Ekki sú stysta en alltaf rétt: fyrst hornin, svo miðjurnar og loks kantarnir." }
+    - { key: "5", name: "5x5", body: "Sama örugga leiðin og á 4x4, sama hversu ruglaður hann er." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Stysta mögulega lausn, með toppum og öllu." }
+    - { key: "skewb", name: "Skewb", body: "Stysta mögulega lausn, aldrei fleiri en 11 hreyfingar." }
+
+looks:
+  eyebrow: Gerðu hann að þínum
+  title: Kubbur sem lítur vel út.
+  intro: "Hver biti er mótaður með ávölum brúnum og upphleyptum límmiðum og hver snúningur hefur örlitla þyngd. Veldu útlitið sem þér líkar. Með Pro geturðu líka valið þína eigin límmiðaliti."
+  styles:
+    - { key: studio, name: Stúdíó, body: "Svart plast og satínlímmiðar, eins og á klassískum kubbi" }
+    - { key: speed, name: Án límmiða, body: "Ávalar flísar úr skæru plasti, eins og á hraðkubbi" }
+    - { key: toon, name: Teiknimynd, body: "Djarfir, flatir litir með gljáa" }
+    - { key: gel, name: Gel, body: "Hlaupkenndir límmiðar í litum {app}" }
+
+pricing:
+  eyebrow: Verð
+  title: Það er ókeypis að leysa. Alltaf.
+  intro: "Engar auglýsingar, enginn aðgangur og engin áskrift. Pro er ein kaup sem opna allt hitt, á öllum tækjum sem þú átt, fyrir alla fjölskylduna."
+  free_name: Ókeypis
+  free_price: "{free_price}"
+  free_items:
+    - "Myndavélarskönnun og málun með hendinni"
+    - "Lausnir á 21 hreyfingu eða færri, í 3D"
+    - "Leystu hann með mér og Beginner-námskeiðið"
+    - "Allt reikniritasafnið og tveggja þrepa þjálfarar"
+    - "Skeiðklukka, Kubbur dagsins, runur og persónuleg met"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Kynningarverð, svo {pro_price_later}. Ein kaup, þín til frambúðar."
+  pro_items:
+    - "Sannanlega bestar lausnir"
+    - "Leystu stig fyrir stig með Beginner, CFOP, Roux eða ZZ"
+    - "CFOP-, Roux- og ZZ-námskeið og allir þjálfarar"
+    - "Línurit, markmið og saga Kubbs dagsins"
+    - "2x2, 4x4, 5x5, Pyraminx og Skewb"
+    - "Snjallkubbar (Beta) og þínir eigin límmiðalitir"
+  family: Fjölskyldudeiling innifalin
+
+faq:
+  eyebrow: Spurt og svarað
+  title: Góðar spurningar
+  items:
+    - q: "Er virkilega ókeypis að leysa?"
+      a: "Já. Skönnun, málun, lausnir og 3D spilarinn eru ókeypis án takmarkana, auglýsinga og aðgangs. Pro bætir við bestu lausnum, aðferðalausnum, framhaldsnámskeiðum og þjálfurum, línuritum, öðrum þrautum og snjallkubbum."
+    - q: "Virkar hann með kubbnum mínum?"
+      a: "Með hvaða venjulegum 3x3 sem er með sex ólíkum litum. Litirnir eru lesnir á öllum sex hliðunum saman, svo lýsing og litbrigði plastsins rugla hann ekki. Á kubbi án límmiða skaltu pikka á lokarann fyrir hverja hlið, því engar svartar línur eru milli litanna fyrir {app} að finna. Þú getur alltaf málað hann með hendinni í staðinn."
+    - q: "Hvað þýðir bestun?"
+      a: "Hægt er að leysa hverja 3x3 stöðu á 20 hreyfingum eða færri. {app} finnur lausn á 21 hreyfingu eða færri á millisekúndum. Bestunarhamur Pro leitar svo þar til hann sannar að engin styttri lausn sé til. Hann er undirbúinn einu sinni í tækinu þínu, sem tekur nokkrar mínútur."
+    - q: "Þarf ég nettengingu?"
+      a: "Nei. Skönnun, lausnir, námskeiðin og skeiðklukkan keyra í tækinu þínu og myndirnar þínar fara aldrei úr því. Aðeins stigatafla Kubbs dagsins fer á netið."
+    - q: "Hvaða snjallkubbar eru studdir?"
+      a: "{app} er gert fyrir snjallkubba frá GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker og GoCube. Stuðningurinn er í beta: hann hefur ekki verið prófaður á alvöru kubbum, svo ef þinn hagar sér illa skaltu senda ábendingu úr appinu og við lögum það."
+    - q: "Á hvaða tækjum virkar það?"
+      a: "iPhone og iPad með iOS 18 eða nýrra, Mac með macOS 15 eða nýrra og Android-símum og spjaldtölvum. Snjallkubbar og hinar þrautirnar koma fyrst á iPhone, iPad og Mac. Keyptu Pro einu sinni í App Store og það virkar á iPhone, iPad og Mac."
+    - q: "Kennir það mér eða leysir það bara fyrir mig?"
+      a: "Hvort tveggja. Lausnarhamurinn sýnir stutta leið. Leystu hann með mér leiðir þig skref fyrir skref í gegnum þinn eigin kubb. Námskeiðin kenna Beginner, CFOP, Roux og ZZ í 3D og Athuga kubbinn minn segir þér hvar þú ert í þinni eigin lausn."
+
+cta:
+  title: Taktu upp kubbinn.
+  body: "{app} er ókeypis á iPhone, iPad, Mac og Android."
+
+footer:
+  privacy: Persónuvernd
+  support: Aðstoð
+  more_by: Fleiri forrit
+  copyright: "© {year} {developer}"
+  trademark: "{app} er ekki tengt neinu vörumerki þrautakubba og er ekki samþykkt af þeim."
+
+privacy:
+  title: Persónuvernd
+  meta_description: "{app} þarf engan aðgang, les kubbinn í tækinu þínu og hleður aldrei upp myndum. Hér er nákvæmlega hvað það safnar og hvers vegna."
+  updated: "Síðast uppfært {date}"
+  contact: 'Spurningar um persónuvernd? Notaðu <a href="{support_url}#contact">aðstoðarformið</a>.'
+  body: |
+    <p>{app} er gert af einum sjálfstæðum forritara. Það er byggt þannig að það þarf sem minnst af gögnunum þínum.</p>
+    <h2>Enginn aðgangur, engum myndum hlaðið upp</h2>
+    <p>Þú skráir þig aldrei inn. Þegar þú skannar kubb eru myndavélarmyndirnar greindar í tækinu þínu og síðan fargað. Þær eru aldrei vistaðar eða sendar neitt.</p>
+    <h2>Hvað helst í tækinu þínu</h2>
+    <p>Lausnartímar þínir, lotur, runur, framvinda námskeiða og stillingar eru geymd í tækinu þínu.</p>
+    <h2>Game Center</h2>
+    <p>Ef þú notar Game Center á Apple-tæki eru tímar þínir í Kubbi dagsins sendir á stigatöfluna undir Game Center-nafninu þínu. Apple sér um það.</p>
+    <h2>Nafnlausar notkunartölur</h2>
+    <p>{app} notar TelemetryDeck til að telja nafnlaust hvernig eiginleikar eru notaðir (til dæmis hversu margar lausnir voru hafnar). Það sendir engar persónuupplýsingar, engin tækjaauðkenni sem gætu auðkennt þig og ekkert um myndir af kubbnum þínum.</p>
+    <h2>Skilaboð til aðstoðar</h2>
+    <p>Ef þú skrifar til okkar í gegnum aðstoðarformið á þessari síðu eða í appinu eru skilaboðin þín, öll skjöl sem þú hengir við og netfangið sem þú gefur upp (ef eitthvað) send með tölvupósti til forritarans svo við getum svarað. Skilaboð úr appinu innihalda einnig útgáfu appsins, gerð tækis, kerfisútgáfu og tungumál, til að hjálpa við vandamál. Ekkert annað er sent.</p>
+    <h2>Hrunskýrslur</h2>
+    <p>Ef appið hrynur er skýrsla með tæknilegum upplýsingum um hrunið send til Sentry svo hægt sé að laga villuna. Hún inniheldur engar persónuupplýsingar.</p>
+    <h2>Kaup</h2>
+    <p>Pro er keypt í App Store eða Google Play. Forritarinn sér aldrei greiðsluupplýsingarnar þínar.</p>
+    <h2>Snjallkubbar</h2>
+    <p>Bluetooth er aðeins notað til að tala við snjallkubb sem þú velur að tengja. Engin staðsetning er send. Ef þú sendir ábendingu um snjallkubba inniheldur hún skilaboðin sem kubburinn sendi, svo við getum fengið hann til að virka.</p>
+    <h2>Börn</h2>
+    <p>{app} safnar engum persónuupplýsingum frá neinum, ekki heldur börnum.</p>
+
+support:
+  title: Aðstoð
+  meta_description: "Hjálp með {app}: skönnunarráð, kaup og hvernig á að hafa samband."
+  intro: "Spurningar, hugmyndir eða kubbur sem skannast ekki? Hafðu samband og forritarinn svarar þér."
+  contact_title: Hafa samband
+  tips_title: Skönnunarráð
+  tips:
+    - "Fylltu ferninginn á skjánum með einni hlið og haltu kyrru fyrir: hliðin er tekin sjálfkrafa."
+    - "Á kubbi án límmiða skaltu pikka á lokarahnappinn fyrir hverja hlið."
+    - "Jöfn birta virkar best: forðastu skært ljós sem speglast í límmiðunum."
+    - "Ef límmiði er rangur skaltu pikka á hann og breyta honum áður en þú leysir."
+  restore_title: Endurheimta Pro
+  restore_body: "Opnaðu flipann Þú í appinu, svo Pro, og pikkaðu á Endurheimta kaup. Á Apple-tækjum virkar Pro líka fyrir alla í fjölskylduhópnum þínum."
+  form:
+    kind: "Um hvað er þetta?"
+    kind_question: Spurning
+    kind_bug: Vandamál
+    kind_idea: Hugmynd
+    name: "Nafn (valfrjálst)"
+    email: Netfang
+    message: Skilaboð
+    message_hint: "Hvað gerðist, hvaða tæki þú notar og hvað þú bjóst við. Mynd af kubbnum hjálpar í spurningum um skönnun."
+    files: "Myndir eða skjöl (valfrjálst)"
+    files_add: "Bæta við skjölum"
+    files_drop: "eða slepptu þeim hér"
+    files_hint: "Allt að 5 skjöl, 10 MB samtals: myndir, skjámyndir, skjáupptökur eða PDF-skjöl."
+    files_remove: Fjarlægja
+    send: Senda skilaboð
+    sending: Sendi…
+    privacy: "Netfangið þitt er aðeins notað til að svara þér."
+    sent: "Takk, skilaboðin þín eru á leiðinni."
+    sent_body: "Þú færð svar í tölvupósti, venjulega innan nokkurra daga."
+    again: Senda önnur skilaboð
+    err_required: "Fylltu út netfangið þitt og skilaboð."
+    err_email: "Netfangið lítur ekki rétt út."
+    err_big: "Það er of mikið: allt að 5 skjöl, 10 MB samtals."
+    err_type: "Ekki er hægt að hengja við svona skjal. Myndir, myndbönd, PDF, texti og zip-skrár eru í lagi."
+    err_captcha: "Við gátum ekki staðfest að þú sért manneskja. Reyndu aftur."
+    err_rate: "Of mörg skilaboð í einu. Bíddu í mínútu og reyndu aftur."
+    err_failed: "Ekki tókst að senda skilaboðin. Reyndu aftur eftir smástund."
+    err_offline: "Þú virðist vera án nettengingar. Athugaðu tenginguna og reyndu aftur."
+
+notfound:
+  title: Síða fannst ekki
+  body: "Þessi síða er ekki til. Hún gæti hafa verið færð."
+  home: Aftur á forsíðu

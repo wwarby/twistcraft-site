@@ -1,0 +1,291 @@
+# Čeština. Zrcadlí klíče z en.yml; přeložené jsou jen hodnoty.
+# Zástupné symboly ({app}, {pro_price} …) a značky (<br>, <em>) zůstávají beze změny.
+# Notace kostky (R, U', F2), názvy algoritmů a metod (OLL, PLL, CMLL, CFOP, Roux, ZZ) zůstávají.
+
+meta:
+  locale: cs_CZ
+  title: "{app}: řešič kostky 3x3 s kamerou, výuka a časovač"
+  description: "Naskenujte kostku a sledujte, jak se ve 3D složí zhruba na 20 tahů. Naučte se Beginner, CFOP, Roux a ZZ a trénujte s profi časovačem. Zdarma, bez reklam."
+  og_title: "{app} · Ukažte jí kostku. Ona ukáže cestu."
+  og_description: "Namiřte kameru na zamíchanou kostku 3x3 a uvidíte krátké řešení ve 3D. Pak se naučte metody a trénujte jako rychlostní skládači. Skládání je navždy zdarma."
+  og_image_alt: "Hlavolamová kostka s horní vrstvou uprostřed otočení a fialovou září vycházející ze štěrbiny"
+
+nav:
+  skip: Přeskočit na obsah
+  home: "{app}, domů"
+  sections: Sekce
+  scan: Skenování
+  solve: Řešení
+  learn: Učení
+  train: Trénink
+  puzzles: Hlavolamy
+  pricing: Ceny
+  faq: Časté dotazy
+  get: Stáhnout
+
+store:
+  badge_alt: Stáhnout v App Store
+  badge_alt_play: Stáhnout z Google Play
+  platform: Pro iPhone, iPad, Mac a Android
+  language: Jazyk
+
+hero:
+  eyebrow: Řešič kostky · Výuka · Časovač
+  title: "Ukažte jí kostku.<br>Ona ukáže cestu."
+  tagline: Parťák pro kostku 3x3, který skládá, učí i trénuje.
+  lede: "Namiřte kameru na libovolnou zamíchanou kostku 3x3. {app} přečte každou nálepku, během okamžiku najde řešení zhruba na 20 tahů a přehraje ho ve 3D, tah po tahu. A když ji chcete složit sami, naučí vás to."
+  free_note: "Skládání je navždy zdarma · Bez reklam · Bez účtu"
+  cube_label: "Živá 3D kostka: sama se zamíchá a pak ji {app} složí"
+  status_solved: Složeno
+  status_scrambling: Míchání
+  status_scrambled: "Zamícháno. Hledám řešení…"
+  status_solving: "Skládání na {n} tahů"
+  drag_hint: Tažením kostku otáčejte
+
+numbers:
+  - { value: "≈20 ms", label: "na nalezení řešení o 21 tazích nebo méně" }
+  - { value: "4", label: "metody vyučované ve 3D" }
+  - { value: "6", label: "hlavolamů k vyřešení, od 2x2 po 5x5" }
+  - { value: "61", label: "jazyků" }
+  - { value: "0", label: "reklam, účtů ani předplatných" }
+
+scan:
+  eyebrow: Skenování
+  title: Šest stěn. Každá nálepka. Žádné hádání.
+  intro: "Zaplňte čtverec na obrazovce jednou stěnou kostky. {app} najde nálepky, počká, až budete držet klidně, a stěnu sejme sama. Malá 3D kostka mezitím vyplňuje každou přečtenou barvu."
+  steps:
+    - { title: "Ukažte všechny stěny", body: "Začněte libovolnou stěnou, jakkoli otočenou. Malá 3D kostka ukazuje, kterým směrem kostku otočit dál, a stěna, kterou už zná, se nesnímá dvakrát. Zabere to asi dvacet sekund." }
+    - { title: "Barvy bez starostí", body: "Všech 54 nálepek se čte společně, takže teplé lampy ani šero v místnosti aplikaci nezmátnou. Palec přes jednu dvě nálepky nevadí: doplní je další pohled." }
+    - { title: "Chyby se chytí", body: "Pokud taková kostka nemůže existovat, {app} řekne proč: překroucený roh, otočená hrana, prohozené dva kousky. A když vypadají prohozeně dvě nálepky, jedno klepnutí je vrátí." }
+    - { title: "Nebo ji obarvěte ručně", body: "Nemáte po ruce kameru? Naklepejte barvy na kostku. Nálepky, které mohou mít jen jednu barvu, se doplní samy, takže jich obarvíte mnohem méně než 54." }
+  fix_title: Prohodit dvě nálepky?
+  fix_body: Když tyto dvě barvy prohodíte, bude z toho skutečná kostka.
+  fix_action: Prohodit
+  fix_dismiss: Upravím sám
+  private: "Všechno se děje ve vašem zařízení. Žádná fotka z něj neodejde."
+
+solve:
+  eyebrow: Řešení
+  title: Nejkratší cesta domů, s důkazem.
+  intro: "Většina řešičů skončí u dobrého výsledku. {app} vám hned dá řešení o 21 tazích nebo méně. S Pro hledá dál, dokud neprokáže, že nic kratšího neexistuje."
+  near_label: Téměř optimální
+  near_detail: "Nalezeno zhruba za 20 milisekund"
+  optimal_label: Dokázaně optimální
+  optimal_detail: "Důkaz: žádné řešení o {n} tazích nebo méně"
+  moves: "{n} tahů"
+  same_cube: "Obě řešení platí pro stejnou skutečnou kostku, zamíchanou takto:"
+  player_title: 3D přehrávač stvořený pro ruce
+  player:
+    - "Přehrávání, pauza, krok a posun v čase, od pomalého výkladu po šestinásobnou rychlost"
+    - "Otáčení zůstává plynulé při každé rychlosti: pomalejší znamená jen delší pauzy mezi tahy"
+    - "Průvodce držením: která barva míří k vám a která je nahoře"
+    - "S Pro složíte kostku fázi po fázi metodou Beginner, CFOP, Roux nebo ZZ"
+    - "Řešení pošlete kamarádovi jediným klepnutím"
+
+learn:
+  eyebrow: Učení
+  title: Od prvního složení pod 20 sekund.
+  intro: "Vyberte metodu a sledujte, jak fázi po fázi složí právě tu kostku výše. V aplikaci je každá fáze interaktivní 3D lekce s pokaždé novou cvičnou pozicí a končí kontrolním bodem: naskenujte vlastní kostku a uvidíte, jestli to máte."
+  play: Přehrát tuto metodu
+  playing: Přehrává se…
+  total: "Celkem {n} tahů"
+  stage_moves: "{n} tahů"
+  stage_skip: Přeskočit
+  methods:
+    beginner: { name: Beginner, tag: "Zdarma · Vrstvu po vrstvě, sedm kroků", blurb: "Klasické první složení: kříž, první vrstva, prostřední hrany a pak poslední vrstva pomocí několika krátkých algoritmů, které opakujete." }
+    cfop: { name: CFOP, tag: "Pro · Standard rychlostního skládání", blurb: "Kříž, pak čtyři páry F2L a nakonec OLL a PLL z úplné knihovny 78 případů. Metoda, kterou používá většina špičkových skládačů." }
+    roux: { name: Roux, tag: "Pro · Bloky a vrstva M", blurb: "Dva boční bloky, rohy pomocí CMLL a posledních šest hran jen tahy M a U. Málo tahů, málo přehmatů." }
+    zz: { name: ZZ, tag: "Pro · Nejdřív orientace, pak rychlost", blurb: "Hned na začátku zorientujete každou hranu a pak postavíte obě strany jen tahy R, U a L. Poslední vrstva vždy začíná se zorientovanými hranami." }
+  stages:
+    cross: Kříž
+    f2l: "Pár F2L"
+    oll: OLL
+    pll: PLL
+    auf: Poslední otočení
+    first_corner: Roh první vrstvy
+    middle_edge: Hrana prostřední vrstvy
+    ll_cross: Kříž poslední vrstvy
+    ll_orient: Orientace rohů
+    ll_corners: Umístění rohů
+    ll_edges: Umístění hran
+    eoline: EOLine
+    first_block: První blok
+    second_block: Druhý blok
+    cmll: CMLL
+    lse: Posledních šest hran
+  extras:
+    - { title: "Složte ji se mnou", body: "Ještě jste žádnou nesložili? {app} vás provede vaší vlastní kostkou metodou pro začátečníky, po krátkých krocích, a cestou se ptá: „Vypadá vaše kostka takhle?“ Někde jste se spletli? Naskenujte ji znovu a pokračujte." }
+    - { title: "Zkontrolovat kostku", body: "Uvízli jste v půlce? Naskenujte ji a výuka vám řekne, v jakém kroku jste a co dělat dál." }
+    - { title: "Každý algoritmus", body: "F2L, OLL a PLL plus sady pro dva pohledy. U každého případu uvidíte, jak ho poznat, co dělá a jaké jsou další způsoby řešení, a můžete si ho procvičit. Označte si je jako učím se nebo umím." }
+
+train:
+  eyebrow: Trénink
+  title: Všechno, po čem rychlostní skládač sáhne.
+  intro: "Časovač, váš pokrok a cvičení na jednom místě."
+  streak: "Série 12 dní"
+  items:
+    - { title: "Soutěžní časovač", body: "Podržte, pusťte, skládejte. Volitelná 15sekundová prohlídka s automatickým +2 a DNF a funguje i mezerník." }
+    - { title: "Série a osobní rekordy", body: "Ao5, Ao12 a vaše nejlepší časy, série tréninku, která odpustí jeden vynechaný den v týdnu, a úspěchy od prvního složení po čas pod 20 sekund." }
+    - { title: "Zamíchání náhodného stavu", body: "Spravedlivá zamíchání jako na soutěžích, po každém složení nové." }
+    - { title: "Kostka dne", body: "Každý den jedno zamíchání pro všechny. Změřte si čas a podívejte se, kde jste v žebříčku Game Center." }
+    - { title: "Trenér algoritmů", body: "Každý případ si jednou prohlédněte a pak ho vybavujte s čím dál menší nápovědou. Případy, které nezvládnete, se vracejí dřív." }
+    - { title: "Poznej případ", body: "Uvidíte poslední vrstvu, pojmenujete případ. Rychlé poznání ušetří víc času než rychlé ruce." }
+    - { title: "Trénink případů", body: "Náhodné případy ze sady, každý z náhodné strany. Poznejte ho, vyřešte ho, změřte si čas." }
+    - { title: "Memo naslepo", body: "Zapamatujte si písmena a pak je vybavte se skrytou kostkou." }
+
+smart:
+  badge: Beta
+  title: Chytré kostky
+  body: "Připojte chytrou kostku přes Bluetooth a na obrazovce se otáčí tak, jak ji otáčíte vy. Sledujte zamíchání krok za krokem, čas se spustí prvním otočením a každé složení se uloží se záznamem, kroky a počtem otočení za sekundu. Součást Pro."
+  works_with: Vytvořeno pro
+  brands: "GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube"
+  beta: "Podpora chytrých kostek je úplně nová a na skutečných kostkách se ještě nezkoušela. Pokud se ta vaše nepřipojí nebo vynechá otočení, klepněte v aplikaci na Poslat zpětnou vazbu: přiloží, co vaše kostka hlásila, takže to rychle opravíme."
+  feedback: "Zkusili jste to se svou kostkou? Napište nám, jak to dopadlo"
+
+puzzles:
+  eyebrow: Další hlavolamy
+  title: Nejen kostka 3x3.
+  intro: "Zadejte zamíchání, vyberte náhodné nebo hlavolam obarvěte, aby vypadal jako ten váš, a sledujte, jak se skládá tah po tahu. Každý hlavolam má vlastní časovač a vlastní sérii. Součást Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Nejkratší možné řešení, nikdy víc než 11 tahů." }
+    - { key: "4", name: "4x4", body: "Ne nejkratší, ale vždy správné: nejdřív rohy, pak středy, nakonec hrany." }
+    - { key: "5", name: "5x5", body: "Stejně jistým postupem jako 4x4, ať je zamíchaná jakkoli." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Nejkratší možné řešení, včetně špiček." }
+    - { key: "skewb", name: "Skewb", body: "Nejkratší možné řešení, nikdy víc než 11 tahů." }
+
+looks:
+  eyebrow: Udělejte si ji po svém
+  title: Kostka, která vypadá k světu.
+  intro: "Každý kousek je vymodelovaný se zaoblenými hranami a vystouplými nálepkami a každé otočení má svou váhu. Vyberte si vzhled, který se vám líbí. S Pro si nastavíte i vlastní barvy nálepek."
+  styles:
+    - { key: studio, name: Studio, body: "Černý plast a saténové nálepky jako u klasické kostky" }
+    - { key: speed, name: Bez nálepek, body: "Zaoblené dlaždice zářivého plastu jako u závodní kostky" }
+    - { key: toon, name: Kreslený, body: "Výrazné plné barvy s lesklým leskem" }
+    - { key: gel, name: Gel, body: "Želé nálepky v barvách {app}" }
+
+pricing:
+  eyebrow: Ceny
+  title: Skládání je zdarma. Navždy.
+  intro: "Žádné reklamy, žádný účet, žádné předplatné. Pro je jediný nákup, který odemkne všechno ostatní, na každém vašem zařízení a pro celou rodinu."
+  free_name: Zdarma
+  free_price: "{free_price}"
+  free_items:
+    - "Skenování kamerou a ruční obarvení"
+    - "Řešení o 21 tazích nebo méně ve 3D"
+    - "Složte ji se mnou a kurz Beginner"
+    - "Celá knihovna algoritmů a trenéři pro dva pohledy"
+    - "Časovač, Kostka dne, série a osobní rekordy"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Úvodní cena, potom {pro_price_later}. Jeden nákup, navždy váš."
+  pro_items:
+    - "Dokázaně optimální řešení"
+    - "Řešení fázi po fázi metodou Beginner, CFOP, Roux nebo ZZ"
+    - "Kurzy CFOP, Roux a ZZ a všichni trenéři"
+    - "Grafy, cíle a historie Kostky dne"
+    - "2x2, 4x4, 5x5, Pyraminx a Skewb"
+    - "Chytré kostky (Beta) a vlastní barvy nálepek"
+  family: Včetně Sdílení v rodině
+
+faq:
+  eyebrow: Časté dotazy
+  title: Dobré otázky
+  items:
+    - q: "Je skládání opravdu zdarma?"
+      a: "Ano. Skenování, obarvování, skládání i 3D přehrávač jsou zdarma, bez omezení, bez reklam a bez účtu. Pro přidává optimální řešení, řešení podle metod, pokročilé kurzy a trenéry, grafy, další hlavolamy a chytré kostky."
+    - q: "Bude fungovat s mou kostkou?"
+      a: "S každou běžnou kostkou 3x3 se šesti odlišnými barvami. Barvy se čtou společně přes všech šest stěn, takže osvětlení ani odstíny plastu aplikaci nezmátnou. U kostky bez nálepek klepněte na spoušť u každé stěny, protože mezi barvami nejsou černé čáry, které by {app} mohla najít. Vždy ji můžete obarvit i ručně."
+    - q: "Co znamená optimální?"
+      a: "Každou pozici kostky 3x3 jde složit na 20 tahů nebo méně. {app} najde řešení o 21 tazích nebo méně během milisekund. Optimální režim v Pro pak hledá, dokud neprokáže, že žádné kratší řešení neexistuje. Ve vašem zařízení se jednorázově připraví, což trvá několik minut."
+    - q: "Potřebuji připojení k internetu?"
+      a: "Ne. Skenování, řešení, kurzy i časovač běží ve vašem zařízení a vaše fotky z něj nikdy neodejdou. Online je jen žebříček Kostky dne."
+    - q: "Které chytré kostky jsou podporované?"
+      a: "{app} je stavěná pro chytré kostky GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube. Podpora je v betě: na skutečných kostkách se ještě nezkoušela, takže pokud se ta vaše chová divně, pošlete z aplikace zpětnou vazbu a opravíme to."
+    - q: "Na kterých zařízeních běží?"
+      a: "Na iPhonu a iPadu s iOS 18 nebo novějším, na Macu s macOS 15 nebo novějším a na telefonech a tabletech s Androidem. Chytré kostky a další hlavolamy přijdou nejdřív na iPhone, iPad a Mac. Pro koupíte v App Store jednou a funguje na iPhonu, iPadu i Macu."
+    - q: "Učí mě, nebo ji jen složí za mě?"
+      a: "Obojí. Režim řešení ukáže krátkou cestu. Složte ji se mnou vás provede vaší vlastní kostkou krok za krokem. Kurzy učí Beginner, CFOP, Roux a ZZ ve 3D a Zkontrolovat kostku vám řekne, kde ve vlastním skládání jste."
+
+cta:
+  title: Vezměte kostku do ruky.
+  body: "{app} je zdarma na iPhonu, iPadu, Macu a Androidu."
+
+footer:
+  privacy: Soukromí
+  support: Podpora
+  more_by: Další aplikace
+  copyright: "© {year} {developer}"
+  trademark: "{app} nemá žádnou spojitost se žádnou značkou hlavolamových kostek ani není jí podporována."
+
+privacy:
+  title: Soukromí
+  meta_description: "{app} nepotřebuje účet, čte vaši kostku ve vašem zařízení a nikdy nenahrává fotky. Tady je přesně, co sbírá a proč."
+  updated: "Naposledy aktualizováno {date}"
+  contact: 'Otázky k soukromí? Použijte <a href="{support_url}#contact">formulář podpory</a>.'
+  body: |
+    <p>{app} vytváří jeden nezávislý vývojář. Je postavená tak, aby potřebovala co nejméně vašich údajů.</p>
+    <h2>Žádný účet, žádné nahrávání fotek</h2>
+    <p>Nikdy se nepřihlašujete. Když skenujete kostku, snímky z kamery se analyzují ve vašem zařízení a pak se zahodí. Nikdy se neukládají ani nikam neposílají.</p>
+    <h2>Co zůstává ve vašem zařízení</h2>
+    <p>Vaše časy, série, rekordy, postup v kurzech a nastavení se uchovávají ve vašem zařízení.</p>
+    <h2>Game Center</h2>
+    <p>Pokud jste v zařízení Apple přihlášeni ke Game Center, vaše časy z Kostky dne se odesílají do jeho žebříčku pod vaším jménem ve Game Center. Zajišťuje to Apple.</p>
+    <h2>Anonymní počty používání</h2>
+    <p>{app} používá TelemetryDeck, aby anonymně počítala, jak se funkce používají (například kolik skládání bylo zahájeno). Neodesílá žádné osobní údaje, žádné identifikátory zařízení, které by vás mohly identifikovat, a nic o fotkách vaší kostky.</p>
+    <h2>Zprávy podpoře</h2>
+    <p>Pokud nám napíšete přes formulář podpory na tomto webu nebo v aplikaci, vaše zpráva, případné přiložené soubory a e-mailová adresa, kterou uvedete (pokud nějakou), se odešlou vývojáři e-mailem, abychom vám mohli odpovědět. Zprávy z aplikace obsahují také verzi aplikace, model zařízení, verzi systému a jazyk, aby se problémy řešily snáz. Nic dalšího se neodesílá.</p>
+    <h2>Zprávy o pádech</h2>
+    <p>Pokud aplikace spadne, odešle se do služby Sentry zpráva s technickými podrobnostmi pádu, aby se chyba dala opravit. Neobsahuje žádné osobní údaje.</p>
+    <h2>Nákupy</h2>
+    <p>Pro se kupuje přes App Store nebo Google Play. Vývojář nikdy nevidí vaše platební údaje.</p>
+    <h2>Chytré kostky</h2>
+    <p>Bluetooth se používá jen ke komunikaci s chytrou kostkou, kterou se sami rozhodnete připojit. Žádná poloha se nesbírá. Pokud pošlete zpětnou vazbu k chytré kostce, obsahuje zprávy, které vaše kostka poslala, abychom ji mohli zprovoznit.</p>
+    <h2>Děti</h2>
+    <p>{app} nesbírá osobní údaje od nikoho, včetně dětí.</p>
+
+support:
+  title: Podpora
+  meta_description: "Pomoc s aplikací {app}: tipy ke skenování, nákupy a jak nás kontaktovat."
+  intro: "Otázky, nápady nebo kostka, která se nechce naskenovat? Ozvěte se a odpoví vám sám vývojář."
+  contact_title: Kontakt
+  tips_title: Tipy ke skenování
+  tips:
+    - "Zaplňte čtverec na obrazovce jednou stěnou a držte klidně: stěna se sejme sama."
+    - "U kostky bez nálepek klepněte na tlačítko spouště u každé stěny."
+    - "Nejlépe funguje rovnoměrné světlo: vyhněte se jasné lampě odrážející se v nálepkách."
+    - "Pokud je některá nálepka špatně, klepnutím ji před řešením změňte."
+  restore_title: Obnovení Pro
+  restore_body: "V aplikaci otevřete kartu Vy, pak Pro a klepněte na Obnovit nákup. V zařízeních Apple funguje Pro i pro všechny ve vaší skupině Sdílení v rodině."
+  form:
+    kind: "O co jde?"
+    kind_question: Otázka
+    kind_bug: Problém
+    kind_idea: Nápad
+    name: "Jméno (nepovinné)"
+    email: E-mail
+    message: Zpráva
+    message_hint: "Co se stalo, jaké zařízení používáte a co jste čekali. U dotazů ke skenování pomůže fotka kostky."
+    files: "Fotky nebo soubory (nepovinné)"
+    files_add: "Přidat soubory"
+    files_drop: "nebo je sem přetáhněte"
+    files_hint: "Nejvýše 5 souborů, celkem 10 MB: fotky, snímky obrazovky, záznamy obrazovky nebo PDF."
+    files_remove: Odebrat
+    send: Odeslat zprávu
+    sending: Odesílá se…
+    privacy: "Váš e-mail slouží jen k odpovědi."
+    sent: "Díky, zpráva už letí."
+    sent_body: "Odpověď dostanete e-mailem, obvykle do pár dní."
+    again: Odeslat další zprávu
+    err_required: "Vyplňte prosím e-mail a zprávu."
+    err_email: "Ta e-mailová adresa nevypadá správně."
+    err_big: "To je moc: nejvýše 5 souborů, celkem 10 MB."
+    err_type: "Tento druh souboru nelze přiložit. Fotky, videa, PDF, text a soubory zip jsou v pořádku."
+    err_captcha: "Nepodařilo se potvrdit, že jste člověk. Zkuste to prosím znovu."
+    err_rate: "Příliš mnoho zpráv najednou. Počkejte prosím minutu a zkuste to znovu."
+    err_failed: "Zprávu se nepodařilo odeslat. Zkuste to prosím za chvíli znovu."
+    err_offline: "Zdá se, že jste offline. Zkontrolujte připojení a zkuste to znovu."
+
+notfound:
+  title: Stránka nenalezena
+  body: "Tato stránka neexistuje. Možná se přesunula."
+  home: Zpět na úvodní stránku

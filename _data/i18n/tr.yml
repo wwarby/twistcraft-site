@@ -1,0 +1,291 @@
+# Türkçe. en.yml anahtarlarını yansıtır; yalnızca değerler çevrilmiştir.
+# Yer tutucular ({app}, {pro_price} …) ve işaretlemeler (<br>, <em>) olduğu gibi kalır.
+# Küp notasyonu (R, U', F2), algoritma ve yöntem adları (OLL, PLL, CMLL, CFOP, Roux, ZZ) olduğu gibi kalır.
+
+meta:
+  locale: tr_TR
+  title: "{app}: Kamerayla Küp Çözücü, Eğitmen ve Zamanlayıcı"
+  description: "3x3 küpünüzü tarayın, yaklaşık 20 hamlede 3D çözülüşünü izleyin. Dört yöntem öğrenin, profesyonel zamanlayıcıyla antrenman yapın. Ücretsiz, reklamsız."
+  og_title: "{app} · Küpü ona gösterin. Yolu o gösterir."
+  og_description: "Kamerayı karışık bir 3x3 küpe tutun ve kısa çözümü 3D olarak görün. Sonra yöntemleri öğrenin ve bir speedcuber gibi antrenman yapın. Çözmek sonsuza dek ücretsiz."
+  og_image_alt: "Üst katmanı yarım dönmüş bir bulmaca küpü, aralıktan mor bir ışık sızıyor"
+
+nav:
+  skip: İçeriğe geç
+  home: "{app} ana sayfa"
+  sections: Bölümler
+  scan: Tara
+  solve: Çöz
+  learn: Öğren
+  train: Antrenman
+  puzzles: Bulmacalar
+  pricing: Fiyat
+  faq: SSS
+  get: İndir
+
+store:
+  badge_alt: App Store'dan indirin
+  badge_alt_play: Google Play'den edinin
+  platform: iPhone, iPad, Mac ve Android için
+  language: Dil
+
+hero:
+  eyebrow: Küp çözücü · Eğitmen · Zamanlayıcı
+  title: "Küpü ona gösterin.<br>Yolu o gösterir."
+  tagline: Çözen, öğreten ve antrenman yaptıran 3x3 küp arkadaşınız.
+  lede: "Kamerayı karışık herhangi bir 3x3 küpe tutun. {app} her çıkartmayı okur, göz açıp kapayana kadar yaklaşık 20 hamlelik bir çözüm bulur ve 3D olarak, tek tek hamleyle oynatır. Kendiniz çözmek istediğinizde nasıl yapılacağını öğretir."
+  free_note: "Çözmek sonsuza dek ücretsiz · Reklam yok · Hesap yok"
+  cube_label: "Canlı bir 3D küp: kendi kendine karışıyor, sonra {app} çözüyor"
+  status_solved: Çözüldü
+  status_scrambling: Karışıyor
+  status_scrambled: "Karıştı. Çözüm aranıyor…"
+  status_solving: "{n} hamlede çözülüyor"
+  drag_hint: Küpü çevirmek için sürükleyin
+
+numbers:
+  - { value: "≈20 ms", label: "içinde 21 veya daha az hamlelik çözüm" }
+  - { value: "4", label: "yöntem, 3D olarak öğretilir" }
+  - { value: "6", label: "bulmaca çözülür, 2x2'den 5x5'e" }
+  - { value: "61", label: "dil" }
+  - { value: "0", label: "reklam, hesap ya da abonelik" }
+
+scan:
+  eyebrow: Tara
+  title: Altı yüz. Her çıkartma. Tahmin yok.
+  intro: "Ekrandaki kareyi küpünüzün bir yüzüyle doldurun. {app} çıkartmaları bulur, sabit tuttuğunuzu görünce yüzü kendisi alır; bu sırada küçük bir 3D küp okuduğu her renkle dolar."
+  steps:
+    - { title: "Her yüzü gösterin", body: "Herhangi bir yüzle, herhangi bir yönde başlayın. Küçük bir 3D küp sıradaki dönüş yönünü gösterir ve zaten alınmış bir yüz hiçbir zaman iki kez alınmaz. Yaklaşık yirmi saniye sürer." }
+    - { title: "Renkler ayıklanır", body: "54 çıkartmanın hepsi birlikte okunur, bu yüzden sıcak ışıklı lambalar ve loş odalar onu şaşırtmaz. Bir iki çıkartmanın üstündeki başparmak sorun değil: başka bir görünüm onları tamamlar." }
+    - { title: "Hatalar yakalanır", body: "Var olamayacak bir küpte {app} nedenini söyler: bükülmüş bir köşe, ters dönmüş bir kenar, yer değiştirmiş iki parça. İki çıkartmanın yeri değişmiş gibi göründüğünde, tek dokunuşla geri değiştirirsiniz." }
+    - { title: "Ya da elle boyayın", body: "Kamera yakında değil mi? Renkleri küpün üstüne dokunarak girin. Yalnızca tek renk olabilecek çıkartmalar kendiliğinden dolar, böylece 54'ten çok daha azını boyarsınız." }
+  fix_title: İki çıkartmanın yeri değişsin mi?
+  fix_body: Bu iki rengi değiştirmek bunu gerçek bir küp yapar.
+  fix_action: Değiştir
+  fix_dismiss: Kendim düzenleyeyim
+  private: "Her şey cihazınızda olur. Hiçbir fotoğraf cihazınızdan çıkmaz."
+
+solve:
+  eyebrow: Çöz
+  title: Eve giden en kısa yol, kanıtlı.
+  intro: "Çoğu çözücü iyi bir cevapta durur. {app} size hemen 21 veya daha az hamlelik bir çözüm verir. Pro ile, daha kısasının olmadığını kanıtlayana kadar aramaya devam eder."
+  near_label: Neredeyse en iyi
+  near_detail: "Yaklaşık 20 milisaniyede bulundu"
+  optimal_label: En iyi olduğu kanıtlandı
+  optimal_detail: "Kanıt: {n} veya daha az hamlelik çözüm yok"
+  moves: "{n} hamle"
+  same_cube: "İkisi de şu karıştırmayla karışmış aynı gerçek küpü çözer:"
+  player_title: Eller için yapılmış bir 3D oynatıcı
+  player:
+    - "Oynat, duraklat, adım adım ilerle ve kaydır; yavaş bir anlatımdan altı kat hıza kadar"
+    - "Dönüşler her hızda akıcı kalır: yavaş olması yalnızca hamleler arasındaki beklemeyi uzatır"
+    - "Tutma rehberi: hangi renk size bakıyor, hangisi üstte"
+    - "Pro ile aşama aşama çözün: Başlangıç, CFOP, Roux ya da ZZ yöntemiyle"
+    - "Çözümü tek dokunuşla bir arkadaşınızla paylaşın"
+
+learn:
+  eyebrow: Öğren
+  title: İlk çözümden 20 saniyenin altına.
+  intro: "Bir yöntem seçin ve yukarıdaki küpü aşama aşama nasıl çözdüğünü izleyin. Uygulamada her aşama, her seferinde yeni bir alıştırma konumuyla etkileşimli bir 3D derstir ve bir kontrol noktasıyla biter: kendi küpünüzü tarayın ve anlayıp anlamadığınızı görün."
+  play: Bu yöntemi oynat
+  playing: Oynatılıyor…
+  total: "Toplam {n} hamle"
+  stage_moves: "{n} hamle"
+  stage_skip: Atla
+  methods:
+    beginner: { name: Başlangıç, tag: "Ücretsiz · Katman katman, yedi adım", blurb: "Klasik ilk çözüm: bir artı, ilk katman, orta kenarlar, sonra son katman; tekrarladığınız birkaç kısa algoritmayla." }
+    cfop: { name: CFOP, tag: "Pro · Speedcubing'in standardı", blurb: "Artı, ardından dört F2L çifti, sonra 78 durumluk kütüphanenin tamamından OLL ve PLL. En iyi speedcuber'ların çoğunun kullandığı yöntem." }
+    roux: { name: Roux, tag: "Pro · Bloklar ve M dilimi", blurb: "İki yan blok, CMLL ile köşeler, sonra son altı kenar yalnızca M ve U dönüşleriyle. Az hamle, az el değiştirme." }
+    zz: { name: ZZ, tag: "Pro · Önce yönlendir, sonra uç", blurb: "Önce her kenarın yönünü düzeltin, sonra iki tarafı yalnızca R, U ve L ile kurun. Son katman her zaman yönü düzgün kenarlarla başlar." }
+  stages:
+    cross: Artı
+    f2l: "F2L çifti"
+    oll: OLL
+    pll: PLL
+    auf: Son çevirme
+    first_corner: İlk katman köşesi
+    middle_edge: Orta katman kenarı
+    ll_cross: Son katman artısı
+    ll_orient: Köşeleri yönlendir
+    ll_corners: Köşeleri yerleştir
+    ll_edges: Kenarları yerleştir
+    eoline: EOLine
+    first_block: İlk blok
+    second_block: İkinci blok
+    cmll: CMLL
+    lse: Son altı kenar
+  extras:
+    - { title: "Benimle çöz", body: "Hiç çözmediniz mi? {app} sizi kendi küpünüzde başlangıç yöntemiyle, her seferinde kısa bir adımla yönlendirir ve yol boyunca “Küpünüz böyle mi görünüyor?” diye sorar. Yanlış mı gitti? Yeniden tarayın ve devam edin." }
+    - { title: "Küpümü kontrol et", body: "Yarıda mı takıldınız? Tarayın, eğitmen hangi adımda olduğunuzu ve sırada ne yapacağınızı söyler." }
+    - { title: "Tüm algoritmalar", body: "F2L, OLL ve PLL, ayrıca 2-look setleri. Her durum nasıl fark edileceğini, ne yaptığını ve çözmenin diğer yollarını, bir alıştırmayla birlikte gösterir. Onları öğreniliyor ya da öğrenildi diye işaretleyin." }
+
+train:
+  eyebrow: Antrenman
+  title: Bir speedcuber'ın ihtiyacı olan her şey.
+  intro: "Zamanlayıcı, ilerlemeniz ve alıştırmalar, hepsi bir arada."
+  streak: "12 günlük seri"
+  items:
+    - { title: "Yarışma zamanlayıcısı", body: "Basılı tutun, bırakın, çözün. İsteğe bağlı 15 saniyelik gözlem; otomatik +2 ve DNF ile. Boşluk tuşu da çalışır." }
+    - { title: "Seriler ve kişisel rekorlar", body: "Ao5, Ao12 ve rekorlarınız, haftada bir kaçırılan günü bağışlayan bir antrenman serisi ve ilk çözümden 20 saniyenin altına kadar başarılar." }
+    - { title: "Rastgele durumlu karıştırmalar", body: "Yarışmalardakiler gibi adil karıştırmalar, her çözümden sonra yenisi." }
+    - { title: "Günün Küpü", body: "Her gün herkes için tek bir karıştırma. Süre tutun, sonra Game Center lider tablosunda nerede olduğunuzu görün." }
+    - { title: "Algoritma antrenörü", body: "Her durumu bir kez izleyin, sonra her seferinde daha az ipucuyla hatırlayın. Kaçırdığınız durumlar daha erken geri gelir." }
+    - { title: "Durumu tanı", body: "Bir son katmana bakın, durumun adını söyleyin. Hızlı tanıma, hızlı ellerden daha çok zaman kazandırır." }
+    - { title: "Durumları çalış", body: "Bir setten rastgele durumlar, her biri rastgele bir yönden. Fark edin, çözün, süre tutun." }
+    - { title: "Körleme memo", body: "Harfleri ezberleyin, sonra küp gizliyken hatırlayın." }
+
+smart:
+  badge: Beta
+  title: Akıllı küpler
+  body: "Bluetooth'lu bir akıllı küp bağlayın; siz çevirdikçe ekranda da döner. Karıştırmayı hamle hamle izleyin, saat ilk dönüşünüzle başlar ve her çözüm tekrar oynatma, adımları ve saniyedeki dönüş sayınızla kaydedilir. Pro'nun bir parçası."
+  works_with: Uyumlu
+  brands: "GAN (2. ile 4. nesil), MoYu AI ve MoYu32, QiYi, Giiker ve GoCube"
+  beta: "Akıllı küp desteği yepyeni ve henüz gerçek küplerde denenmedi. Küpünüz bağlanmazsa ya da bir dönüşü kaçırırsa uygulamada Geri bildirim gönder'e dokunun: küpünüzün ne söylediğini de içerir, böylece hızla düzeltebiliriz."
+  feedback: "Küpünüzle denediniz mi? Nasıl geçtiğini bize anlatın"
+
+puzzles:
+  eyebrow: Daha fazla bulmaca
+  title: Yalnızca 3x3 değil.
+  intro: "Bir karıştırma yazın, rastgele birini seçin ya da bulmacayı sizinkine benzeyecek şekilde boyayın, sonra hamle hamle çözülüşünü izleyin. Her bulmacanın kendi zamanlayıcısı ve oturumu var. Pro'nun bir parçası."
+  items:
+    - { key: "2", name: "2x2", body: "Mümkün olan en kısa çözüm, hiçbir zaman 11 hamleyi geçmez." }
+    - { key: "4", name: "4x4", body: "En kısası değil ama her zaman doğru: önce köşeler, sonra merkezler, sonra kenarlar." }
+    - { key: "5", name: "5x5", body: "4x4'le aynı sağlam yol, ne kadar karışık olursa olsun." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Uçlar dahil, mümkün olan en kısa çözüm." }
+    - { key: "skewb", name: "Skewb", body: "Mümkün olan en kısa çözüm, hiçbir zaman 11 hamleyi geçmez." }
+
+looks:
+  eyebrow: Sizin olsun
+  title: Havasına uygun görünen bir küp.
+  intro: "Her parça yuvarlatılmış kenarlar ve kabarık çıkartmalarla modellenir ve her dönüşün küçük bir ağırlığı vardır. Beğendiğiniz görünümü seçin. Pro ile kendi çıkartma renklerinizi de belirleyin."
+  styles:
+    - { key: studio, name: Stüdyo, body: "Siyah plastik ve saten çıkartmalar, klasik bir küp gibi" }
+    - { key: speed, name: Çıkartmasız, body: "Parlak plastikten yuvarlak karolar, bir hız küpü gibi" }
+    - { key: toon, name: Çizgi film, body: "Parlak bir ışıltıyla canlı düz renkler" }
+    - { key: gel, name: Jel, body: "{app} renklerinde jöle gibi çıkartmalar" }
+
+pricing:
+  eyebrow: Fiyat
+  title: Çözmek ücretsiz. Sonsuza dek.
+  intro: "Reklam yok, hesap yok, abonelik yok. Pro, geri kalan her şeyin kilidini açan tek bir satın alımdır; sahip olduğunuz her cihazda, tüm aileniz için."
+  free_name: Ücretsiz
+  free_price: "{free_price}"
+  free_items:
+    - "Kamerayla tarama ve elle boyama"
+    - "21 veya daha az hamlelik çözümler, 3D olarak"
+    - "Benimle çöz ve Başlangıç kursu"
+    - "Tüm algoritma kütüphanesi ve 2-look antrenörleri"
+    - "Zamanlayıcı, Günün Küpü, seriler ve kişisel rekorlar"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Lansman fiyatı, sonra {pro_price_later}. Tek satın alım, sonsuza dek sizin."
+  pro_items:
+    - "En iyi olduğu kanıtlanmış çözümler"
+    - "Başlangıç, CFOP, Roux ya da ZZ ile aşama aşama çözüm"
+    - "CFOP, Roux ve ZZ kursları ve tüm antrenörler"
+    - "Grafikler, hedefler ve Günün Küpü geçmişiniz"
+    - "2x2, 4x4, 5x5, Pyraminx ve Skewb"
+    - "Akıllı küpler (Beta) ve kendi çıkartma renkleriniz"
+  family: Aile Paylaşımı dahil
+
+faq:
+  eyebrow: SSS
+  title: İyi sorular
+  items:
+    - q: "Çözmek gerçekten ücretsiz mi?"
+      a: "Evet. Tarama, boyama, çözme ve 3D oynatıcı sınırsız, reklamsız ve hesapsız ücretsizdir. Pro; en iyi çözümü, yöntemle çözmeyi, ileri kursları ve antrenörleri, grafikleri, diğer bulmacaları ve akıllı küpleri ekler."
+    - q: "Benim küpümle çalışır mı?"
+      a: "Altı ayrı renge sahip herhangi bir standart 3x3 ile. Renkler altı yüzün hepsinde birlikte okunur, bu yüzden ışık ve plastiğin tonları onu şaşırtmaz. Çıkartmasız bir küpte her yüz için deklanşöre dokunun, çünkü renkler arasında {app}'in bulabileceği siyah çizgiler yoktur. İsterseniz her zaman elle de boyayabilirsiniz."
+    - q: "En iyi çözüm ne demek?"
+      a: "Her 3x3 konumu 20 veya daha az hamlede çözülebilir. {app} milisaniyeler içinde 21 veya daha az hamlelik bir çözüm bulur. Pro'nun en iyi modu ise daha kısasının olmadığını kanıtlayana kadar arar. Cihazınızda bir kez hazırlanır; bu birkaç dakika sürer."
+    - q: "İnternet bağlantısı gerekir mi?"
+      a: "Hayır. Tarama, çözme, kurslar ve zamanlayıcı cihazınızda çalışır ve fotoğraflarınız cihazınızdan çıkmaz. Yalnızca Günün Küpü lider tablosu çevrimiçi olur."
+    - q: "Hangi akıllı küpler destekleniyor?"
+      a: "{app}; GAN (2. ile 4. nesil), MoYu AI ve MoYu32, QiYi, Giiker ve GoCube akıllı küpleri için yapıldı. Destek beta aşamasında: gerçek küplerde henüz denenmedi, bu yüzden sizinki düzgün çalışmazsa uygulamadan geri bildirim gönderin, düzeltelim."
+    - q: "Hangi cihazlarda çalışır?"
+      a: "iOS 18 veya üstü iPhone ve iPad'ler, macOS 15 veya üstü Mac'ler, Android telefonlar ve tabletler. Akıllı küpler ve diğer bulmacalar önce iPhone, iPad ve Mac'e gelir. Pro'yu App Store'dan bir kez satın alın; iPhone'unuzda, iPad'inizde ve Mac'inizde çalışsın."
+    - q: "Bana öğretiyor mu, yoksa yalnızca benim yerime mi çözüyor?"
+      a: "İkisi de. Çöz modu kısa bir yol gösterir. Benimle çöz sizi kendi küpünüzde adım adım yönlendirir. Kurslar Başlangıç, CFOP, Roux ve ZZ'yi 3D olarak öğretir; Küpümü kontrol et ise kendi çözümünüzde neredesiniz söyler."
+
+cta:
+  title: Küpünüzü elinize alın.
+  body: "{app} iPhone, iPad, Mac ve Android'de ücretsiz."
+
+footer:
+  privacy: Gizlilik
+  support: Destek
+  more_by: Daha fazla uygulama
+  copyright: "© {year} {developer}"
+  trademark: "{app}, hiçbir bulmaca küpü markasıyla bağlantılı değildir ve onlar tarafından onaylanmamıştır."
+
+privacy:
+  title: Gizlilik
+  meta_description: "{app} hesap gerektirmez, küpünüzü cihazınızda okur ve fotoğrafları asla yüklemez. Nelerin neden toplandığı burada tam olarak yazıyor."
+  updated: "Son güncelleme: {date}"
+  contact: 'Gizlilikle ilgili sorularınız mı var? <a href="{support_url}#contact">Destek formunu</a> kullanın.'
+  body: |
+    <p>{app}, bağımsız tek bir geliştirici tarafından yapılır. Verilerinize mümkün olduğunca az ihtiyaç duyacak şekilde tasarlanmıştır.</p>
+    <h2>Hesap yok, fotoğraf yüklenmez</h2>
+    <p>Hiçbir zaman oturum açmazsınız. Bir küpü taradığınızda kamera görüntüleri cihazınızda analiz edilir ve ardından atılır. Hiçbir yerde saklanmaz ya da hiçbir yere gönderilmez.</p>
+    <h2>Cihazınızda kalanlar</h2>
+    <p>Çözüm süreleriniz, oturumlarınız, serileriniz, kurs ilerlemeniz ve ayarlarınız cihazınızda tutulur.</p>
+    <h2>Game Center</h2>
+    <p>Bir Apple cihazında Game Center'da oturum açtıysanız, Günün Küpü süreleriniz Game Center adınızla lider tablosuna gönderilir. Bunu Apple yönetir.</p>
+    <h2>Anonim kullanım sayıları</h2>
+    <p>{app}, özelliklerin nasıl kullanıldığını (örneğin kaç çözümün başlatıldığını) anonim olarak saymak için TelemetryDeck kullanır. Kişisel bilgi, sizi tanımlayabilecek cihaz kimlikleri ve küp fotoğraflarınızla ilgili hiçbir şey göndermez.</p>
+    <h2>Destek mesajları</h2>
+    <p>Bu sitedeki ya da uygulamadaki destek formu aracılığıyla bize yazarsanız, mesajınız, eklediğiniz dosyalar ve verdiğiniz e-posta adresi (varsa) yanıt verebilmemiz için geliştiriciye e-postayla iletilir. Uygulamadan gelen mesajlar, sorunlara yardımcı olmak için uygulama sürümünü, cihaz modelini, sistem sürümünü ve dili de içerir. Başka hiçbir şey gönderilmez.</p>
+    <h2>Çökme raporları</h2>
+    <p>Uygulama çökerse, hatanın düzeltilebilmesi için çökmenin teknik ayrıntılarını içeren bir rapor Sentry'ye gönderilir. Kişisel bilgi içermez.</p>
+    <h2>Satın alımlar</h2>
+    <p>Pro, App Store veya Google Play üzerinden satın alınır. Geliştirici ödeme bilgilerinizi hiçbir zaman görmez.</p>
+    <h2>Akıllı küpler</h2>
+    <p>Bluetooth yalnızca bağlamayı seçtiğiniz akıllı küple konuşmak için kullanılır. Konum toplanmaz. Akıllı küp geri bildirimi gönderirseniz, çalışmasını sağlayabilmemiz için küpünüzün gönderdiği mesajlar da içinde yer alır.</p>
+    <h2>Çocuklar</h2>
+    <p>{app}, çocuklar dahil hiç kimseden kişisel bilgi toplamaz.</p>
+
+support:
+  title: Destek
+  meta_description: "{app} için yardım: tarama ipuçları, satın alımlar ve bize nasıl ulaşacağınız."
+  intro: "Sorularınız, fikirleriniz var ya da bir küp taranmıyor mu? Bize ulaşın, geliştiriciden yanıt alırsınız."
+  contact_title: İletişim
+  tips_title: Tarama ipuçları
+  tips:
+    - "Ekrandaki kareyi bir yüzle doldurun ve sabit tutun: yüz kendiliğinden alınır."
+    - "Çıkartmasız bir küpte her yüz için deklanşör düğmesine dokunun."
+    - "Eşit ışık en iyisidir: çıkartmalara yansıyan parlak bir lambadan kaçının."
+    - "Bir çıkartma yanlışsa, çözmeden önce dokunarak değiştirin."
+  restore_title: Pro'yu geri yükleme
+  restore_body: "Uygulamada Sen sekmesini, sonra Pro'yu açın ve Satın Alımı Geri Yükle'ye dokunun. Apple cihazlarında Pro, Aile Paylaşımı grubunuzdaki herkes için de çalışır."
+  form:
+    kind: "Ne hakkında?"
+    kind_question: Soru
+    kind_bug: Sorun
+    kind_idea: Fikir
+    name: "Ad (isteğe bağlı)"
+    email: E-posta
+    message: Mesaj
+    message_hint: "Ne oldu, hangi cihazı kullanıyorsunuz ve ne bekliyordunuz. Tarama sorularında küpünüzün bir fotoğrafı yardımcı olur."
+    files: "Fotoğraflar veya dosyalar (isteğe bağlı)"
+    files_add: "Dosya ekle"
+    files_drop: "ya da buraya bırakın"
+    files_hint: "En fazla 5 dosya, toplam 10 MB: fotoğraflar, ekran görüntüleri, ekran kayıtları veya PDF'ler."
+    files_remove: Kaldır
+    send: Mesajı gönder
+    sending: Gönderiliyor…
+    privacy: "E-postanız yalnızca size yanıt vermek için kullanılır."
+    sent: "Teşekkürler, mesajınız yolda."
+    sent_body: "Yanıtı e-postayla alacaksınız, genellikle birkaç gün içinde."
+    again: Başka bir mesaj gönder
+    err_required: "Lütfen e-postanızı ve bir mesaj yazın."
+    err_email: "Bu e-posta adresi doğru görünmüyor."
+    err_big: "Bu çok fazla: en fazla 5 dosya, toplam 10 MB."
+    err_type: "Bu tür bir dosya eklenemez. Fotoğraflar, videolar, PDF'ler, metin ve zip dosyaları olur."
+    err_captcha: "Bir insan olduğunuzu doğrulayamadık. Lütfen yeniden deneyin."
+    err_rate: "Aynı anda çok fazla mesaj. Lütfen bir dakika bekleyip yeniden deneyin."
+    err_failed: "Mesajınız gönderilemedi. Lütfen biraz sonra yeniden deneyin."
+    err_offline: "Çevrimdışı görünüyorsunuz. Bağlantınızı kontrol edip yeniden deneyin."
+
+notfound:
+  title: Sayfa bulunamadı
+  body: "Bu sayfa yok. Taşınmış olabilir."
+  home: Ana sayfaya dön

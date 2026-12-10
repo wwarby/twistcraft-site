@@ -1,0 +1,289 @@
+# Latviešu valoda. Atspoguļo en.yml atslēgas.
+
+meta:
+  locale: lv_LV
+  title: "{app}: 3x3 kuba risinātājs, skolotājs un taimeris"
+  description: "Noskenējiet kubu un redziet 3D risinājumu apmēram 20 gājienos. Mācieties Beginner, CFOP, Roux un ZZ, trenējieties ar taimeri. Bez maksas, bez reklāmām."
+  og_title: "{app} · Parādiet tam kubu. Tas parādīs ceļu."
+  og_description: "Pavērsiet kameru uz sajauktu 3x3 kubu un redziet īsu risinājumu 3D. Pēc tam apgūstiet metodes un trenējieties kā ātrkubotāji. Risināšana vienmēr ir bez maksas."
+  og_image_alt: "Mīklas kubs ar augšējo kārtu pagrieziena vidū un violetu mirdzumu, kas spīd no spraugas"
+
+nav:
+  skip: Pāriet uz saturu
+  home: "{app}, sākumlapa"
+  sections: Sadaļas
+  scan: Skenēt
+  solve: Risināt
+  learn: Mācīties
+  train: Trenēties
+  puzzles: Mīklas
+  pricing: Cena
+  faq: BUJ
+  get: Lejupielādēt
+
+store:
+  badge_alt: Lejupielādējiet App Store
+  badge_alt_play: Iegūstiet Google Play
+  platform: iPhone, iPad, Mac un Android ierīcēm
+  language: Valoda
+
+hero:
+  eyebrow: Kuba risinātājs · Skolotājs · Taimeris
+  title: "Parādiet tam kubu.<br>Tas parādīs ceļu."
+  tagline: 3x3 kuba palīgs, kas risina, māca un trenē.
+  lede: "Pavērsiet kameru uz jebkuru sajauktu 3x3 kubu. {app} nolasa katru uzlīmi, acumirklī atrod apmēram 20 gājienu risinājumu un atskaņo to 3D, pa vienam pagriezienam. Kad vēlaties kubu atrisināt paši, tas iemāca, kā to darīt."
+  free_note: "Risināšana vienmēr bez maksas · Bez reklāmām · Bez konta"
+  cube_label: "Dzīvs 3D kubs: tas pats sajaucas, un {app} to atrisina"
+  status_solved: Atrisināts
+  status_scrambling: Jauc
+  status_scrambled: "Sajaukts. Meklē risinājumu…"
+  status_solving: "Risina {n} gājienos"
+  drag_hint: Velciet, lai pagrieztu kubu
+
+numbers:
+  - { value: "≈20 ms", label: "lai atrastu risinājumu ar 21 gājienu vai mazāk" }
+  - { value: "4", label: "metodes, ko māca 3D" }
+  - { value: "6", label: "mīklas, ko var atrisināt, no 2x2 līdz 5x5" }
+  - { value: "61", label: "valodas" }
+  - { value: "0", label: "reklāmu, kontu vai abonementu" }
+
+scan:
+  eyebrow: Skenēt
+  title: Sešas skaldnes. Katra uzlīme. Nekādas minēšanas.
+  intro: "Aizpildiet ekrānā redzamo kvadrātu ar kuba skaldni. {app} atrod uzlīmes, nogaida, līdz turat kubu mierīgi, un pati paņem skaldni, kamēr mazs 3D kubs piepildās ar katru nolasīto krāsu."
+  steps:
+    - { title: "Parādiet katru skaldni", body: "Sāciet ar jebkuru skaldni, jebkurā pagriezienā. Mazs 3D kubs parāda, uz kuru pusi pagriezt nākamo, un jau noskenētu skaldni nekad neņem divreiz. Tas aizņem apmēram divdesmit sekundes." }
+    - { title: "Krāsas sakārtotas", body: "Visas 54 uzlīmes tiek nolasītas kopā, tāpēc silta lampa vai blāva telpa to nesajauc. Īkšķis virs vienas vai divām uzlīmēm nekaitē: cits skats tās aizpilda." }
+    - { title: "Kļūdas pamanītas", body: "Ja šāds kubs nevar pastāvēt, {app} pasaka, kāpēc: savīts stūris, apgriezta mala vai divi sapārbīdīti elementi. Kad divas uzlīmes izskatās sapārbīdītas, viens pieskāriens tās samaina atpakaļ." }
+    - { title: "Vai nokrāsojiet ar roku", body: "Nav kameras pie rokas? Pieskarieties krāsām uz kuba. Uzlīmes, kas var būt tikai vienā krāsā, aizpildās pašas, tāpēc krāsojat daudz mazāk par 54." }
+  fix_title: Apmainīt divas uzlīmes?
+  fix_body: Šo divu krāsu apmaiņa padara to par īstu kubu.
+  fix_action: Apmainīt
+  fix_dismiss: Labot manuāli
+  private: "Viss notiek jūsu ierīcē. Neviena fotogrāfija to nekad nepamet."
+
+solve:
+  eyebrow: Risināt
+  title: Īsākais ceļš mājup, pierādīts.
+  intro: "Lielākā daļa risinātāju apmierinās ar labu atbildi. {app} uzreiz dod risinājumu ar 21 gājienu vai mazāk. Ar Pro tas turpina, līdz var pierādīt, ka īsāka nav."
+  near_label: Gandrīz optimāls
+  near_detail: "Atrasts apmēram 20 milisekundēs"
+  optimal_label: Pierādīts kā optimāls
+  optimal_detail: "Pierādījums: nav risinājuma ar {n} gājieniem vai mazāk"
+  moves: "{n} gājieni"
+  same_cube: "Abi atrisina vienu un to pašu īsto kubu, kas sajaukts šādi:"
+  player_title: 3D atskaņotājs, kas veidots rokām
+  player:
+    - "Atskaņojiet, pauzējiet, pārslēdziet soļus un ritiniet, no lēnas pārgājiena līdz sešas reizes ātrākam tempam"
+    - "Pagriezieni paliek vienmērīgi jebkurā ātrumā: lēnāk nozīmē tikai garākas pauzes starp gājieniem"
+    - "Turēšanas norādes: kura krāsa ir pret jums un kura augšā"
+    - "Risiniet pa posmiem ar Beginner, CFOP, Roux vai ZZ metodi, izmantojot Pro"
+    - "Kopīgojiet risinājumu ar draugu ar vienu pieskārienu"
+
+learn:
+  eyebrow: Mācīties
+  title: No pirmā risinājuma līdz zem 20 sekundēm.
+  intro: "Izvēlieties metodi un skatieties, kā tā pa posmiem atrisina tieši augstāk redzamo kubu. Lietotnē katrs posms ir interaktīva 3D nodarbība ar jaunu treniņa pozīciju katru reizi, un tā beidzas ar pārbaudes punktu: noskenējiet savu kubu un redziet, vai esat to apguvuši."
+  play: Atskaņot šo metodi
+  playing: Atskaņo…
+  total: "{n} gājieni kopā"
+  stage_moves: "{n} gājieni"
+  stage_skip: Izlaist
+  methods:
+    beginner: { name: Beginner, tag: "Bez maksas · Kārta pa kārtai, septiņi soļi", blurb: "Klasiskais pirmais risinājums: krusts, pirmā kārta, vidus malas un tad pēdējā kārta ar dažiem īsiem algoritmiem, ko atkārtojat." }
+    cfop: { name: CFOP, tag: "Pro · Ātrkubošanas standarts", blurb: "Krusts, tad četri F2L pāri un visbeidzot OLL un PLL no pilnās 78 gadījumu bibliotēkas. Metode, ko izmanto lielākā daļa labāko ātrkubotāju." }
+    roux: { name: Roux, tag: "Pro · Bloki un M šķēle", blurb: "Divi sānu bloki, stūri ar CMLL un pēdējās sešas malas tikai ar M un U pagriezieniem. Maz gājienu, maz kuba pagriešanas." }
+    zz: { name: ZZ, tag: "Pro · Vispirms orientācija, tad ātrums", blurb: "Sākumā salabojiet katras malas orientāciju, tad uzbūvējiet abas puses tikai ar R, U un L. Pēdējā kārta vienmēr sākas ar pareizi orientētām malām." }
+  stages:
+    cross: Krusts
+    f2l: "F2L pāris"
+    oll: OLL
+    pll: PLL
+    auf: Pēdējais pagrieziens
+    first_corner: Pirmās kārtas stūris
+    middle_edge: Vidējās kārtas mala
+    ll_cross: Pēdējās kārtas krusts
+    ll_orient: Stūru orientēšana
+    ll_corners: Stūru novietošana
+    ll_edges: Malu novietošana
+    eoline: EOLine
+    first_block: Pirmais bloks
+    second_block: Otrais bloks
+    cmll: CMLL
+    lse: Pēdējās sešas malas
+  extras:
+    - { title: "Saliksim kopā", body: "Nekad neesat risinājuši kubu? {app} soli pa solim ar iesācēju metodi pavada jūs cauri jūsu pašu kubam un pa ceļam jautā: “Vai jūsu kubs izskatās šādi?” Kaut kas nogāja greizi? Noskenējiet to vēlreiz un turpiniet." }
+    - { title: "Pārbaudīt manu kubu", body: "Iestrēdzāt pusceļā? Noskenējiet to, un skolotājs pateiks, kurā solī esat un ko darīt tālāk." }
+    - { title: "Visi algoritmi", body: "F2L, OLL un PLL, kā arī divu skatienu komplekti. Katrs gadījums rāda, kā to atpazīt, ko tas dara un kā to var atrisināt citādi, ar treniņu. Atzīmējiet tos kā apgūstamus vai apgūtus." }
+
+train:
+  eyebrow: Trenēties
+  title: Viss, ko ātrkubotājs lieto.
+  intro: "Taimeris, jūsu progress un treniņi, viss vienuviet."
+  streak: "12 dienu sērija"
+  items:
+    - { title: "Sacensību taimeris", body: "Turiet, atlaidiet, risiniet. Neobligāta 15 sekunžu apskate ar automātisku +2 un DNF, un darbojas arī atstarpes taustiņš." }
+    - { title: "Sērijas un personiskie rekordi", body: "Ao5, Ao12 un jūsu rekordi, treniņu sērija, kas piedod vienu izlaistu dienu nedēļā, un sasniegumi no pirmā risinājuma līdz zem 20 sekundēm." }
+    - { title: "Nejauša stāvokļa sajaukumi", body: "Godīgi sajaukumi kā sacensībās, jauns pēc katra risinājuma." }
+    - { title: "Dienas kubs", body: "Katru dienu viens sajaukums visiem. Ņemiet laiku un redziet, kur atrodaties Game Center līderu tabulā." }
+    - { title: "Algoritmu treneris", body: "Noskatieties katru gadījumu vienreiz, tad atcerieties to ar arvien mazāk mājienu. Gadījumi, kurus palaižat garām, atgriežas ātrāk." }
+    - { title: "Atpazīstiet gadījumu", body: "Paskatieties uz pēdējo kārtu, nosauciet gadījumu. Ātra atpazīšana ietaupa vairāk laika nekā ātras rokas." }
+    - { title: "Trenēt gadījumus", body: "Nejauši gadījumi no komplekta, katrs no nejaušas puses. Atpazīstiet, atrisiniet, ņemiet laiku." }
+    - { title: "Aklais memo", body: "Iegaumējiet burtus un atcerieties tos ar paslēptu kubu." }
+
+smart:
+  badge: Beta
+  title: Viedie kubi
+  body: "Savienojiet Bluetooth viedo kubu, un tas griežas ekrānā, kamēr jūs to griežat. Sekojiet sajaukumam gājiens pa gājienam, pulkstenis sāk skaitīt no pirmā pagrieziena, un katrs risinājums tiek saglabāts ar atkārtojumu, soļiem un pagriezieniem sekundē. Daļa no Pro."
+  works_with: Paredzēts
+  brands: "GAN (gen 2–4), MoYu AI un MoYu32, QiYi, Giiker un GoCube"
+  beta: "Viedo kubu atbalsts ir pavisam jauns, un tas vēl nav izmēģināts ar īstiem kubiem. Ja jūsējais nesavienojas vai palaiž garām pagriezienu, lietotnē pieskarieties Sūtīt atsauksmi: tajā ir iekļauts, ko jūsu kubs pavēstīja, lai mēs to varētu ātri salabot."
+  feedback: "Izmēģinājāt ar savu kubu? Pastāstiet, kā gāja"
+
+puzzles:
+  eyebrow: Vairāk mīklu
+  title: Ne tikai 3x3.
+  intro: "Ievadiet sajaukumu, izvēlieties nejaušu vai nokrāsojiet mīklu tādu, kāda ir jūsējā, un skatieties, kā tā tiek atrisināta gājiens pa gājienam. Katrai mīklai ir savs taimeris un sesija. Daļa no Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Īsākais iespējamais risinājums, nekad vairāk par 11 gājieniem." }
+    - { key: "4", name: "4x4", body: "Ne īsākais, bet vienmēr pareizs: vispirms stūri, tad centri, tad malas." }
+    - { key: "5", name: "5x5", body: "Tas pats drošais ceļš kā 4x4, lai cik sajaukts tas būtu." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Īsākais iespējamais risinājums, ar visiem galiem." }
+    - { key: "skewb", name: "Skewb", body: "Īsākais iespējamais risinājums, nekad vairāk par 11 gājieniem." }
+
+looks:
+  eyebrow: Padariet to savu
+  title: Kubs, kas izskatās lieliski.
+  intro: "Katrs elements ir veidots ar noapaļotām malām un paceltām uzlīmēm, un katram pagriezienam ir neliels svars. Izvēlieties izskatu, kas patīk. Ar Pro varat iestatīt arī savas uzlīmju krāsas."
+  styles:
+    - { key: studio, name: Studija, body: "Melna plastmasa un satīna uzlīmes kā klasiskam kubam" }
+    - { key: speed, name: Bez uzlīmēm, body: "Noapaļotas plāksnītes no spilgtas plastmasas kā ātrkubam" }
+    - { key: toon, name: Multfilma, body: "Spilgtas plakanas krāsas ar spīdīgu mirdzumu" }
+    - { key: gel, name: Gels, body: "Želejai līdzīgas uzlīmes {app} krāsās" }
+
+pricing:
+  eyebrow: Cena
+  title: Risināšana ir bez maksas. Uz visiem laikiem.
+  intro: "Bez reklāmām, bez konta un bez abonementa. Pro ir viens pirkums, kas atver visu pārējo uz visām jūsu ierīcēm visai jūsu ģimenei."
+  free_name: Bez maksas
+  free_price: "{free_price}"
+  free_items:
+    - "Skenēšana ar kameru un krāsošana ar roku"
+    - "Risinājumi ar 21 gājienu vai mazāk, 3D"
+    - "Saliksim kopā un Beginner kurss"
+    - "Visa algoritmu bibliotēka un divu skatienu treneri"
+    - "Taimeris, Dienas kubs, sērijas un personiskie rekordi"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Ieviešanas cena, pēc tam {pro_price_later}. Viens pirkums, paliek jums."
+  pro_items:
+    - "Pierādīti optimāli risinājumi"
+    - "Risināšana pa posmiem ar Beginner, CFOP, Roux vai ZZ"
+    - "CFOP, Roux un ZZ kursi un visi treneri"
+    - "Diagrammas, mērķi un Dienas kuba vēsture"
+    - "2x2, 4x4, 5x5, Pyraminx un Skewb"
+    - "Viedie kubi (Beta) un jūsu pašu uzlīmju krāsas"
+  family: Ģimenes koplietošana iekļauta
+
+faq:
+  eyebrow: BUJ
+  title: Labi jautājumi
+  items:
+    - q: "Vai risināšana tiešām ir bez maksas?"
+      a: "Jā. Skenēšana, krāsošana, risināšana un 3D atskaņotājs ir bez maksas, bez ierobežojumiem, reklāmām un konta. Pro pievieno optimālo risināšanu, risināšanu pēc metodes, padziļinātos kursus un trenerus, diagrammas, citas mīklas un viedos kubus."
+    - q: "Vai tas darbosies ar manu kubu?"
+      a: "Ar jebkuru standarta 3x3 ar sešām atšķirīgām krāsām. Krāsas tiek nolasītas visās sešās skaldnēs kopā, tāpēc apgaismojums un plastmasas toņi to nesajauc. Kubam bez uzlīmēm pieskarieties slēdzim katrai skaldnei, jo starp krāsām nav melnu līniju, ko {app} varētu atrast. Vienmēr varat to nokrāsot arī ar roku."
+    - q: "Ko nozīmē optimāls?"
+      a: "Katru 3x3 stāvokli var atrisināt ar 20 gājieniem vai mazāk. {app} atrod risinājumu ar 21 gājienu vai mazāk milisekundēs. Pro optimālais režīms tad meklē, līdz pierāda, ka īsāka risinājuma nav. Tas jūsu ierīcē sagatavojas vienreiz, un tas aizņem dažas minūtes."
+    - q: "Vai man vajag interneta savienojumu?"
+      a: "Nē. Skenēšana, risināšana, kursi un taimeris darbojas jūsu ierīcē, un jūsu fotogrāfijas to nekad nepamet. Tikai Dienas kuba līderu tabula iet tiešsaistē."
+    - q: "Kurus viedos kubus atbalsta?"
+      a: "{app} ir veidots viedajiem kubiem GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker un GoCube. Atbalsts ir beta versijā: tas vēl nav pārbaudīts ar īstiem kubiem, tāpēc, ja jūsējais darbojas nepareizi, nosūtiet atsauksmi no lietotnes, un mēs to salabosim."
+    - q: "Uz kurām ierīcēm tas darbojas?"
+      a: "iPhone un iPad ar iOS 18 vai jaunāku, Mac ar macOS 15 vai jaunāku, kā arī Android tālruņiem un planšetdatoriem. Viedie kubi un citas mīklas vispirms nonāk iPhone, iPad un Mac ierīcēs. Nopērciet Pro vienreiz App Store, un tas darbosies jūsu iPhone, iPad un Mac."
+    - q: "Vai tas mani māca, vai tikai atrisina manā vietā?"
+      a: "Abus. Risināšanas režīms parāda īsu ceļu. Saliksim kopā soli pa solim pavada jūs cauri jūsu pašu kubam. Kursi māca Beginner, CFOP, Roux un ZZ 3D, un Pārbaudīt manu kubu pasaka, kurā vietā esat savā risinājumā."
+
+cta:
+  title: Paņemiet kubu rokās.
+  body: "{app} ir bez maksas iPhone, iPad, Mac un Android ierīcēm."
+
+footer:
+  privacy: Privātums
+  support: Atbalsts
+  more_by: Vairāk lietotņu
+  copyright: "© {year} {developer}"
+  trademark: "{app} nav saistīta ne ar vienu mīklas kuba zīmolu un nav tā apstiprināta."
+
+privacy:
+  title: Privātums
+  meta_description: "{app} nav vajadzīgs konts, tā nolasa jūsu kubu jūsu ierīcē un nekad neaugšupielādē fotogrāfijas. Te precīzi, ko tā vāc un kāpēc."
+  updated: "Pēdējo reizi atjaunināts {date}"
+  contact: 'Jautājumi par privātumu? Izmantojiet <a href="{support_url}#contact">atbalsta veidlapu</a>.'
+  body: |
+    <p>{app} ir radījis viens neatkarīgs izstrādātājs. Tā ir veidota tā, lai tai vajadzētu pēc iespējas mazāk jūsu datu.</p>
+    <h2>Nekāda konta, nekādu fotogrāfiju augšupielādes</h2>
+    <p>Jūs nekad nepierakstāties. Kad skenējat kubu, kameras attēli tiek analizēti jūsu ierīcē un pēc tam izmesti. Tie netiek ne glabāti, ne sūtīti nekur.</p>
+    <h2>Kas paliek jūsu ierīcē</h2>
+    <p>Jūsu risināšanas laiki, sesijas, sērijas, kursu progress un iestatījumi tiek glabāti jūsu ierīcē.</p>
+    <h2>Game Center</h2>
+    <p>Ja Apple ierīcē esat pierakstījies Game Center, jūsu Dienas kuba laiki tiek nosūtīti uz tā līderu tabulu ar jūsu Game Center vārdu. To nodrošina Apple.</p>
+    <h2>Anonīmi lietojuma skaitītāji</h2>
+    <p>{app} izmanto TelemetryDeck, lai anonīmi uzskaitītu, kā tiek lietotas funkcijas (piemēram, cik risinājumu tika sākts). Tā nesūta nekādu personas informāciju, nekādus ierīces identifikatorus, pēc kuriem jūs varētu identificēt, un neko par jūsu kuba fotogrāfijām.</p>
+    <h2>Atbalsta ziņojumi</h2>
+    <p>Ja rakstāt mums, izmantojot atbalsta veidlapu šajā vietnē vai lietotnē, jūsu ziņojums, pievienotie faili un norādītā e-pasta adrese (ja tāda ir) tiek nosūtīti izstrādātājam pa e-pastu, lai mēs varētu atbildēt. Ziņojumos no lietotnes ir arī lietotnes versija, ierīces modelis, sistēmas versija un valoda, lai palīdzētu risināt problēmas. Nekas cits netiek sūtīts.</p>
+    <h2>Avāriju pārskati</h2>
+    <p>Ja lietotne avarē, pārskats ar avārijas tehniskajām detaļām tiek nosūtīts Sentry, lai kļūdu varētu izlabot. Tajā nav personas informācijas.</p>
+    <h2>Pirkumi</h2>
+    <p>Pro tiek pirkts App Store vai Google Play. Izstrādātājs nekad neredz jūsu maksājuma datus.</p>
+    <h2>Viedie kubi</h2>
+    <p>Bluetooth tiek izmantots tikai sarunai ar viedo kubu, ko izvēlaties savienot. Atrašanās vieta netiek vākta. Ja sūtāt atsauksmi par viedo kubu, tajā ir ziņojumi, ko jūsu kubs nosūtīja, lai mēs varētu panākt, ka tas darbojas.</p>
+    <h2>Bērni</h2>
+    <p>{app} nevāc personas informāciju no neviena, arī no bērniem.</p>
+
+support:
+  title: Atbalsts
+  meta_description: "Palīdzība ar {app}: skenēšanas padomi, pirkumi un kā sazināties."
+  intro: "Jautājumi, idejas vai kubs, kas netiek noskenēts? Sazinieties, un izstrādātājs atbildēs."
+  contact_title: Kontakti
+  tips_title: Skenēšanas padomi
+  tips:
+    - "Aizpildiet ekrānā redzamo kvadrātu ar vienu skaldni un turiet mierīgi: skaldne tiek paņemta pati."
+    - "Kubam bez uzlīmēm pieskarieties slēdža pogai katrai skaldnei."
+    - "Vienmērīgs apgaismojums darbojas vislabāk: izvairieties no spilgtas lampas atspīduma uz uzlīmēm."
+    - "Ja kāda uzlīme ir nepareiza, pieskarieties tai un nomainiet to pirms risināšanas."
+  restore_title: Pro atjaunošana
+  restore_body: "Lietotnē atveriet cilni Jūs, tad Pro un pieskarieties Atjaunot pirkumu. Apple ierīcēs Pro darbojas arī visiem jūsu ģimenes koplietošanas grupā."
+  form:
+    kind: "Par ko ir runa?"
+    kind_question: Jautājums
+    kind_bug: Problēma
+    kind_idea: Ideja
+    name: "Vārds (neobligāti)"
+    email: E-pasts
+    message: Ziņojums
+    message_hint: "Kas notika, kādu ierīci izmantojat un ko gaidījāt. Kuba fotogrāfija palīdz skenēšanas jautājumos."
+    files: "Fotogrāfijas vai faili (neobligāti)"
+    files_add: "Pievienot failus"
+    files_drop: "vai nometiet tos šeit"
+    files_hint: "Līdz 5 failiem, kopā 10 MB: fotogrāfijas, ekrānuzņēmumi, ekrāna ieraksti vai PDF."
+    files_remove: Noņemt
+    send: Sūtīt ziņojumu
+    sending: Sūta…
+    privacy: "Jūsu e-pasts tiek izmantots tikai, lai jums atbildētu."
+    sent: "Paldies, jūsu ziņojums ir ceļā."
+    sent_body: "Atbildi saņemsiet pa e-pastu, parasti dažu dienu laikā."
+    again: Sūtīt vēl vienu ziņojumu
+    err_required: "Lūdzu, norādiet savu e-pastu un ziņojumu."
+    err_email: "Šī e-pasta adrese neizskatās pareiza."
+    err_big: "Tas ir par daudz: līdz 5 failiem, kopā 10 MB."
+    err_type: "Šāda veida failu nevar pievienot. Fotogrāfijas, video, PDF, teksta un zip faili ir derīgi."
+    err_captcha: "Mēs nevarējām pārliecināties, ka esat cilvēks. Lūdzu, mēģiniet vēlreiz."
+    err_rate: "Pārāk daudz ziņojumu vienlaikus. Lūdzu, uzgaidiet minūti un mēģiniet vēlreiz."
+    err_failed: "Jūsu ziņojumu neizdevās nosūtīt. Lūdzu, pēc brīža mēģiniet vēlreiz."
+    err_offline: "Šķiet, ka esat bezsaistē. Pārbaudiet savienojumu un mēģiniet vēlreiz."
+
+notfound:
+  title: Lapa nav atrasta
+  body: "Šīs lapas nav. Iespējams, tā ir pārvietota."
+  home: Atpakaļ uz sākumlapu

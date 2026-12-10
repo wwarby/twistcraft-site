@@ -1,0 +1,291 @@
+# Hrvatski. Zrcali ključeve iz en.yml; prevedene su samo vrijednosti.
+# Rezervirana mjesta ({app}, {pro_price} …) i oznake (<br>, <em>) ostaju nepromijenjeni.
+# Notacija kocke (R, U', F2) te nazivi algoritama i metoda (OLL, PLL, CMLL, CFOP, Roux, ZZ) ostaju.
+
+meta:
+  locale: hr_HR
+  title: "{app}: rješavač kocke 3x3 kamerom, učitelj, mjerač"
+  description: "Skeniraj kocku i gledaj kako se u 3D slaže u otprilike 20 poteza. Nauči Beginner, CFOP, Roux i ZZ te vježbaj uz mjerač vremena. Besplatno, bez oglasa."
+  og_title: "{app} · Pokaži joj kocku. Ona ti pokaže put."
+  og_description: "Usmjeri kameru na pomiješanu kocku 3x3 i vidi kratko rješenje u 3D. Zatim nauči metode i vježbaj kao brzinski slagači. Slaganje je zauvijek besplatno."
+  og_image_alt: "Kocka slagalica s gornjim slojem usred okretanja i ljubičastim sjajem koji izlazi iz proreza"
+
+nav:
+  skip: Preskoči na sadržaj
+  home: "{app}, početna"
+  sections: Odjeljci
+  scan: Skeniranje
+  solve: Rješavanje
+  learn: Učenje
+  train: Vježba
+  puzzles: Slagalice
+  pricing: Cijene
+  faq: Česta pitanja
+  get: Preuzmi
+
+store:
+  badge_alt: Preuzmi iz trgovine App Store
+  badge_alt_play: Preuzmi na Google Playu
+  platform: Za iPhone, iPad, Mac i Android
+  language: Jezik
+
+hero:
+  eyebrow: Rješavač kocke · Učitelj · Mjerač vremena
+  title: "Pokaži joj kocku.<br>Ona ti pokaže put."
+  tagline: Pratitelj za kocku 3x3 koji slaže, uči i trenira.
+  lede: "Usmjeri kameru na bilo koju pomiješanu kocku 3x3. {app} pročita svaku naljepnicu, u tren oka pronađe rješenje od otprilike 20 poteza i pokaže ga u 3D, potez po potez. Kad je želiš složiti sam, nauči te kako."
+  free_note: "Slaganje je zauvijek besplatno · Bez oglasa · Bez računa"
+  cube_label: "Živa 3D kocka: sama se pomiješa, a zatim je {app} složi"
+  status_solved: Složeno
+  status_scrambling: Miješanje
+  status_scrambled: "Pomiješano. Tražim rješenje…"
+  status_solving: "Slaganje u {n} poteza"
+  drag_hint: Povuci za okretanje kocke
+
+numbers:
+  - { value: "≈20 ms", label: "za rješenje od 21 poteza ili manje" }
+  - { value: "4", label: "metode koje se uče u 3D" }
+  - { value: "6", label: "slagalica koje rješava, od 2x2 do 5x5" }
+  - { value: "61", label: "jezik" }
+  - { value: "0", label: "oglasa, računa ili pretplata" }
+
+scan:
+  eyebrow: Skeniranje
+  title: Šest strana. Svaka naljepnica. Bez nagađanja.
+  intro: "Ispuni kvadrat na zaslonu jednom stranom kocke. {app} pronađe naljepnice, pričeka da mirno držiš i sama snimi stranu, a mala 3D kocka se u međuvremenu popunjava svakom pročitanom bojom."
+  steps:
+    - { title: "Pokaži sve strane", body: "Počni s bilo kojom stranom, bilo kako okrenutom. Mala 3D kocka pokazuje u koju stranu okrenuti dalje, a strana koju već ima nikad se ne snima dvaput. Traje oko dvadeset sekundi." }
+    - { title: "Boje bez brige", body: "Svih 54 naljepnica čita se zajedno, pa je ne zbunjuju ni tople lampe ni zamračena soba. Palac preko jedne ili dvije naljepnice ne smeta: popunit će ih drugi pogled." }
+    - { title: "Pogreške se hvataju", body: "Ako takva kocka ne može postojati, {app} kaže zašto: uvrnut kut, okrenut brid, zamijenjena dva dijela. A kad izgleda da su dvije naljepnice zamijenjene, jedan dodir vraća ih natrag." }
+    - { title: "Ili je oboji ručno", body: "Nemaš kameru pri ruci? Dodirima oboji kocku. Naljepnice koje mogu biti samo jedne boje popune se same, pa obojiš daleko manje od 54." }
+  fix_title: Zamijeniti dvije naljepnice?
+  fix_body: Zamjenom ovih dviju boja dobiva se prava kocka.
+  fix_action: Zamijeni
+  fix_dismiss: Uredit ću sam
+  private: "Sve se događa na tvom uređaju. Nijedna fotografija ga ne napušta."
+
+solve:
+  eyebrow: Rješavanje
+  title: Najkraći put do cilja, s dokazom.
+  intro: "Većina rješavača stane na dobrom odgovoru. {app} ti odmah daje rješenje od 21 poteza ili manje. S Pro verzijom traži dalje dok ne dokaže da kraćeg nema."
+  near_label: Gotovo optimalno
+  near_detail: "Pronađeno za otprilike 20 milisekundi"
+  optimal_label: Dokazano optimalno
+  optimal_detail: "Dokaz: nema rješenja s {n} poteza ili manje"
+  moves: "{n} poteza"
+  same_cube: "Oba rješavaju istu pravu kocku, pomiješanu ovako:"
+  player_title: 3D reprodukcija napravljena za ruke
+  player:
+    - "Reprodukcija, pauza, korak i premotavanje, od sporog vođenja do šest puta brže"
+    - "Okreti ostaju glatki pri svakoj brzini: sporije znači samo dulje stanke između poteza"
+    - "Vodič za držanje: koja je boja okrenuta prema tebi, a koja je gore"
+    - "S Pro verzijom slaži fazu po fazu metodom Beginner, CFOP, Roux ili ZZ"
+    - "Podijeli rješenje s prijateljem jednim dodirom"
+
+learn:
+  eyebrow: Učenje
+  title: Od prvog slaganja do ispod 20 sekundi.
+  intro: "Odaberi metodu i gledaj kako fazu po fazu slaže upravo kocku iznad. U aplikaciji je svaka faza interaktivna 3D lekcija s pozicijom za vježbu koja je svaki put nova, a završava kontrolnom točkom: skeniraj svoju kocku i provjeri jesi li svladao."
+  play: Pokreni ovu metodu
+  playing: Reproducira se…
+  total: "Ukupno {n} poteza"
+  stage_moves: "{n} poteza"
+  stage_skip: Preskoči
+  methods:
+    beginner: { name: Beginner, tag: "Besplatno · Sloj po sloj, sedam koraka", blurb: "Klasično prvo slaganje: križ, prvi sloj, srednji bridovi, a zatim zadnji sloj s nekoliko kratkih algoritama koje ponavljaš." }
+    cfop: { name: CFOP, tag: "Pro · Standard brzinskog slaganja", blurb: "Križ, zatim četiri para F2L, pa OLL i PLL iz pune knjižnice od 78 slučajeva. Metoda koju koristi većina vrhunskih brzinskih slagača." }
+    roux: { name: Roux, tag: "Pro · Blokovi i sloj M", blurb: "Dva bočna bloka, kutovi s CMLL i zadnjih šest bridova samo okretima M i U. Malo poteza, malo prehvata." }
+    zz: { name: ZZ, tag: "Pro · Prvo orijentacija, zatim brzina", blurb: "Odmah orijentiraj svaki brid, a zatim složi obje strane samo s R, U i L. Zadnji sloj uvijek počinje s orijentiranim bridovima." }
+  stages:
+    cross: Križ
+    f2l: "Par F2L"
+    oll: OLL
+    pll: PLL
+    auf: Zadnji okret
+    first_corner: Kut prvog sloja
+    middle_edge: Brid srednjeg sloja
+    ll_cross: Križ zadnjeg sloja
+    ll_orient: Orijentacija kutova
+    ll_corners: Postavljanje kutova
+    ll_edges: Postavljanje bridova
+    eoline: EOLine
+    first_block: Prvi blok
+    second_block: Drugi blok
+    cmll: CMLL
+    lse: Zadnjih šest bridova
+  extras:
+    - { title: "Složi je sa mnom", body: "Nikad nisi složio kocku? {app} te provede kroz tvoju kocku metodom za početnike, u kratkim koracima, i usput pita „Izgleda li tvoja kocka ovako?“ Pošlo je krivo? Skeniraj je ponovno i nastavi." }
+    - { title: "Provjeri moju kocku", body: "Zapeo si na pola puta? Skeniraj je i učitelj će ti reći u kojem si koraku i što dalje." }
+    - { title: "Svaki algoritam", body: "F2L, OLL i PLL te skupovi za dva pogleda. Svaki slučaj pokazuje kako ga prepoznati, što radi i koji su drugi načini rješavanja, uz vježbu. Označi ih kao učim ili naučeno." }
+
+train:
+  eyebrow: Vježba
+  title: Sve za čim brzinski slagač posegne.
+  intro: "Mjerač vremena, tvoj napredak i vježbe na jednom mjestu."
+  streak: "Niz od 12 dana"
+  items:
+    - { title: "Natjecateljski mjerač vremena", body: "Drži, pusti, slaži. Neobavezna 15-sekundna inspekcija s automatskim +2 i DNF, a radi i razmaknica." }
+    - { title: "Nizovi i osobni rekordi", body: "Ao5, Ao12 i tvoji najbolji rezultati, niz vježbanja koji oprašta jedan propušteni dan tjedno te postignuća od prvog slaganja do ispod 20 sekundi." }
+    - { title: "Miješanja nasumičnog stanja", body: "Poštena miješanja kakva se koriste na natjecanjima, novo nakon svakog slaganja." }
+    - { title: "Kocka dana", body: "Svaki dan jedno miješanje za sve. Izmjeri vrijeme pa vidi gdje si na ljestvici Game Centera." }
+    - { title: "Trener algoritama", body: "Pogledaj svaki slučaj jednom, a zatim ga prizivaj uz sve manje savjeta. Slučajevi koje promašiš vraćaju se prije." }
+    - { title: "Prepoznaj slučaj", body: "Vidiš zadnji sloj, imenuj slučaj. Brzo prepoznavanje štedi više vremena od brzih ruku." }
+    - { title: "Vježbaj slučajeve", body: "Nasumični slučajevi iz skupa, svaki s nasumične strane. Prepoznaj ga, riješi ga, izmjeri vrijeme." }
+    - { title: "Memo naslijepo", body: "Zapamti slova pa ih prizovi sa skrivenom kockom." }
+
+smart:
+  badge: Beta
+  title: Pametne kocke
+  body: "Spoji pametnu kocku preko Bluetootha i na zaslonu se okreće dok je ti okrećeš. Prati miješanje potez po potez, sat kreće s tvojim prvim okretom, a svako slaganje sprema se sa snimkom, koracima i okretima u sekundi. Dio Pro verzije."
+  works_with: Napravljeno za
+  brands: "GAN (gen 2 do 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube"
+  beta: "Podrška za pametne kocke sasvim je nova i još nije isprobana na pravim kockama. Ako se tvoja ne spaja ili propusti okret, dodirni Pošalji povratne informacije u aplikaciji: uključuje što je tvoja kocka javila, pa možemo brzo popraviti."
+  feedback: "Isprobao si s kockom? Reci nam kako je prošlo"
+
+puzzles:
+  eyebrow: Još slagalica
+  title: Ne samo kocka 3x3.
+  intro: "Upiši miješanje, odaberi nasumično ili oboji slagalicu da izgleda kao tvoja, pa gledaj kako se slaže potez po potez. Svaka slagalica ima svoj mjerač vremena i svoju sesiju. Dio Pro verzije."
+  items:
+    - { key: "2", name: "2x2", body: "Najkraće moguće rješenje, nikad više od 11 poteza." }
+    - { key: "4", name: "4x4", body: "Ne najkraće, ali uvijek ispravno: prvo kutovi, zatim središta, na kraju bridovi." }
+    - { key: "5", name: "5x5", body: "Isti siguran postupak kao kod 4x4, koliko god bila pomiješana." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Najkraće moguće rješenje, uključujući vrhove." }
+    - { key: "skewb", name: "Skewb", body: "Najkraće moguće rješenje, nikad više od 11 poteza." }
+
+looks:
+  eyebrow: Učini je svojom
+  title: Kocka koja izgleda sjajno.
+  intro: "Svaki dio modeliran je sa zaobljenim rubovima i izdignutim naljepnicama, a svaki okret ima svoju težinu. Odaberi izgled koji ti se sviđa. Uz Pro postavi i vlastite boje naljepnica."
+  styles:
+    - { key: studio, name: Studio, body: "Crna plastika i satenske naljepnice, kao klasična kocka" }
+    - { key: speed, name: Bez naljepnica, body: "Zaobljene pločice jarke plastike, kao brzinska kocka" }
+    - { key: toon, name: Strip, body: "Snažne ravne boje sa sjajnim odsjajem" }
+    - { key: gel, name: Gel, body: "Želatinaste naljepnice u bojama aplikacije {app}" }
+
+pricing:
+  eyebrow: Cijene
+  title: Slaganje je besplatno. Zauvijek.
+  intro: "Bez oglasa, bez računa i bez pretplate. Pro je jedna kupnja koja otključava sve ostalo, na svakom tvom uređaju, za cijelu obitelj."
+  free_name: Besplatno
+  free_price: "{free_price}"
+  free_items:
+    - "Skeniranje kamerom i ručno bojenje"
+    - "Rješenja od 21 poteza ili manje u 3D"
+    - "Složi je sa mnom i tečaj Beginner"
+    - "Cijela knjižnica algoritama i treneri za dva pogleda"
+    - "Mjerač vremena, Kocka dana, nizovi i osobni rekordi"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Uvodna cijena, zatim {pro_price_later}. Jedna kupnja, zauvijek tvoja."
+  pro_items:
+    - "Dokazano optimalna rješenja"
+    - "Slaganje fazu po fazu metodom Beginner, CFOP, Roux ili ZZ"
+    - "Tečajevi CFOP, Roux i ZZ te svi treneri"
+    - "Grafikoni, ciljevi i povijest Kocke dana"
+    - "2x2, 4x4, 5x5, Pyraminx i Skewb"
+    - "Pametne kocke (Beta) i vlastite boje naljepnica"
+  family: Uključeno obiteljsko dijeljenje
+
+faq:
+  eyebrow: Česta pitanja
+  title: Dobra pitanja
+  items:
+    - q: "Je li slaganje stvarno besplatno?"
+      a: "Da. Skeniranje, bojenje, slaganje i 3D reprodukcija besplatni su, bez ograničenja, bez oglasa i bez računa. Pro dodaje optimalno rješavanje, rješavanje po metodama, napredne tečajeve i trenere, grafikone, druge slagalice i pametne kocke."
+    - q: "Hoće li raditi s mojom kockom?"
+      a: "S bilo kojom standardnom kockom 3x3 sa šest različitih boja. Boje se čitaju zajedno preko svih šest strana, pa ih osvjetljenje i nijanse plastike ne zbunjuju. Kod kocke bez naljepnica dodirni okidač za svaku stranu, jer između boja nema crnih linija koje bi {app} mogla pronaći. Uvijek je možeš obojiti i ručno."
+    - q: "Što znači optimalno?"
+      a: "Svaki položaj kocke 3x3 može se riješiti u 20 poteza ili manje. {app} pronađe rješenje od 21 poteza ili manje u milisekundama. Pro optimalni način zatim traži dok ne dokaže da kraćeg rješenja nema. Priprema se jednom na tvom uređaju, a to traje nekoliko minuta."
+    - q: "Treba li mi internetska veza?"
+      a: "Ne. Skeniranje, rješavanje, tečajevi i mjerač vremena rade na tvom uređaju, a tvoje fotografije ga nikad ne napuštaju. Samo je ljestvica Kocke dana na mreži."
+    - q: "Koje su pametne kocke podržane?"
+      a: "{app} je napravljena za pametne kocke GAN (gen 2 do 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube. Podrška je u beta verziji: još nije isprobana na pravim kockama, pa ako se tvoja čudno ponaša, pošalji povratne informacije iz aplikacije i popravit ćemo."
+    - q: "Na kojim uređajima radi?"
+      a: "Na iPhoneu i iPadu s iOS-om 18 ili novijim, na Macovima s macOS-om 15 ili novijim te na Android telefonima i tabletima. Pametne kocke i druge slagalice stižu prvo na iPhone, iPad i Mac. Pro kupiš jednom u trgovini App Store i radi na tvom iPhoneu, iPadu i Macu."
+    - q: "Uči li me ili je samo složi umjesto mene?"
+      a: "Oboje. Način rješavanja pokazuje kratak put. Složi je sa mnom vodi te korak po korak kroz tvoju kocku. Tečajevi uče Beginner, CFOP, Roux i ZZ u 3D, a Provjeri moju kocku kaže ti gdje si u svom slaganju."
+
+cta:
+  title: Uzmi kocku u ruke.
+  body: "{app} je besplatna na iPhoneu, iPadu, Macu i Androidu."
+
+footer:
+  privacy: Privatnost
+  support: Podrška
+  more_by: Još aplikacija
+  copyright: "© {year} {developer}"
+  trademark: "{app} nije povezana ni s jednom markom kocki slagalica niti ju ona podržava."
+
+privacy:
+  title: Privatnost
+  meta_description: "{app} ne treba račun, čita tvoju kocku na tvom uređaju i nikad ne šalje fotografije. Evo točno što prikuplja i zašto."
+  updated: "Zadnje ažuriranje {date}"
+  contact: 'Pitanja o privatnosti? Upotrijebi <a href="{support_url}#contact">obrazac za podršku</a>.'
+  body: |
+    <p>{app} izrađuje jedan neovisni razvojni programer. Napravljena je tako da treba što manje tvojih podataka.</p>
+    <h2>Bez računa, bez slanja fotografija</h2>
+    <p>Nikad se ne prijavljuješ. Kad skeniraš kocku, slike kamere analiziraju se na tvom uređaju i zatim odbacuju. Nikad se ne spremaju niti šalju bilo kamo.</p>
+    <h2>Što ostaje na tvom uređaju</h2>
+    <p>Tvoja vremena, sesije, nizovi, napredak u tečajevima i postavke čuvaju se na tvom uređaju.</p>
+    <h2>Game Center</h2>
+    <p>Ako si na Appleovu uređaju prijavljen u Game Center, tvoja vremena iz Kocke dana šalju se na njegovu ljestvicu pod tvojim imenom u Game Centeru. Time upravlja Apple.</p>
+    <h2>Anonimna brojanja korištenja</h2>
+    <p>{app} koristi TelemetryDeck za anonimno brojanje načina na koji se koriste značajke (na primjer, koliko je slaganja započeto). Ne šalje nikakve osobne podatke, nikakve identifikatore uređaja koji bi te mogli identificirati i ništa o fotografijama tvoje kocke.</p>
+    <h2>Poruke podršci</h2>
+    <p>Ako nam pišeš preko obrasca za podršku na ovoj stranici ili u aplikaciji, tvoja poruka, sve priložene datoteke i adresa e-pošte koju navedeš (ako je navedeš) šalju se razvojnom programeru e-poštom kako bismo ti mogli odgovoriti. Poruke iz aplikacije uključuju i verziju aplikacije, model uređaja, verziju sustava i jezik, radi lakšeg rješavanja problema. Ništa drugo se ne šalje.</p>
+    <h2>Izvješća o rušenju</h2>
+    <p>Ako se aplikacija sruši, usluzi Sentry šalje se izvješće s tehničkim pojedinostima rušenja kako bi se pogreška mogla popraviti. Ne sadrži osobne podatke.</p>
+    <h2>Kupnje</h2>
+    <p>Pro se kupuje preko trgovine App Store ili Google Play. Razvojni programer nikad ne vidi tvoje podatke o plaćanju.</p>
+    <h2>Pametne kocke</h2>
+    <p>Bluetooth se koristi samo za povezivanje s pametnom kockom koju odabereš. Lokacija se ne prikuplja. Ako pošalješ povratne informacije o pametnoj kocki, uključuju poruke koje je poslala tvoja kocka kako bismo je mogli natjerati da radi.</p>
+    <h2>Djeca</h2>
+    <p>{app} ne prikuplja osobne podatke ni od koga, pa ni od djece.</p>
+
+support:
+  title: Podrška
+  meta_description: "Pomoć za {app}: savjeti za skeniranje, kupnje i kako nas kontaktirati."
+  intro: "Pitanja, ideje ili kocka koja se ne želi skenirati? Javi nam se i odgovorit će ti sam razvojni programer."
+  contact_title: Kontakt
+  tips_title: Savjeti za skeniranje
+  tips:
+    - "Ispuni kvadrat na zaslonu jednom stranom i drži mirno: strana se snimi sama."
+    - "Kod kocke bez naljepnica dodirni gumb okidača za svaku stranu."
+    - "Najbolje radi ravnomjerno svjetlo: izbjegavaj jaku lampu koja se odbija od naljepnica."
+    - "Ako je neka naljepnica pogrešna, dodirni je i promijeni prije rješavanja."
+  restore_title: Vraćanje Pro verzije
+  restore_body: "U aplikaciji otvori karticu Ti, zatim Pro i dodirni Vrati kupnju. Na Appleovim uređajima Pro radi i za sve u tvojoj grupi obiteljskog dijeljenja."
+  form:
+    kind: "O čemu se radi?"
+    kind_question: Pitanje
+    kind_bug: Problem
+    kind_idea: Ideja
+    name: "Ime (neobavezno)"
+    email: E-pošta
+    message: Poruka
+    message_hint: "Što se dogodilo, koji uređaj koristiš i što si očekivao. Fotografija kocke pomaže kod pitanja o skeniranju."
+    files: "Fotografije ili datoteke (neobavezno)"
+    files_add: "Dodaj datoteke"
+    files_drop: "ili ih ispusti ovdje"
+    files_hint: "Do 5 datoteka, ukupno 10 MB: fotografije, snimke zaslona, snimke ekrana u pokretu ili PDF-ovi."
+    files_remove: Ukloni
+    send: Pošalji poruku
+    sending: Šalje se…
+    privacy: "Tvoja se e-pošta koristi samo za odgovor."
+    sent: "Hvala, tvoja je poruka na putu."
+    sent_body: "Odgovor ćeš dobiti e-poštom, obično u roku od nekoliko dana."
+    again: Pošalji još jednu poruku
+    err_required: "Upiši svoju e-poštu i poruku."
+    err_email: "Ta adresa e-pošte ne izgleda ispravno."
+    err_big: "To je previše: do 5 datoteka, ukupno 10 MB."
+    err_type: "Ta vrsta datoteke ne može se priložiti. Fotografije, videozapisi, PDF-ovi, tekst i zip datoteke su u redu."
+    err_captcha: "Nismo mogli potvrditi da si osoba. Pokušaj ponovno."
+    err_rate: "Previše poruka odjednom. Pričekaj minutu i pokušaj ponovno."
+    err_failed: "Poruka nije mogla biti poslana. Pokušaj ponovno za trenutak."
+    err_offline: "Čini se da nisi na mreži. Provjeri vezu i pokušaj ponovno."
+
+notfound:
+  title: Stranica nije pronađena
+  body: "Ta stranica ne postoji. Možda je premještena."
+  home: Natrag na početnu stranicu

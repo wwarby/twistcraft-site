@@ -1,0 +1,289 @@
+# Eesti keel. Peegeldab en.yml võtmeid.
+
+meta:
+  locale: et_EE
+  title: "{app}: 3x3 kuubiku lahendaja, õpetaja ja taimer"
+  description: "Skaneeri pusle-kuubik ja vaata, kuidas see 3D-s umbes 20 käiguga lahendatakse. Õpi Beginner, CFOP, Roux ja ZZ ning treeni taimeriga. Tasuta, ilma reklaamideta."
+  og_title: "{app} · Näita sellele kuubikut. See näitab sulle teed."
+  og_description: "Suuna kaamera segatud 3x3 kuubikule ja näe lühikest lahendust 3D-s. Seejärel õpi meetodeid ja treeni nagu kiirkuubik. Lahendamine on alati tasuta."
+  og_image_alt: "Pusle-kuubik, mille ülemine kiht on keerutamise keskel ja piluga kiirgab lillat valgust"
+
+nav:
+  skip: Liigu sisu juurde
+  home: "{app}, avaleht"
+  sections: Jaotised
+  scan: Skaneeri
+  solve: Lahenda
+  learn: Õpi
+  train: Treeni
+  puzzles: Pusled
+  pricing: Hind
+  faq: KKK
+  get: Laadi alla
+
+store:
+  badge_alt: Laadi alla App Store'ist
+  badge_alt_play: Hangi Google Play'st
+  platform: iPhone'ile, iPadile, Macile ja Androidile
+  language: Keel
+
+hero:
+  eyebrow: Kuubiku lahendaja · Õpetaja · Taimer
+  title: "Näita sellele kuubikut.<br>See näitab sulle teed."
+  tagline: 3x3 kuubiku kaaslane, mis lahendab, õpetab ja treenib.
+  lede: "Suuna kaamera mis tahes segatud 3x3 kuubikule. {app} loeb iga kleebise, leiab umbes 20 käigu pikkuse lahenduse silmapilguga ja mängib selle 3D-s ette, üks pööre korraga. Kui tahad kuubiku ise lahendada, õpetab see sulle, kuidas."
+  free_note: "Lahendamine on alati tasuta · Ilma reklaamideta · Ilma kontota"
+  cube_label: "Elav 3D-kuubik: see segab end ise ja {app} lahendab selle"
+  status_solved: Lahendatud
+  status_scrambling: Segan
+  status_scrambled: "Segatud. Otsin lahendust…"
+  status_solving: "Lahendan {n} käiguga"
+  drag_hint: Pööra kuubikut lohistades
+
+numbers:
+  - { value: "≈20 ms", label: "kuni 21-käigulise lahenduse leidmiseks" }
+  - { value: "4", label: "meetodit õpetatakse 3D-s" }
+  - { value: "6", label: "pusle lahendatakse, 2x2-st 5x5-ni" }
+  - { value: "61", label: "keelt" }
+  - { value: "0", label: "reklaami, kontot ega tellimust" }
+
+scan:
+  eyebrow: Skaneeri
+  title: Kuus tahku. Iga kleebis. Ei mingit oletamist.
+  intro: "Täida ekraanil olev ruut kuubiku ühe tahuga. {app} leiab kleebised, ootab, kuni hoiad kuubikut paigal, ja teeb tahu ise ära, samal ajal kui väike 3D-kuubik täitub kõigi loetud värvidega."
+  steps:
+    - { title: "Näita kõiki tahke", body: "Alusta mis tahes tahust, mis tahes pidi. Väike 3D-kuubik näitab, kuhu poole järgmisena pöörata, ja juba loetud tahku ei võeta kunagi kaks korda. See võtab umbes kakskümmend sekundit." }
+    - { title: "Värvid selged", body: "Kõik 54 kleebist loetakse koos, nii et soe lamp või hämar tuba ei sega. Pöial ühe-kahe kleebise peal pole probleem: teine vaatenurk täidab need." }
+    - { title: "Vead tabatud", body: "Kui sellist kuubikut ei saa olla, ütleb {app}, miks: keerdus nurk, ümber pööratud serv või kaks vahetatud tükki. Kui kaks kleebist paistavad vahetatud, vahetab üks puudutus need tagasi." }
+    - { title: "Või värvi käsitsi", body: "Kaamerat pole käepärast? Puuduta värvid kuubikule. Kleebised, mis saavad olla ainult ühte värvi, täituvad ise, nii et värvid palju vähem kui 54." }
+  fix_title: Vahetada kaks kleebist?
+  fix_body: Nende kahe värvi vahetamine teeb sellest päris kuubiku.
+  fix_action: Vaheta need
+  fix_dismiss: Muudan ise
+  private: "Kõik toimub sinu seadmes. Ükski foto ei lahku sealt kunagi."
+
+solve:
+  eyebrow: Lahenda
+  title: Lühim tee koju, tõestatud.
+  intro: "Enamik lahendajaid peatub heal vastusel. {app} annab sulle kohe kuni 21-käigulise lahenduse. Prooga jätkab see, kuni suudab tõestada, et lühemat pole."
+  near_label: Peaaegu optimaalne
+  near_detail: "Leitud umbes 20 millisekundiga"
+  optimal_label: Tõestatult optimaalne
+  optimal_detail: "Tõestus: lahendust {n} käiguga või vähem pole"
+  moves: "{n} käiku"
+  same_cube: "Mõlemad lahendavad sama päris kuubikut, mis on segatud nii:"
+  player_title: Kätele tehtud 3D-mängija
+  player:
+    - "Mängi, peata, astu ja kerri, aeglasest läbikäimisest kuus korda kiiremini"
+    - "Pöörded jäävad sujuvaks igal kiirusel: aeglasem tähendab lihtsalt pikemaid pause käikude vahel"
+    - "Hoidmisjuhis: milline värv on sinu poole ja milline peal"
+    - "Lahenda etapi kaupa Beginner-, CFOP-, Roux- või ZZ-meetodil, Proga"
+    - "Jaga lahendust sõbraga ühe puudutusega"
+
+learn:
+  eyebrow: Õpi
+  title: Esimesest lahendusest alla 20 sekundi.
+  intro: "Vali meetod ja vaata, kuidas see lahendab etapp etapi haaval just ülal oleva kuubiku. Rakenduses on iga etapp interaktiivne 3D-õppetund, kus iga kord on uus harjutusseis, ja see lõpeb kontrollpunktiga: skaneeri oma kuubik ja vaata, kas said aru."
+  play: Mängi see meetod
+  playing: Mängib…
+  total: "{n} käiku kokku"
+  stage_moves: "{n} käiku"
+  stage_skip: Jäta vahele
+  methods:
+    beginner: { name: Beginner, tag: "Tasuta · Kiht kihi haaval, seitse sammu", blurb: "Klassikaline esimene lahendus: rist, esimene kiht, keskmised servad ja siis viimane kiht paari lühikese algoritmiga, mida kordad." }
+    cfop: { name: CFOP, tag: "Pro · Kiirkuubiku standard", blurb: "Rist, siis neli F2L-paari ning lõpuks OLL ja PLL kõigi 78 juhtumiga raamatukogust. Meetod, mida kasutab enamik tippe." }
+    roux: { name: Roux, tag: "Pro · Plokid ja M-viil", blurb: "Kaks külgplokki, nurgad CMLL-iga ja viimased kuus serva ainult M- ja U-pööretega. Vähe käike, vähe ümberhoidmist." }
+    zz: { name: ZZ, tag: "Pro · Kõigepealt orienteeri, siis lenda", blurb: "Paranda iga serva orientatsioon kohe alguses ja ehita siis mõlemad küljed ainult R-, U- ja L-pööretega. Viimane kiht algab alati õigesti orienteeritud servadega." }
+  stages:
+    cross: Rist
+    f2l: "F2L-paar"
+    oll: OLL
+    pll: PLL
+    auf: Viimane pööre
+    first_corner: Esimese kihi nurk
+    middle_edge: Keskmise kihi serv
+    ll_cross: Viimase kihi rist
+    ll_orient: Nurkade orienteerimine
+    ll_corners: Nurkade paigutus
+    ll_edges: Servade paigutus
+    eoline: EOLine
+    first_block: Esimene plokk
+    second_block: Teine plokk
+    cmll: CMLL
+    lse: Viimased kuus serva
+  extras:
+    - { title: "Lahenda koos minuga", body: "Pole kunagi lahendanud? {app} juhatab sind läbi sinu enda kuubiku algaja meetodiga, üks lühike samm korraga, ja küsib teel „Kas sinu kuubik näeb välja selline?“ Läks viltu? Skaneeri uuesti ja jätka." }
+    - { title: "Kontrolli minu kuubikut", body: "Jäid pooleli? Skaneeri see ja õpetaja ütleb, mis sammul oled ja mida edasi teha." }
+    - { title: "Kõik algoritmid", body: "F2L, OLL ja PLL ning kahe pilguga komplektid. Iga juhtum näitab, kuidas seda ära tunda, mida see teeb ja mis muid lahendusviise on, koos harjutusega. Märgi need õppimisel või selgeks õpitud." }
+
+train:
+  eyebrow: Treeni
+  title: Kõik, mida kiirkuubik vajab.
+  intro: "Taimer, sinu edusammud ja harjutused, kõik ühes kohas."
+  streak: "12 päeva järjest"
+  items:
+    - { title: "Võistlustaimer", body: "Hoia, lase lahti, lahenda. Valikuline 15-sekundiline ülevaatus automaatse +2 ja DNF-iga ning tühikuklahv töötab samuti." }
+    - { title: "Seeriad ja isiklikud rekordid", body: "Ao5, Ao12 ja sinu rekordid, treeningseeria, mis annab nädalas andeks ühe vahele jäänud päeva, ning saavutused esimesest lahendusest alla 20 sekundini." }
+    - { title: "Juhuseisu segamised", body: "Ausad segamised nagu võistlustel, uus iga lahenduse järel." }
+    - { title: "Päeva kuubik", body: "Üks segamine kõigile iga päev. Võta aega ja vaata, kus oled Game Centeri edetabelis." }
+    - { title: "Algoritmitreener", body: "Vaata iga juhtumit korra ja meenuta see siis iga kord vähemate vihjetega. Juhtumid, mis läksid mööda, tulevad varem tagasi." }
+    - { title: "Tunne juhtum ära", body: "Vaata viimast kihti, nimeta juhtum. Kiire äratundmine säästab rohkem aega kui kiired käed." }
+    - { title: "Harjuta juhtumeid", body: "Juhuslikud juhtumid komplektist, igaüks juhuslikust küljest. Tunne ära, lahenda, võta aega." }
+    - { title: "Pimesi memo", body: "Jäta tähed meelde ja meenuta need siis kuubik peidus." }
+
+smart:
+  badge: Beeta
+  title: Nutikuubikud
+  body: "Ühenda Bluetooth-nutikuubik ja see pöörleb ekraanil, kui sina seda pöörad. Järgi segamist käik käigu haaval, kell käivitub sinu esimesest pöördest ja iga lahendus salvestatakse koos kordusega, sammudega ja pöördetega sekundis. Osa Prost."
+  works_with: Tehtud
+  brands: "GAN (gen 2–4), MoYu AI ja MoYu32, QiYi, Giiker ja GoCube"
+  beta: "Nutikuubikute tugi on päris uus ja seda pole veel päris kuubikutega proovitud. Kui sinu oma ei ühendu või jätab pöörde märkamata, puuduta rakenduses Saada tagasisidet: see sisaldab, mida su kuubik ütles, et saaksime selle kiiresti parandada."
+  feedback: "Proovisid oma kuubikuga? Anna teada, kuidas läks"
+
+puzzles:
+  eyebrow: Veel pusleid
+  title: Mitte ainult 3x3.
+  intro: "Sisesta segamine, vali juhuslik või värvi pusle enda omaga sarnaseks ja vaata, kuidas see käik käigu haaval lahendatakse. Igal puslel on oma taimer ja seanss. Osa Prost."
+  items:
+    - { key: "2", name: "2x2", body: "Lühim võimalik lahendus, mitte kunagi üle 11 käigu." }
+    - { key: "4", name: "4x4", body: "Mitte lühim, aga alati õige: kõigepealt nurgad, siis keskmed, siis servad." }
+    - { key: "5", name: "5x5", body: "Sama kindel viis nagu 4x4 puhul, olgu see kui segi tahes." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Lühim võimalik lahendus, tippudega kaasa arvatud." }
+    - { key: "skewb", name: "Skewb", body: "Lühim võimalik lahendus, mitte kunagi üle 11 käigu." }
+
+looks:
+  eyebrow: Tee see enda omaks
+  title: Kuubik, mis näeb hea välja.
+  intro: "Iga tükk on modelleeritud ümardatud servade ja kõrgendatud kleebistega ning igal pöördel on veidi kaalu. Vali välimus, mis meeldib. Prooga saad määrata ka oma kleebisevärvid."
+  styles:
+    - { key: studio, name: Stuudio, body: "Must plast ja satiinkleebised nagu klassikalisel kuubikul" }
+    - { key: speed, name: Kleebisteta, body: "Ümardatud plaadid erksast plastist nagu kiirkuubikul" }
+    - { key: toon, name: Koomiks, body: "Julged lamedad värvid läikega" }
+    - { key: gel, name: Geel, body: "Tarretislaadsed kleebised {app} värvides" }
+
+pricing:
+  eyebrow: Hind
+  title: Lahendamine on tasuta. Alati.
+  intro: "Ei mingeid reklaame, kontosid ega tellimust. Pro on üks ost, mis avab kõik ülejäänu igas sinu seadmes, kogu sinu perele."
+  free_name: Tasuta
+  free_price: "{free_price}"
+  free_items:
+    - "Kaameraskaneerimine ja käsitsi värvimine"
+    - "Kuni 21-käigulised lahendused 3D-s"
+    - "Lahenda koos minuga ja Beginner-kursus"
+    - "Kogu algoritmiraamatukogu ja kahe pilguga treenerid"
+    - "Taimer, Päeva kuubik, seeriad ja isiklikud rekordid"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Turuletuleku hind, seejärel {pro_price_later}. Üks ost, jääb sulle."
+  pro_items:
+    - "Tõestatult optimaalsed lahendused"
+    - "Lahenda etapi kaupa Beginner-, CFOP-, Roux- või ZZ-meetodil"
+    - "CFOP-, Roux- ja ZZ-kursused ning kõik treenerid"
+    - "Graafikud, eesmärgid ja Päeva kuubiku ajalugu"
+    - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
+    - "Nutikuubikud (Beeta) ja sinu enda kleebisevärvid"
+  family: Perejagamine kaasas
+
+faq:
+  eyebrow: KKK
+  title: Head küsimused
+  items:
+    - q: "Kas lahendamine on tõesti tasuta?"
+      a: "Jah. Skaneerimine, värvimine, lahendamine ja 3D-mängija on tasuta ilma piirangute, reklaamide ja kontota. Pro lisab optimaalse lahendamise, meetodipõhise lahendamise, edasijõudnute kursused ja treenerid, graafikud, teised pusled ja nutikuubikud."
+    - q: "Kas see töötab minu kuubikuga?"
+      a: "Iga tavalise 3x3-ga, millel on kuus erinevat värvi. Värve loetakse koos kõigilt kuuelt tahult, nii et valgus ja plasti toonid ei sega. Kleebisteta kuubikul puuduta iga tahu juures päästikut, sest värvide vahel pole musti jooni, mida {app} saaks otsida. Alati võid selle ka käsitsi värvida."
+    - q: "Mida optimaalne tähendab?"
+      a: "Iga 3x3 seisu saab lahendada 20 käiguga või vähem. {app} leiab kuni 21-käigulise lahenduse millisekunditega. Pro optimaalne režiim otsib seejärel, kuni tõestab, et lühemat lahendust pole. See valmistatakse sinu seadmes ette üks kord, mis võtab paar minutit."
+    - q: "Kas vajan internetiühendust?"
+      a: "Ei. Skaneerimine, lahendamine, kursused ja taimer töötavad sinu seadmes ning sinu fotod ei lahku sealt kunagi. Ainult Päeva kuubiku edetabel läheb võrku."
+    - q: "Milliseid nutikuubikuid toetatakse?"
+      a: "{app} on tehtud nutikuubikutele GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ja GoCube. Tugi on beetas: seda pole veel päris kuubikutega testitud, nii et kui sinu oma jonnib, saada rakendusest tagasisidet ja me parandame selle."
+    - q: "Millistes seadmetes see töötab?"
+      a: "iPhone'is ja iPadis, kus on iOS 18 või uuem, Macis, kus on macOS 15 või uuem, ning Androidi telefonides ja tahvelarvutites. Nutikuubikud ja teised pusled jõuavad esmalt iPhone'i, iPadi ja Maci. Osta Pro üks kord App Store'ist ja see töötab sinu iPhone'is, iPadis ja Macis."
+    - q: "Kas see õpetab mind või lahendab lihtsalt minu eest?"
+      a: "Mõlemat. Lahendusrežiim näitab lühikest teed. Lahenda koos minuga juhatab sind samm-sammult läbi sinu enda kuubiku. Kursused õpetavad Beginner-, CFOP-, Roux- ja ZZ-meetodit 3D-s ning Kontrolli minu kuubikut ütleb, kus sa oma lahendusega oled."
+
+cta:
+  title: Võta kuubik kätte.
+  body: "{app} on tasuta iPhone'is, iPadis, Macis ja Androidis."
+
+footer:
+  privacy: Privaatsus
+  support: Tugi
+  more_by: Veel rakendusi
+  copyright: "© {year} {developer}"
+  trademark: "{app} ei ole seotud ühegi pusle-kuubiku kaubamärgiga ega ole selle poolt heaks kiidetud."
+
+privacy:
+  title: Privaatsus
+  meta_description: "{app} ei vaja kontot, loeb su kuubikut sinu seadmes ega lae kunagi fotosid üles. Siin on täpselt, mida see kogub ja miks."
+  updated: "Viimati uuendatud {date}"
+  contact: 'Küsimusi privaatsuse kohta? Kasuta <a href="{support_url}#contact">tugivormi</a>.'
+  body: |
+    <p>{app} on tehtud ühe sõltumatu arendaja poolt. See on ehitatud nii, et vajab sinu andmeid võimalikult vähe.</p>
+    <h2>Ei mingit kontot, ühtegi fotot üles ei laeta</h2>
+    <p>Sa ei logi kunagi sisse. Kui skaneerid kuubikut, analüüsitakse kaamerapilte sinu seadmes ja visatakse seejärel ära. Neid ei salvestata ega saadeta kuhugi.</p>
+    <h2>Mis jääb sinu seadmesse</h2>
+    <p>Sinu lahendusajad, seansid, seeriad, kursuste edenemine ja seaded hoitakse sinu seadmes.</p>
+    <h2>Game Center</h2>
+    <p>Kui oled Apple'i seadmes Game Centerisse sisse logitud, saadetakse sinu Päeva kuubiku ajad selle edetabelisse sinu Game Centeri nime all. Seda haldab Apple.</p>
+    <h2>Anonüümsed kasutusarvud</h2>
+    <p>{app} kasutab TelemetryDecki, et anonüümselt lugeda, kuidas funktsioone kasutatakse (näiteks mitu lahendust alustati). See ei saada isikuandmeid, ei seadme tunnuseid, mis sind tuvastada võiksid, ega midagi sinu kuubiku fotode kohta.</p>
+    <h2>Tugisõnumid</h2>
+    <p>Kui kirjutad meile selle saidi või rakenduse tugivormi kaudu, saadetakse sinu sõnum, lisatud failid ja antud e-posti aadress (kui annad) arendajale e-kirjaga, et saaksime vastata. Rakendusest saadetud sõnumid sisaldavad ka rakenduse versiooni, seadme mudelit, süsteemi versiooni ja keelt, et probleemide lahendamisele kaasa aidata. Midagi muud ei saadeta.</p>
+    <h2>Kokkujooksmise aruanded</h2>
+    <p>Kui rakendus jookseb kokku, saadetakse Sentryle kokkujooksmise tehniliste üksikasjadega aruanne, et viga saaks parandada. See ei sisalda isikuandmeid.</p>
+    <h2>Ostud</h2>
+    <p>Pro ostetakse App Store'ist või Google Play'st. Arendaja ei näe kunagi sinu makseandmeid.</p>
+    <h2>Nutikuubikud</h2>
+    <p>Bluetoothi kasutatakse ainult sinu valitud nutikuubikuga suhtlemiseks. Asukohta ei koguta. Kui saadad nutikuubiku tagasisidet, sisaldab see sinu kuubiku saadetud sõnumeid, et saaksime selle tööle panna.</p>
+    <h2>Lapsed</h2>
+    <p>{app} ei kogu isikuandmeid mitte kelleltki, sealhulgas lastelt.</p>
+
+support:
+  title: Tugi
+  meta_description: "Abi {app} kasutamiseks: skaneerimisnõuanded, ostud ja kuidas meiega ühendust võtta."
+  intro: "Küsimusi, ideid või kuubik, mis ei skaneeru? Võta ühendust ja arendaja vastab sulle."
+  contact_title: Kontakt
+  tips_title: Skaneerimisnõuanded
+  tips:
+    - "Täida ekraanil olev ruut ühe tahuga ja hoia paigal: tahk võetakse ise."
+    - "Kleebisteta kuubikul puuduta iga tahu juures päästikunuppu."
+    - "Ühtlane valgus töötab kõige paremini: väldi eredat lampi, mis kleebistelt peegeldub."
+    - "Kui kleebis on vale, puuduta seda ja muuda enne lahendamist."
+  restore_title: Pro taastamine
+  restore_body: "Ava rakenduses vaheleht Sina, siis Pro ja puuduta Taasta ost. Apple'i seadmetes töötab Pro ka kõigile sinu perejagamise grupis."
+  form:
+    kind: "Millega on tegu?"
+    kind_question: Küsimus
+    kind_bug: Probleem
+    kind_idea: Idee
+    name: "Nimi (valikuline)"
+    email: E-post
+    message: Sõnum
+    message_hint: "Mis juhtus, millist seadet kasutad ja mida ootasid. Foto kuubikust aitab skaneerimisküsimuste puhul."
+    files: "Fotod või failid (valikuline)"
+    files_add: "Lisa faile"
+    files_drop: "või lohista need siia"
+    files_hint: "Kuni 5 faili, kokku 10 MB: fotod, ekraanipildid, ekraanisalvestused või PDF-id."
+    files_remove: Eemalda
+    send: Saada sõnum
+    sending: Saadan…
+    privacy: "Sinu e-posti aadressi kasutatakse ainult sulle vastamiseks."
+    sent: "Aitäh, sinu sõnum on teel."
+    sent_body: "Saad vastuse e-postiga, tavaliselt paari päeva jooksul."
+    again: Saada veel üks sõnum
+    err_required: "Palun täida oma e-posti aadress ja sõnum."
+    err_email: "See e-posti aadress ei tundu õige."
+    err_big: "See on liiga palju: kuni 5 faili, kokku 10 MB."
+    err_type: "Seda tüüpi faili ei saa lisada. Fotod, videod, PDF-id, tekst ja zip-failid sobivad."
+    err_captcha: "Me ei saanud kinnitada, et oled inimene. Palun proovi uuesti."
+    err_rate: "Liiga palju sõnumeid korraga. Palun oota minut ja proovi uuesti."
+    err_failed: "Sinu sõnumit ei õnnestunud saata. Palun proovi hetke pärast uuesti."
+    err_offline: "Paistab, et oled võrguühenduseta. Kontrolli ühendust ja proovi uuesti."
+
+notfound:
+  title: Lehte ei leitud
+  body: "Seda lehte pole olemas. See võib olla teisaldatud."
+  home: Tagasi avalehele

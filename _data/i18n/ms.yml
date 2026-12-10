@@ -1,0 +1,291 @@
+# Bahasa Melayu. Mencerminkan kunci en.yml; hanya nilai diterjemahkan.
+# Pemegang tempat ({app}, {pro_price} …) dan penanda (<br>, <em>) kekal tidak berubah.
+# Tatatanda kiub (R, U', F2) dan nama algoritma serta kaedah (OLL, PLL, CMLL, CFOP, Roux, ZZ) kekal.
+
+meta:
+  locale: ms_MY
+  title: "{app}: Penyelesai Kiub Kamera, Tutor dan Pemasa"
+  description: "Imbas kiub 3x3 anda dan lihat ia diselesaikan dalam 3D dengan kira-kira 20 pusingan. Pelajari empat kaedah dan berlatih dengan pemasa pro. Percuma, tanpa iklan."
+  og_title: "{app} · Tunjukkan kiub itu. Ia tunjukkan jalannya."
+  og_description: "Halakan kamera ke kiub 3x3 yang bercelaru dan lihat penyelesaian ringkas dalam 3D. Kemudian pelajari kaedahnya dan berlatih seperti speedcuber. Menyelesaikan kekal percuma selama-lamanya."
+  og_image_alt: "Sebuah kiub teka-teki dengan lapisan atasnya separuh berputar dan cahaya ungu keluar dari celahnya"
+
+nav:
+  skip: Langkau ke kandungan
+  home: "Laman utama {app}"
+  sections: Bahagian
+  scan: Imbas
+  solve: Selesaikan
+  learn: Belajar
+  train: Latih
+  puzzles: Teka-teki
+  pricing: Harga
+  faq: Soalan lazim
+  get: Muat turun
+
+store:
+  badge_alt: Muat turun di App Store
+  badge_alt_play: Dapatkan di Google Play
+  platform: Untuk iPhone, iPad, Mac dan Android
+  language: Bahasa
+
+hero:
+  eyebrow: Penyelesai kiub · Tutor · Pemasa
+  title: "Tunjukkan kiub itu.<br>Ia tunjukkan jalannya."
+  tagline: Teman kiub 3x3 yang menyelesaikan, mengajar dan melatih.
+  lede: "Halakan kamera ke mana-mana kiub 3x3 yang bercelaru. {app} membaca setiap pelekat, menemui penyelesaian kira-kira 20 pusingan dalam sekelip mata dan memainkannya dalam 3D, satu pusingan demi satu pusingan. Apabila anda mahu menyelesaikannya sendiri, ia mengajar anda caranya."
+  free_note: "Menyelesaikan percuma selama-lamanya · Tiada iklan · Tiada akaun"
+  cube_label: "Kiub 3D langsung: ia mencelarukan dirinya, kemudian {app} menyelesaikannya"
+  status_solved: Selesai
+  status_scrambling: Mencelarukan
+  status_scrambled: "Sudah dicelarukan. Mencari penyelesaian…"
+  status_solving: "Menyelesaikan dalam {n} pusingan"
+  drag_hint: Seret untuk memusingkan kiub
+
+numbers:
+  - { value: "≈20 ms", label: "untuk menemui penyelesaian 21 pusingan atau kurang" }
+  - { value: "4", label: "kaedah diajar dalam 3D" }
+  - { value: "6", label: "teka-teki diselesaikan, dari 2x2 hingga 5x5" }
+  - { value: "61", label: "bahasa" }
+  - { value: "0", label: "iklan, akaun atau langganan" }
+
+scan:
+  eyebrow: Imbas
+  title: Enam sisi. Setiap pelekat. Tanpa meneka.
+  intro: "Penuhkan petak di skrin dengan satu sisi kiub anda. {app} mencari pelekat, menunggu sehingga anda memegangnya diam dan mengambil sisi itu sendiri, sementara kiub 3D kecil terisi dengan setiap warna yang dibacanya."
+  steps:
+    - { title: "Tunjukkan setiap sisi", body: "Mulakan dengan mana-mana sisi, menghala ke mana-mana arah. Kiub 3D kecil menunjukkan arah putaran seterusnya, dan sisi yang sudah diambil tidak akan diambil dua kali. Ia mengambil masa kira-kira dua puluh saat." }
+    - { title: "Warna, disusun kemas", body: "Kesemua 54 pelekat dibaca bersama, jadi lampu yang hangat dan bilik yang malap tidak mengelirukannya. Ibu jari di atas satu atau dua pelekat tidak mengapa: pandangan lain akan melengkapkannya." }
+    - { title: "Kesilapan dikesan", body: "Jika kiub tidak mungkin wujud, {app} memberitahu anda sebabnya: sudut yang terpulas, tepi yang terbalik, dua kepingan yang bertukar. Apabila dua pelekat kelihatan bertukar, satu ketikan menukarkannya semula." }
+    - { title: "Atau warnakan dengan tangan", body: "Tiada kamera? Ketik warna pada kiub. Pelekat yang hanya boleh satu warna terisi sendiri, jadi anda mewarnakan jauh kurang daripada 54." }
+  fix_title: Tukar dua pelekat?
+  fix_body: Menukar dua warna ini menjadikannya kiub sebenar.
+  fix_action: Tukar
+  fix_dismiss: Edit sendiri
+  private: "Semuanya berlaku pada peranti anda. Tiada foto yang meninggalkannya."
+
+solve:
+  eyebrow: Selesaikan
+  title: Jalan terpendek pulang, dibuktikan.
+  intro: "Kebanyakan penyelesai berhenti pada jawapan yang baik. {app} memberi anda satu yang 21 pusingan atau kurang dengan segera. Dengan Pro, ia terus mencari sehingga dapat membuktikan tiada yang lebih pendek."
+  near_label: Hampir optimum
+  near_detail: "Ditemui dalam kira-kira 20 milisaat"
+  optimal_label: Terbukti optimum
+  optimal_detail: "Bukti: tiada penyelesaian {n} pusingan atau kurang"
+  moves: "{n} pusingan"
+  same_cube: "Kedua-duanya menyelesaikan kiub sebenar yang sama, yang dicelarukan dengan:"
+  player_title: Pemain 3D yang dibuat untuk tangan
+  player:
+    - "Main, jeda, langkah demi langkah dan seret garis masa, dari panduan perlahan hingga enam kali lebih laju"
+    - "Pusingan kekal lancar pada setiap kelajuan: lebih perlahan hanya bermakna jeda lebih panjang antara pusingan"
+    - "Panduan pegangan: warna mana menghadap anda dan mana yang di atas"
+    - "Selesaikan peringkat demi peringkat dengan cara Pemula, CFOP, Roux atau ZZ, dengan Pro"
+    - "Kongsi penyelesaian dengan rakan dengan satu ketikan"
+
+learn:
+  eyebrow: Belajar
+  title: Daripada penyelesaian pertama hingga bawah 20.
+  intro: "Pilih kaedah dan tonton ia menyelesaikan kiub di atas, peringkat demi peringkat. Dalam aplikasi, setiap peringkat ialah pelajaran 3D interaktif dengan kedudukan latihan baharu setiap kali, dan berakhir dengan pusat semakan: imbas kiub anda sendiri untuk melihat sama ada anda sudah faham."
+  play: Mainkan kaedah ini
+  playing: Sedang dimainkan…
+  total: "{n} pusingan kesemuanya"
+  stage_moves: "{n} pusingan"
+  stage_skip: Langkau
+  methods:
+    beginner: { name: Pemula, tag: "Percuma · Lapisan demi lapisan, tujuh langkah", blurb: "Penyelesaian pertama yang klasik: satu palang, lapisan pertama, tepi tengah, kemudian lapisan terakhir dengan beberapa algoritma pendek yang anda ulang." }
+    cfop: { name: CFOP, tag: "Pro · Standard speedcubing", blurb: "Palang, kemudian empat pasangan F2L, kemudian OLL dan PLL daripada pustaka penuh 78 kes. Kaedah yang digunakan kebanyakan speedcuber terbaik." }
+    roux: { name: Roux, tag: "Pro · Blok dan hirisan M", blurb: "Dua blok sisi, sudut dengan CMLL, kemudian enam tepi terakhir dengan pusingan M dan U sahaja. Sedikit pusingan, sedikit pertukaran pegangan." }
+    zz: { name: ZZ, tag: "Pro · Orientasi dahulu, kemudian terbang", blurb: "Betulkan orientasi setiap tepi di awal, kemudian bina kedua-dua sisi dengan R, U dan L sahaja. Lapisan terakhir sentiasa bermula dengan tepinya sudah berorientasi." }
+  stages:
+    cross: Palang
+    f2l: "Pasangan F2L"
+    oll: OLL
+    pll: PLL
+    auf: Pusingan akhir
+    first_corner: Sudut lapisan pertama
+    middle_edge: Tepi lapisan tengah
+    ll_cross: Palang lapisan terakhir
+    ll_orient: Orientasikan sudut
+    ll_corners: Letakkan sudut
+    ll_edges: Letakkan tepi
+    eoline: EOLine
+    first_block: Blok pertama
+    second_block: Blok kedua
+    cmll: CMLL
+    lse: Enam tepi terakhir
+  extras:
+    - { title: "Selesaikan bersama saya", body: "Tak pernah menyelesaikannya? {app} membimbing anda pada kiub anda sendiri dengan kaedah pemula, satu langkah pendek pada satu masa, sambil bertanya “Adakah kiub anda kelihatan begini?” Tersilap? Imbas semula dan teruskan." }
+    - { title: "Semak kiub saya", body: "Tersangkut separuh jalan? Imbas dan tutor memberitahu anda di langkah mana anda berada dan apa yang perlu dibuat seterusnya." }
+    - { title: "Setiap algoritma", body: "F2L, OLL dan PLL, serta set dua pandangan. Setiap kes menunjukkan cara mengenalinya, apa yang dilakukannya dan cara lain untuk menyelesaikannya, dengan latih tubi. Tandakannya sedang dipelajari atau sudah dipelajari." }
+
+train:
+  eyebrow: Latih
+  title: Segala yang dicari seorang speedcuber.
+  intro: "Pemasa, kemajuan anda dan latih tubi, semuanya di satu tempat."
+  streak: "Streak 12 hari"
+  items:
+    - { title: "Pemasa pertandingan", body: "Tekan, lepas, selesaikan. Pemeriksaan 15 saat pilihan dengan +2 dan DNF automatik, dan bar ruang juga berfungsi." }
+    - { title: "Streak dan rekod peribadi", body: "Ao5, Ao12 dan rekod terbaik anda, streak latihan yang memaafkan satu hari terlepas seminggu, dan pencapaian dari penyelesaian pertama hingga bawah 20." }
+    - { title: "Scramble keadaan rawak", body: "Scramble yang adil seperti yang digunakan dalam pertandingan, yang baharu selepas setiap penyelesaian." }
+    - { title: "Kiub Harian", body: "Satu scramble untuk semua orang setiap hari. Catat masanya, kemudian lihat kedudukan anda di papan pendahulu Game Center." }
+    - { title: "Jurulatih algoritma", body: "Tonton setiap kes sekali, kemudian ingat semula dengan petunjuk yang semakin berkurang setiap kali. Kes yang anda terlepas akan kembali lebih awal." }
+    - { title: "Kenal pasti kes", body: "Lihat lapisan terakhir, namakan kesnya. Pengecaman pantas menjimatkan lebih banyak masa daripada tangan pantas." }
+    - { title: "Latih kes", body: "Kes rawak daripada satu set, masing-masing dari sisi rawak. Kenali, selesaikan, catat masa." }
+    - { title: "Memo blindfold", body: "Hafal huruf, kemudian ingat semula semasa kiub disembunyikan." }
+
+smart:
+  badge: Beta
+  title: Kiub pintar
+  body: "Sambungkan kiub pintar Bluetooth dan ia berputar di skrin semasa anda memusingkannya. Ikut scramble pusingan demi pusingan, jam bermula pada pusingan pertama anda, dan setiap penyelesaian disimpan dengan ulang tayang, langkahnya dan pusingan sesaat anda. Sebahagian daripada Pro."
+  works_with: Dibina untuk
+  brands: "GAN (gen 2 hingga 4), MoYu AI dan MoYu32, QiYi, Giiker dan GoCube"
+  beta: "Sokongan kiub pintar masih baharu dan belum dicuba pada kiub sebenar. Jika kiub anda tidak bersambung atau terlepas pusingan, ketik Hantar maklum balas dalam aplikasi: ia merangkumi apa yang dikatakan kiub anda, supaya kami dapat membaikinya dengan cepat."
+  feedback: "Sudah mencubanya dengan kiub anda? Ceritakan bagaimana ia berjalan"
+
+puzzles:
+  eyebrow: Lebih banyak teka-teki
+  title: Bukan sekadar 3x3.
+  intro: "Taip scramble, pilih yang rawak atau warnakan teka-teki supaya serupa dengan milik anda, kemudian tonton ia diselesaikan pusingan demi pusingan. Setiap teka-teki ada pemasa dan sesinya sendiri. Sebahagian daripada Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Penyelesaian paling ringkas, tidak pernah lebih daripada 11 pusingan." }
+    - { key: "4", name: "4x4", body: "Bukan yang terpendek, tetapi sentiasa betul: sudut dahulu, kemudian pusat, kemudian tepi." }
+    - { key: "5", name: "5x5", body: "Cara yang sama mantap seperti 4x4, walau sekacau mana pun." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Penyelesaian paling ringkas, termasuk hujungnya." }
+    - { key: "skewb", name: "Skewb", body: "Penyelesaian paling ringkas, tidak pernah lebih daripada 11 pusingan." }
+
+looks:
+  eyebrow: Jadikan milik anda
+  title: Kiub yang kelihatan menawan.
+  intro: "Setiap kepingan dimodelkan dengan tepi bulat dan pelekat timbul, dan setiap pusingan terasa sedikit berat. Pilih rupa yang anda suka. Dengan Pro, tetapkan juga warna pelekat anda sendiri."
+  styles:
+    - { key: studio, name: Studio, body: "Plastik hitam dan pelekat satin, seperti kiub klasik" }
+    - { key: speed, name: Tanpa pelekat, body: "Jubin bulat plastik terang, seperti kiub laju" }
+    - { key: toon, name: Kartun, body: "Warna rata yang berani dengan kilauan berkilat" }
+    - { key: gel, name: Gel, body: "Pelekat seperti jeli dalam warna {app}" }
+
+pricing:
+  eyebrow: Harga
+  title: Menyelesaikan itu percuma. Selama-lamanya.
+  intro: "Tiada iklan, tiada akaun dan tiada langganan. Pro ialah satu pembelian yang membuka segala-galanya, pada setiap peranti yang anda miliki, untuk seluruh keluarga anda."
+  free_name: Percuma
+  free_price: "{free_price}"
+  free_items:
+    - "Imbasan kamera dan mewarna dengan tangan"
+    - "Penyelesaian 21 pusingan atau kurang, dalam 3D"
+    - "Selesaikan bersama saya dan kursus Pemula"
+    - "Pustaka algoritma penuh dan jurulatih dua pandangan"
+    - "Pemasa, Kiub Harian, streak dan rekod peribadi"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Harga pelancaran, kemudian {pro_price_later}. Satu pembelian, milik anda selamanya."
+  pro_items:
+    - "Penyelesaian optimum yang terbukti"
+    - "Selesaikan peringkat demi peringkat dengan Pemula, CFOP, Roux atau ZZ"
+    - "Kursus CFOP, Roux dan ZZ, serta setiap jurulatih"
+    - "Carta, sasaran dan sejarah Kiub Harian anda"
+    - "2x2, 4x4, 5x5, Pyraminx dan Skewb"
+    - "Kiub pintar (Beta) dan warna pelekat anda sendiri"
+  family: Termasuk Perkongsian Keluarga
+
+faq:
+  eyebrow: Soalan lazim
+  title: Soalan yang baik
+  items:
+    - q: "Adakah menyelesaikan benar-benar percuma?"
+      a: "Ya. Mengimbas, mewarna, menyelesaikan dan pemain 3D semuanya percuma tanpa had, tanpa iklan dan tanpa akaun. Pro menambah penyelesaian optimum, penyelesaian mengikut kaedah, kursus dan jurulatih lanjutan, carta, teka-teki lain dan kiub pintar."
+    - q: "Adakah ia berfungsi dengan kiub saya?"
+      a: "Mana-mana 3x3 standard dengan enam warna yang berbeza. Warna dibaca merentas keenam-enam sisi bersama, jadi pencahayaan dan seri plastik tidak mengelirukannya. Pada kiub tanpa pelekat, ketik pengatup untuk setiap sisi, kerana tiada garisan hitam di antara warna untuk dicari oleh {app}. Anda sentiasa boleh mewarnakannya dengan tangan."
+    - q: "Apakah maksud optimum?"
+      a: "Setiap kedudukan 3x3 boleh diselesaikan dalam 20 pusingan atau kurang. {app} menemui penyelesaian 21 pusingan atau kurang dalam milisaat. Mod optimum Pro kemudian mencari sehingga ia membuktikan tiada penyelesaian yang lebih pendek. Ia bersiap sekali sahaja pada peranti anda, yang mengambil masa beberapa minit."
+    - q: "Adakah saya perlukan sambungan internet?"
+      a: "Tidak. Mengimbas, menyelesaikan, kursus dan pemasa semuanya berjalan pada peranti anda, dan foto anda tidak pernah meninggalkannya. Hanya papan pendahulu Kiub Harian yang menggunakan internet."
+    - q: "Kiub pintar yang manakah disokong?"
+      a: "{app} dibina untuk kiub pintar GAN (gen 2 hingga 4), MoYu AI dan MoYu32, QiYi, Giiker dan GoCube. Sokongannya masih dalam beta: ia belum diuji pada kiub sebenar, jadi jika kiub anda tidak berfungsi dengan betul, hantar maklum balas daripada aplikasi dan kami akan membaikinya."
+    - q: "Pada peranti apakah ia berfungsi?"
+      a: "iPhone dan iPad dengan iOS 18 atau lebih baharu, Mac dengan macOS 15 atau lebih baharu, serta telefon dan tablet Android. Kiub pintar dan teka-teki lain hadir dahulu pada iPhone, iPad dan Mac. Beli Pro sekali di App Store dan ia berfungsi pada iPhone, iPad dan Mac anda."
+    - q: "Adakah ia mengajar saya, atau hanya menyelesaikannya untuk saya?"
+      a: "Kedua-duanya. Mod Selesaikan menunjukkan jalan yang ringkas. Selesaikan bersama saya membimbing anda langkah demi langkah pada kiub anda sendiri. Kursus mengajar Pemula, CFOP, Roux dan ZZ dalam 3D, dan Semak kiub saya memberitahu anda di mana anda berada dalam penyelesaian anda sendiri."
+
+cta:
+  title: Capai kiub anda.
+  body: "{app} percuma di iPhone, iPad, Mac dan Android."
+
+footer:
+  privacy: Privasi
+  support: Sokongan
+  more_by: Lagi aplikasi
+  copyright: "© {year} {developer}"
+  trademark: "{app} tidak berkaitan dengan atau disokong oleh mana-mana jenama kiub teka-teki."
+
+privacy:
+  title: Privasi
+  meta_description: "{app} tidak memerlukan akaun, membaca kiub anda pada peranti anda dan tidak pernah memuat naik foto. Inilah yang dikumpulkannya dan sebabnya."
+  updated: "Dikemas kini kali terakhir {date}"
+  contact: 'Soalan tentang privasi? Gunakan <a href="{support_url}#contact">borang sokongan</a>.'
+  body: |
+    <p>{app} dibuat oleh seorang pembangun bebas. Ia dibina supaya memerlukan sesedikit mungkin data anda.</p>
+    <h2>Tiada akaun, tiada foto dimuat naik</h2>
+    <p>Anda tidak perlu log masuk. Apabila anda mengimbas kiub, imej kamera dianalisis pada peranti anda dan kemudian dibuang. Ia tidak pernah disimpan atau dihantar ke mana-mana.</p>
+    <h2>Apa yang kekal pada peranti anda</h2>
+    <p>Masa penyelesaian, sesi, streak, kemajuan kursus dan tetapan anda disimpan pada peranti anda.</p>
+    <h2>Game Center</h2>
+    <p>Jika anda log masuk ke Game Center pada peranti Apple, masa Kiub Harian anda dihantar ke papan pendahulunya dengan nama Game Center anda. Perkara itu diuruskan oleh Apple.</p>
+    <h2>Bilangan penggunaan tanpa nama</h2>
+    <p>{app} menggunakan TelemetryDeck untuk mengira, tanpa nama, bagaimana ciri digunakan (contohnya, berapa banyak penyelesaian dimulakan). Ia tidak menghantar maklumat peribadi, tiada pengecam peranti yang boleh mengenal pasti anda, dan tiada apa-apa tentang foto kiub anda.</p>
+    <h2>Mesej sokongan</h2>
+    <p>Jika anda menulis kepada kami melalui borang sokongan di laman ini atau dalam aplikasi, mesej anda, sebarang fail yang anda lampirkan dan alamat e-mel yang anda berikan (jika ada) dihantar melalui e-mel kepada pembangun supaya kami boleh membalas. Mesej daripada aplikasi turut menyertakan versi aplikasi, model peranti, versi sistem dan bahasa, untuk membantu menyelesaikan masalah. Tiada apa-apa lagi yang dihantar.</p>
+    <h2>Laporan ranap</h2>
+    <p>Jika aplikasi ranap, laporan dengan butiran teknikal ranap itu dihantar kepada Sentry supaya pepijat dapat dibaiki. Ia tidak mengandungi maklumat peribadi.</p>
+    <h2>Pembelian</h2>
+    <p>Pro dibeli melalui App Store atau Google Play. Pembangun tidak pernah melihat butiran pembayaran anda.</p>
+    <h2>Kiub pintar</h2>
+    <p>Bluetooth hanya digunakan untuk berhubung dengan kiub pintar yang anda pilih untuk disambungkan. Tiada lokasi dikumpulkan. Jika anda menghantar maklum balas kiub pintar, ia menyertakan mesej yang dihantar oleh kiub anda, supaya kami dapat membuatnya berfungsi.</p>
+    <h2>Kanak-kanak</h2>
+    <p>{app} tidak mengumpul maklumat peribadi daripada sesiapa pun, termasuk kanak-kanak.</p>
+
+support:
+  title: Sokongan
+  meta_description: "Bantuan untuk {app}: petua mengimbas, pembelian dan cara menghubungi kami."
+  intro: "Ada soalan, idea atau kiub yang tidak mahu diimbas? Hubungi kami dan anda akan mendapat balasan daripada pembangun."
+  contact_title: Hubungi
+  tips_title: Petua mengimbas
+  tips:
+    - "Penuhkan petak di skrin dengan satu sisi dan pegang diam: sisi itu diambil sendiri."
+    - "Pada kiub tanpa pelekat, ketik butang pengatup untuk setiap sisi."
+    - "Cahaya sekata paling baik: elakkan lampu terang yang memantul pada pelekat."
+    - "Jika pelekat salah, ketik padanya untuk mengubahnya sebelum menyelesaikan."
+  restore_title: Memulihkan Pro
+  restore_body: "Dalam aplikasi, buka tab Anda, kemudian Pro, dan ketik Pulihkan Pembelian. Pada peranti Apple, Pro turut berfungsi untuk semua orang dalam kumpulan Perkongsian Keluarga anda."
+  form:
+    kind: "Tentang apa?"
+    kind_question: Soalan
+    kind_bug: Masalah
+    kind_idea: Idea
+    name: "Nama (pilihan)"
+    email: E-mel
+    message: Mesej
+    message_hint: "Apa yang berlaku, peranti apa yang anda gunakan dan apa yang anda jangkakan. Foto kiub anda membantu bagi soalan tentang pengimbasan."
+    files: "Foto atau fail (pilihan)"
+    files_add: "Tambah fail"
+    files_drop: "atau lepaskan di sini"
+    files_hint: "Sehingga 5 fail, 10 MB kesemuanya: foto, tangkapan skrin, rakaman skrin atau PDF."
+    files_remove: Buang
+    send: Hantar mesej
+    sending: Menghantar…
+    privacy: "E-mel anda hanya digunakan untuk membalas kepada anda."
+    sent: "Terima kasih, mesej anda sedang dalam perjalanan."
+    sent_body: "Anda akan mendapat balasan melalui e-mel, biasanya dalam masa beberapa hari."
+    again: Hantar mesej lain
+    err_required: "Sila isi e-mel anda dan satu mesej."
+    err_email: "Alamat e-mel itu tidak kelihatan betul."
+    err_big: "Terlalu banyak: sehingga 5 fail, 10 MB kesemuanya."
+    err_type: "Jenis fail itu tidak boleh dilampirkan. Foto, video, PDF, fail teks dan zip tidak mengapa."
+    err_captcha: "Kami tidak dapat mengesahkan anda seorang manusia. Sila cuba lagi."
+    err_rate: "Terlalu banyak mesej serentak. Sila tunggu seminit dan cuba lagi."
+    err_failed: "Mesej anda tidak dapat dihantar. Sila cuba lagi sebentar lagi."
+    err_offline: "Anda kelihatan di luar talian. Semak sambungan anda dan cuba lagi."
+
+notfound:
+  title: Halaman tidak ditemui
+  body: "Halaman itu tidak wujud. Mungkin ia telah dipindahkan."
+  home: Kembali ke laman utama

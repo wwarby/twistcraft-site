@@ -1,0 +1,291 @@
+# Slovenčina. Zrkadlí kľúče z en.yml; preložené sú len hodnoty.
+# Zástupné symboly ({app}, {pro_price} …) a značky (<br>, <em>) ostávajú bez zmeny.
+# Notácia kocky (R, U', F2), názvy algoritmov a metód (OLL, PLL, CMLL, CFOP, Roux, ZZ) ostávajú.
+
+meta:
+  locale: sk_SK
+  title: "{app}: riešič kocky 3x3 s kamerou, výuka a časovač"
+  description: "Naskenujte kocku a sledujte, ako sa v 3D zloží zhruba na 20 ťahov. Naučte sa Beginner, CFOP, Roux a ZZ a trénujte s profi časovačom. Zadarmo, bez reklám."
+  og_title: "{app} · Ukážte jej kocku. Ona ukáže cestu."
+  og_description: "Namierte kameru na zamiešanú kocku 3x3 a uvidíte krátke riešenie v 3D. Potom sa naučte metódy a trénujte ako rýchlostní skladači. Skladanie je navždy zadarmo."
+  og_image_alt: "Hlavolamová kocka s hornou vrstvou uprostred otáčania a fialovou žiarou vychádzajúcou zo škáry"
+
+nav:
+  skip: Preskočiť na obsah
+  home: "{app}, domov"
+  sections: Sekcie
+  scan: Skenovanie
+  solve: Riešenie
+  learn: Učenie
+  train: Tréning
+  puzzles: Hlavolamy
+  pricing: Cenník
+  faq: Časté otázky
+  get: Stiahnuť
+
+store:
+  badge_alt: Stiahnuť v App Store
+  badge_alt_play: Stiahnuť z Google Play
+  platform: Pre iPhone, iPad, Mac a Android
+  language: Jazyk
+
+hero:
+  eyebrow: Riešič kocky · Výuka · Časovač
+  title: "Ukážte jej kocku.<br>Ona ukáže cestu."
+  tagline: Parťák pre kocku 3x3, ktorý skladá, učí aj trénuje.
+  lede: "Namierte kameru na ľubovoľnú zamiešanú kocku 3x3. {app} prečíta každú nálepku, v okamihu nájde riešenie zhruba na 20 ťahov a prehrá ho v 3D, ťah po ťahu. A keď ju chcete zložiť sami, naučí vás to."
+  free_note: "Skladanie je navždy zadarmo · Bez reklám · Bez účtu"
+  cube_label: "Živá 3D kocka: sama sa zamieša a potom ju {app} zloží"
+  status_solved: Zložená
+  status_scrambling: Miešanie
+  status_scrambled: "Zamiešané. Hľadám riešenie…"
+  status_solving: "Skladanie na {n} ťahov"
+  drag_hint: Ťahaním kocku otáčajte
+
+numbers:
+  - { value: "≈20 ms", label: "na nájdenie riešenia s 21 ťahmi alebo menej" }
+  - { value: "4", label: "metódy vyučované v 3D" }
+  - { value: "6", label: "hlavolamov na vyriešenie, od 2x2 po 5x5" }
+  - { value: "61", label: "jazykov" }
+  - { value: "0", label: "reklám, účtov ani predplatných" }
+
+scan:
+  eyebrow: Skenovanie
+  title: Šesť stien. Každá nálepka. Žiadne hádanie.
+  intro: "Vyplňte štvorec na obrazovke jednou stenou kocky. {app} nájde nálepky, počká, kým budete držať pokojne, a stenu nasníma sama. Malá 3D kocka sa medzitým dopĺňa každou prečítanou farbou."
+  steps:
+    - { title: "Ukážte všetky steny", body: "Začnite ľubovoľnou stenou, akokoľvek otočenou. Malá 3D kocka ukazuje, ktorým smerom kocku otočiť ďalej, a stena, ktorú už pozná, sa nesníma dvakrát. Trvá to asi dvadsať sekúnd." }
+    - { title: "Farby bez starostí", body: "Všetkých 54 nálepiek sa číta spolu, takže teplé lampy ani šero v miestnosti aplikáciu nezmetú. Palec cez jednu či dve nálepky nevadí: doplní ich ďalší pohľad." }
+    - { title: "Chyby sa zachytia", body: "Ak takáto kocka nemôže existovať, {app} povie prečo: pokrútený roh, prevrátená hrana, vymenené dva kúsky. A keď vyzerajú vymenene dve nálepky, jedno ťuknutie ich vráti." }
+    - { title: "Alebo ju vyfarbite ručne", body: "Nemáte po ruke kameru? Naklepkajte farby na kocku. Nálepky, ktoré môžu mať len jednu farbu, sa doplnia samy, takže ich vyfarbíte oveľa menej ako 54." }
+  fix_title: Vymeniť dve nálepky?
+  fix_body: Ak tieto dve farby vymeníte, bude z toho skutočná kocka.
+  fix_action: Vymeniť
+  fix_dismiss: Upravím sám
+  private: "Všetko sa deje vo vašom zariadení. Žiadna fotka ho neopustí."
+
+solve:
+  eyebrow: Riešenie
+  title: Najkratšia cesta domov, s dôkazom.
+  intro: "Väčšina riešičov skončí pri dobrom výsledku. {app} vám hneď dá riešenie s 21 ťahmi alebo menej. S Pro hľadá ďalej, kým nedokáže, že nič kratšie neexistuje."
+  near_label: Takmer optimálne
+  near_detail: "Nájdené zhruba za 20 milisekúnd"
+  optimal_label: Dokázateľne optimálne
+  optimal_detail: "Dôkaz: žiadne riešenie s {n} ťahmi alebo menej"
+  moves: "{n} ťahov"
+  same_cube: "Obe riešenia platia pre rovnakú skutočnú kocku, zamiešanú takto:"
+  player_title: 3D prehrávač stvorený pre ruky
+  player:
+    - "Prehrávanie, pauza, krok a posun v čase, od pomalého výkladu po šesťnásobnú rýchlosť"
+    - "Otáčanie ostáva plynulé pri každej rýchlosti: pomalšie znamená len dlhšie pauzy medzi ťahmi"
+    - "Sprievodca držaním: ktorá farba smeruje k vám a ktorá je hore"
+    - "S Pro zložíte kocku fázu po fáze metódou Beginner, CFOP, Roux alebo ZZ"
+    - "Riešenie pošlete kamarátovi jediným ťuknutím"
+
+learn:
+  eyebrow: Učenie
+  title: Od prvého zloženia pod 20 sekúnd.
+  intro: "Vyberte metódu a sledujte, ako fázu po fáze zloží presne tú kocku vyššie. V aplikácii je každá fáza interaktívna 3D lekcia s vždy novou cvičnou pozíciou a končí kontrolným bodom: naskenujte vlastnú kocku a uvidíte, či to máte."
+  play: Prehrať túto metódu
+  playing: Prehráva sa…
+  total: "Spolu {n} ťahov"
+  stage_moves: "{n} ťahov"
+  stage_skip: Preskočiť
+  methods:
+    beginner: { name: Beginner, tag: "Zadarmo · Vrstvu po vrstve, sedem krokov", blurb: "Klasické prvé zloženie: kríž, prvá vrstva, stredné hrany a potom posledná vrstva pomocou niekoľkých krátkych algoritmov, ktoré opakujete." }
+    cfop: { name: CFOP, tag: "Pro · Štandard rýchlostného skladania", blurb: "Kríž, potom štyri páry F2L a nakoniec OLL a PLL z úplnej knižnice 78 prípadov. Metóda, ktorú používa väčšina popredných skladačov." }
+    roux: { name: Roux, tag: "Pro · Bloky a vrstva M", blurb: "Dva bočné bloky, rohy pomocou CMLL a posledných šesť hrán len ťahmi M a U. Málo ťahov, málo prehmatov." }
+    zz: { name: ZZ, tag: "Pro · Najprv orientácia, potom rýchlosť", blurb: "Hneď na začiatku zorientujete každú hranu a potom postavíte obe strany len ťahmi R, U a L. Posledná vrstva vždy začína so zorientovanými hranami." }
+  stages:
+    cross: Kríž
+    f2l: "Pár F2L"
+    oll: OLL
+    pll: PLL
+    auf: Posledné otočenie
+    first_corner: Roh prvej vrstvy
+    middle_edge: Hrana strednej vrstvy
+    ll_cross: Kríž poslednej vrstvy
+    ll_orient: Orientácia rohov
+    ll_corners: Umiestnenie rohov
+    ll_edges: Umiestnenie hrán
+    eoline: EOLine
+    first_block: Prvý blok
+    second_block: Druhý blok
+    cmll: CMLL
+    lse: Posledných šesť hrán
+  extras:
+    - { title: "Zložme ju spolu", body: "Ešte ste žiadnu nezložili? {app} vás prevedie vašou vlastnou kockou metódou pre začiatočníkov, po krátkych krokoch, a cestou sa pýta: „Vyzerá vaša kocka takto?“ Niekde ste sa pomýlili? Naskenujte ju znova a pokračujte." }
+    - { title: "Skontrolovať kocku", body: "Uviazli ste v polovici? Naskenujte ju a výuka vám povie, v akom kroku ste a čo robiť ďalej." }
+    - { title: "Každý algoritmus", body: "F2L, OLL a PLL plus sady pre dva pohľady. Pri každom prípade uvidíte, ako ho spoznať, čo robí a aké sú ďalšie spôsoby riešenia, a môžete si ho precvičiť. Označte si ich ako učím sa alebo viem." }
+
+train:
+  eyebrow: Tréning
+  title: Všetko, po čom rýchlostný skladač siahne.
+  intro: "Časovač, váš pokrok a cvičenia na jednom mieste."
+  streak: "Séria 12 dní"
+  items:
+    - { title: "Súťažný časovač", body: "Podržte, pustite, skladajte. Voliteľná 15-sekundová obhliadka s automatickým +2 a DNF a funguje aj medzerník." }
+    - { title: "Série a osobné rekordy", body: "Ao5, Ao12 a vaše najlepšie časy, tréningová séria, ktorá odpustí jeden vynechaný deň v týždni, a úspechy od prvého zloženia po čas pod 20 sekúnd." }
+    - { title: "Zamiešania náhodného stavu", body: "Spravodlivé zamiešania ako na súťažiach, po každom zložení nové." }
+    - { title: "Kocka dňa", body: "Každý deň jedno zamiešanie pre všetkých. Zmerajte si čas a pozrite sa, kde ste v rebríčku Game Center." }
+    - { title: "Tréner algoritmov", body: "Každý prípad si raz pozrite a potom ho vybavujte s čoraz menšou nápovedou. Prípady, ktoré nezvládnete, sa vracajú skôr." }
+    - { title: "Rozpoznaj prípad", body: "Uvidíte poslednú vrstvu, pomenujete prípad. Rýchle rozpoznanie ušetrí viac času ako rýchle ruky." }
+    - { title: "Precvičovanie prípadov", body: "Náhodné prípady zo sady, každý z náhodnej strany. Rozpoznajte ho, vyriešte ho, zmerajte si čas." }
+    - { title: "Memo naslepo", body: "Zapamätajte si písmená a potom ich vybavte so skrytou kockou." }
+
+smart:
+  badge: Beta
+  title: Inteligentné kocky
+  body: "Pripojte inteligentnú kocku cez Bluetooth a na obrazovke sa otáča tak, ako ju otáčate vy. Sledujte zamiešanie krok za krokom, čas sa spustí prvým otočením a každé zloženie sa uloží so záznamom, krokmi a počtom otočení za sekundu. Súčasť Pro."
+  works_with: Vytvorené pre
+  brands: "GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube"
+  beta: "Podpora inteligentných kociek je úplne nová a na skutočných kockách sa ešte neskúšala. Ak sa tá vaša nepripojí alebo vynechá otočenie, ťuknite v aplikácii na Poslať spätnú väzbu: pripojí, čo vaša kocka hlásila, takže to rýchlo opravíme."
+  feedback: "Skúsili ste to so svojou kockou? Napíšte nám, ako to dopadlo"
+
+puzzles:
+  eyebrow: Ďalšie hlavolamy
+  title: Nielen kocka 3x3.
+  intro: "Zadajte zamiešanie, vyberte náhodné alebo hlavolam vyfarbite, aby vyzeral ako ten váš, a sledujte, ako sa skladá ťah po ťahu. Každý hlavolam má vlastný časovač a vlastnú reláciu. Súčasť Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Najkratšie možné riešenie, nikdy viac ako 11 ťahov." }
+    - { key: "4", name: "4x4", body: "Nie najkratšie, ale vždy správne: najprv rohy, potom stredy, nakoniec hrany." }
+    - { key: "5", name: "5x5", body: "Rovnako istým postupom ako 4x4, nech je zamiešaná akokoľvek." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Najkratšie možné riešenie, vrátane hrotov." }
+    - { key: "skewb", name: "Skewb", body: "Najkratšie možné riešenie, nikdy viac ako 11 ťahov." }
+
+looks:
+  eyebrow: Urobte si ju po svojom
+  title: Kocka, ktorá vyzerá úžasne.
+  intro: "Každý kúsok je vymodelovaný so zaoblenými hranami a vystupujúcimi nálepkami a každé otočenie má svoju váhu. Vyberte si vzhľad, ktorý sa vám páči. S Pro si nastavíte aj vlastné farby nálepiek."
+  styles:
+    - { key: studio, name: Štúdio, body: "Čierny plast a saténové nálepky ako pri klasickej kocke" }
+    - { key: speed, name: Bez nálepiek, body: "Zaoblené dlaždice žiarivého plastu ako pri pretekárskej kocke" }
+    - { key: toon, name: Kreslený, body: "Výrazné plné farby s lesklým leskom" }
+    - { key: gel, name: Gél, body: "Želé nálepky vo farbách {app}" }
+
+pricing:
+  eyebrow: Cenník
+  title: Skladanie je zadarmo. Navždy.
+  intro: "Žiadne reklamy, žiadny účet, žiadne predplatné. Pro je jediný nákup, ktorý odomkne všetko ostatné, na každom vašom zariadení a pre celú rodinu."
+  free_name: Zadarmo
+  free_price: "{free_price}"
+  free_items:
+    - "Skenovanie kamerou a ručné vyfarbenie"
+    - "Riešenia s 21 ťahmi alebo menej v 3D"
+    - "Zložme ju spolu a kurz Beginner"
+    - "Celá knižnica algoritmov a tréneri pre dva pohľady"
+    - "Časovač, Kocka dňa, série a osobné rekordy"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Úvodná cena, potom {pro_price_later}. Jeden nákup, navždy váš."
+  pro_items:
+    - "Dokázateľne optimálne riešenia"
+    - "Riešenie fázu po fáze metódou Beginner, CFOP, Roux alebo ZZ"
+    - "Kurzy CFOP, Roux a ZZ a všetci tréneri"
+    - "Grafy, ciele a história Kocky dňa"
+    - "2x2, 4x4, 5x5, Pyraminx a Skewb"
+    - "Inteligentné kocky (Beta) a vlastné farby nálepiek"
+  family: Vrátane Zdieľania v rodine
+
+faq:
+  eyebrow: Časté otázky
+  title: Dobré otázky
+  items:
+    - q: "Je skladanie naozaj zadarmo?"
+      a: "Áno. Skenovanie, vyfarbovanie, skladanie aj 3D prehrávač sú zadarmo, bez obmedzení, bez reklám a bez účtu. Pro pridáva optimálne riešenie, riešenie podľa metód, pokročilé kurzy a trénerov, grafy, ďalšie hlavolamy a inteligentné kocky."
+    - q: "Bude fungovať s mojou kockou?"
+      a: "S každou bežnou kockou 3x3 so šiestimi odlišnými farbami. Farby sa čítajú spoločne cez všetkých šesť stien, takže osvetlenie ani odtiene plastu aplikáciu nezmetú. Pri kocke bez nálepiek ťuknite na spúšť pri každej stene, pretože medzi farbami nie sú čierne čiary, ktoré by {app} mohla nájsť. Vždy ju môžete vyfarbiť aj ručne."
+    - q: "Čo znamená optimálne?"
+      a: "Každú pozíciu kocky 3x3 sa dá zložiť na 20 ťahov alebo menej. {app} nájde riešenie s 21 ťahmi alebo menej v priebehu milisekúnd. Optimálny režim v Pro potom hľadá, kým nedokáže, že žiadne kratšie riešenie neexistuje. Vo vašom zariadení sa jednorazovo pripraví, čo trvá niekoľko minút."
+    - q: "Potrebujem pripojenie na internet?"
+      a: "Nie. Skenovanie, riešenie, kurzy aj časovač bežia vo vašom zariadení a vaše fotky ho nikdy neopustia. Online je len rebríček Kocky dňa."
+    - q: "Ktoré inteligentné kocky sú podporované?"
+      a: "{app} je stavaná pre inteligentné kocky GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube. Podpora je v beta verzii: na skutočných kockách sa ešte neskúšala, takže ak sa tá vaša správa čudne, pošlite z aplikácie spätnú väzbu a opravíme to."
+    - q: "Na ktorých zariadeniach beží?"
+      a: "Na iPhone a iPade s iOS 18 alebo novším, na Macu s macOS 15 alebo novším a na telefónoch a tabletoch s Androidom. Inteligentné kocky a ďalšie hlavolamy prídu najprv na iPhone, iPad a Mac. Pro kúpite v App Store raz a funguje na iPhone, iPade aj Macu."
+    - q: "Učí ma, alebo ju len zloží za mňa?"
+      a: "Oboje. Režim riešenia ukáže krátku cestu. Zložme ju spolu vás prevedie vašou vlastnou kockou krok za krokom. Kurzy učia Beginner, CFOP, Roux a ZZ v 3D a Skontrolovať kocku vám povie, kde vo vlastnom skladaní ste."
+
+cta:
+  title: Vezmite kocku do ruky.
+  body: "{app} je zadarmo na iPhone, iPade, Macu a Androide."
+
+footer:
+  privacy: Súkromie
+  support: Podpora
+  more_by: Ďalšie aplikácie
+  copyright: "© {year} {developer}"
+  trademark: "{app} nemá žiadnu spojitosť so žiadnou značkou hlavolamových kociek ani nie je ňou podporovaná."
+
+privacy:
+  title: Súkromie
+  meta_description: "{app} nepotrebuje účet, číta vašu kocku vo vašom zariadení a nikdy nenahráva fotky. Tu je presne, čo zbiera a prečo."
+  updated: "Naposledy aktualizované {date}"
+  contact: 'Otázky k súkromiu? Použite <a href="{support_url}#contact">formulár podpory</a>.'
+  body: |
+    <p>{app} vytvára jeden nezávislý vývojár. Je postavená tak, aby potrebovala čo najmenej vašich údajov.</p>
+    <h2>Žiadny účet, žiadne nahrávanie fotiek</h2>
+    <p>Nikdy sa neprihlasujete. Keď skenujete kocku, snímky z kamery sa analyzujú vo vašom zariadení a potom sa zahodia. Nikdy sa neukladajú ani nikam neposielajú.</p>
+    <h2>Čo ostáva vo vašom zariadení</h2>
+    <p>Vaše časy, relácie, série, postup v kurzoch a nastavenia sa uchovávajú vo vašom zariadení.</p>
+    <h2>Game Center</h2>
+    <p>Ak ste v zariadení Apple prihlásení do Game Center, vaše časy z Kocky dňa sa odosielajú do jeho rebríčka pod vaším menom v Game Center. Zabezpečuje to Apple.</p>
+    <h2>Anonymné počty používania</h2>
+    <p>{app} používa TelemetryDeck, aby anonymne počítala, ako sa funkcie používajú (napríklad koľko skladaní sa začalo). Neodosiela žiadne osobné údaje, žiadne identifikátory zariadenia, ktoré by vás mohli identifikovať, a nič o fotkách vašej kocky.</p>
+    <h2>Správy podpore</h2>
+    <p>Ak nám napíšete cez formulár podpory na tomto webe alebo v aplikácii, vaša správa, prípadné priložené súbory a e-mailová adresa, ktorú uvediete (ak nejakú), sa odošlú vývojárovi e-mailom, aby sme vám mohli odpovedať. Správy z aplikácie obsahujú aj verziu aplikácie, model zariadenia, verziu systému a jazyk, aby sa problémy riešili ľahšie. Nič ďalšie sa neodosiela.</p>
+    <h2>Správy o pádoch</h2>
+    <p>Ak aplikácia spadne, odošle sa do služby Sentry správa s technickými podrobnosťami pádu, aby sa chyba dala opraviť. Neobsahuje žiadne osobné údaje.</p>
+    <h2>Nákupy</h2>
+    <p>Pro sa kupuje cez App Store alebo Google Play. Vývojár nikdy nevidí vaše platobné údaje.</p>
+    <h2>Inteligentné kocky</h2>
+    <p>Bluetooth sa používa len na komunikáciu s inteligentnou kockou, ktorú sa sami rozhodnete pripojiť. Žiadna poloha sa nezbiera. Ak pošlete spätnú väzbu k inteligentnej kocke, obsahuje správy, ktoré vaša kocka poslala, aby sme ju mohli sfunkčniť.</p>
+    <h2>Deti</h2>
+    <p>{app} nezbiera osobné údaje od nikoho, vrátane detí.</p>
+
+support:
+  title: Podpora
+  meta_description: "Pomoc s aplikáciou {app}: tipy na skenovanie, nákupy a ako nás kontaktovať."
+  intro: "Otázky, nápady alebo kocka, ktorá sa nechce naskenovať? Ozvite sa a odpovie vám sám vývojár."
+  contact_title: Kontakt
+  tips_title: Tipy na skenovanie
+  tips:
+    - "Vyplňte štvorec na obrazovke jednou stenou a držte pokojne: stena sa nasníma sama."
+    - "Pri kocke bez nálepiek ťuknite na tlačidlo spúšte pri každej stene."
+    - "Najlepšie funguje rovnomerné svetlo: vyhnite sa jasnej lampe odrážajúcej sa v nálepkách."
+    - "Ak je niektorá nálepka zle, ťuknutím ju pred riešením zmeňte."
+  restore_title: Obnovenie Pro
+  restore_body: "V aplikácii otvorte kartu Vy, potom Pro a ťuknite na Obnoviť nákup. V zariadeniach Apple funguje Pro aj pre všetkých vo vašej skupine Zdieľania v rodine."
+  form:
+    kind: "O čo ide?"
+    kind_question: Otázka
+    kind_bug: Problém
+    kind_idea: Nápad
+    name: "Meno (nepovinné)"
+    email: E-mail
+    message: Správa
+    message_hint: "Čo sa stalo, aké zariadenie používate a čo ste čakali. Pri otázkach o skenovaní pomôže fotka kocky."
+    files: "Fotky alebo súbory (nepovinné)"
+    files_add: "Pridať súbory"
+    files_drop: "alebo ich sem presuňte"
+    files_hint: "Najviac 5 súborov, spolu 10 MB: fotky, snímky obrazovky, záznamy obrazovky alebo PDF."
+    files_remove: Odstrániť
+    send: Odoslať správu
+    sending: Odosiela sa…
+    privacy: "Váš e-mail slúži len na odpoveď."
+    sent: "Vďaka, správa už letí."
+    sent_body: "Odpoveď dostanete e-mailom, zvyčajne do niekoľkých dní."
+    again: Odoslať ďalšiu správu
+    err_required: "Vyplňte, prosím, e-mail a správu."
+    err_email: "Tá e-mailová adresa nevyzerá správne."
+    err_big: "To je priveľa: najviac 5 súborov, spolu 10 MB."
+    err_type: "Tento druh súboru sa nedá priložiť. Fotky, videá, PDF, text a súbory zip sú v poriadku."
+    err_captcha: "Nepodarilo sa potvrdiť, že ste človek. Skúste to, prosím, znova."
+    err_rate: "Príliš veľa správ naraz. Počkajte, prosím, minútu a skúste to znova."
+    err_failed: "Správu sa nepodarilo odoslať. Skúste to, prosím, o chvíľu znova."
+    err_offline: "Zdá sa, že ste offline. Skontrolujte pripojenie a skúste to znova."
+
+notfound:
+  title: Stránka sa nenašla
+  body: "Táto stránka neexistuje. Možno sa presunula."
+  home: Späť na úvodnú stránku

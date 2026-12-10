@@ -1,0 +1,289 @@
+# Română. Cheile sunt aceleași ca în en.yml.
+
+meta:
+  locale: ro_RO
+  title: "{app}: rezolvă cubul 3x3 cu camera, lecții, cronometru"
+  description: "Scanează cubul și privește-l rezolvat în 3D în circa 20 de mutări. Învață Beginner, CFOP, Roux și ZZ și exersează cu un cronometru de pro. Gratuit, fără reclame."
+  og_title: "{app} · Arată-i cubul. Îți arată drumul."
+  og_description: "Îndreaptă camera spre un cub 3x3 amestecat și vezi o soluție scurtă în 3D. Apoi învață metodele și exersează ca un speedcuber. Rezolvarea e gratuită pentru totdeauna."
+  og_image_alt: "Un cub cu stratul de sus în plină rotire și o strălucire violet ieșind din deschizătură"
+
+nav:
+  skip: Sari la conținut
+  home: "{app}, pagina principală"
+  sections: Secțiuni
+  scan: Scanare
+  solve: Rezolvare
+  learn: Învață
+  train: Antrenează
+  puzzles: Puzzle-uri
+  pricing: Preț
+  faq: Întrebări
+  get: Descarcă
+
+store:
+  badge_alt: Descarcă din App Store
+  badge_alt_play: Disponibil pe Google Play
+  platform: Pentru iPhone, iPad, Mac și Android
+  language: Limbă
+
+hero:
+  eyebrow: Rezolvitor · Profesor · Cronometru
+  title: "Arată-i cubul.<br>Îți arată drumul."
+  tagline: "Tovarășul cubului 3x3: rezolvă, învață și antrenează."
+  lede: "Îndreaptă camera spre orice cub 3x3 amestecat. {app} citește fiecare autocolant, găsește într-o clipă o soluție de circa 20 de mutări și o redă în 3D, o rotire pe rând. Când vrei să-l rezolvi singur, te învață și cum."
+  free_note: "Rezolvarea e gratuită pentru totdeauna · Fără reclame · Fără cont"
+  cube_label: "Un cub 3D în direct: se amestecă singur, apoi {app} îl rezolvă"
+  status_solved: Rezolvat
+  status_scrambling: Se amestecă
+  status_scrambled: "Amestecat. Căutăm o soluție…"
+  status_solving: "Rezolvare în {n} mutări"
+  drag_hint: Trage pentru a roti cubul
+
+numbers:
+  - { value: "≈20 ms", label: "pentru o soluție de cel mult 21 de mutări" }
+  - { value: "4", label: "metode predate în 3D" }
+  - { value: "6", label: "puzzle-uri rezolvate, de la 2x2 la 5x5" }
+  - { value: "61", label: "de limbi" }
+  - { value: "0", label: "reclame, conturi sau abonamente" }
+
+scan:
+  eyebrow: Scanare
+  title: Șase fețe. Fiecare autocolant. Fără ghicit.
+  intro: "Umple pătratul de pe ecran cu o față a cubului. {app} găsește autocolantele, așteaptă să stai nemișcat și face singur poza feței, în timp ce un mic cub 3D se umple cu fiecare culoare citită."
+  steps:
+    - { title: "Arată-i fiecare față", body: "Începe cu orice față, în orice poziție. Un mic cub 3D îți arată încotro să rotești mai departe, iar o față deja citită nu e luată a doua oară. Durează cam douăzeci de secunde." }
+    - { title: "Culorile, puse în ordine", body: "Toate cele 54 de autocolante sunt citite împreună, așa că lămpile calde și camerele întunecate nu-l încurcă. Un deget peste un autocolant sau două nu e o problemă: o altă privire le completează." }
+    - { title: "Greșelile sunt prinse", body: "Dacă un cub nu poate exista, {app} îți spune de ce: un colț răsucit, o muchie întoarsă, două piese schimbate. Când două autocolante par schimbate între ele, o atingere le pune la loc." }
+    - { title: "Sau colorează-l de mână", body: "Nu ai camera la îndemână? Atinge culorile direct pe cub. Autocolantele care pot avea o singură culoare se completează singure, așa că vei colora mult mai puține decât 54." }
+  fix_title: Schimbați două autocolante?
+  fix_body: Dacă schimbi între ele aceste două culori, cubul devine unul real.
+  fix_action: Schimbați-le
+  fix_dismiss: Corectez eu
+  private: "Totul se întâmplă pe dispozitivul tău. Nicio fotografie nu îl părăsește."
+
+solve:
+  eyebrow: Rezolvare
+  title: Cel mai scurt drum spre casă, demonstrat.
+  intro: "Majoritatea programelor se opresc la un răspuns bun. {app} îți dă pe loc o soluție de cel mult 21 de mutări. Cu Pro, continuă până demonstrează că nu există una mai scurtă."
+  near_label: Aproape optim
+  near_detail: "Găsită în circa 20 de milisecunde"
+  optimal_label: Optim demonstrat
+  optimal_detail: "Demonstrație: nu există soluție în {n} mutări sau mai puține"
+  moves: "{n} mutări"
+  same_cube: "Amândouă rezolvă același cub real, amestecat cu:"
+  player_title: Un player 3D făcut pentru mâini
+  player:
+    - "Redare, pauză, pas și derulare: de la o parcurgere lentă până la de șase ori mai repede"
+    - "Rotirile rămân fluide la orice viteză: mai încet înseamnă doar pauze mai lungi între mutări"
+    - "Un ghid de ținere: ce culoare e spre tine și care e deasupra"
+    - "Rezolvă-l etapă cu etapă după metoda Beginner, CFOP, Roux sau ZZ, cu Pro"
+    - "Trimite soluția unui prieten dintr-o atingere"
+
+learn:
+  eyebrow: Învață
+  title: De la prima rezolvare la sub-20.
+  intro: "Alege o metodă și privește-o cum rezolvă chiar cubul de mai sus, etapă cu etapă. În aplicație, fiecare etapă e o lecție 3D interactivă, cu o poziție nouă de exersat de fiecare dată, și se încheie cu un punct de control: scanează-ți propriul cub ca să vezi dacă ai înțeles."
+  play: Redă această metodă
+  playing: Se redă…
+  total: "{n} mutări în total"
+  stage_moves: "{n} mutări"
+  stage_skip: Sari peste
+  methods:
+    beginner: { name: Beginner, tag: "Gratuit · Strat cu strat, șapte pași", blurb: "Prima rezolvare clasică: o cruce, primul strat, muchiile din mijloc, apoi ultimul strat cu câțiva algoritmi scurți pe care îi repeți." }
+    cfop: { name: CFOP, tag: "Pro · Standardul speedcubingului", blurb: "Crucea, apoi cele patru perechi F2L, apoi OLL și PLL din biblioteca completă de 78 de cazuri. Metoda folosită de cei mai mulți speedcuberi de top." }
+    roux: { name: Roux, tag: "Pro · Blocuri și stratul de mijloc M", blurb: "Două blocuri laterale, colțurile cu CMLL, apoi ultimele șase muchii doar cu rotiri M și U. Puține mutări, puține schimbări de priză." }
+    zz: { name: ZZ, tag: "Pro · Mai întâi orientarea, apoi viteza", blurb: "Orientezi toate muchiile de la început, apoi construiești ambele părți doar cu R, U și L. Ultimul strat începe mereu cu muchiile deja orientate." }
+  stages:
+    cross: Crucea
+    f2l: "Perechea F2L"
+    oll: OLL
+    pll: PLL
+    auf: Ultima rotire
+    first_corner: Colțul primului strat
+    middle_edge: Muchia stratului de mijloc
+    ll_cross: Crucea ultimului strat
+    ll_orient: Orientarea colțurilor
+    ll_corners: Plasarea colțurilor
+    ll_edges: Plasarea muchiilor
+    eoline: EOLine
+    first_block: Primul bloc
+    second_block: Al doilea bloc
+    cmll: CMLL
+    lse: Ultimele șase muchii
+  extras:
+    - { title: "Rezolvă-l cu mine", body: "N-ai rezolvat niciodată un cub? {app} te conduce pe propriul tău cub, cu metoda pentru începători, câte un pas scurt, întrebând pe parcurs «Arată cubul tău așa?». Ai greșit pe drum? Scanează din nou și continuă." }
+    - { title: "Verifică-mi cubul", body: "Ai rămas blocat la jumătate? Scanează-l și profesorul îți spune la ce pas ești și ce ai de făcut mai departe." }
+    - { title: "Fiecare algoritm", body: "F2L, OLL și PLL, plus seturile în doi pași (2-look). Fiecare caz arată cum îl recunoști, ce face și alte moduri de a-l rezolva, cu exerciții. Marchează-le ca în curs de învățare sau învățate." }
+
+train:
+  eyebrow: Antrenează
+  title: Tot ce caută un speedcuber.
+  intro: "Cronometrul, progresul tău și exercițiile, toate într-un singur loc."
+  streak: "Serie de 12 zile"
+  items:
+    - { title: "Cronometru de concurs", body: "Ține apăsat, dă drumul, rezolvă. Inspecție opțională de 15 secunde cu +2 și DNF automate, iar bara de spațiu funcționează și ea." }
+    - { title: "Serii și recorduri personale", body: "Ao5, Ao12 și cele mai bune timpuri, o serie de exerciții care iartă o zi ratată pe săptămână și realizări de la prima rezolvare până la sub-20." }
+    - { title: "Amestecuri cu stare aleatorie", body: "Amestecuri corecte, ca la competiții, unul nou după fiecare rezolvare." }
+    - { title: "Cubul zilei", body: "Un singur amestec pentru toți, în fiecare zi. Cronometrează-l, apoi vezi unde ești în clasamentul Game Center." }
+    - { title: "Antrenor de algoritmi", body: "Privește fiecare caz o dată, apoi amintește-ți-l cu tot mai puține indicii. Cazurile pe care le ratezi revin mai devreme." }
+    - { title: "Recunoaște cazul", body: "Vezi un ultim strat, spune numele cazului. Recunoașterea rapidă câștigă mai mult timp decât mâinile rapide." }
+    - { title: "Exersează cazuri", body: "Cazuri aleatorii dintr-un set, fiecare dintr-o parte aleatorie. Recunoaște-l, rezolvă-l, cronometrează-l." }
+    - { title: "Memo legat la ochi", body: "Memorează literele, apoi amintește-ți-le cu cubul ascuns." }
+
+smart:
+  badge: Beta
+  title: Cuburi inteligente
+  body: "Conectează un cub inteligent prin Bluetooth și se rotește pe ecran pe măsură ce îl rotești. Urmărește amestecul mutare cu mutare, cronometrul pornește la prima rotire, iar fiecare rezolvare e salvată cu reluare, pașii ei și rotirile tale pe secundă. Face parte din Pro."
+  works_with: Funcționează cu
+  brands: "GAN (generațiile 2–4), MoYu AI și MoYu32, QiYi, Giiker și GoCube"
+  beta: "Suportul pentru cuburi inteligente e foarte nou și nu a fost încă încercat pe cuburi reale. Dacă al tău nu se conectează sau pierde o rotire, atinge «Trimite feedback» în aplicație: include ce a spus cubul tău, ca să putem repara repede."
+  feedback: "L-ai încercat cu cubul tău? Spune-ne cum a mers"
+
+puzzles:
+  eyebrow: Mai multe puzzle-uri
+  title: Nu doar 3x3.
+  intro: "Scrie un amestec, alege unul aleatoriu sau colorează puzzle-ul să arate ca al tău, apoi privește-l rezolvat mutare cu mutare. Fiecare puzzle are propriul cronometru și propria sesiune. Face parte din Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Cea mai scurtă soluție posibilă, niciodată mai mult de 11 mutări." }
+    - { key: "4", name: "4x4", body: "Nu cea mai scurtă, dar mereu corectă: întâi colțurile, apoi centrele, apoi muchiile." }
+    - { key: "5", name: "5x5", body: "Același drum sigur ca la 4x4, oricât de amestecat ar fi." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Cea mai scurtă soluție posibilă, vârfurile incluse." }
+    - { key: "skewb", name: "Skewb", body: "Cea mai scurtă soluție posibilă, niciodată mai mult de 11 mutări." }
+
+looks:
+  eyebrow: Fă-l al tău
+  title: Un cub care arată pe măsură.
+  intro: "Fiecare piesă e modelată cu muchii rotunjite și autocolante în relief, iar fiecare rotire are o anumită greutate. Alege aspectul care îți place. Cu Pro, poți seta și propriile culori ale autocolantelor."
+  styles:
+    - { key: studio, name: Studio, body: "Plastic negru și autocolante satinate, ca un cub clasic" }
+    - { key: speed, name: Fără autocolante, body: "Plăcuțe rotunjite din plastic viu, ca un cub de viteză" }
+    - { key: toon, name: Desen animat, body: "Culori plate și îndrăznețe cu o strălucire lucioasă" }
+    - { key: gel, name: Gel, body: "Autocolante ca jeleul în culorile {app}" }
+
+pricing:
+  eyebrow: Preț
+  title: Rezolvarea e gratuită. Pentru totdeauna.
+  intro: "Fără reclame, fără cont și fără abonament. Pro e o singură achiziție care deblochează tot restul, pe fiecare dispozitiv al tău, pentru toată familia."
+  free_name: Gratuit
+  free_price: "{free_price}"
+  free_items:
+    - "Scanare cu camera și colorare de mână"
+    - "Soluții de cel mult 21 de mutări, în 3D"
+    - "Rezolvă-l cu mine și cursul Beginner"
+    - "Biblioteca completă de algoritmi și antrenorii 2-look"
+    - "Cronometru, Cubul zilei, serii și recorduri personale"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Preț de lansare, apoi {pro_price_later}. O singură achiziție, a ta pentru totdeauna."
+  pro_items:
+    - "Soluții optime demonstrate"
+    - "Rezolvare etapă cu etapă cu Beginner, CFOP, Roux sau ZZ"
+    - "Cursurile CFOP, Roux și ZZ și toți antrenorii"
+    - "Grafice, obiective și istoricul Cubului zilei"
+    - "2x2, 4x4, 5x5, Pyraminx și Skewb"
+    - "Cuburi inteligente (Beta) și culori proprii pentru autocolante"
+  family: Partajarea în familie inclusă
+
+faq:
+  eyebrow: Întrebări
+  title: Întrebări bune
+  items:
+    - q: "Chiar e gratuită rezolvarea?"
+      a: "Da. Scanarea, colorarea, rezolvarea și playerul 3D sunt gratuite, fără limite, fără reclame și fără cont. Pro adaugă rezolvarea optimă, rezolvarea pe metode, cursurile avansate și antrenorii, graficele, alte puzzle-uri și cuburile inteligente."
+    - q: "Va merge cu cubul meu?"
+      a: "Cu orice 3x3 standard cu șase culori distincte. Culorile sunt citite împreună pe toate cele șase fețe, așa că lumina și nuanțele plasticului nu-l încurcă. La un cub fără autocolante, atinge declanșatorul pentru fiecare față, fiindcă nu există linii negre între culori pe care {app} să le găsească. Îl poți colora oricând de mână."
+    - q: "Ce înseamnă optim?"
+      a: "Orice poziție a unui 3x3 se rezolvă în 20 de mutări sau mai puține. {app} găsește în milisecunde o soluție de cel mult 21 de mutări. Modul optim din Pro caută apoi până demonstrează că nu există una mai scurtă. Se pregătește o singură dată pe dispozitivul tău, ceea ce durează câteva minute."
+    - q: "Am nevoie de internet?"
+      a: "Nu. Scanarea, rezolvarea, cursurile și cronometrul rulează pe dispozitivul tău, iar fotografiile nu-l părăsesc niciodată. Doar clasamentul Cubului zilei folosește internetul."
+    - q: "Ce cuburi inteligente sunt acceptate?"
+      a: "{app} e făcut pentru cuburile inteligente GAN (generațiile 2–4), MoYu AI și MoYu32, QiYi, Giiker și GoCube. Suportul e în beta: nu a fost încă testat pe cuburi reale, deci dacă al tău se poartă ciudat, trimite feedback din aplicație și îl reparăm."
+    - q: "Pe ce dispozitive rulează?"
+      a: "iPhone și iPad cu iOS 18 sau mai nou, Mac-uri cu macOS 15 sau mai nou, plus telefoane și tablete Android. Cuburile inteligente și celelalte puzzle-uri ajung întâi pe iPhone, iPad și Mac. Cumperi Pro o singură dată din App Store și funcționează pe iPhone, iPad și Mac."
+    - q: "Mă învață sau doar îl rezolvă în locul meu?"
+      a: "Ambele. Modul de rezolvare arată un drum scurt. «Rezolvă-l cu mine» te conduce pas cu pas pe propriul tău cub. Cursurile predau Beginner, CFOP, Roux și ZZ în 3D, iar «Verifică-mi cubul» îți spune unde ești în propria rezolvare."
+
+cta:
+  title: Ia-ți cubul în mână.
+  body: "{app} e gratuit pe iPhone, iPad, Mac și Android."
+
+footer:
+  privacy: Confidențialitate
+  support: Asistență
+  more_by: Mai multe aplicații
+  copyright: "© {year} {developer}"
+  trademark: "{app} nu este afiliat cu nicio marcă de cuburi-puzzle și nu este susținut de vreuna."
+
+privacy:
+  title: Confidențialitate
+  meta_description: "{app} nu cere cont, citește cubul pe dispozitivul tău și nu încarcă niciodată fotografii. Iată exact ce colectează și de ce."
+  updated: "Ultima actualizare: {date}"
+  contact: 'Întrebări despre confidențialitate? Folosește <a href="{support_url}#contact">formularul de asistență</a>.'
+  body: |
+    <p>{app} este făcut de un singur dezvoltator independent. Este construit astfel încât să aibă nevoie de cât mai puține date de la tine.</p>
+    <h2>Fără cont, fără fotografii încărcate</h2>
+    <p>Nu te conectezi niciodată. Când scanezi un cub, imaginile camerei sunt analizate pe dispozitivul tău și apoi aruncate. Nu sunt stocate și nu sunt trimise nicăieri.</p>
+    <h2>Ce rămâne pe dispozitivul tău</h2>
+    <p>Timpii tăi de rezolvare, sesiunile, seriile, progresul în cursuri și setările sunt păstrate pe dispozitivul tău.</p>
+    <h2>Game Center</h2>
+    <p>Dacă ești conectat la Game Center pe un dispozitiv Apple, timpii tăi la Cubul zilei sunt trimiși în clasamentul acestuia, sub numele tău din Game Center. Acest lucru este gestionat de Apple.</p>
+    <h2>Statistici anonime de utilizare</h2>
+    <p>{app} folosește TelemetryDeck pentru a număra, anonim, cum sunt folosite funcțiile (de exemplu, câte rezolvări au fost începute). Nu trimite informații personale, identificatori de dispozitiv care te-ar putea identifica și nimic despre fotografiile cubului tău.</p>
+    <h2>Mesaje către asistență</h2>
+    <p>Dacă ne scrii prin formularul de asistență de pe acest site sau din aplicație, mesajul tău, fișierele atașate și adresa de email pe care o dai (dacă o dai) sunt trimise prin email dezvoltatorului, ca să-ți putem răspunde. Mesajele din aplicație includ și versiunea aplicației, modelul dispozitivului, versiunea sistemului și limba, pentru a ajuta la rezolvarea problemelor. Nimic altceva nu este trimis.</p>
+    <h2>Rapoarte de blocare</h2>
+    <p>Dacă aplicația se blochează, un raport cu detalii tehnice despre blocare este trimis către Sentry, pentru ca eroarea să poată fi reparată. Nu conține informații personale.</p>
+    <h2>Achiziții</h2>
+    <p>Pro se cumpără prin App Store sau Google Play. Dezvoltatorul nu vede niciodată datele tale de plată.</p>
+    <h2>Cuburi inteligente</h2>
+    <p>Bluetooth este folosit doar pentru a comunica cu un cub inteligent pe care alegi să îl conectezi. Nu se colectează locația. Dacă trimiți feedback despre un cub inteligent, acesta include mesajele trimise de cubul tău, ca să putem face să funcționeze.</p>
+    <h2>Copii</h2>
+    <p>{app} nu colectează informații personale de la nimeni, inclusiv de la copii.</p>
+
+support:
+  title: Asistență
+  meta_description: "Ajutor pentru {app}: sfaturi de scanare, achiziții și cum ne poți contacta."
+  intro: "Întrebări, idei sau un cub care nu se scanează? Scrie-ne și îți va răspunde dezvoltatorul."
+  contact_title: Contact
+  tips_title: Sfaturi de scanare
+  tips:
+    - "Umple pătratul de pe ecran cu o față și stai nemișcat: fața e luată singură."
+    - "La un cub fără autocolante, atinge butonul declanșator pentru fiecare față."
+    - "Lumina uniformă merge cel mai bine: evită o lampă puternică ce se reflectă în autocolante."
+    - "Dacă un autocolant e greșit, atinge-l pentru a-l schimba înainte de rezolvare."
+  restore_title: Restabilirea Pro
+  restore_body: "În aplicație, deschide fila «Tu», apoi Pro și atinge «Restabilește achiziția». Pe dispozitivele Apple, Pro funcționează și pentru toți cei din grupul tău de Partajare în familie."
+  form:
+    kind: "Despre ce e vorba?"
+    kind_question: Întrebare
+    kind_bug: Problemă
+    kind_idea: Idee
+    name: "Nume (opțional)"
+    email: Email
+    message: Mesaj
+    message_hint: "Ce s-a întâmplat, ce dispozitiv folosești și ce te așteptai. O fotografie a cubului ajută la întrebările despre scanare."
+    files: "Fotografii sau fișiere (opțional)"
+    files_add: "Adaugă fișiere"
+    files_drop: "sau trage-le aici"
+    files_hint: "Până la 5 fișiere, 10 MB în total: fotografii, capturi de ecran, înregistrări de ecran sau PDF-uri."
+    files_remove: Elimină
+    send: Trimite mesajul
+    sending: Se trimite…
+    privacy: "Emailul tău e folosit doar ca să-ți răspundem."
+    sent: "Mulțumim, mesajul tău e pe drum."
+    sent_body: "Vei primi un răspuns prin email, de obicei în câteva zile."
+    again: Trimite alt mesaj
+    err_required: "Completează adresa de email și un mesaj."
+    err_email: "Adresa de email nu pare corectă."
+    err_big: "E prea mult: până la 5 fișiere, 10 MB în total."
+    err_type: "Acest tip de fișier nu poate fi atașat. Fotografiile, videoclipurile, PDF-urile, textele și fișierele zip sunt în regulă."
+    err_captcha: "Nu am putut confirma că ești om. Încearcă din nou."
+    err_rate: "Prea multe mesaje deodată. Așteaptă un minut și încearcă din nou."
+    err_failed: "Mesajul tău nu a putut fi trimis. Încearcă din nou peste puțin timp."
+    err_offline: "Se pare că ești offline. Verifică conexiunea și încearcă din nou."
+
+notfound:
+  title: Pagina nu a fost găsită
+  body: "Pagina aceasta nu există. Poate a fost mutată."
+  home: Înapoi la pagina principală

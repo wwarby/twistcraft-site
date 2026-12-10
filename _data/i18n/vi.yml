@@ -1,0 +1,289 @@
+# Tiếng Việt. Khóa và thứ tự giống en.yml.
+
+meta:
+  locale: vi_VN
+  title: "{app}: giải khối 3x3 bằng camera, dạy và bấm giờ"
+  description: "Quét khối, xem lời giải khoảng 20 nước bằng 3D. Học cách cho người mới, CFOP, Roux, ZZ và luyện tập với đồng hồ chuyên nghiệp. Miễn phí, không quảng cáo."
+  og_title: "{app} · Đưa khối cho nó xem. Nó chỉ đường cho bạn."
+  og_description: "Hướng camera vào khối 3x3 đã xáo trộn và xem lời giải ngắn bằng 3D. Sau đó học các phương pháp và luyện tập như một speedcuber. Giải khối luôn miễn phí."
+  og_image_alt: "Một khối lập phương với tầng trên đang xoay dở và ánh sáng tím tỏa ra từ khe hở"
+
+nav:
+  skip: Chuyển đến nội dung
+  home: "Trang chủ {app}"
+  sections: Các mục
+  scan: Quét
+  solve: Giải
+  learn: Học
+  train: Luyện tập
+  puzzles: Câu đố
+  pricing: Giá
+  faq: Hỏi đáp
+  get: Tải về
+
+store:
+  badge_alt: Tải về trên App Store
+  badge_alt_play: Tải trên Google Play
+  platform: Dành cho iPhone, iPad, Mac và Android
+  language: Ngôn ngữ
+
+hero:
+  eyebrow: Giải khối · Dạy học · Bấm giờ
+  title: "Đưa khối cho nó xem.<br>Nó chỉ đường cho bạn."
+  tagline: "Người bạn đồng hành của khối 3x3: giải, dạy và luyện tập."
+  lede: "Hướng camera vào bất kỳ khối 3x3 nào đã xáo trộn. {app} đọc từng nhãn dán, tìm ra lời giải khoảng 20 nước chỉ trong chớp mắt và chiếu lại bằng 3D, từng nước một. Khi bạn muốn tự giải, ứng dụng sẽ dạy bạn cách làm."
+  free_note: "Giải khối miễn phí mãi mãi · Không quảng cáo · Không cần tài khoản"
+  cube_label: "Một khối 3D sống động: nó tự xáo trộn, rồi {app} giải"
+  status_solved: Đã giải
+  status_scrambling: Đang xáo trộn
+  status_scrambled: "Đã xáo trộn. Đang tìm lời giải…"
+  status_solving: "Giải trong {n} nước"
+  drag_hint: Kéo để xoay khối
+
+numbers:
+  - { value: "≈20 ms", label: "để tìm lời giải từ 21 nước trở xuống" }
+  - { value: "4", label: "phương pháp được dạy bằng 3D" }
+  - { value: "6", label: "câu đố giải được, từ 2x2 đến 5x5" }
+  - { value: "61", label: "ngôn ngữ" }
+  - { value: "0", label: "quảng cáo, tài khoản hay gói đăng ký" }
+
+scan:
+  eyebrow: Quét
+  title: Sáu mặt. Mọi nhãn dán. Không đoán mò.
+  intro: "Đặt một mặt của khối vừa khung vuông trên màn hình. {app} tìm các nhãn dán, đợi bạn giữ yên rồi tự chụp mặt đó, trong khi một khối 3D nhỏ dần được tô đầy bằng từng màu nó đọc được."
+  steps:
+    - { title: "Cho nó xem từng mặt", body: "Bắt đầu từ mặt nào cũng được, hướng nào cũng được. Khối 3D nhỏ cho biết nên xoay sang hướng nào tiếp theo, và mặt đã chụp sẽ không bị chụp lại. Mất khoảng hai mươi giây." }
+    - { title: "Màu sắc được phân loại gọn", body: "Cả 54 nhãn dán được đọc cùng lúc, nên đèn ánh vàng hay phòng thiếu sáng cũng không làm nó nhầm. Ngón tay che một hai nhãn dán cũng không sao: góc nhìn khác sẽ bù vào." }
+    - { title: "Lỗi được bắt ngay", body: "Nếu khối không thể tồn tại, {app} cho bạn biết lý do: một góc bị xoay, một cạnh bị lật, hai mảnh bị đổi chỗ. Khi hai nhãn dán trông như bị đổi chỗ, chạm một lần là đổi lại." }
+    - { title: "Hoặc tô bằng tay", body: "Không tiện dùng camera? Chạm để tô màu lên khối. Những nhãn dán chỉ có thể là một màu sẽ tự được điền, nên bạn tô ít hơn nhiều so với 54 nhãn." }
+  fix_title: Đổi chỗ hai nhãn dán?
+  fix_body: Đổi chỗ hai màu này sẽ biến nó thành một khối thật.
+  fix_action: Đổi chỗ
+  fix_dismiss: Tự sửa
+  private: "Mọi thứ diễn ra trên thiết bị của bạn. Không có ảnh nào rời khỏi thiết bị."
+
+solve:
+  eyebrow: Giải
+  title: Con đường ngắn nhất, có chứng minh.
+  intro: "Hầu hết các bộ giải dừng lại ở một đáp án tốt. {app} đưa ngay lời giải từ 21 nước trở xuống. Với Pro, nó tiếp tục tìm cho đến khi chứng minh được không còn lời giải nào ngắn hơn."
+  near_label: Gần tối ưu
+  near_detail: "Tìm thấy trong khoảng 20 mili giây"
+  optimal_label: Đã chứng minh tối ưu
+  optimal_detail: "Chứng minh: không có lời giải nào trong {n} nước trở xuống"
+  moves: "{n} nước"
+  same_cube: "Cả hai cùng giải một khối thật, được xáo trộn bằng:"
+  player_title: Trình phát 3D làm cho đôi tay
+  player:
+    - "Phát, tạm dừng, đi từng nước và tua, từ nhịp chậm rãi đến nhanh gấp sáu lần"
+    - "Chuyển động luôn mượt ở mọi tốc độ: chậm hơn chỉ nghĩa là nghỉ lâu hơn giữa các nước"
+    - "Hướng dẫn cách cầm: màu nào hướng về phía bạn và màu nào ở trên"
+    - "Giải từng giai đoạn theo cách của phương pháp cho người mới, CFOP, Roux hoặc ZZ, với Pro"
+    - "Chia sẻ lời giải với bạn bè chỉ bằng một chạm"
+
+learn:
+  eyebrow: Học
+  title: Từ lần giải đầu tiên đến dưới 20 giây.
+  intro: "Chọn một phương pháp và xem nó giải chính khối ở trên, từng giai đoạn một. Trong ứng dụng, mỗi giai đoạn là một bài học 3D tương tác với thế cờ luyện tập mới mỗi lần, và kết thúc bằng một điểm kiểm tra: quét khối của chính bạn để xem bạn đã nắm chưa."
+  play: Phát phương pháp này
+  playing: Đang phát…
+  total: "Tổng cộng {n} nước"
+  stage_moves: "{n} nước"
+  stage_skip: Bỏ qua
+  methods:
+    beginner: { name: Người mới, tag: "Miễn phí · Từng lớp, bảy bước", blurb: "Lần giải đầu tiên kinh điển: một chữ thập, lớp đầu tiên, các cạnh lớp giữa, rồi lớp cuối bằng vài công thức ngắn lặp lại." }
+    cfop: { name: CFOP, tag: "Pro · Chuẩn mực của speedcubing", blurb: "Chữ thập, rồi bốn cặp F2L, sau đó OLL và PLL từ thư viện đầy đủ 78 trường hợp. Phương pháp hầu hết speedcuber hàng đầu sử dụng." }
+    roux: { name: Roux, tag: "Pro · Khối và lớp M", blurb: "Hai khối hai bên, các góc bằng CMLL, rồi sáu cạnh cuối chỉ bằng các lần xoay M và U. Ít nước, ít phải đổi tay cầm." }
+    zz: { name: ZZ, tag: "Pro · Định hướng trước, rồi bứt tốc", blurb: "Chỉnh hướng của mọi cạnh ngay từ đầu, rồi dựng cả hai bên chỉ với R, U và L. Lớp cuối luôn bắt đầu khi các cạnh đã đúng hướng." }
+  stages:
+    cross: Chữ thập
+    f2l: "Cặp F2L"
+    oll: OLL
+    pll: PLL
+    auf: Lần xoay cuối
+    first_corner: Góc lớp đầu
+    middle_edge: Cạnh lớp giữa
+    ll_cross: Chữ thập lớp cuối
+    ll_orient: Chỉnh hướng các góc
+    ll_corners: Đặt các góc
+    ll_edges: Đặt các cạnh
+    eoline: EOLine
+    first_block: Khối đầu tiên
+    second_block: Khối thứ hai
+    cmll: CMLL
+    lse: Sáu cạnh cuối
+  extras:
+    - { title: "Giải cùng tôi", body: "Chưa từng giải được? {app} dẫn bạn đi qua chính khối của bạn bằng phương pháp cho người mới, từng bước ngắn một, vừa đi vừa hỏi “Khối của bạn có trông như thế này không?”. Đi sai? Quét lại và tiếp tục." }
+    - { title: "Kiểm tra khối của tôi", body: "Kẹt giữa chừng? Hãy quét khối, người hướng dẫn sẽ cho bạn biết bạn đang ở bước nào và nên làm gì tiếp." }
+    - { title: "Mọi thuật toán", body: "F2L, OLL và PLL, cùng các bộ two-look. Mỗi trường hợp cho biết cách nhận ra, tác dụng và những cách giải khác, kèm bài luyện. Đánh dấu là đang học hoặc đã thuộc." }
+
+train:
+  eyebrow: Luyện tập
+  title: Mọi thứ một speedcuber cần.
+  intro: "Đồng hồ bấm giờ, tiến độ của bạn và các bài luyện, tất cả ở một nơi."
+  streak: "Chuỗi 12 ngày"
+  items:
+    - { title: "Đồng hồ thi đấu", body: "Giữ, thả, giải. Có thể bật 15 giây quan sát, tự động tính +2 và DNF, và phím cách cũng dùng được." }
+    - { title: "Chuỗi luyện tập và kỷ lục cá nhân", body: "Ao5, Ao12 và kỷ lục của bạn, chuỗi luyện tập bỏ lỡ một ngày mỗi tuần vẫn được giữ, cùng các thành tích từ lần giải đầu tiên đến dưới 20 giây." }
+    - { title: "Scramble ngẫu nhiên theo trạng thái", body: "Scramble công bằng như trong các giải đấu, mới sau mỗi lần giải." }
+    - { title: "Khối mỗi ngày", body: "Mỗi ngày một scramble chung cho mọi người. Bấm giờ, rồi xem bạn đứng ở đâu trên bảng xếp hạng Game Center." }
+    - { title: "Học thuật toán", body: "Xem mỗi trường hợp một lần, rồi nhớ lại với ít gợi ý hơn mỗi lần. Trường hợp bạn quên sẽ quay lại sớm hơn." }
+    - { title: "Nhận diện trường hợp", body: "Nhìn tầng cuối, gọi tên trường hợp. Nhận diện nhanh tiết kiệm thời gian hơn đôi tay nhanh." }
+    - { title: "Luyện các trường hợp", body: "Trường hợp ngẫu nhiên từ một bộ, mỗi trường hợp ở một phía ngẫu nhiên. Nhận ra, giải, bấm giờ." }
+    - { title: "Memo bịt mắt", body: "Ghi nhớ các chữ cái, rồi nhắc lại khi khối đã bị ẩn." }
+
+smart:
+  badge: Beta
+  title: Khối thông minh
+  body: "Kết nối khối thông minh Bluetooth và nó xoay trên màn hình đúng như bạn xoay. Đi theo scramble từng nước, đồng hồ bắt đầu ở lần xoay đầu tiên, và mỗi lần giải được lưu cùng bản phát lại, các bước và số lần xoay mỗi giây. Thuộc gói Pro."
+  works_with: Dành cho
+  brands: "GAN (gen 2 đến 4), MoYu AI và MoYu32, QiYi, Giiker và GoCube"
+  beta: "Hỗ trợ khối thông minh còn rất mới và chưa được thử trên khối thật. Nếu khối của bạn không kết nối hoặc bỏ sót một lần xoay, hãy chạm Gửi phản hồi trong ứng dụng: phản hồi kèm theo những gì khối của bạn đã gửi, để chúng tôi sửa nhanh."
+  feedback: "Đã thử với khối của bạn? Hãy cho chúng tôi biết kết quả"
+
+puzzles:
+  eyebrow: Thêm câu đố
+  title: Không chỉ khối 3x3.
+  intro: "Nhập một scramble, chọn ngẫu nhiên hoặc tô câu đố giống của bạn, rồi xem nó được giải từng nước một. Mỗi câu đố có đồng hồ và phiên riêng. Thuộc gói Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Lời giải ngắn nhất có thể, không bao giờ quá 11 nước." }
+    - { key: "4", name: "4x4", body: "Không ngắn nhất, nhưng luôn đúng: góc trước, rồi tâm, rồi các cạnh." }
+    - { key: "5", name: "5x5", body: "Cùng cách chắc chắn như 4x4, dù khối rối đến đâu." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Lời giải ngắn nhất có thể, tính cả các đỉnh nhỏ." }
+    - { key: "skewb", name: "Skewb", body: "Lời giải ngắn nhất có thể, không bao giờ quá 11 nước." }
+
+looks:
+  eyebrow: Làm cho riêng bạn
+  title: Một khối trông đúng chất.
+  intro: "Mỗi mảnh được tạo mô hình với cạnh bo tròn và nhãn dán nổi, và mỗi lần xoay đều có chút trọng lượng. Chọn kiểu bạn thích. Với Pro, bạn còn đặt được màu nhãn dán của riêng mình."
+  styles:
+    - { key: studio, name: Studio, body: "Nhựa đen và nhãn dán nhám mịn, như một khối kinh điển" }
+    - { key: speed, name: Không nhãn dán, body: "Các ô nhựa tươi sáng bo tròn, như một khối tốc độ" }
+    - { key: toon, name: Hoạt hình, body: "Màu phẳng đậm nét với độ bóng sáng" }
+    - { key: gel, name: Gel, body: "Nhãn dán như thạch, mang màu của {app}" }
+
+pricing:
+  eyebrow: Giá
+  title: Giải khối miễn phí. Mãi mãi.
+  intro: "Không quảng cáo, không tài khoản, không gói đăng ký. Pro là một lần mua mở khóa mọi thứ còn lại, trên mọi thiết bị bạn có, cho cả gia đình."
+  free_name: Miễn phí
+  free_price: "{free_price}"
+  free_items:
+    - "Quét bằng camera và tô màu bằng tay"
+    - "Lời giải từ 21 nước trở xuống, bằng 3D"
+    - "Giải cùng tôi và khóa học cho người mới"
+    - "Toàn bộ thư viện thuật toán và bài luyện two-look"
+    - "Đồng hồ, Khối mỗi ngày, chuỗi luyện tập và kỷ lục cá nhân"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Giá ra mắt, sau đó là {pro_price_later}. Mua một lần, dùng mãi."
+  pro_items:
+    - "Lời giải đã chứng minh tối ưu"
+    - "Giải từng giai đoạn theo phương pháp cho người mới, CFOP, Roux hoặc ZZ"
+    - "Các khóa học CFOP, Roux và ZZ, cùng mọi bài luyện"
+    - "Biểu đồ, mục tiêu và lịch sử Khối mỗi ngày"
+    - "2x2, 4x4, 5x5, Pyraminx và Skewb"
+    - "Khối thông minh (Beta) và màu nhãn dán của riêng bạn"
+  family: Bao gồm Chia sẻ trong gia đình
+
+faq:
+  eyebrow: Hỏi đáp
+  title: Những câu hỏi hay
+  items:
+    - q: "Giải khối có thực sự miễn phí không?"
+      a: "Có. Quét, tô màu, giải và trình phát 3D đều miễn phí, không giới hạn, không quảng cáo và không cần tài khoản. Pro bổ sung giải tối ưu, giải theo phương pháp, các khóa học và bài luyện nâng cao, biểu đồ, các câu đố khác và khối thông minh."
+    - q: "Nó có dùng được với khối của tôi không?"
+      a: "Mọi khối 3x3 tiêu chuẩn có sáu màu khác nhau. Màu được đọc trên cả sáu mặt cùng lúc, nên ánh sáng và sắc nhựa không làm nó nhầm. Với khối không nhãn dán, hãy chạm nút chụp cho từng mặt, vì giữa các màu không có đường đen để {app} tìm. Bạn luôn có thể tô bằng tay thay thế."
+    - q: "Tối ưu nghĩa là gì?"
+      a: "Mọi thế của khối 3x3 đều giải được trong 20 nước hoặc ít hơn. {app} tìm lời giải từ 21 nước trở xuống trong vài mili giây. Rồi chế độ tối ưu của Pro tiếp tục tìm cho đến khi chứng minh được không còn lời giải ngắn hơn. Chế độ này chỉ cần chuẩn bị một lần trên thiết bị của bạn, mất vài phút."
+    - q: "Tôi có cần kết nối Internet không?"
+      a: "Không. Quét, giải, các khóa học và đồng hồ đều chạy trên thiết bị của bạn, và ảnh của bạn không bao giờ rời khỏi thiết bị. Chỉ bảng xếp hạng Khối mỗi ngày mới cần trực tuyến."
+    - q: "Hỗ trợ những khối thông minh nào?"
+      a: "{app} được xây dựng cho các khối thông minh GAN (gen 2 đến 4), MoYu AI và MoYu32, QiYi, Giiker và GoCube. Hỗ trợ đang ở dạng beta: chưa được thử trên khối thật, nên nếu khối của bạn trục trặc, hãy gửi phản hồi từ ứng dụng và chúng tôi sẽ sửa."
+    - q: "Nó chạy trên những thiết bị nào?"
+      a: "iPhone và iPad dùng iOS 18 trở lên, máy Mac dùng macOS 15 trở lên, cùng điện thoại và máy tính bảng Android. Khối thông minh và các câu đố khác sẽ có trên iPhone, iPad và Mac trước. Mua Pro một lần trên App Store là dùng được trên iPhone, iPad và Mac của bạn."
+    - q: "Nó dạy tôi, hay chỉ giải hộ?"
+      a: "Cả hai. Chế độ giải cho bạn thấy một lối đi ngắn. Giải cùng tôi dẫn bạn đi qua khối của chính mình từng bước. Các khóa học dạy phương pháp cho người mới, CFOP, Roux và ZZ bằng 3D, còn Kiểm tra khối của tôi cho bạn biết mình đang ở đâu trong lần giải của mình."
+
+cta:
+  title: Cầm khối của bạn lên nào.
+  body: "{app} miễn phí trên iPhone, iPad, Mac và Android."
+
+footer:
+  privacy: Quyền riêng tư
+  support: Hỗ trợ
+  more_by: Ứng dụng khác
+  copyright: "© {year} {developer}"
+  trademark: "{app} không liên kết với, cũng không được bảo trợ bởi bất kỳ thương hiệu khối lập phương nào."
+
+privacy:
+  title: Quyền riêng tư
+  meta_description: "{app} không cần tài khoản, đọc khối của bạn ngay trên thiết bị và không bao giờ tải ảnh lên. Đây là chính xác những gì ứng dụng thu thập và vì sao."
+  updated: "Cập nhật lần cuối: {date}"
+  contact: 'Có câu hỏi về quyền riêng tư? Hãy dùng <a href="{support_url}#contact">biểu mẫu hỗ trợ</a>.'
+  body: |
+    <p>{app} do một nhà phát triển độc lập tạo ra. Ứng dụng được xây dựng sao cho cần càng ít dữ liệu của bạn càng tốt.</p>
+    <h2>Không tài khoản, không tải ảnh lên</h2>
+    <p>Bạn không bao giờ phải đăng nhập. Khi quét khối, hình ảnh từ camera được phân tích ngay trên thiết bị của bạn rồi bị loại bỏ. Chúng không bao giờ được lưu hay gửi đi đâu cả.</p>
+    <h2>Những gì ở lại trên thiết bị của bạn</h2>
+    <p>Thời gian giải, các phiên, chuỗi luyện tập, tiến độ khóa học và cài đặt của bạn được lưu trên thiết bị của bạn.</p>
+    <h2>Game Center</h2>
+    <p>Nếu bạn đã đăng nhập Game Center trên thiết bị Apple, thời gian Khối mỗi ngày của bạn được gửi lên bảng xếp hạng dưới tên Game Center của bạn. Phần này do Apple xử lý.</p>
+    <h2>Số liệu sử dụng ẩn danh</h2>
+    <p>{app} dùng TelemetryDeck để đếm ẩn danh cách các tính năng được sử dụng (ví dụ, đã bắt đầu bao nhiêu lần giải). Ứng dụng không gửi thông tin cá nhân, không gửi mã định danh thiết bị có thể nhận ra bạn, và không gửi gì về ảnh khối của bạn.</p>
+    <h2>Tin nhắn hỗ trợ</h2>
+    <p>Nếu bạn viết cho chúng tôi qua biểu mẫu hỗ trợ trên trang này hoặc trong ứng dụng, tin nhắn, mọi tệp bạn đính kèm và địa chỉ email bạn cung cấp (nếu có) sẽ được gửi email cho nhà phát triển để chúng tôi trả lời. Tin nhắn từ ứng dụng còn kèm phiên bản ứng dụng, kiểu thiết bị, phiên bản hệ thống và ngôn ngữ, để giúp xử lý sự cố. Không có gì khác được gửi.</p>
+    <h2>Báo cáo sự cố</h2>
+    <p>Nếu ứng dụng gặp sự cố, một báo cáo chứa chi tiết kỹ thuật của sự cố được gửi đến Sentry để lỗi có thể được sửa. Báo cáo không chứa thông tin cá nhân.</p>
+    <h2>Giao dịch mua</h2>
+    <p>Pro được mua qua App Store hoặc Google Play. Nhà phát triển không bao giờ thấy thông tin thanh toán của bạn.</p>
+    <h2>Khối thông minh</h2>
+    <p>Bluetooth chỉ được dùng để trò chuyện với khối thông minh bạn chọn kết nối. Không có dữ liệu vị trí nào được thu thập. Nếu bạn gửi phản hồi về khối thông minh, phản hồi sẽ kèm các tin nhắn khối của bạn đã gửi, để chúng tôi có thể làm cho nó hoạt động.</p>
+    <h2>Trẻ em</h2>
+    <p>{app} không thu thập thông tin cá nhân của bất kỳ ai, kể cả trẻ em.</p>
+
+support:
+  title: Hỗ trợ
+  meta_description: "Trợ giúp về {app}: mẹo quét, giao dịch mua và cách liên hệ."
+  intro: "Có câu hỏi, ý tưởng, hay một khối không quét được? Hãy liên hệ và bạn sẽ nhận được phản hồi từ nhà phát triển."
+  contact_title: Liên hệ
+  tips_title: Mẹo quét
+  tips:
+    - "Đặt một mặt vừa khung vuông trên màn hình và giữ yên: mặt đó sẽ tự được chụp."
+    - "Với khối không nhãn dán, hãy chạm nút chụp cho từng mặt."
+    - "Ánh sáng đều là tốt nhất: tránh đèn sáng phản chiếu lên các nhãn dán."
+    - "Nếu một nhãn dán sai màu, hãy chạm vào nó để đổi trước khi giải."
+  restore_title: Khôi phục Pro
+  restore_body: "Trong ứng dụng, mở tab Bạn, rồi Pro, và chạm Khôi phục giao dịch mua. Trên thiết bị Apple, Pro cũng dùng được cho mọi người trong nhóm Chia sẻ trong gia đình của bạn."
+  form:
+    kind: "Bạn muốn nói về điều gì?"
+    kind_question: Câu hỏi
+    kind_bug: Sự cố
+    kind_idea: Ý tưởng
+    name: "Tên (không bắt buộc)"
+    email: Email
+    message: Tin nhắn
+    message_hint: "Điều gì đã xảy ra, bạn dùng thiết bị nào và bạn mong đợi điều gì. Một bức ảnh khối của bạn sẽ giúp ích với các câu hỏi về quét."
+    files: "Ảnh hoặc tệp (không bắt buộc)"
+    files_add: "Thêm tệp"
+    files_drop: "hoặc thả vào đây"
+    files_hint: "Tối đa 5 tệp, tổng cộng 10 MB: ảnh, ảnh chụp màn hình, video quay màn hình hoặc PDF."
+    files_remove: Xóa
+    send: Gửi tin nhắn
+    sending: Đang gửi…
+    privacy: "Email của bạn chỉ dùng để trả lời bạn."
+    sent: "Cảm ơn bạn, tin nhắn đang được gửi đi."
+    sent_body: "Bạn sẽ nhận được thư trả lời qua email, thường trong vài ngày."
+    again: Gửi tin nhắn khác
+    err_required: "Vui lòng điền email và tin nhắn của bạn."
+    err_email: "Địa chỉ email này có vẻ chưa đúng."
+    err_big: "Quá nhiều: tối đa 5 tệp, tổng cộng 10 MB."
+    err_type: "Không thể đính kèm loại tệp này. Ảnh, video, PDF, văn bản và tệp zip đều được."
+    err_captcha: "Chúng tôi chưa xác nhận được bạn là người thật. Vui lòng thử lại."
+    err_rate: "Quá nhiều tin nhắn cùng lúc. Vui lòng đợi một phút rồi thử lại."
+    err_failed: "Không thể gửi tin nhắn của bạn. Vui lòng thử lại sau giây lát."
+    err_offline: "Có vẻ bạn đang ngoại tuyến. Hãy kiểm tra kết nối rồi thử lại."
+
+notfound:
+  title: Không tìm thấy trang
+  body: "Trang này không tồn tại. Có thể nó đã được chuyển đi."
+  home: Về trang chủ

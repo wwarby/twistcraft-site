@@ -1,0 +1,291 @@
+# Italiano. Rispecchia le chiavi di en.yml; sono tradotti solo i valori.
+# I segnaposto ({app}, {pro_price} …) e il markup (<br>, <em>) restano invariati.
+# La notazione del cubo (R, U', F2) e i nomi di algoritmi e metodi (OLL, PLL, CMLL, CFOP, Roux, ZZ) restano com'erano.
+
+meta:
+  locale: it_IT
+  title: "{app}: risolvi il cubo 3x3 con la fotocamera"
+  description: "Scansiona il tuo cubo 3x3 e guardalo risolversi in 3D in circa 20 mosse. Impara Principianti, CFOP, Roux e ZZ, con un timer da pro. Gratis, senza pubblicità."
+  og_title: "{app} · Mostragli il cubo. Ti mostra la strada."
+  og_description: "Punta la fotocamera su un cubo 3x3 mescolato e guarda una soluzione breve in 3D. Poi impara i metodi e allenati come uno speedcuber. Risolvere è gratis per sempre."
+  og_image_alt: "Un cubo rompicapo con lo strato superiore a metà rotazione e un bagliore viola che esce dalla fessura"
+
+nav:
+  skip: Vai al contenuto
+  home: "Home di {app}"
+  sections: Sezioni
+  scan: Scansiona
+  solve: Risolvi
+  learn: Impara
+  train: Allenati
+  puzzles: Puzzle
+  pricing: Prezzo
+  faq: FAQ
+  get: Scarica
+
+store:
+  badge_alt: Scarica dall'App Store
+  badge_alt_play: Disponibile su Google Play
+  platform: Per iPhone, iPad, Mac e Android
+  language: Lingua
+
+hero:
+  eyebrow: Risolutore · Tutor · Timer
+  title: "Mostragli il cubo.<br>Ti mostra la strada."
+  tagline: "Il compagno del cubo 3x3: risolve, insegna e allena."
+  lede: "Punta la fotocamera su un qualsiasi cubo 3x3 mescolato. {app} legge ogni adesivo, trova in un attimo una soluzione di circa 20 mosse e la riproduce in 3D, una rotazione alla volta. Quando vuoi risolverlo da solo, ti insegna come fare."
+  free_note: "Risolvere è gratis per sempre · Niente pubblicità · Nessun account"
+  cube_label: "Un cubo 3D dal vivo: si mescola da solo, poi {app} lo risolve"
+  status_solved: Risolto
+  status_scrambling: Mescolamento
+  status_scrambled: "Mescolato. Cerco una soluzione…"
+  status_solving: "Risolto in {n} mosse"
+  drag_hint: Trascina per girare il cubo
+
+numbers:
+  - { value: "≈20 ms", label: "per trovare una soluzione di 21 mosse o meno" }
+  - { value: "4", label: "metodi insegnati in 3D" }
+  - { value: "6", label: "puzzle risolti, dal 2x2 al 5x5" }
+  - { value: "61", label: "lingue" }
+  - { value: "0", label: "pubblicità, account o abbonamenti" }
+
+scan:
+  eyebrow: Scansiona
+  title: Sei facce. Ogni adesivo. Niente congetture.
+  intro: "Riempi il quadrato sullo schermo con una faccia del cubo. {app} trova gli adesivi, aspetta che tu stia fermo e cattura la faccia da solo, mentre un piccolo cubo 3D si riempie di ogni colore letto."
+  steps:
+    - { title: "Mostragli ogni faccia", body: "Parti da una faccia qualsiasi, in qualsiasi verso. Un piccolo cubo 3D indica da che parte girare dopo, e una faccia già presa non viene mai presa due volte. Bastano una ventina di secondi." }
+    - { title: "Colori ben distinti", body: "Tutti i 54 adesivi vengono letti insieme, così le lampade calde e le stanze buie non lo confondono. Un pollice su un adesivo o due non è un problema: un'altra inquadratura li completa." }
+    - { title: "Errori individuati", body: "Se un cubo non può esistere, {app} ti dice perché: uno spigolo ruotato, un lato capovolto, due pezzi scambiati. Quando due adesivi sembrano scambiati, un tocco li rimette a posto." }
+    - { title: "Oppure coloralo a mano", body: "Niente fotocamera a portata di mano? Tocca i colori sul cubo. Gli adesivi che possono avere un solo colore si riempiono da soli, quindi ne colori molti meno di 54." }
+  fix_title: Scambiare due adesivi?
+  fix_body: Scambiando questi due colori diventa un cubo vero.
+  fix_action: Scambiali
+  fix_dismiss: Modifico io
+  private: "Tutto avviene sul tuo dispositivo. Nessuna foto lo lascia mai."
+
+solve:
+  eyebrow: Risolvi
+  title: La strada più breve, dimostrata.
+  intro: "La maggior parte dei risolutori si ferma a una buona risposta. {app} te ne dà subito una di 21 mosse o meno. Con Pro continua finché non può dimostrare che non ne esiste una più corta."
+  near_label: Quasi ottimale
+  near_detail: "Trovata in circa 20 millisecondi"
+  optimal_label: Ottimale dimostrata
+  optimal_detail: "Dimostrazione: nessuna soluzione in {n} mosse o meno"
+  moves: "{n} mosse"
+  same_cube: "Entrambe risolvono lo stesso cubo vero, mescolato con:"
+  player_title: Un player 3D pensato per le mani
+  player:
+    - "Riproduci, metti in pausa, vai passo passo e scorri, da una camminata lenta fino a sei volte più veloce"
+    - "Le rotazioni restano fluide a ogni velocità: più lento significa solo pause più lunghe tra le mosse"
+    - "Una guida su come tenerlo: quale colore hai di fronte e quale è sopra"
+    - "Risolvi fase per fase con il metodo Principianti, CFOP, Roux o ZZ, con Pro"
+    - "Condividi la soluzione con un amico con un tocco"
+
+learn:
+  eyebrow: Impara
+  title: Dalla prima risoluzione al sub-20.
+  intro: "Scegli un metodo e guardalo risolvere proprio il cubo qui sopra, fase per fase. Nell'app ogni fase è una lezione 3D interattiva con una nuova posizione di allenamento ogni volta, e finisce con un checkpoint: scansiona il tuo cubo per vedere se ci sei."
+  play: Riproduci questo metodo
+  playing: In riproduzione…
+  total: "{n} mosse in totale"
+  stage_moves: "{n} mosse"
+  stage_skip: Salta
+  methods:
+    beginner: { name: Principianti, tag: "Gratis · Strato per strato, sette passi", blurb: "La classica prima risoluzione: una croce, il primo strato, gli spigoli centrali, poi l'ultimo strato con pochi algoritmi brevi da ripetere." }
+    cfop: { name: CFOP, tag: "Pro · Lo standard dello speedcubing", blurb: "La croce, poi le quattro coppie F2L, poi OLL e PLL dalla libreria completa di 78 casi. Il metodo che usano la maggior parte dei migliori speedcuber." }
+    roux: { name: Roux, tag: "Pro · Blocchi e fetta M", blurb: "Due blocchi laterali, gli angoli con CMLL, poi gli ultimi sei spigoli con sole rotazioni M e U. Poche mosse, poche rotazioni del cubo." }
+    zz: { name: ZZ, tag: "Pro · Prima orienta, poi vola", blurb: "Si orientano subito tutti gli spigoli, poi si costruiscono i due lati con sole R, U e L. L'ultimo strato parte sempre con gli spigoli già orientati." }
+  stages:
+    cross: Croce
+    f2l: "Coppia F2L"
+    oll: OLL
+    pll: PLL
+    auf: Ultima rotazione
+    first_corner: Angolo del primo strato
+    middle_edge: Spigolo dello strato centrale
+    ll_cross: Croce dell'ultimo strato
+    ll_orient: Orienta gli angoli
+    ll_corners: Posiziona gli angoli
+    ll_edges: Posiziona gli spigoli
+    eoline: EOLine
+    first_block: Primo blocco
+    second_block: Secondo blocco
+    cmll: CMLL
+    lse: Ultimi sei spigoli
+  extras:
+    - { title: "Risolvilo con me", body: "Non ne hai mai risolto uno? {app} ti accompagna sul tuo cubo con il metodo per principianti, un breve passo alla volta, chiedendoti “Il tuo cubo assomiglia a questo?” lungo la strada. Hai sbagliato? Scansiona di nuovo e riparti." }
+    - { title: "Controlla il mio cubo", body: "Bloccato a metà? Scansionalo e il tutor ti dice a che passo sei e cosa fare dopo." }
+    - { title: "Ogni algoritmo", body: "F2L, OLL e PLL, più i set a due passaggi. Ogni caso mostra come riconoscerlo, cosa fa e altri modi per risolverlo, con un allenamento. Segnali come in apprendimento o imparati." }
+
+train:
+  eyebrow: Allenati
+  title: Tutto ciò che serve a uno speedcuber.
+  intro: "Il timer, i tuoi progressi e gli esercizi, tutto in un posto."
+  streak: "Serie di 12 giorni"
+  items:
+    - { title: "Timer da gara", body: "Tieni premuto, rilascia, risolvi. Ispezione di 15 secondi facoltativa con +2 e DNF automatici, e funziona anche la barra spaziatrice." }
+    - { title: "Serie e record personali", body: "Ao5, Ao12 e i tuoi migliori tempi, una serie di allenamenti che perdona un giorno saltato a settimana e traguardi dalla prima risoluzione fino al sub-20." }
+    - { title: "Scramble a stato casuale", body: "Scramble equi come quelli delle gare, uno nuovo dopo ogni risoluzione." }
+    - { title: "Cubo del giorno", body: "Uno scramble per tutti, ogni giorno. Cronometralo, poi guarda dove sei nella classifica di Game Center." }
+    - { title: "Impara gli algoritmi", body: "Guarda ogni caso una volta, poi ricordalo con sempre meno suggerimenti. I casi sbagliati tornano prima." }
+    - { title: "Riconosci il caso", body: "Guarda un ultimo strato, dai un nome al caso. Riconoscere in fretta fa risparmiare più tempo di avere mani veloci." }
+    - { title: "Allena i casi", body: "Casi casuali da un set, ognuno da un lato casuale. Riconoscilo, risolvilo, cronometralo." }
+    - { title: "Memo alla cieca", body: "Memorizza le lettere, poi ricordale con il cubo nascosto." }
+
+smart:
+  badge: Beta
+  title: Cubi smart
+  body: "Collega un cubo smart Bluetooth e sullo schermo gira come lo giri tu. Segui lo scramble mossa dopo mossa, il cronometro parte alla prima rotazione e ogni risoluzione viene salvata con il replay, le sue fasi e i tuoi giri al secondo. Incluso in Pro."
+  works_with: Pensato per
+  brands: "GAN (gen 2-4), MoYu AI e MoYu32, QiYi, Giiker e GoCube"
+  beta: "Il supporto ai cubi smart è nuovissimo e non è ancora stato provato su cubi veri. Se il tuo non si collega o perde una rotazione, tocca Invia un feedback nell'app: include ciò che ha detto il tuo cubo, così possiamo sistemare tutto in fretta."
+  feedback: "L'hai provato con il tuo cubo? Raccontaci com'è andata"
+
+puzzles:
+  eyebrow: Altri puzzle
+  title: Non solo il 3x3.
+  intro: "Scrivi uno scramble, scegline uno casuale o colora il puzzle perché sia uguale al tuo, poi guardalo risolversi mossa dopo mossa. Ogni puzzle ha il suo timer e la sua sessione. Incluso in Pro."
+  items:
+    - { key: "2", name: "2x2", body: "La soluzione più breve possibile, mai più di 11 mosse." }
+    - { key: "4", name: "4x4", body: "Non la più breve, ma sempre giusta: prima gli angoli, poi i centri, poi gli spigoli." }
+    - { key: "5", name: "5x5", body: "Lo stesso metodo sicuro del 4x4, per quanto sia mescolato." }
+    - { key: "pyraminx", name: "Pyraminx", body: "La soluzione più breve possibile, punte comprese." }
+    - { key: "skewb", name: "Skewb", body: "La soluzione più breve possibile, mai più di 11 mosse." }
+
+looks:
+  eyebrow: Rendilo tuo
+  title: Un cubo che ha un bell'aspetto.
+  intro: "Ogni pezzo è modellato con spigoli arrotondati e adesivi in rilievo, e ogni rotazione ha un po' di peso. Scegli l'aspetto che preferisci. Con Pro puoi impostare anche i colori degli adesivi."
+  styles:
+    - { key: studio, name: Studio, body: "Plastica nera e adesivi satinati, come un cubo classico" }
+    - { key: speed, name: Senza adesivi, body: "Tessere arrotondate di plastica vivace, come uno speedcube" }
+    - { key: toon, name: Fumetto, body: "Colori piatti e decisi con una lucentezza brillante" }
+    - { key: gel, name: Gel, body: "Adesivi gelatinosi nei colori di {app}" }
+
+pricing:
+  eyebrow: Prezzo
+  title: Risolvere è gratis. Per sempre.
+  intro: "Niente pubblicità, niente account, niente abbonamento. Pro è un unico acquisto che sblocca tutto il resto, su ogni tuo dispositivo, per tutta la famiglia."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Scansione con la fotocamera e colorazione a mano"
+    - "Soluzioni di 21 mosse o meno, in 3D"
+    - "Risolvilo con me e il corso per principianti"
+    - "L'intera libreria di algoritmi e gli allenatori a due passaggi"
+    - "Timer, Cubo del giorno, serie e record personali"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Prezzo di lancio, poi {pro_price_later}. Un solo acquisto, tuo per sempre."
+  pro_items:
+    - "Soluzioni ottimali dimostrate"
+    - "Risolvi fase per fase con Principianti, CFOP, Roux o ZZ"
+    - "I corsi CFOP, Roux e ZZ e tutti gli allenatori"
+    - "Grafici, obiettivi e la cronologia del Cubo del giorno"
+    - "2x2, 4x4, 5x5, Pyraminx e Skewb"
+    - "Cubi smart (Beta) e i tuoi colori degli adesivi"
+  family: Condivisione in famiglia inclusa
+
+faq:
+  eyebrow: FAQ
+  title: Buone domande
+  items:
+    - q: "Risolvere è davvero gratis?"
+      a: "Sì. Scansione, colorazione, risoluzione e il player 3D sono gratis, senza limiti, senza pubblicità e senza account. Pro aggiunge la risoluzione ottimale, la risoluzione per metodo, i corsi avanzati e gli allenatori, i grafici, gli altri puzzle e i cubi smart."
+    - q: "Funzionerà con il mio cubo?"
+      a: "Con qualsiasi 3x3 standard con sei colori distinti. I colori vengono letti su tutte e sei le facce insieme, quindi luce e sfumature della plastica non lo mettono in difficoltà. Su un cubo senza adesivi tocca l'otturatore per ogni faccia, perché non ci sono linee nere tra i colori che {app} possa trovare. Puoi sempre colorarlo a mano."
+    - q: "Cosa significa ottimale?"
+      a: "Ogni posizione del 3x3 si risolve in 20 mosse o meno. {app} trova in millisecondi una soluzione di 21 mosse o meno. La modalità ottimale di Pro poi cerca finché non dimostra che non esiste una soluzione più corta. Si prepara una volta sola sul tuo dispositivo e ci vogliono pochi minuti."
+    - q: "Serve una connessione a Internet?"
+      a: "No. Scansione, risoluzione, corsi e timer funzionano tutti sul tuo dispositivo e le tue foto non lo lasciano mai. Solo la classifica del Cubo del giorno va online."
+    - q: "Quali cubi smart sono supportati?"
+      a: "{app} è pensato per i cubi smart GAN (gen 2-4), MoYu AI e MoYu32, QiYi, Giiker e GoCube. Il supporto è in beta: non è ancora stato provato su cubi veri, quindi se il tuo dà problemi, invia un feedback dall'app e lo sistemeremo."
+    - q: "Su quali dispositivi funziona?"
+      a: "iPhone e iPad con iOS 18 o successivo, Mac con macOS 15 o successivo, e telefoni e tablet Android. I cubi smart e gli altri puzzle arrivano prima su iPhone, iPad e Mac. Acquista Pro una volta sull'App Store e funziona su iPhone, iPad e Mac."
+    - q: "Mi insegna o risolve soltanto al posto mio?"
+      a: "Entrambe le cose. La modalità Risolvi mostra un percorso breve. Risolvilo con me ti guida passo dopo passo sul tuo cubo. I corsi insegnano Principianti, CFOP, Roux e ZZ in 3D, e Controlla il mio cubo ti dice a che punto sei nella tua risoluzione."
+
+cta:
+  title: Prendi il tuo cubo.
+  body: "{app} è gratis su iPhone, iPad, Mac e Android."
+
+footer:
+  privacy: Privacy
+  support: Assistenza
+  more_by: Altre app
+  copyright: "© {year} {developer}"
+  trademark: "{app} non è affiliata né approvata da alcun marchio di cubi rompicapo."
+
+privacy:
+  title: Privacy
+  meta_description: "{app} non richiede un account, legge il tuo cubo sul tuo dispositivo e non carica mai foto. Ecco cosa raccoglie esattamente e perché."
+  updated: "Ultimo aggiornamento: {date}"
+  contact: 'Domande sulla privacy? Usa il <a href="{support_url}#contact">modulo di assistenza</a>.'
+  body: |
+    <p>{app} è fatta da un unico sviluppatore indipendente. È costruita per aver bisogno di meno dati tuoi possibile.</p>
+    <h2>Nessun account, nessuna foto caricata</h2>
+    <p>Non accedi mai. Quando scansioni un cubo, le immagini della fotocamera vengono analizzate sul tuo dispositivo e poi scartate. Non vengono mai salvate né inviate da nessuna parte.</p>
+    <h2>Cosa resta sul tuo dispositivo</h2>
+    <p>I tuoi tempi di risoluzione, le sessioni, le serie, i progressi nei corsi e le impostazioni restano sul tuo dispositivo.</p>
+    <h2>Game Center</h2>
+    <p>Se hai effettuato l'accesso a Game Center su un dispositivo Apple, i tuoi tempi del Cubo del giorno vengono inviati alla sua classifica con il tuo nome di Game Center. Se ne occupa Apple.</p>
+    <h2>Conteggi d'uso anonimi</h2>
+    <p>{app} usa TelemetryDeck per contare, in forma anonima, come vengono usate le funzioni (per esempio, quante risoluzioni sono state avviate). Non invia informazioni personali, né identificativi del dispositivo che possano identificarti, né nulla sulle foto del tuo cubo.</p>
+    <h2>Messaggi di assistenza</h2>
+    <p>Se ci scrivi tramite il modulo di assistenza di questo sito o dell'app, il tuo messaggio, gli eventuali file allegati e l'indirizzo email che indichi (se lo indichi) vengono inviati via email allo sviluppatore perché possiamo risponderti. I messaggi dall'app includono anche la versione dell'app, il modello del dispositivo, la versione del sistema e la lingua, per aiutare a risolvere i problemi. Non viene inviato nient'altro.</p>
+    <h2>Rapporti di arresto anomalo</h2>
+    <p>Se l'app si arresta in modo anomalo, un rapporto con i dettagli tecnici dell'arresto viene inviato a Sentry per poter correggere il bug. Non contiene informazioni personali.</p>
+    <h2>Acquisti</h2>
+    <p>Pro si acquista tramite l'App Store o Google Play. Lo sviluppatore non vede mai i tuoi dati di pagamento.</p>
+    <h2>Cubi smart</h2>
+    <p>Il Bluetooth serve solo per comunicare con un cubo smart che scegli di collegare. Non viene raccolta alcuna posizione. Se invii un feedback su un cubo smart, include i messaggi che il tuo cubo ha inviato, così possiamo farlo funzionare.</p>
+    <h2>Bambini</h2>
+    <p>{app} non raccoglie informazioni personali da nessuno, bambini compresi.</p>
+
+support:
+  title: Assistenza
+  meta_description: "Aiuto per {app}: consigli per la scansione, acquisti e come contattarci."
+  intro: "Domande, idee o un cubo che non si lascia scansionare? Scrivici e ti risponderà lo sviluppatore."
+  contact_title: Contatti
+  tips_title: Consigli per la scansione
+  tips:
+    - "Riempi il quadrato sullo schermo con una faccia e stai fermo: la faccia viene presa da sola."
+    - "Su un cubo senza adesivi, tocca il pulsante di scatto per ogni faccia."
+    - "Una luce uniforme funziona meglio: evita che una lampada forte si rifletta sugli adesivi."
+    - "Se un adesivo è sbagliato, toccalo per cambiarlo prima di risolvere."
+  restore_title: Ripristinare Pro
+  restore_body: "Nell'app apri la scheda Tu, poi Pro, e tocca Ripristina acquisto. Sui dispositivi Apple Pro funziona anche per tutti i componenti del tuo gruppo Condivisione in famiglia."
+  form:
+    kind: "Di cosa si tratta?"
+    kind_question: Domanda
+    kind_bug: Problema
+    kind_idea: Idea
+    name: "Nome (facoltativo)"
+    email: Email
+    message: Messaggio
+    message_hint: "Cos'è successo, che dispositivo usi e cosa ti aspettavi. Per le domande sulla scansione aiuta una foto del cubo."
+    files: "Foto o file (facoltativo)"
+    files_add: "Aggiungi file"
+    files_drop: "o trascinali qui"
+    files_hint: "Fino a 5 file, 10 MB in tutto: foto, screenshot, registrazioni dello schermo o PDF."
+    files_remove: Rimuovi
+    send: Invia messaggio
+    sending: Invio in corso…
+    privacy: "La tua email serve solo per risponderti."
+    sent: "Grazie, il tuo messaggio è in viaggio."
+    sent_body: "Riceverai una risposta via email, di solito entro un paio di giorni."
+    again: Invia un altro messaggio
+    err_required: "Inserisci la tua email e un messaggio."
+    err_email: "Quell'indirizzo email non sembra corretto."
+    err_big: "Sono troppi: fino a 5 file, 10 MB in tutto."
+    err_type: "Quel tipo di file non può essere allegato. Foto, video, PDF, file di testo e zip vanno bene."
+    err_captcha: "Non siamo riusciti a confermare che sei una persona. Riprova."
+    err_rate: "Troppi messaggi in una volta. Aspetta un minuto e riprova."
+    err_failed: "Non è stato possibile inviare il messaggio. Riprova tra un momento."
+    err_offline: "Sembra che tu sia offline. Controlla la connessione e riprova."
+
+notfound:
+  title: Pagina non trovata
+  body: "Questa pagina non esiste. Potrebbe essere stata spostata."
+  home: Torna alla home

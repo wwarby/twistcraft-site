@@ -1,0 +1,291 @@
+# Afrikaans. Weerspieël die sleutels van en.yml; net die waardes is vertaal.
+# Plekhouers ({app}, {pro_price} …) en opmerking (<br>, <em>) bly onveranderd.
+# Kubusnotasie (R, U', F2) en algoritme- en metodename (OLL, PLL, CMLL, CFOP, Roux, ZZ) bly soos dit is.
+
+meta:
+  locale: af_ZA
+  title: "{app}: kubus-oplosser met kamera, tutor en tydtaker"
+  description: "Skandeer jou 3x3-kubus en kyk hoe dit in omtrent 20 draaie in 3D opgelos word. Leer vier metodes en oefen met 'n pro-tydtaker. Gratis, geen advertensies."
+  og_title: "{app} · Wys hom die kubus. Hy wys jou die pad."
+  og_description: "Rig jou kamera op 'n deurmekaar 3x3-kubus en sien 'n kort oplossing in 3D. Leer dan die metodes en oefen soos 'n spoedkubus-kampioen. Oplos bly vir altyd gratis."
+  og_image_alt: "'n Legkaartkubus met sy boonste laag halfpad gedraai en 'n pers gloed wat uit die spleet kom"
+
+nav:
+  skip: Spring na inhoud
+  home: "{app} tuisblad"
+  sections: Afdelings
+  scan: Skandeer
+  solve: Los op
+  learn: Leer
+  train: Oefen
+  puzzles: Legkaarte
+  pricing: Prys
+  faq: Vrae
+  get: Laai af
+
+store:
+  badge_alt: Laai af in die App Store
+  badge_alt_play: Kry dit op Google Play
+  platform: Vir iPhone, iPad, Mac en Android
+  language: Taal
+
+hero:
+  eyebrow: Kubus-oplosser · Tutor · Tydtaker
+  title: "Wys hom die kubus.<br>Hy wys jou die pad."
+  tagline: Die 3x3-kubusmaat wat oplos, leer en afrig.
+  lede: "Rig jou kamera op enige deurmekaar 3x3-kubus. {app} lees elke plakker, vind in 'n japtrap 'n oplossing van omtrent 20 draaie en speel dit in 3D af, een draai op 'n slag. As jy dit self wil oplos, leer hy jou hoe."
+  free_note: "Oplos is vir altyd gratis · Geen advertensies · Geen rekening"
+  cube_label: "'n Lewendige 3D-kubus: dit skommel homself, dan los {app} dit op"
+  status_solved: Opgelos
+  status_scrambling: Skommel
+  status_scrambled: "Geskommel. Soek 'n oplossing…"
+  status_solving: "Los op in {n} draaie"
+  drag_hint: Sleep om die kubus te draai
+
+numbers:
+  - { value: "≈20 ms", label: "om 'n oplossing van 21 draaie of minder te vind" }
+  - { value: "4", label: "metodes in 3D geleer" }
+  - { value: "6", label: "legkaarte opgelos, van 2x2 tot 5x5" }
+  - { value: "61", label: "tale" }
+  - { value: "0", label: "advertensies, rekeninge of intekeninge" }
+
+scan:
+  eyebrow: Skandeer
+  title: Ses kante. Elke plakker. Geen raaiwerk nie.
+  intro: "Vul die vierkant op die skerm met een kant van jou kubus. {app} vind die plakkers, wag totdat jy stil hou en neem die kant self, terwyl 'n klein 3D-kubus volstaan met elke kleur wat hy lees."
+  steps:
+    - { title: "Wys hom elke kant", body: "Begin met enige kant, op enige manier om. 'n Klein 3D-kubus wys watter kant toe jy volgende moet draai, en 'n kant wat hy al het, word nooit twee keer geneem nie. Dit neem omtrent twintig sekondes." }
+    - { title: "Kleure, uitgesorteer", body: "Al 54 plakkers word saam gelees, so warm lampe en dowwe kamers gooi dit nie van stryk af nie. 'n Duim oor 'n plakker of twee is reg: 'n ander aansig vul hulle in." }
+    - { title: "Foute gevang", body: "As 'n kubus nie kan bestaan nie, sê {app} jou hoekom: 'n gedraaide hoek, 'n omgekeerde rand, twee stukke wat omgeruil is. Wanneer twee plakkers omgeruil lyk, ruil een tik hulle terug." }
+    - { title: "Of verf dit met die hand", body: "Nie 'n kamera byderhand nie? Tik die kleure op die kubus. Plakkers wat net een kleur kan wees, vul hulself in, so jy verf baie minder as 54." }
+  fix_title: Ruil twee plakkers om?
+  fix_body: Om hierdie twee kleure om te ruil maak dit 'n regte kubus.
+  fix_action: Ruil hulle om
+  fix_dismiss: Wysig self
+  private: "Alles gebeur op jou toestel. Geen foto verlaat dit ooit nie."
+
+solve:
+  eyebrow: Los op
+  title: Die kortste pad huis toe, bewys.
+  intro: "Meeste oplossers stop by 'n goeie antwoord. {app} gee jou dadelik een van 21 draaie of minder. Met Pro gaan dit voort totdat dit kan bewys dat niks korter bestaan nie."
+  near_label: Byna optimaal
+  near_detail: "Gevind in omtrent 20 millisekondes"
+  optimal_label: Bewese optimaal
+  optimal_detail: "Bewys: geen oplossing van {n} of minder draaie nie"
+  moves: "{n} draaie"
+  same_cube: "Albei los dieselfde regte kubus op, geskommel met:"
+  player_title: "'n 3D-speler gemaak vir hande"
+  player:
+    - "Speel, onderbreek, gaan stap vir stap en skuif, van 'n stadige deurloop tot ses keer vinniger"
+    - "Draaie bly glad teen elke spoed: stadiger beteken bloot langer pouses tussen draaie"
+    - "'n Vashou-gids: watter kleur na jou kyk en watter bo is"
+    - "Los dit stadium vir stadium op met Beginner, CFOP, Roux of ZZ, met Pro"
+    - "Deel die oplossing met 'n vriend met een tik"
+
+learn:
+  eyebrow: Leer
+  title: Van eerste oplossing tot onder 20.
+  intro: "Kies 'n metode en kyk hoe dit presies die kubus hierbo stadium vir stadium oplos. In die app is elke stadium 'n interaktiewe 3D-les met elke keer 'n nuwe oefenposisie, en dit eindig met 'n kontrolepunt: skandeer jou eie kubus om te sien of jy dit het."
+  play: Speel hierdie metode
+  playing: Speel tans…
+  total: "{n} draaie altesaam"
+  stage_moves: "{n} draaie"
+  stage_skip: Slaan oor
+  methods:
+    beginner: { name: Beginner, tag: "Gratis · Laag vir laag, sewe stappe", blurb: "Die klassieke eerste oplossing: 'n kruis, die eerste laag, die middelste rande, dan die laaste laag met 'n paar kort algoritmes wat jy herhaal." }
+    cfop: { name: CFOP, tag: "Pro · Die spoedkubus-standaard", blurb: "Kruis, dan die vier F2L-pare, dan OLL en PLL uit die volle biblioteek van 78 gevalle. Die metode wat die meeste top-spoedkubusgebruikers gebruik." }
+    roux: { name: Roux, tag: "Pro · Blokke en die M-skyf", blurb: "Twee sy-blokke, die hoeke met CMLL, dan die laaste ses rande met net M- en U-draaie. Min draaie, min hergrype." }
+    zz: { name: ZZ, tag: "Pro · Oriënteer eers, dan vlieg", blurb: "Stel eers elke rand se oriëntasie reg, bou dan albei kante met net R, U en L. Die laaste laag begin altyd met sy rande reg georiënteer." }
+  stages:
+    cross: Kruis
+    f2l: "F2L-paar"
+    oll: OLL
+    pll: PLL
+    auf: Laaste draai
+    first_corner: Eerste-laag-hoek
+    middle_edge: Middellaag-rand
+    ll_cross: Laaste-laag-kruis
+    ll_orient: Oriënteer hoeke
+    ll_corners: Plaas hoeke
+    ll_edges: Plaas rande
+    eoline: EOLine
+    first_block: Eerste blok
+    second_block: Tweede blok
+    cmll: CMLL
+    lse: Laaste ses rande
+  extras:
+    - { title: "Los dit saam met my op", body: "Nog nooit een opgelos nie? {app} lei jou deur jou eie kubus met die beginnermetode, een kort stap op 'n slag, en vra onderweg “Lyk jou kubus so?” Iets verkeerd gegaan? Skandeer dit weer en gaan voort." }
+    - { title: "Kontroleer my kubus", body: "Halfpad vasgevang? Skandeer dit en die tutor sê vir jou by watter stap jy is en wat om volgende te doen." }
+    - { title: "Elke algoritme", body: "F2L, OLL en PLL, plus die twee-kyk-stelle. Elke geval wys hoe om dit raak te sien, wat dit doen en ander maniere om dit op te los, met 'n dril. Merk hulle as besig om te leer of geleer." }
+
+train:
+  eyebrow: Oefen
+  title: Alles wat 'n spoedkubusgebruiker nodig het.
+  intro: "Die tydtaker, jou vordering en die drille, alles op een plek."
+  streak: "12 dae na mekaar"
+  items:
+    - { title: "Kompetisie-tydtaker", body: "Hou, los, los op. Opsionele 15-sekonde-inspeksie met outomatiese +2 en DNF, en die spasiebalk werk ook." }
+    - { title: "Reekse en persoonlike bestes", body: "Ao5, Ao12 en jou bestes, 'n oefenreeks wat een gemiste dag per week vergewe, en prestasies van jou eerste oplossing tot onder 20." }
+    - { title: "Ewekansige-toestand-skommelings", body: "Regverdige skommelings soos dié by kompetisies, 'n nuwe een ná elke oplossing." }
+    - { title: "Daaglikse Kubus", body: "Een skommeling vir almal elke dag. Tyd dit, en kyk dan waar jy op die Game Center-ranglys staan." }
+    - { title: "Algoritme-afrigter", body: "Kyk elke geval een keer, onthou dit dan met elke keer minder wenke. Gevalle wat jy mis, kom gouer terug." }
+    - { title: "Herken die geval", body: "Sien 'n laaste laag, noem die geval. Vinnige herkenning spaar meer tyd as vinnige hande." }
+    - { title: "Oefen gevalle", body: "Ewekansige gevalle uit 'n stel, elk van 'n ewekansige kant. Herken dit, los dit op, tyd dit." }
+    - { title: "Blinddoek-memo", body: "Memoriseer die letters en onthou hulle dan met die kubus versteek." }
+
+smart:
+  badge: Beta
+  title: Slim kubusse
+  body: "Koppel 'n Bluetooth-slimkubus en dit draai op die skerm soos jy dit draai. Volg die skommeling draai vir draai, die horlosie begin by jou eerste draai, en elke oplossing word gestoor met 'n herspeling, sy stappe en jou draaie per sekonde. Deel van Pro."
+  works_with: Gebou vir
+  brands: "GAN (gen 2 tot 4), MoYu AI en MoYu32, QiYi, Giiker en GoCube"
+  beta: "Slimkubus-ondersteuning is splinternuut en is nog nie op regte kubusse probeer nie. As joune nie wil koppel nie of 'n draai mis, tik Stuur terugvoer in die app: dit sluit in wat jou kubus gesê het, sodat ons dit vinnig kan regmaak."
+  feedback: "Dit met jou kubus probeer? Vertel ons hoe dit gegaan het"
+
+puzzles:
+  eyebrow: Meer legkaarte
+  title: Nie net die 3x3 nie.
+  intro: "Tik 'n skommeling in, kies 'n ewekansige een of verf die legkaart om soos joune te lyk, en kyk dan hoe dit draai vir draai opgelos word. Elke legkaart het sy eie tydtaker en sessie. Deel van Pro."
+  items:
+    - { key: "2", name: "2x2", body: "Die kortste moontlike oplossing, nooit meer as 11 draaie nie." }
+    - { key: "4", name: "4x4", body: "Nie die kortste nie, maar altyd reg: hoeke eerste, dan middelpunte, dan die rande." }
+    - { key: "5", name: "5x5", body: "Dieselfde seker manier as die 4x4, hoe deurmekaar dit ook al is." }
+    - { key: "pyraminx", name: "Pyraminx", body: "Die kortste moontlike oplossing, punte en al." }
+    - { key: "skewb", name: "Skewb", body: "Die kortste moontlike oplossing, nooit meer as 11 draaie nie." }
+
+looks:
+  eyebrow: Maak dit joune
+  title: "'n Kubus wat die rol speel."
+  intro: "Elke stuk is gemodelleer met geronde rande en verhewe plakkers, en elke draai het 'n bietjie gewig. Kies die voorkoms wat jy hou. Met Pro kan jy ook jou eie plakkerkleure stel."
+  styles:
+    - { key: studio, name: Ateljee, body: "Swart plastiek en satynplakkers, soos 'n klassieke kubus" }
+    - { key: speed, name: Sonder plakkers, body: "Geronde teëls van helder plastiek, soos 'n spoedkubus" }
+    - { key: toon, name: Spotprent, body: "Helder plat kleure met 'n blink glans" }
+    - { key: gel, name: Jel, body: "Jellieagtige plakkers in {app}-kleure" }
+
+pricing:
+  eyebrow: Prys
+  title: Oplos is gratis. Vir altyd.
+  intro: "Geen advertensies, geen rekening en geen intekening nie. Pro is een aankoop wat alles anders ontsluit, op elke toestel wat jy besit, vir jou hele gesin."
+  free_name: Gratis
+  free_price: "{free_price}"
+  free_items:
+    - "Kameraskandering en met die hand verf"
+    - "Oplossings van 21 draaie of minder, in 3D"
+    - "Los dit saam met my op en die Beginner-kursus"
+    - "Die volledige algoritme-biblioteek en twee-kyk-afrigters"
+    - "Tydtaker, Daaglikse Kubus, reekse en persoonlike bestes"
+  pro_name: Pro
+  pro_price: "{pro_price}"
+  pro_price_note: "Bekendstellingsprys, dan {pro_price_later}. Een aankoop, joune om te hou."
+  pro_items:
+    - "Bewese optimale oplossings"
+    - "Los stadium vir stadium op met Beginner, CFOP, Roux of ZZ"
+    - "CFOP-, Roux- en ZZ-kursusse, en elke afrigter"
+    - "Grafieke, doelwitte en jou Daaglikse Kubus-geskiedenis"
+    - "2x2, 4x4, 5x5, Pyraminx en Skewb"
+    - "Slim kubusse (Beta) en jou eie plakkerkleure"
+  family: Gesinsdeling ingesluit
+
+faq:
+  eyebrow: Vrae
+  title: Goeie vrae
+  items:
+    - q: "Is oplos regtig gratis?"
+      a: "Ja. Skandeer, verf, oplos en die 3D-speler is gratis sonder perke, sonder advertensies en sonder rekening. Pro voeg optimale oplossings, metode-oplossings, die gevorderde kursusse en afrigters, grafieke, ander legkaarte en slim kubusse by."
+    - q: "Sal dit met my kubus werk?"
+      a: "Enige standaard 3x3 met ses onderskeibare kleure. Kleure word oor al ses kante saam gelees, so lig en skakerings van plastiek gooi dit nie van stryk af nie. Tik by 'n kubus sonder plakkers die sluiter vir elke kant, want daar is geen swart lyne tussen die kleure wat {app} kan vind nie. Jy kan dit altyd eerder met die hand verf."
+    - q: "Wat beteken optimaal?"
+      a: "Elke 3x3-posisie kan in 20 draaie of minder opgelos word. {app} vind in millisekondes 'n oplossing van 21 draaie of minder. Pro se optimale modus soek dan totdat dit bewys dat geen korter oplossing bestaan nie. Dit maak een keer op jou toestel gereed, wat 'n paar minute neem."
+    - q: "Het ek 'n internetverbinding nodig?"
+      a: "Nee. Skandeer, oplos, die kursusse en die tydtaker werk almal op jou toestel, en jou foto's verlaat dit nooit. Net die Daaglikse Kubus-ranglys gaan aanlyn."
+    - q: "Watter slim kubusse word ondersteun?"
+      a: "{app} is gebou vir GAN- (gen 2 tot 4), MoYu AI-, MoYu32-, QiYi-, Giiker- en GoCube-slimkubusse. Ondersteuning is in beta: dit is nog nie op regte kubusse getoets nie, so as joune hom sleg gedra, stuur terugvoer uit die app en ons sal dit regmaak."
+    - q: "Op watter toestelle werk dit?"
+      a: "iPhone en iPad met iOS 18 of nuwer, Macs met macOS 15 of nuwer, en Android-foons en -tablette. Slim kubusse en die ander legkaarte kom eers op iPhone, iPad en Mac. Koop Pro een keer in die App Store en dit werk op jou iPhone, iPad en Mac."
+    - q: "Leer dit my, of los dit net vir my op?"
+      a: "Albei. Los-op-modus wys 'n kort pad. Los dit saam met my op lei jou stap vir stap deur jou eie kubus. Die kursusse leer jou Beginner, CFOP, Roux en ZZ in 3D, en Kontroleer my kubus sê vir jou waar jy in jou eie oplossing is."
+
+cta:
+  title: Tel jou kubus op.
+  body: "{app} is gratis op iPhone, iPad, Mac en Android."
+
+footer:
+  privacy: Privaatheid
+  support: Ondersteuning
+  more_by: Meer toepassings
+  copyright: "© {year} {developer}"
+  trademark: "{app} is nie verbonde aan of onderskryf deur enige legkaartkubus-handelsmerk nie."
+
+privacy:
+  title: Privaatheid
+  meta_description: "{app} het geen rekening nodig nie, lees jou kubus op jou toestel en laai nooit foto's op nie. Hier is presies wat dit versamel en hoekom."
+  updated: "Laas opgedateer {date}"
+  contact: 'Vrae oor privaatheid? Gebruik die <a href="{support_url}#contact">ondersteuningsvorm</a>.'
+  body: |
+    <p>{app} word deur een onafhanklike ontwikkelaar gemaak. Dit is so gebou dat dit so min van jou data as moontlik nodig het.</p>
+    <h2>Geen rekening, geen foto's opgelaai</h2>
+    <p>Jy meld nooit aan nie. Wanneer jy 'n kubus skandeer, word die kamerabeelde op jou toestel ontleed en dan weggegooi. Dit word nooit gestoor of êrens heen gestuur nie.</p>
+    <h2>Wat op jou toestel bly</h2>
+    <p>Jou oplostye, sessies, reekse, kursusvordering en instellings word op jou toestel gehou.</p>
+    <h2>Game Center</h2>
+    <p>As jy op 'n Apple-toestel by Game Center aangemeld is, word jou Daaglikse Kubus-tye onder jou Game Center-naam na sy ranglys gestuur. Dit word deur Apple hanteer.</p>
+    <h2>Anonieme gebruikstellings</h2>
+    <p>{app} gebruik TelemetryDeck om anoniem te tel hoe kenmerke gebruik word (byvoorbeeld hoeveel oplossings begin is). Dit stuur geen persoonlike inligting nie, geen toestelidentifiseerders wat jou kan identifiseer nie, en niks oor jou kubusfoto's nie.</p>
+    <h2>Ondersteuningsboodskappe</h2>
+    <p>As jy ons skryf deur die ondersteuningsvorm op hierdie webwerf of in die app, word jou boodskap, enige lêers wat jy aanheg en die e-posadres wat jy gee (indien enige) per e-pos aan die ontwikkelaar gestuur sodat ons kan antwoord. Boodskappe uit die app sluit ook die appweergawe, toestelmodel, stelselweergawe en taal in, om met probleme te help. Niks anders word gestuur nie.</p>
+    <h2>Ineenstortingsverslae</h2>
+    <p>As die app ineenstort, word 'n verslag met tegniese besonderhede van die ineenstorting na Sentry gestuur sodat die fout reggemaak kan word. Dit bevat geen persoonlike inligting nie.</p>
+    <h2>Aankope</h2>
+    <p>Pro word deur die App Store of Google Play gekoop. Die ontwikkelaar sien nooit jou betaalbesonderhede nie.</p>
+    <h2>Slim kubusse</h2>
+    <p>Bluetooth word net gebruik om met 'n slimkubus te praat wat jy kies om te koppel. Geen ligging word versamel nie. As jy slimkubus-terugvoer stuur, sluit dit die boodskappe in wat jou kubus gestuur het, sodat ons dit kan laat werk.</p>
+    <h2>Kinders</h2>
+    <p>{app} versamel geen persoonlike inligting van enigiemand nie, kinders ingesluit.</p>
+
+support:
+  title: Ondersteuning
+  meta_description: "Hulp met {app}: skandeertips, aankope en hoe om met ons in verbinding te tree."
+  intro: "Vrae, idees of 'n kubus wat nie wil skandeer nie? Kontak ons en jy sal van die ontwikkelaar hoor."
+  contact_title: Kontak
+  tips_title: Skandeertips
+  tips:
+    - "Vul die vierkant op die skerm met een kant en hou stil: die kant word self geneem."
+    - "Tik by 'n kubus sonder plakkers die sluiterknoppie vir elke kant."
+    - "Egalige lig werk die beste: vermy 'n helder lamp wat van die plakkers weerkaats."
+    - "As 'n plakker verkeerd is, tik daarop om dit te verander voor jy oplos."
+  restore_title: Herstel Pro
+  restore_body: "Maak in die app die Jy-oortjie oop, dan Pro, en tik Herstel aankoop. Op Apple-toestelle werk Pro ook vir almal in jou Gesinsdeling-groep."
+  form:
+    kind: "Waaroor gaan dit?"
+    kind_question: Vraag
+    kind_bug: Probleem
+    kind_idea: Idee
+    name: "Naam (opsioneel)"
+    email: E-pos
+    message: Boodskap
+    message_hint: "Wat gebeur het, watter toestel jy gebruik en wat jy verwag het. 'n Foto van jou kubus help met skandeervrae."
+    files: "Foto's of lêers (opsioneel)"
+    files_add: "Voeg lêers by"
+    files_drop: "of los hulle hier"
+    files_hint: "Tot 5 lêers, 10 MB altesaam: foto's, skermkiekies, skermopnames of PDF's."
+    files_remove: Verwyder
+    send: Stuur boodskap
+    sending: Stuur tans…
+    privacy: "Jou e-pos word net gebruik om jou te antwoord."
+    sent: "Dankie, jou boodskap is oppad."
+    sent_body: "Jy sal per e-pos 'n antwoord kry, gewoonlik binne 'n paar dae."
+    again: Stuur nog 'n boodskap
+    err_required: "Vul asseblief jou e-pos en 'n boodskap in."
+    err_email: "Daardie e-posadres lyk nie reg nie."
+    err_big: "Dis te veel: tot 5 lêers, 10 MB altesaam."
+    err_type: "Daardie soort lêer kan nie aangeheg word nie. Foto's, video's, PDF's, teks- en zip-lêers is reg."
+    err_captcha: "Ons kon nie bevestig dat jy 'n mens is nie. Probeer asseblief weer."
+    err_rate: "Te veel boodskappe op een slag. Wag asseblief 'n minuut en probeer weer."
+    err_failed: "Jou boodskap kon nie gestuur word nie. Probeer asseblief oor 'n oomblik weer."
+    err_offline: "Dit lyk of jy aflyn is. Kontroleer jou verbinding en probeer weer."
+
+notfound:
+  title: Bladsy nie gevind nie
+  body: "Daardie bladsy bestaan nie. Dit het dalk skuif."
+  home: Terug na die tuisblad

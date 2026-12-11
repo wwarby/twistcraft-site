@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Sæktu í App Store
-  badge_alt_play: Fáðu það á Google Play
-  platform: Fyrir iPhone, iPad, Mac og Android
+  platform: "Fyrir iPhone, iPad og Mac"
   language: Tungumál
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "þrautir leystar, frá 2x2 upp í 5x5" }
   - { value: "61", label: "tungumál" }
   - { value: "0", label: "auglýsingar, aðgangar eða áskriftir" }
+
+tour:
+  eyebrow: "Kíktu á það"
+  title: "Kubburinn þinn, á sviði."
+  intro: "Hver skjár er byggður í kringum kubbinn: snúðu honum með fingri, horfðu á hann snúast og sjáðu nákvæmlega hvað á að gera næst. Strjúktu í gegnum appið."
+  label: "Skjámyndir af {app} á iPhone"
+  shots:
+    - { key: scan, title: "Skannað á sekúndum", body: "Sýndu því hverja hlið og það fyllir út þrívíðan kubb um leið og það les." }
+    - { key: player, title: "Sjáðu hvern snúning", body: "Þrívíddarspilari sem þú getur snúið, stöðvað og farið í gegnum skref fyrir skref." }
+    - { key: guided, title: "Fyrsta lausnin, saman", body: "Þinn eigin kubbur, eitt lítið skref í einu." }
+    - { key: paint, title: "Eða pikkaðu inn litina", body: "Límmiðar sem geta aðeins verið í einum lit fyllast út sjálfir." }
+    - { key: puzzles, title: "Frá 2x2 upp í 5x5 og meira", body: "Líka Pyraminx og Skewb, og öllum má snúa í þrívídd." }
+    - { key: lesson, title: "Kennsla á mannamáli", body: "Byrjandi, CFOP, Roux og ZZ, æft á nýjum stöðum í hvert sinn." }
+    - { key: case, title: "Hvert tilvik útskýrt", body: "Hvernig á að þekkja það, hvað það gerir og aðrar leiðir til að leysa það." }
+    - { key: timer, title: "Alvöru skeiðklukka", body: "Skoðunartími, meðaltöl og persónuleg met." }
+    - { key: stats, title: "Sjáðu framfarirnar", body: "Rákir, gröf og markmið." }
+    - { key: styles, title: "Sex útlit á kubbinn", body: "Frá klassískum límmiðum til kubbs sem lýsir innan frá." }
 
 scan:
   eyebrow: Skanna
@@ -74,6 +90,7 @@ solve:
   same_cube: "Báðar leysa sama alvöru kubbinn, ruglaðan með:"
   player_title: 3D spilari gerður fyrir hendur
   player:
+    - "Snúðu kubbnum með fingri og ýttu tvisvar til að láta hann renna aftur á sinn stað"
     - "Spila, gera hlé, stíga og skruna, frá hægri yfirferð upp í sexfaldan hraða"
     - "Snúningar haldast mjúkir á öllum hraða: hægara þýðir einfaldlega lengri hlé milli hreyfinga"
     - "Haldleiðbeining: hvaða litur snýr að þér og hver er efst"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Fleiri þrautir
   title: Ekki bara 3x3.
-  intro: "Sláðu inn ruglingu, veldu slembiruglingu eða málaðu þrautina eins og þín lítur út og horfðu svo á hana leysast hreyfingu fyrir hreyfingu. Hver þraut hefur sína eigin skeiðklukku og lotu. Hluti af Pro."
+  intro: "Veldu þrautina efst í Leysa. Sláðu inn ruglingu, veldu slembiruglingu eða málaðu þrautina eins og þín lítur út og horfðu svo á hana leysast hreyfingu fyrir hreyfingu á þrívíðri þraut sem þú getur snúið. Hver þraut hefur sína eigin skeiðklukku og lotu. Hluti af Pro."
   items:
     - { key: "2", name: "2x2", body: "Stysta mögulega lausn, aldrei fleiri en 11 hreyfingar." }
-    - { key: "4", name: "4x4", body: "Ekki sú stysta en alltaf rétt: fyrst hornin, svo miðjurnar og loks kantarnir." }
-    - { key: "5", name: "5x5", body: "Sama örugga leiðin og á 4x4, sama hversu ruglaður hann er." }
+    - { key: "4", name: "4x4", body: "Fyrst miðjurnar, svo kantapörin og restin eins og á 3x3: um 85 hreyfingar og alltaf rétt." }
+    - { key: "5", name: "5x5", body: "Sama örugga leiðin og á 4x4, í um 125 hreyfingum, sama hversu ruglaður hann er." }
     - { key: "pyraminx", name: "Pyraminx", body: "Stysta mögulega lausn, með toppum og öllu." }
     - { key: "skewb", name: "Skewb", body: "Stysta mögulega lausn, aldrei fleiri en 11 hreyfingar." }
 
 looks:
   eyebrow: Gerðu hann að þínum
   title: Kubbur sem lítur vel út.
-  intro: "Hver biti er mótaður með ávölum brúnum og upphleyptum límmiðum og hver snúningur hefur örlitla þyngd. Veldu útlitið sem þér líkar. Með Pro geturðu líka valið þína eigin límmiðaliti."
+  intro: "Hver biti er alvöru þrívíður kubbur með ávölum brúnum, mjúkum skuggum og stúdíólýsingu, og hver snúningur hefur örlitla þyngd. Veldu útlitið sem þér líkar. Með Pro velurðu þína eigin límmiðaliti úr litaspjaldi gelblæbrigða."
   styles:
     - { key: studio, name: Stúdíó, body: "Svart plast og satínlímmiðar, eins og á klassískum kubbi" }
     - { key: speed, name: Án límmiða, body: "Ávalar flísar úr skæru plasti, eins og á hraðkubbi" }
     - { key: toon, name: Teiknimynd, body: "Djarfir, flatir litir með gljáa" }
     - { key: gel, name: Gel, body: "Hlaupkenndir límmiðar í litum {app}" }
+    - { key: led, name: "LED", body: "Glóir innan frá, eins og lampi" }
+    - { key: wellLoved, name: "Vel elskaður", body: "Upplitaður, rispaður og fimmtíu ára gamall" }
+
+desktop:
+  eyebrow: "Mac og iPad"
+  title: "Líka gert fyrir stóra skjáinn."
+  intro: "Á Mac eða iPad er {app} ekki teygt símaapp. Það er sett upp eins og tölvuforritin sem þú þekkir, með kubbinn í aðalhlutverki."
+  label: "{app} á Mac að leysa kubb"
+  ipad_label: "{app} á iPad að kenna lexíu"
+  items:
+    - { title: "Hliðarstika og upplýsingaspjald", body: "Leysa, Læra, Æfa og Safn í hliðarstiku, með ruglinguna, lausnina og sönnunina í spjaldi við hlið kubbsins." }
+    - { title: "Lyklaborðið fyrst", body: "Skannaðu, spilaðu, stígðu og afritaðu úr valmyndastikunni eða með flýtilyklum. Bilslá spilar, örvarnar stíga." }
+    - { title: "Alvöru Stillingagluggi", body: "Á Mac opnast Stillingar með ⌘, eins og í hverju öðru Mac-appi: útlit kubbsins, litir hans, lausnarvélin og Pro." }
+    - { title: "Keyptu einu sinni, notaðu alls staðar", body: "Ein Pro-kaup virka á iPhone, iPad og Mac, og fyrir alla fjölskylduna." }
 
 pricing:
   eyebrow: Verð
@@ -200,13 +231,13 @@ faq:
     - q: "Hvaða snjallkubbar eru studdir?"
       a: "{app} er gert fyrir snjallkubba frá GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker og GoCube. Stuðningurinn er í beta: hann hefur ekki verið prófaður á alvöru kubbum, svo ef þinn hagar sér illa skaltu senda ábendingu úr appinu og við lögum það."
     - q: "Á hvaða tækjum virkar það?"
-      a: "iPhone og iPad með iOS 18 eða nýrra, Mac með macOS 15 eða nýrra og Android-símum og spjaldtölvum. Snjallkubbar og hinar þrautirnar koma fyrst á iPhone, iPad og Mac. Keyptu Pro einu sinni í App Store og það virkar á iPhone, iPad og Mac."
+      a: "iPhone og iPad með iOS 18 eða nýrra og Mac með macOS 15 eða nýrra. Á Mac eða iPad er það sett upp fyrir stóra skjáinn, með hliðarstiku, valmyndum og flýtilyklum. Keyptu Pro einu sinni í App Store og það virkar á iPhone, iPad og Mac."
     - q: "Kennir það mér eða leysir það bara fyrir mig?"
       a: "Hvort tveggja. Lausnarhamurinn sýnir stutta leið. Leystu hann með mér leiðir þig skref fyrir skref í gegnum þinn eigin kubb. Námskeiðin kenna Beginner, CFOP, Roux og ZZ í 3D og Athuga kubbinn minn segir þér hvar þú ert í þinni eigin lausn."
 
 cta:
   title: Taktu upp kubbinn.
-  body: "{app} er ókeypis á iPhone, iPad, Mac og Android."
+  body: "{app} er ókeypis á iPhone, iPad og Mac."
 
 footer:
   privacy: Persónuvernd
@@ -235,7 +266,7 @@ privacy:
     <h2>Hrunskýrslur</h2>
     <p>Ef appið hrynur er skýrsla með tæknilegum upplýsingum um hrunið send til Sentry svo hægt sé að laga villuna. Hún inniheldur engar persónuupplýsingar.</p>
     <h2>Kaup</h2>
-    <p>Pro er keypt í App Store eða Google Play. Forritarinn sér aldrei greiðsluupplýsingarnar þínar.</p>
+    <p>Pro er keypt í App Store. Forritarinn sér aldrei greiðsluupplýsingarnar þínar.</p>
     <h2>Snjallkubbar</h2>
     <p>Bluetooth er aðeins notað til að tala við snjallkubb sem þú velur að tengja. Engin staðsetning er send. Ef þú sendir ábendingu um snjallkubba inniheldur hún skilaboðin sem kubburinn sendi, svo við getum fengið hann til að virka.</p>
     <h2>Börn</h2>
@@ -253,7 +284,7 @@ support:
     - "Jöfn birta virkar best: forðastu skært ljós sem speglast í límmiðunum."
     - "Ef límmiði er rangur skaltu pikka á hann og breyta honum áður en þú leysir."
   restore_title: Endurheimta Pro
-  restore_body: "Opnaðu flipann Þú í appinu, svo Pro, og pikkaðu á Endurheimta kaup. Á Apple-tækjum virkar Pro líka fyrir alla í fjölskylduhópnum þínum."
+  restore_body: "Á iPhone opnarðu flipann Stillingar í appinu, svo Pro, og pikkar á Endurheimta kaup. Á Mac eða iPad er það í Stillingum undir Pro. Pro virkar líka fyrir alla í fjölskylduhópnum þínum."
   form:
     kind: "Um hvað er þetta?"
     kind_question: Spurning

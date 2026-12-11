@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Unduh di App Store
-  badge_alt_play: Dapatkan di Google Play
-  platform: Untuk iPhone, iPad, Mac, dan Android
+  platform: "Untuk iPhone, iPad, dan Mac"
   language: Bahasa
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "puzzle terselesaikan, dari 2x2 sampai 5x5" }
   - { value: "61", label: "bahasa" }
   - { value: "0", label: "iklan, akun, atau langganan" }
+
+tour:
+  eyebrow: "Lihat lebih dekat"
+  title: "Kubus Anda, di atas panggung."
+  intro: "Setiap layar dibangun di sekitar kubus: putar dengan jari, lihat ia berputar, dan ketahui persis langkah berikutnya. Geser untuk menjelajahi aplikasinya."
+  label: "Tangkapan layar {app} di iPhone"
+  shots:
+    - { key: scan, title: "Pindai dalam hitungan detik", body: "Tunjukkan setiap sisi, dan ia mengisi kubus 3D sambil membaca." }
+    - { key: player, title: "Saksikan setiap putaran", body: "Pemutar 3D yang bisa Anda putar, jeda, dan telusuri langkah demi langkah." }
+    - { key: guided, title: "Penyelesaian pertama, bersama", body: "Kubus Anda sendiri, selangkah kecil demi selangkah." }
+    - { key: paint, title: "Atau ketuk warnanya", body: "Stiker yang hanya mungkin satu warna terisi dengan sendirinya." }
+    - { key: puzzles, title: "2x2 hingga 5x5, dan lainnya", body: "Juga Pyraminx dan Skewb, semuanya bisa diputar dalam 3D." }
+    - { key: lesson, title: "Pelajaran dengan bahasa sederhana", body: "Pemula, CFOP, Roux, dan ZZ, dilatih pada posisi yang selalu baru." }
+    - { key: case, title: "Setiap kasus dijelaskan", body: "Cara mengenalinya, apa fungsinya, dan cara lain menyelesaikannya." }
+    - { key: timer, title: "Timer sungguhan", body: "Inspeksi, rata-rata, dan rekor pribadi." }
+    - { key: stats, title: "Lihat kemajuan Anda", body: "Rentetan, grafik, dan target." }
+    - { key: styles, title: "Enam tampilan kubus", body: "Dari stiker klasik hingga kubus yang menyala dari dalam." }
 
 scan:
   eyebrow: Pindai
@@ -76,6 +92,7 @@ solve:
   same_cube: "Keduanya menyelesaikan kubus nyata yang sama, yang diacak dengan:"
   player_title: Pemutar 3D yang dibuat untuk tangan
   player:
+    - "Putar kubus dengan jari, lalu ketuk dua kali agar ia meluncur kembali ke posisi awal"
     - "Putar, jeda, maju selangkah demi selangkah, dan geser lini masa, dari penelusuran lambat sampai enam kali lebih cepat"
     - "Putaran tetap mulus di setiap kecepatan: lebih lambat hanya berarti jeda antar putaran lebih panjang"
     - "Panduan memegang: warna mana yang menghadap Anda dan mana yang di atas"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Puzzle lainnya
   title: Tidak hanya 3x3.
-  intro: "Ketik acakan, pilih yang acak, atau warnai puzzle agar mirip milik Anda, lalu tonton ia diselesaikan putaran demi putaran. Setiap puzzle punya timer dan sesinya sendiri. Bagian dari Pro."
+  intro: "Pilih puzzle di bagian atas Selesaikan. Ketik acakan, pilih yang acak, atau warnai puzzle agar mirip milik Anda, lalu tonton ia diselesaikan putaran demi putaran pada puzzle 3D yang bisa Anda putar. Setiap puzzle punya timer dan sesinya sendiri. Bagian dari Pro."
   items:
     - { key: "2", name: "2x2", body: "Solusi tersingkat yang mungkin, tidak pernah lebih dari 11 putaran." }
-    - { key: "4", name: "4x4", body: "Bukan yang tersingkat, tetapi selalu benar: sudut dulu, lalu pusat, lalu sisi." }
-    - { key: "5", name: "5x5", body: "Cara yang sama andalnya seperti 4x4, seberantakan apa pun." }
+    - { key: "4", name: "4x4", body: "Pusat dulu, lalu pasangan sisi, lalu sisanya seperti 3x3: sekitar 85 putaran, dan selalu benar." }
+    - { key: "5", name: "5x5", body: "Cara yang sama andalnya seperti 4x4, dalam sekitar 125 putaran, seberantakan apa pun." }
     - { key: "pyraminx", name: "Pyraminx", body: "Solusi tersingkat yang mungkin, termasuk ujung-ujungnya." }
     - { key: "skewb", name: "Skewb", body: "Solusi tersingkat yang mungkin, tidak pernah lebih dari 11 putaran." }
 
 looks:
   eyebrow: Jadikan milik Anda
   title: Kubus yang tampil memukau.
-  intro: "Setiap keping dimodelkan dengan tepi membulat dan stiker timbul, dan setiap putaran terasa punya bobot. Pilih tampilan yang Anda suka. Dengan Pro, atur juga warna stiker Anda sendiri."
+  intro: "Setiap keping adalah balok 3D sungguhan, dengan tepi membulat, bayangan lembut, dan pencahayaan studio, dan setiap putaran terasa punya bobot. Pilih tampilan yang Anda suka. Dengan Pro, pilih warna stiker sendiri dari palet nuansa gel."
   styles:
     - { key: studio, name: Studio, body: "Plastik hitam dan stiker satin, seperti kubus klasik" }
     - { key: speed, name: Tanpa stiker, body: "Ubin bulat dari plastik cerah, seperti kubus speed" }
     - { key: toon, name: Kartun, body: "Warna datar yang berani dengan kilau mengilap" }
     - { key: gel, name: Gel, body: "Stiker seperti jeli dalam warna {app}" }
+    - { key: led, name: "LED", body: "Bercahaya dari dalam, seperti lampu" }
+    - { key: wellLoved, name: "Kesayangan lama", body: "Pudar, tergores, dan berumur lima puluh tahun" }
+
+desktop:
+  eyebrow: "Mac dan iPad"
+  title: "Dibuat juga untuk layar besar."
+  intro: "Di Mac atau iPad, {app} bukan aplikasi ponsel yang direntangkan. Tata letaknya seperti aplikasi desktop yang Anda kenal, dengan kubus sebagai pusat perhatian."
+  label: "{app} di Mac, sedang menyelesaikan kubus"
+  ipad_label: "{app} di iPad, sedang mengajarkan pelajaran"
+  items:
+    - { title: "Bar samping dan inspektur", body: "Selesaikan, Belajar, Latihan, dan Pustaka di bar samping, dengan acakan, solusi, dan bukti di inspektur di samping kubus." }
+    - { title: "Utamakan papan ketik", body: "Pindai, putar, maju selangkah, dan salin dari bar menu atau dengan pintasan. Spasi memutar, tombol panah melangkah." }
+    - { title: "Jendela Pengaturan sungguhan", body: "Di Mac, Pengaturan terbuka dengan ⌘, seperti aplikasi Mac lainnya: tampilan kubus, warnanya, penyelesai, dan Pro." }
+    - { title: "Beli sekali, pakai di mana saja", body: "Satu pembelian Pro berlaku di iPhone, iPad, dan Mac Anda, dan untuk seluruh keluarga." }
 
 pricing:
   eyebrow: Harga
@@ -202,13 +233,13 @@ faq:
     - q: "Kubus pintar apa saja yang didukung?"
       a: "{app} dibuat untuk kubus pintar GAN (gen 2 sampai 4), MoYu AI dan MoYu32, QiYi, Giiker, dan GoCube. Dukungannya masih beta: belum diuji pada kubus sungguhan, jadi jika kubus Anda bermasalah, kirim masukan dari aplikasi dan kami akan memperbaikinya."
     - q: "Berjalan di perangkat apa saja?"
-      a: "iPhone dan iPad dengan iOS 18 atau lebih baru, Mac dengan macOS 15 atau lebih baru, serta ponsel dan tablet Android. Kubus pintar dan puzzle lainnya hadir lebih dulu di iPhone, iPad, dan Mac. Beli Pro sekali di App Store dan ia berfungsi di iPhone, iPad, dan Mac Anda."
+      a: "iPhone dan iPad dengan iOS 18 atau lebih baru, serta Mac dengan macOS 15 atau lebih baru. Di Mac atau iPad, tata letaknya dibuat untuk layar besar, dengan bar samping, menu, dan pintasan papan ketik. Beli Pro sekali di App Store dan ia berfungsi di iPhone, iPad, dan Mac Anda."
     - q: "Apakah aplikasi ini mengajari saya, atau hanya menyelesaikannya untuk saya?"
       a: "Keduanya. Mode Selesaikan menunjukkan jalur singkat. Selesaikan bersama saya memandu Anda langkah demi langkah di kubus Anda sendiri. Kursus mengajarkan Pemula, CFOP, Roux, dan ZZ dalam 3D, dan Periksa kubus saya memberi tahu Anda sudah sampai di mana dalam penyelesaian Anda sendiri."
 
 cta:
   title: Ambil kubus Anda.
-  body: "{app} gratis di iPhone, iPad, Mac, dan Android."
+  body: "{app} gratis di iPhone, iPad, dan Mac."
 
 footer:
   privacy: Privasi
@@ -237,7 +268,7 @@ privacy:
     <h2>Laporan error</h2>
     <p>Jika aplikasi mengalami crash, laporan berisi detail teknis crash tersebut dikirim ke Sentry agar bug-nya bisa diperbaiki. Laporan itu tidak berisi informasi pribadi.</p>
     <h2>Pembelian</h2>
-    <p>Pro dibeli melalui App Store atau Google Play. Pengembang tidak pernah melihat detail pembayaran Anda.</p>
+    <p>Pro dibeli melalui App Store. Pengembang tidak pernah melihat detail pembayaran Anda.</p>
     <h2>Kubus pintar</h2>
     <p>Bluetooth hanya dipakai untuk berkomunikasi dengan kubus pintar yang Anda pilih untuk dihubungkan. Tidak ada lokasi yang dikumpulkan. Jika Anda mengirim masukan kubus pintar, isinya menyertakan pesan yang dikirim kubus Anda, agar kami bisa membuatnya berfungsi.</p>
     <h2>Anak-anak</h2>
@@ -255,7 +286,7 @@ support:
     - "Cahaya yang merata paling baik: hindari lampu terang yang memantul di stiker."
     - "Jika ada stiker yang salah, ketuk untuk mengubahnya sebelum menyelesaikan."
   restore_title: Memulihkan Pro
-  restore_body: "Di aplikasi, buka tab Anda, lalu Pro, dan ketuk Pulihkan Pembelian. Di perangkat Apple, Pro juga berlaku untuk semua orang di grup Berbagi Keluarga Anda."
+  restore_body: "Di iPhone, buka tab Pengaturan di aplikasi, lalu Pro, dan ketuk Pulihkan Pembelian. Di Mac atau iPad, letaknya di Pengaturan, di bawah Pro. Pro juga berlaku untuk semua orang di grup Berbagi Keluarga Anda."
   form:
     kind: "Tentang apa?"
     kind_question: Pertanyaan

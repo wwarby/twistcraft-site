@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: 在 App Store 下载
-  badge_alt_play: 在 Google Play 获取
-  platform: 适用于 iPhone、iPad、Mac 和 Android
+  platform: "适用于 iPhone、iPad 和 Mac"
   language: 语言
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "种魔方可还原，从2x2到5x5" }
   - { value: "61", label: "种语言" }
   - { value: "0", label: "广告、账号或订阅" }
+
+tour:
+  eyebrow: "看一看"
+  title: "你的魔方，站上舞台。"
+  intro: "每个界面都围绕魔方打造：用手指转动它，看它一步步转动，清楚知道下一步该做什么。滑动浏览这款应用。"
+  label: "{app} 在 iPhone 上的截图"
+  shots:
+    - { key: scan, title: "几秒完成扫描", body: "逐面展示，3D 魔方会边读取边填色。" }
+    - { key: player, title: "每一步都看得清", body: "可旋转、暂停、逐步播放的 3D 播放器。" }
+    - { key: guided, title: "第一次还原，我们一起", body: "就用你手上的魔方，一次一小步。" }
+    - { key: paint, title: "或者点一点填颜色", body: "只可能是某种颜色的贴纸会自动填好。" }
+    - { key: puzzles, title: "从 2x2 到 5x5，还有更多", body: "还有 Pyraminx 和 Skewb，都能在 3D 中旋转。" }
+    - { key: lesson, title: "通俗易懂的课程", body: "入门方法、CFOP、Roux 和 ZZ，每次都在新局面上练习。" }
+    - { key: case, title: "每种情况都讲清楚", body: "怎么识别、有什么作用，以及其他解法。" }
+    - { key: timer, title: "专业的计时器", body: "观察时间、平均成绩和个人最佳。" }
+    - { key: stats, title: "看见自己的进步", body: "连续打卡、图表和目标。" }
+    - { key: styles, title: "六种魔方外观", body: "从经典贴纸到由内而外发光的魔方。" }
 
 scan:
   eyebrow: 扫描
@@ -74,6 +90,7 @@ solve:
   same_cube: "两种解法还原的是同一个真实魔方，打乱公式为："
   player_title: 为双手设计的3D播放器
   player:
+    - "用手指转动魔方，轻点两下让它平滑归位"
     - "播放、暂停、单步、拖动进度，从慢速演示到六倍速都可以"
     - "任何速度下转动都很流畅：慢，只是让步与步之间停得更久"
     - "握持提示：哪种颜色朝向你，哪种颜色在顶面"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: 更多魔方
   title: 不只是3x3。
-  intro: "输入打乱公式，或随机选一个，或把魔方涂成和你手里的一样，然后一步一步看它被还原。每种魔方都有各自的计时器和记录。属于 Pro 功能。"
+  intro: "在“还原”顶部选择魔方。输入打乱公式，或随机选一个，或把魔方涂成和你手里的一样，然后在可旋转的 3D 魔方上一步一步看它被还原。每种魔方都有各自的计时器和记录。属于 Pro 功能。"
   items:
     - { key: "2", name: "2x2", body: "尽可能短的解法，最多不超过11步。" }
-    - { key: "4", name: "4x4", body: "不是最短的，但一定正确：先角块，再中心，最后棱块。" }
-    - { key: "5", name: "5x5", body: "与4x4一样稳妥的方法，无论多乱都能还原。" }
+    - { key: "4", name: "4x4", body: "先还原中心，再配对棱块，其余按 3x3 处理：约 85 步，而且总能解出。" }
+    - { key: "5", name: "5x5", body: "和 4x4 一样稳妥，约 125 步，无论打得多乱。" }
     - { key: "pyraminx", name: "Pyraminx", body: "尽可能短的解法，连尖角也包括在内。" }
     - { key: "skewb", name: "Skewb", body: "尽可能短的解法，最多不超过11步。" }
 
 looks:
   eyebrow: 打造专属风格
   title: 外观同样出色的魔方。
-  intro: "每个块都有圆润的边缘和微微凸起的贴纸，每次转动都有一点分量感。选一种你喜欢的外观。有了 Pro，还能自定义贴纸颜色。"
+  intro: "每一块都是真正的 3D 方块，圆润的边角、柔和的阴影和影棚灯光，每次转动都带着一点分量。挑一个你喜欢的外观。有了 Pro，还能从果冻色调色板中自选贴纸颜色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色塑料搭配缎面贴纸，像经典魔方" }
     - { key: speed, name: 无贴纸, body: "鲜亮塑料的圆角色块，像竞速魔方" }
     - { key: toon, name: 卡通, body: "鲜明的纯色，带着亮泽的光感" }
     - { key: gel, name: 果冻, body: "{app} 配色的果冻质感贴纸" }
+    - { key: led, name: "LED", body: "由内而外发光，像一盏灯" }
+    - { key: wellLoved, name: "老伙计", body: "褪了色、满是划痕，已有五十年" }
+
+desktop:
+  eyebrow: "Mac 和 iPad"
+  title: "大屏幕同样出色。"
+  intro: "在 Mac 或 iPad 上，{app} 不是被拉宽的手机应用。它的布局就像你熟悉的桌面应用，魔方始终是舞台中心。"
+  label: "{app} 在 Mac 上还原魔方"
+  ipad_label: "{app} 在 iPad 上讲解课程"
+  items:
+    - { title: "边栏与检查器", body: "边栏里有还原、学习、训练和公式库，魔方旁的检查器显示打乱公式、解法和证明。" }
+    - { title: "键盘优先", body: "从菜单栏或用快捷键扫描、播放、单步和拷贝。空格键播放，方向键单步。" }
+    - { title: "真正的设置窗口", body: "在 Mac 上，按 ⌘, 打开设置，和所有 Mac 应用一样：魔方外观、配色、求解器和 Pro。" }
+    - { title: "买一次，处处可用", body: "一次购买 Pro，即可在你的 iPhone、iPad 和 Mac 上使用，全家都能用。" }
 
 pricing:
   eyebrow: 价格
@@ -200,13 +231,13 @@ faq:
     - q: "支持哪些智能魔方？"
       a: "{app} 为 GAN（gen 2 至 4）、MoYu AI、MoYu32、QiYi、Giiker 和 GoCube 智能魔方而设计。目前处于测试阶段，尚未用真实魔方测试过，所以如果你的魔方出现问题，请在应用里发送反馈，我们会修好。"
     - q: "可以在哪些设备上使用？"
-      a: "iOS 18 或更高版本的 iPhone 和 iPad、macOS 15 或更高版本的 Mac，以及 Android 手机和平板。智能魔方和其他魔方会先登陆 iPhone、iPad 和 Mac。在 App Store 购买一次 Pro，就能在你的 iPhone、iPad 和 Mac 上使用。"
+      a: "运行 iOS 18 或更高版本的 iPhone 和 iPad，以及运行 macOS 15 或更高版本的 Mac。在 Mac 或 iPad 上，它为大屏幕而布局，带有边栏、菜单和键盘快捷键。在 App Store 购买一次 Pro，即可在你的 iPhone、iPad 和 Mac 上使用。"
     - q: "是教我，还是直接帮我还原？"
       a: "两者都有。还原模式给你一条捷径，“跟我一起还原”带你一步步还原自己的魔方。课程用3D教你入门方法、CFOP、Roux 和 ZZ，“检查我的魔方”则告诉你自己的还原做到了哪一步。"
 
 cta:
   title: 拿起你的魔方吧。
-  body: "{app} 在 iPhone、iPad、Mac 和 Android 上免费使用。"
+  body: "{app} 在 iPhone、iPad 和 Mac 上免费。"
 
 footer:
   privacy: 隐私
@@ -235,7 +266,7 @@ privacy:
     <h2>崩溃报告</h2>
     <p>如果应用崩溃，一份包含崩溃技术细节的报告会发送给 Sentry，以便修复问题。报告中不含任何个人信息。</p>
     <h2>购买</h2>
-    <p>Pro 通过 App Store 或 Google Play 购买。开发者看不到你的支付信息。</p>
+    <p>Pro 通过 App Store 购买。开发者永远看不到你的付款信息。</p>
     <h2>智能魔方</h2>
     <p>蓝牙只用于与你选择连接的智能魔方通信。我们不收集位置信息。如果你发送智能魔方反馈，其中会包含魔方发出的信息，让我们能把它修好。</p>
     <h2>儿童</h2>
@@ -253,7 +284,7 @@ support:
     - "光线均匀效果最好：避免明亮的灯光在贴纸上反光。"
     - "如果某块贴纸颜色不对，还原前点一下它就能修改。"
   restore_title: 恢复 Pro
-  restore_body: "在应用中打开“我的”标签页，再点 Pro，然后点“恢复购买”。在 Apple 设备上，你的“家人共享”群组中的每个人也都能使用 Pro。"
+  restore_body: "在 iPhone 上，打开应用中的“设置”标签页，再点 Pro，然后点“恢复购买”。在 Mac 或 iPad 上，它位于“设置”中的 Pro 下。你的“家人共享”群组中的每个人也都能使用 Pro。"
   form:
     kind: "是关于什么的？"
     kind_question: 问题

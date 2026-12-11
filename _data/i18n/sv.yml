@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Hämta i App Store
-  badge_alt_play: Hämta på Google Play
-  platform: För iPhone, iPad, Mac och Android
+  platform: "För iPhone, iPad och Mac"
   language: Språk
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "pussel som löses, från 2x2 till 5x5" }
   - { value: "61", label: "språk" }
   - { value: "0", label: "annonser, konton eller prenumerationer" }
+
+tour:
+  eyebrow: "Ta en titt"
+  title: "Din kub, på scen."
+  intro: "Varje skärm är byggd kring kuben: snurra den med fingret, se den vridas och se exakt vad du ska göra härnäst. Svep genom appen."
+  label: "Skärmbilder av {app} på iPhone"
+  shots:
+    - { key: scan, title: "Skanna på sekunder", body: "Visa varje sida, så fylls en 3D-kub i medan den läser." }
+    - { key: player, title: "Se varje vridning", body: "En 3D-spelare du kan snurra, pausa och stega igenom." }
+    - { key: guided, title: "Första lösningen, tillsammans", body: "Din egen kub, ett litet steg i taget." }
+    - { key: paint, title: "Eller tryck in färgerna", body: "Klistermärken som bara kan ha en färg fyller i sig själva." }
+    - { key: puzzles, title: "2x2 till 5x5 och mer", body: "Pyraminx och Skewb också, alla går att snurra i 3D." }
+    - { key: lesson, title: "Lektioner på ren svenska", body: "Nybörjare, CFOP, Roux och ZZ, övade på nya positioner." }
+    - { key: case, title: "Varje fall förklarat", body: "Hur du känner igen det, vad det gör och andra sätt att lösa det." }
+    - { key: timer, title: "En riktig timer", body: "Inspektion, snitt och personbästa." }
+    - { key: stats, title: "Se dig själv bli bättre", body: "Sviter, diagram och mål." }
+    - { key: styles, title: "Sex kubutseenden", body: "Från klassiska klistermärken till en kub som lyser inifrån." }
 
 scan:
   eyebrow: Skanna
@@ -74,6 +90,7 @@ solve:
   same_cube: "Båda löser samma riktiga kub, blandad med:"
   player_title: En 3D-spelare gjord för händer
   player:
+    - "Snurra kuben med fingret och dubbeltryck för att låta den glida hem"
     - "Spela, pausa, stega och dra i tidslinjen, från en lugn genomgång till sex gånger snabbare"
     - "Vridningarna förblir mjuka i alla hastigheter: långsammare betyder bara längre pauser mellan dragen"
     - "En greppguide: vilken färg som vetter mot dig och vilken som är överst"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Fler pussel
   title: Inte bara 3x3.
-  intro: "Skriv en scramble, välj en slumpad eller måla pusslet så att det ser ut som ditt, och se det lösas drag för drag. Varje pussel har sin egen timer och session. Ingår i Pro."
+  intro: "Välj pussel högst upp i Lös. Skriv en scramble, välj en slumpad eller måla pusslet så att det ser ut som ditt, och se det lösas drag för drag på ett 3D-pussel du kan snurra. Varje pussel har sin egen timer och session. Ingår i Pro."
   items:
     - { key: "2", name: "2x2", body: "Kortast möjliga lösning, aldrig mer än 11 drag." }
-    - { key: "4", name: "4x4", body: "Inte den kortaste, men alltid rätt: hörnen först, sedan mittpunkterna, sedan kanterna." }
-    - { key: "5", name: "5x5", body: "Samma säkra väg som för 4x4, hur blandat det än är." }
+    - { key: "4", name: "4x4", body: "Först centren, sedan kantparen och resten som en 3x3: runt 85 drag, och alltid rätt." }
+    - { key: "5", name: "5x5", body: "Lika säkert som 4x4, på runt 125 drag, hur blandad den än är." }
     - { key: "pyraminx", name: "Pyraminx", body: "Kortast möjliga lösning, spetsarna inräknade." }
     - { key: "skewb", name: "Skewb", body: "Kortast möjliga lösning, aldrig mer än 11 drag." }
 
 looks:
   eyebrow: Gör den till din
   title: En kub som ser ut som en kub ska.
-  intro: "Varje bit är modellerad med rundade kanter och upphöjda klistermärken, och varje vridning har en liten tyngd. Välj utseendet du gillar. Med Pro väljer du dessutom egna färger på klistermärkena."
+  intro: "Varje bit är ett riktigt 3D-block, med rundade kanter, mjuka skuggor och studioljus, och varje vridning har lite tyngd. Välj det utseende du gillar. Med Pro väljer du egna klistermärkesfärger ur en palett av gelnyanser."
   styles:
     - { key: studio, name: Studio, body: "Svart plast och satinklistermärken, som en klassisk kub" }
     - { key: speed, name: Utan klistermärken, body: "Rundade plattor av klar plast, som en speedcube" }
     - { key: toon, name: Serie, body: "Djärva platta färger med blank glans" }
     - { key: gel, name: Gel, body: "Gelélika klistermärken i {app}s färger" }
+    - { key: led, name: "LED", body: "Lyser inifrån, som en lampa" }
+    - { key: wellLoved, name: "Välanvänd", body: "Blekt, repig och femtio år gammal" }
+
+desktop:
+  eyebrow: "Mac och iPad"
+  title: "Gjord för den stora skärmen också."
+  intro: "På en Mac eller iPad är {app} ingen utdragen mobilapp. Den är upplagd som de datorappar du känner igen, med kuben i centrum."
+  label: "{app} på en Mac som löser en kub"
+  ipad_label: "{app} på en iPad som håller en lektion"
+  items:
+    - { title: "Sidofält och inspektör", body: "Lös, Lär dig, Träna och Bibliotek i ett sidofält, med scramble, lösning och bevis i en inspektör bredvid kuben." }
+    - { title: "Tangentbordet först", body: "Skanna, spela, stega och kopiera från menyraden eller med kortkommandon. Mellanslag spelar, pilarna stegar." }
+    - { title: "Ett riktigt inställningsfönster", body: "På en Mac öppnas Inställningar med ⌘, som i alla Mac-appar: kubens utseende, dess färger, lösaren och Pro." }
+    - { title: "Köp en gång, använd överallt", body: "Ett Pro-köp fungerar på din iPhone, iPad och Mac, och för hela familjen." }
 
 pricing:
   eyebrow: Pris
@@ -200,13 +231,13 @@ faq:
     - q: "Vilka smarta kuber stöds?"
       a: "{app} är byggd för smarta kuber från GAN (gen 2 till 4), MoYu AI och MoYu32, QiYi, Giiker och GoCube. Stödet är i beta: det har inte testats på riktiga kuber än, så om din beter sig konstigt, skicka feedback från appen så åtgärdar vi det."
     - q: "Vilka enheter fungerar den på?"
-      a: "iPhone och iPad med iOS 18 eller senare, Mac med macOS 15 eller senare samt Android-telefoner och surfplattor. Smarta kuber och de andra pusslen kommer först till iPhone, iPad och Mac. Köp Pro en gång i App Store så fungerar det på din iPhone, iPad och Mac."
+      a: "iPhone och iPad med iOS 18 eller senare, och Mac-datorer med macOS 15 eller senare. På en Mac eller iPad är den upplagd för stor skärm, med sidofält, menyer och kortkommandon. Köp Pro en gång i App Store så fungerar det på din iPhone, iPad och Mac."
     - q: "Lär den mig, eller löser den bara åt mig?"
       a: "Båda. Lösningsläget visar en kort väg. Lös den med mig guidar dig genom din egen kub, steg för steg. Kurserna lär ut Nybörjare, CFOP, Roux och ZZ i 3D, och Kontrollera min kub talar om var du är i din egen lösning."
 
 cta:
   title: Ta fram din kub.
-  body: "{app} är gratis på iPhone, iPad, Mac och Android."
+  body: "{app} är gratis på iPhone, iPad och Mac."
 
 footer:
   privacy: Integritet
@@ -235,7 +266,7 @@ privacy:
     <h2>Kraschrapporter</h2>
     <p>Om appen kraschar skickas en rapport med tekniska detaljer om kraschen till Sentry så att felet kan åtgärdas. Den innehåller ingen personlig information.</p>
     <h2>Köp</h2>
-    <p>Pro köps via App Store eller Google Play. Utvecklaren ser aldrig dina betalningsuppgifter.</p>
+    <p>Pro köps via App Store. Utvecklaren ser aldrig dina betalningsuppgifter.</p>
     <h2>Smarta kuber</h2>
     <p>Bluetooth används bara för att prata med en smart kub som du väljer att ansluta. Ingen plats samlas in. Om du skickar feedback om en smart kub innehåller den de meddelanden som din kub skickade, så att vi kan få den att fungera.</p>
     <h2>Barn</h2>
@@ -253,7 +284,7 @@ support:
     - "Jämnt ljus fungerar bäst: undvik en stark lampa som speglar sig i klistermärkena."
     - "Om ett klistermärke är fel, tryck på det för att ändra det innan du löser."
   restore_title: Återställ Pro
-  restore_body: "Öppna fliken Du i appen, sedan Pro, och tryck på Återställ köp. På Apple-enheter gäller Pro också för alla i din grupp för Familjedelning."
+  restore_body: "På iPhone öppnar du fliken Inställningar i appen, sedan Pro, och trycker på Återställ köp. På en Mac eller iPad finns det i Inställningar under Pro. Pro gäller också för alla i din grupp för Familjedelning."
   form:
     kind: "Vad gäller det?"
     kind_question: Fråga

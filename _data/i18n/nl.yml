@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Download in de App Store
-  badge_alt_play: Ontdek het op Google Play
-  platform: Voor iPhone, iPad, Mac en Android
+  platform: "Voor iPhone, iPad en Mac"
   language: Taal
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "puzzels opgelost, van 2x2 tot 5x5" }
   - { value: "61", label: "talen" }
   - { value: "0", label: "advertenties, accounts of abonnementen" }
+
+tour:
+  eyebrow: "Neem een kijkje"
+  title: "Jouw kubus, op het podium."
+  intro: "Elk scherm draait om de kubus: draai hem met je vinger, zie hem draaien en zie precies wat je daarna moet doen. Swipe door de app."
+  label: "Screenshots van {app} op iPhone"
+  shots:
+    - { key: scan, title: "Scannen in seconden", body: "Laat elke zijde zien en er vult zich een 3D-kubus terwijl hij leest." }
+    - { key: player, title: "Zie elke draai", body: "Een 3D-speler die je kunt draaien, pauzeren en stap voor stap doorlopen." }
+    - { key: guided, title: "Je eerste oplossing, samen", body: "Je eigen kubus, één kleine stap tegelijk." }
+    - { key: paint, title: "Of tik de kleuren in", body: "Stickers die maar één kleur kunnen hebben, vullen zichzelf in." }
+    - { key: puzzles, title: "Van 2x2 tot 5x5 en meer", body: "Ook Pyraminx en Skewb, allemaal in 3D te draaien." }
+    - { key: lesson, title: "Lessen in gewone taal", body: "Beginner, CFOP, Roux en ZZ, geoefend op steeds nieuwe posities." }
+    - { key: case, title: "Elke case uitgelegd", body: "Hoe je hem herkent, wat hij doet en andere manieren om hem op te lossen." }
+    - { key: timer, title: "Een echte timer", body: "Inspectie, gemiddelden en persoonlijke records." }
+    - { key: stats, title: "Zie jezelf vooruitgaan", body: "Reeksen, grafieken en doelen." }
+    - { key: styles, title: "Zes kubuslooks", body: "Van klassieke stickers tot een kubus die van binnenuit oplicht." }
 
 scan:
   eyebrow: Scannen
@@ -74,6 +90,7 @@ solve:
   same_cube: "Beide lossen dezelfde echte kubus op, door elkaar gedraaid met:"
   player_title: Een 3D-speler gemaakt voor je handen
   player:
+    - "Draai de kubus met een vinger en dubbeltik om hem soepel terug naar huis te laten glijden"
     - "Afspelen, pauzeren, stap voor stap en door de tijdlijn slepen, van een rustige wandeling tot zes keer sneller"
     - "Draaien blijft soepel op elke snelheid: langzamer betekent alleen langere pauzes tussen de zetten"
     - "Een houdgids: welke kleur naar je toe wijst en welke boven zit"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Meer puzzels
   title: Niet alleen de 3x3.
-  intro: "Typ een scramble, kies een willekeurige of kleur de puzzel in zoals die van jou, en zie hem zet voor zet opgelost worden. Elke puzzel heeft zijn eigen timer en sessie. Onderdeel van Pro."
+  intro: "Kies de puzzel bovenaan Oplossen. Typ een scramble, kies een willekeurige of kleur hem in zoals die van jou, en zie hem zet voor zet opgelost worden op een 3D-puzzel die je kunt draaien. Elke puzzel heeft zijn eigen timer en sessie. Onderdeel van Pro."
   items:
     - { key: "2", name: "2x2", body: "De kortst mogelijke oplossing, nooit meer dan 11 zetten." }
-    - { key: "4", name: "4x4", body: "Niet de kortste, maar altijd goed: eerst de hoeken, dan de middens, dan de randen." }
-    - { key: "5", name: "5x5", body: "Dezelfde zekere aanpak als bij de 4x4, hoe door elkaar hij ook zit." }
+    - { key: "4", name: "4x4", body: "Eerst de middens, dan de randparen, dan de rest zoals een 3x3: ongeveer 85 zetten, en altijd goed." }
+    - { key: "5", name: "5x5", body: "Dezelfde zekere aanpak als bij de 4x4, in ongeveer 125 zetten, hoe door elkaar hij ook zit." }
     - { key: "pyraminx", name: "Pyraminx", body: "De kortst mogelijke oplossing, inclusief de topjes." }
     - { key: "skewb", name: "Skewb", body: "De kortst mogelijke oplossing, nooit meer dan 11 zetten." }
 
 looks:
   eyebrow: Maak hem de jouwe
   title: Een kubus die er goed uitziet.
-  intro: "Elk stukje is gemodelleerd met afgeronde randen en verhoogde stickers, en elke draai heeft een beetje gewicht. Kies de look die je mooi vindt. Met Pro stel je ook je eigen stickerkleuren in."
+  intro: "Elk stukje is een echt 3D-blok, met afgeronde randen, zachte schaduwen en studiolicht, en elke draai heeft een beetje gewicht. Kies de look die je mooi vindt. Met Pro kies je je eigen stickerkleuren uit een palet van geltinten."
   styles:
     - { key: studio, name: Studio, body: "Zwart plastic en satijnen stickers, zoals een klassieke kubus" }
     - { key: speed, name: Stickerloos, body: "Afgeronde tegels van fel plastic, zoals een speedcube" }
     - { key: toon, name: Cartoon, body: "Felle egale kleuren met een glanzende glans" }
     - { key: gel, name: Gel, body: "Stickers als gelei in de kleuren van {app}" }
+    - { key: led, name: "LED", body: "Gloeit van binnenuit, als een lamp" }
+    - { key: wellLoved, name: "Doorleefd", body: "Verbleekt, bekrast en vijftig jaar oud" }
+
+desktop:
+  eyebrow: "Mac en iPad"
+  title: "Ook gemaakt voor het grote scherm."
+  intro: "Op een Mac of iPad is {app} geen uitgerekte telefoonapp. Hij is ingedeeld zoals de desktopapps die je kent, met de kubus centraal op het podium."
+  label: "{app} op een Mac, terwijl hij een kubus oplost"
+  ipad_label: "{app} op een iPad, terwijl hij een les geeft"
+  items:
+    - { title: "Navigatiekolom en inspector", body: "Oplossen, Leren, Trainen en Bibliotheek in een navigatiekolom, met de scramble, oplossing en het bewijs in een inspector naast de kubus." }
+    - { title: "Toetsenbord voorop", body: "Scan, speel af, stap en kopieer vanuit de menubalk of met sneltoetsen. De spatiebalk speelt af, de pijltjes stappen." }
+    - { title: "Een echt instellingenvenster", body: "Op een Mac open je Instellingen met ⌘, zoals in elke Mac-app: de look van je kubus, de kleuren, de oplosser en Pro." }
+    - { title: "Eén keer kopen, overal gebruiken", body: "Eén Pro-aankoop werkt op je iPhone, iPad en Mac, en voor je hele gezin." }
 
 pricing:
   eyebrow: Prijzen
@@ -200,13 +231,13 @@ faq:
     - q: "Welke smart cubes worden ondersteund?"
       a: "{app} is gemaakt voor de smart cubes van GAN (gen 2 tot 4), MoYu AI en MoYu32, QiYi, Giiker en GoCube. De ondersteuning is in bèta: ze is nog niet op echte kubussen getest, dus als de jouwe raar doet, stuur dan feedback vanuit de app, dan lossen we het op."
     - q: "Op welke apparaten werkt het?"
-      a: "iPhone en iPad met iOS 18 of nieuwer, Macs met macOS 15 of nieuwer, en Android-telefoons en -tablets. Smart cubes en de andere puzzels komen eerst naar iPhone, iPad en Mac. Koop Pro één keer in de App Store en het werkt op je iPhone, iPad en Mac."
+      a: "iPhone en iPad met iOS 18 of nieuwer, en Macs met macOS 15 of nieuwer. Op een Mac of iPad is hij ingedeeld voor het grote scherm, met een navigatiekolom, menu's en sneltoetsen. Koop Pro één keer in de App Store en het werkt op je iPhone, iPad en Mac."
     - q: "Leert het me iets, of lost het alleen voor me op?"
       a: "Allebei. De oplosmodus toont een kort pad. Los hem samen met mij loopt met je door je eigen kubus, stap voor stap. De cursussen leren je Beginner, CFOP, Roux en ZZ in 3D, en Controleer mijn kubus vertelt je waar je staat in je eigen oplossing."
 
 cta:
   title: Pak je kubus erbij.
-  body: "{app} is gratis op iPhone, iPad, Mac en Android."
+  body: "{app} is gratis op iPhone, iPad en Mac."
 
 footer:
   privacy: Privacy
@@ -235,7 +266,7 @@ privacy:
     <h2>Crashrapporten</h2>
     <p>Als de app crasht, wordt een rapport met technische details van de crash naar Sentry gestuurd, zodat de fout kan worden verholpen. Het bevat geen persoonlijke gegevens.</p>
     <h2>Aankopen</h2>
-    <p>Pro koop je via de App Store of Google Play. De ontwikkelaar ziet nooit je betaalgegevens.</p>
+    <p>Pro koop je via de App Store. De ontwikkelaar ziet je betaalgegevens nooit.</p>
     <h2>Smart cubes</h2>
     <p>Bluetooth wordt alleen gebruikt om te praten met een smart cube die je zelf koppelt. Er wordt geen locatie verzameld. Als je feedback over een smart cube stuurt, bevat die de berichten die je kubus heeft verstuurd, zodat we hem aan de praat kunnen krijgen.</p>
     <h2>Kinderen</h2>
@@ -253,7 +284,7 @@ support:
     - "Gelijkmatig licht werkt het best: vermijd een felle lamp die op de stickers weerkaatst."
     - "Staat een sticker verkeerd, tik er dan op om hem te wijzigen voordat je oplost."
   restore_title: Pro herstellen
-  restore_body: "Open in de app het tabblad Jij, dan Pro, en tik op Aankoop herstellen. Op Apple-apparaten werkt Pro ook voor iedereen in je groep voor Delen met gezin."
+  restore_body: "Open op iPhone het tabblad Instellingen in de app, dan Pro, en tik op Aankoop herstellen. Op een Mac of iPad vind je het in Instellingen onder Pro. Pro werkt ook voor iedereen in je groep voor Delen met gezin."
   form:
     kind: "Waar gaat het over?"
     kind_question: Vraag

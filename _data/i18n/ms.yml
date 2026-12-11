@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Muat turun di App Store
-  badge_alt_play: Dapatkan di Google Play
-  platform: Untuk iPhone, iPad, Mac dan Android
+  platform: "Untuk iPhone, iPad dan Mac"
   language: Bahasa
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "teka-teki diselesaikan, dari 2x2 hingga 5x5" }
   - { value: "61", label: "bahasa" }
   - { value: "0", label: "iklan, akaun atau langganan" }
+
+tour:
+  eyebrow: "Lihat sekilas"
+  title: "Kiub anda, di atas pentas."
+  intro: "Setiap skrin dibina di sekeliling kiub: putarkannya dengan jari, tonton ia berpusing dan lihat dengan tepat apa langkah seterusnya. Leret untuk meneroka aplikasi."
+  label: "Tangkapan skrin {app} pada iPhone"
+  shots:
+    - { key: scan, title: "Imbas dalam beberapa saat", body: "Tunjukkan setiap muka dan kiub 3D terisi sambil ia membaca." }
+    - { key: player, title: "Tonton setiap pusingan", body: "Pemain 3D yang boleh diputar, dijeda dan dilalui langkah demi langkah." }
+    - { key: guided, title: "Penyelesaian pertama, bersama", body: "Kiub anda sendiri, satu langkah kecil pada satu masa." }
+    - { key: paint, title: "Atau ketik warnanya", body: "Pelekat yang hanya boleh satu warna terisi dengan sendirinya." }
+    - { key: puzzles, title: "2x2 hingga 5x5 dan banyak lagi", body: "Pyraminx dan Skewb juga, setiap satu boleh diputar dalam 3D." }
+    - { key: lesson, title: "Pelajaran dalam bahasa mudah", body: "Pemula, CFOP, Roux dan ZZ, dilatih pada kedudukan yang sentiasa baharu." }
+    - { key: case, title: "Setiap kes diterangkan", body: "Cara mengenal pastinya, apa yang ia lakukan dan cara lain untuk menyelesaikannya." }
+    - { key: timer, title: "Pemasa yang sebenar", body: "Pemeriksaan, purata dan rekod peribadi." }
+    - { key: stats, title: "Lihat diri anda bertambah baik", body: "Rentetan, carta dan matlamat." }
+    - { key: styles, title: "Enam rupa kiub", body: "Daripada pelekat klasik hingga kiub yang bercahaya dari dalam." }
 
 scan:
   eyebrow: Imbas
@@ -76,6 +92,7 @@ solve:
   same_cube: "Kedua-duanya menyelesaikan kiub sebenar yang sama, yang dicelarukan dengan:"
   player_title: Pemain 3D yang dibuat untuk tangan
   player:
+    - "Putar kiub dengan jari, dan ketik dua kali untuk menghantarnya meluncur kembali ke tempatnya"
     - "Main, jeda, langkah demi langkah dan seret garis masa, dari panduan perlahan hingga enam kali lebih laju"
     - "Pusingan kekal lancar pada setiap kelajuan: lebih perlahan hanya bermakna jeda lebih panjang antara pusingan"
     - "Panduan pegangan: warna mana menghadap anda dan mana yang di atas"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Lebih banyak teka-teki
   title: Bukan sekadar 3x3.
-  intro: "Taip scramble, pilih yang rawak atau warnakan teka-teki supaya serupa dengan milik anda, kemudian tonton ia diselesaikan pusingan demi pusingan. Setiap teka-teki ada pemasa dan sesinya sendiri. Sebahagian daripada Pro."
+  intro: "Pilih teka-teki di bahagian atas Selesaikan. Taip scramble, pilih yang rawak atau warnakannya supaya serupa dengan milik anda, kemudian tonton ia diselesaikan pusingan demi pusingan pada teka-teki 3D yang boleh anda putar. Setiap teka-teki ada pemasa dan sesinya sendiri. Sebahagian daripada Pro."
   items:
     - { key: "2", name: "2x2", body: "Penyelesaian paling ringkas, tidak pernah lebih daripada 11 pusingan." }
-    - { key: "4", name: "4x4", body: "Bukan yang terpendek, tetapi sentiasa betul: sudut dahulu, kemudian pusat, kemudian tepi." }
-    - { key: "5", name: "5x5", body: "Cara yang sama mantap seperti 4x4, walau sekacau mana pun." }
+    - { key: "4", name: "4x4", body: "Pusat dahulu, kemudian pasangan tepi, kemudian selebihnya seperti 3x3: kira-kira 85 pusingan, dan sentiasa betul." }
+    - { key: "5", name: "5x5", body: "Cara mantap yang sama seperti 4x4, dalam kira-kira 125 pusingan, walau sekacau mana pun." }
     - { key: "pyraminx", name: "Pyraminx", body: "Penyelesaian paling ringkas, termasuk hujungnya." }
     - { key: "skewb", name: "Skewb", body: "Penyelesaian paling ringkas, tidak pernah lebih daripada 11 pusingan." }
 
 looks:
   eyebrow: Jadikan milik anda
   title: Kiub yang kelihatan menawan.
-  intro: "Setiap kepingan dimodelkan dengan tepi bulat dan pelekat timbul, dan setiap pusingan terasa sedikit berat. Pilih rupa yang anda suka. Dengan Pro, tetapkan juga warna pelekat anda sendiri."
+  intro: "Setiap kepingan ialah blok 3D sebenar, dengan tepi bulat, bayang lembut dan pencahayaan studio, dan setiap pusingan terasa sedikit berat. Pilih rupa yang anda suka. Dengan Pro, pilih sendiri warna pelekat daripada palet rona gel."
   styles:
     - { key: studio, name: Studio, body: "Plastik hitam dan pelekat satin, seperti kiub klasik" }
     - { key: speed, name: Tanpa pelekat, body: "Jubin bulat plastik terang, seperti kiub laju" }
     - { key: toon, name: Kartun, body: "Warna rata yang berani dengan kilauan berkilat" }
     - { key: gel, name: Gel, body: "Pelekat seperti jeli dalam warna {app}" }
+    - { key: led, name: "LED", body: "Bercahaya dari dalam, seperti lampu" }
+    - { key: wellLoved, name: "Kesayangan lama", body: "Pudar, calar dan berusia lima puluh tahun" }
+
+desktop:
+  eyebrow: "Mac dan iPad"
+  title: "Dibuat untuk skrin besar juga."
+  intro: "Pada Mac atau iPad, {app} bukan aplikasi telefon yang diregangkan. Ia disusun seperti aplikasi desktop yang anda kenali, dengan kiub sebagai tumpuan utama."
+  label: "{app} pada Mac, menyelesaikan kiub"
+  ipad_label: "{app} pada iPad, mengajar pelajaran"
+  items:
+    - { title: "Bar sisi dan pemeriksa", body: "Selesaikan, Belajar, Latih dan Pustaka dalam bar sisi, dengan scramble, penyelesaian dan bukti dalam pemeriksa di sebelah kiub." }
+    - { title: "Papan kekunci diutamakan", body: "Imbas, main, langkah dan salin dari bar menu atau dengan pintasan. Bar ruang memainkan, anak panah melangkah." }
+    - { title: "Tetingkap Tetapan yang sebenar", body: "Pada Mac, Tetapan dibuka dengan ⌘, seperti mana-mana aplikasi Mac: rupa kiub anda, warnanya, penyelesai dan Pro." }
+    - { title: "Beli sekali, guna di mana-mana", body: "Satu pembelian Pro berfungsi pada iPhone, iPad dan Mac anda, dan untuk seluruh keluarga anda." }
 
 pricing:
   eyebrow: Harga
@@ -202,13 +233,13 @@ faq:
     - q: "Kiub pintar yang manakah disokong?"
       a: "{app} dibina untuk kiub pintar GAN (gen 2 hingga 4), MoYu AI dan MoYu32, QiYi, Giiker dan GoCube. Sokongannya masih dalam beta: ia belum diuji pada kiub sebenar, jadi jika kiub anda tidak berfungsi dengan betul, hantar maklum balas daripada aplikasi dan kami akan membaikinya."
     - q: "Pada peranti apakah ia berfungsi?"
-      a: "iPhone dan iPad dengan iOS 18 atau lebih baharu, Mac dengan macOS 15 atau lebih baharu, serta telefon dan tablet Android. Kiub pintar dan teka-teki lain hadir dahulu pada iPhone, iPad dan Mac. Beli Pro sekali di App Store dan ia berfungsi pada iPhone, iPad dan Mac anda."
+      a: "iPhone dan iPad dengan iOS 18 atau lebih baharu, dan Mac dengan macOS 15 atau lebih baharu. Pada Mac atau iPad ia disusun untuk skrin besar, dengan bar sisi, menu dan pintasan papan kekunci. Beli Pro sekali di App Store dan ia berfungsi pada iPhone, iPad dan Mac anda."
     - q: "Adakah ia mengajar saya, atau hanya menyelesaikannya untuk saya?"
       a: "Kedua-duanya. Mod Selesaikan menunjukkan jalan yang ringkas. Selesaikan bersama saya membimbing anda langkah demi langkah pada kiub anda sendiri. Kursus mengajar Pemula, CFOP, Roux dan ZZ dalam 3D, dan Semak kiub saya memberitahu anda di mana anda berada dalam penyelesaian anda sendiri."
 
 cta:
   title: Capai kiub anda.
-  body: "{app} percuma di iPhone, iPad, Mac dan Android."
+  body: "{app} percuma di iPhone, iPad dan Mac."
 
 footer:
   privacy: Privasi
@@ -237,7 +268,7 @@ privacy:
     <h2>Laporan ranap</h2>
     <p>Jika aplikasi ranap, laporan dengan butiran teknikal ranap itu dihantar kepada Sentry supaya pepijat dapat dibaiki. Ia tidak mengandungi maklumat peribadi.</p>
     <h2>Pembelian</h2>
-    <p>Pro dibeli melalui App Store atau Google Play. Pembangun tidak pernah melihat butiran pembayaran anda.</p>
+    <p>Pro dibeli melalui App Store. Pembangun tidak pernah melihat butiran pembayaran anda.</p>
     <h2>Kiub pintar</h2>
     <p>Bluetooth hanya digunakan untuk berhubung dengan kiub pintar yang anda pilih untuk disambungkan. Tiada lokasi dikumpulkan. Jika anda menghantar maklum balas kiub pintar, ia menyertakan mesej yang dihantar oleh kiub anda, supaya kami dapat membuatnya berfungsi.</p>
     <h2>Kanak-kanak</h2>
@@ -255,7 +286,7 @@ support:
     - "Cahaya sekata paling baik: elakkan lampu terang yang memantul pada pelekat."
     - "Jika pelekat salah, ketik padanya untuk mengubahnya sebelum menyelesaikan."
   restore_title: Memulihkan Pro
-  restore_body: "Dalam aplikasi, buka tab Anda, kemudian Pro, dan ketik Pulihkan Pembelian. Pada peranti Apple, Pro turut berfungsi untuk semua orang dalam kumpulan Perkongsian Keluarga anda."
+  restore_body: "Pada iPhone, buka tab Tetapan dalam aplikasi, kemudian Pro, dan ketik Pulihkan Pembelian. Pada Mac atau iPad, ia ada dalam Tetapan di bawah Pro. Pro turut berfungsi untuk semua orang dalam kumpulan Perkongsian Keluarga anda."
   form:
     kind: "Tentang apa?"
     kind_question: Soalan

@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Lejupielādējiet App Store
-  badge_alt_play: Iegūstiet Google Play
-  platform: iPhone, iPad, Mac un Android ierīcēm
+  platform: "iPhone, iPad un Mac ierīcēm"
   language: Valoda
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "mīklas, ko var atrisināt, no 2x2 līdz 5x5" }
   - { value: "61", label: "valodas" }
   - { value: "0", label: "reklāmu, kontu vai abonementu" }
+
+tour:
+  eyebrow: "Ieskatieties"
+  title: "Jūsu kubs uz skatuves."
+  intro: "Katrs ekrāns veidots ap kubu: pagrieziet to ar pirkstu, vērojiet, kā tas griežas, un redziet, kas tieši jādara tālāk. Pāršķiriet lietotni."
+  label: "{app} ekrānuzņēmumi iPhone ierīcē"
+  shots:
+    - { key: scan, title: "Skenēšana dažās sekundēs", body: "Parādiet katru skaldni, un 3D kubs aizpildās, kamēr tas lasa." }
+    - { key: player, title: "Redziet katru pagriezienu", body: "3D atskaņotājs, ko var griezt, pauzēt un iet cauri pa solim." }
+    - { key: guided, title: "Pirmais atrisinājums kopā", body: "Jūsu paša kubs, pa vienam mazam solim." }
+    - { key: paint, title: "Vai iekrāsojiet ar pieskārienu", body: "Uzlīmes, kas var būt tikai vienā krāsā, aizpildās pašas." }
+    - { key: puzzles, title: "No 2x2 līdz 5x5 un vēl", body: "Arī Pyraminx un Skewb, katru var griezt 3D." }
+    - { key: lesson, title: "Nodarbības vienkāršā valodā", body: "Beginner, CFOP, Roux un ZZ, praktizējot arvien jaunās pozīcijās." }
+    - { key: case, title: "Katrs gadījums izskaidrots", body: "Kā to pamanīt, ko tas dara un kā vēl to var atrisināt." }
+    - { key: timer, title: "Īsts taimeris", body: "Apskate, vidējie rezultāti un personīgie rekordi." }
+    - { key: stats, title: "Redziet savu progresu", body: "Sērijas, diagrammas un mērķi." }
+    - { key: styles, title: "Seši kuba izskati", body: "No klasiskām uzlīmēm līdz kubam, kas mirdz no iekšpuses." }
 
 scan:
   eyebrow: Skenēt
@@ -74,6 +90,7 @@ solve:
   same_cube: "Abi atrisina vienu un to pašu īsto kubu, kas sajaukts šādi:"
   player_title: 3D atskaņotājs, kas veidots rokām
   player:
+    - "Grieziet kubu ar pirkstu un pieskarieties divreiz, lai tas vienmērīgi slīdētu atpakaļ vietā"
     - "Atskaņojiet, pauzējiet, pārslēdziet soļus un ritiniet, no lēnas pārgājiena līdz sešas reizes ātrākam tempam"
     - "Pagriezieni paliek vienmērīgi jebkurā ātrumā: lēnāk nozīmē tikai garākas pauzes starp gājieniem"
     - "Turēšanas norādes: kura krāsa ir pret jums un kura augšā"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Vairāk mīklu
   title: Ne tikai 3x3.
-  intro: "Ievadiet sajaukumu, izvēlieties nejaušu vai nokrāsojiet mīklu tādu, kāda ir jūsējā, un skatieties, kā tā tiek atrisināta gājiens pa gājienam. Katrai mīklai ir savs taimeris un sesija. Daļa no Pro."
+  intro: "Mīklu izvēlieties ekrāna Risināt augšā. Ievadiet sajaukumu, izvēlieties nejaušu vai nokrāsojiet to tādu, kāds ir jūsējais, un vērojiet, kā tas tiek atrisināts gājiens pa gājienam uz 3D mīklas, ko varat griezt. Katrai mīklai ir savs taimeris un sesija. Daļa no Pro."
   items:
     - { key: "2", name: "2x2", body: "Īsākais iespējamais risinājums, nekad vairāk par 11 gājieniem." }
-    - { key: "4", name: "4x4", body: "Ne īsākais, bet vienmēr pareizs: vispirms stūri, tad centri, tad malas." }
-    - { key: "5", name: "5x5", body: "Tas pats drošais ceļš kā 4x4, lai cik sajaukts tas būtu." }
+    - { key: "4", name: "4x4", body: "Centri, tad malu pāri, tad pārējais kā 3x3: aptuveni 85 gājieni, un vienmēr pareizi." }
+    - { key: "5", name: "5x5", body: "Tas pats drošais ceļš kā 4x4, aptuveni 125 gājienos, lai cik sajaukts tas būtu." }
     - { key: "pyraminx", name: "Pyraminx", body: "Īsākais iespējamais risinājums, ar visiem galiem." }
     - { key: "skewb", name: "Skewb", body: "Īsākais iespējamais risinājums, nekad vairāk par 11 gājieniem." }
 
 looks:
   eyebrow: Padariet to savu
   title: Kubs, kas izskatās lieliski.
-  intro: "Katrs elements ir veidots ar noapaļotām malām un paceltām uzlīmēm, un katram pagriezienam ir neliels svars. Izvēlieties izskatu, kas patīk. Ar Pro varat iestatīt arī savas uzlīmju krāsas."
+  intro: "Katrs elements ir īsts 3D bloks ar noapaļotām malām, maigām ēnām un studijas apgaismojumu, un katram pagriezienam ir neliels svars. Izvēlieties izskatu, kas patīk. Ar Pro uzlīmju krāsas varat izvēlēties paši no gela toņu paletes."
   styles:
     - { key: studio, name: Studija, body: "Melna plastmasa un satīna uzlīmes kā klasiskam kubam" }
     - { key: speed, name: Bez uzlīmēm, body: "Noapaļotas plāksnītes no spilgtas plastmasas kā ātrkubam" }
     - { key: toon, name: Multfilma, body: "Spilgtas plakanas krāsas ar spīdīgu mirdzumu" }
     - { key: gel, name: Gels, body: "Želejai līdzīgas uzlīmes {app} krāsās" }
+    - { key: led, name: "LED", body: "Mirdz no iekšpuses kā lampa" }
+    - { key: wellLoved, name: "Mīļots", body: "Izbalējis, saskrāpēts un piecdesmit gadus vecs" }
+
+desktop:
+  eyebrow: "Mac un iPad"
+  title: "Radīts arī lielajam ekrānam."
+  intro: "Mac vai iPad ierīcē {app} nav izstiepta tālruņa lietotne. Tā izkārtota kā jums pazīstamās datora lietotnes, un kubs ieņem galveno vietu."
+  label: "{app} Mac datorā risina kubu"
+  ipad_label: "{app} iPad ierīcē vada nodarbību"
+  items:
+    - { title: "Sānjosla un inspektors", body: "Risināt, Mācīties, Trenēties un Bibliotēka sānjoslā, bet sajaukums, risinājums un pierādījums inspektorā blakus kubam." }
+    - { title: "Vispirms tastatūra", body: "Skenējiet, atskaņojiet, ejiet pa soļiem un kopējiet no izvēļņu joslas vai ar īsinājumtaustiņiem. Atstarpes taustiņš atskaņo, bultiņas iet pa soļiem." }
+    - { title: "Īsts iestatījumu logs", body: "Mac datorā iestatījumi atveras ar ⌘, kā jebkurā Mac lietotnē: kuba izskats, tā krāsas, risinātājs un Pro." }
+    - { title: "Pērciet vienreiz, lietojiet visur", body: "Viens Pro pirkums darbojas jūsu iPhone, iPad un Mac, un visai jūsu ģimenei." }
 
 pricing:
   eyebrow: Cena
@@ -200,13 +231,13 @@ faq:
     - q: "Kurus viedos kubus atbalsta?"
       a: "{app} ir veidots viedajiem kubiem GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker un GoCube. Atbalsts ir beta versijā: tas vēl nav pārbaudīts ar īstiem kubiem, tāpēc, ja jūsējais darbojas nepareizi, nosūtiet atsauksmi no lietotnes, un mēs to salabosim."
     - q: "Uz kurām ierīcēm tas darbojas?"
-      a: "iPhone un iPad ar iOS 18 vai jaunāku, Mac ar macOS 15 vai jaunāku, kā arī Android tālruņiem un planšetdatoriem. Viedie kubi un citas mīklas vispirms nonāk iPhone, iPad un Mac ierīcēs. Nopērciet Pro vienreiz App Store, un tas darbosies jūsu iPhone, iPad un Mac."
+      a: "iPhone un iPad ar iOS 18 vai jaunāku un Mac ar macOS 15 vai jaunāku. Mac vai iPad ierīcē tā ir izkārtota lielajam ekrānam, ar sānjoslu, izvēlnēm un īsinājumtaustiņiem. Nopērciet Pro vienreiz App Store, un tas darbosies jūsu iPhone, iPad un Mac."
     - q: "Vai tas mani māca, vai tikai atrisina manā vietā?"
       a: "Abus. Risināšanas režīms parāda īsu ceļu. Saliksim kopā soli pa solim pavada jūs cauri jūsu pašu kubam. Kursi māca Beginner, CFOP, Roux un ZZ 3D, un Pārbaudīt manu kubu pasaka, kurā vietā esat savā risinājumā."
 
 cta:
   title: Paņemiet kubu rokās.
-  body: "{app} ir bez maksas iPhone, iPad, Mac un Android ierīcēm."
+  body: "{app} ir bez maksas iPhone, iPad un Mac ierīcēm."
 
 footer:
   privacy: Privātums
@@ -235,7 +266,7 @@ privacy:
     <h2>Avāriju pārskati</h2>
     <p>Ja lietotne avarē, pārskats ar avārijas tehniskajām detaļām tiek nosūtīts Sentry, lai kļūdu varētu izlabot. Tajā nav personas informācijas.</p>
     <h2>Pirkumi</h2>
-    <p>Pro tiek pirkts App Store vai Google Play. Izstrādātājs nekad neredz jūsu maksājuma datus.</p>
+    <p>Pro tiek iegādāts App Store. Izstrādātājs nekad neredz jūsu maksājuma datus.</p>
     <h2>Viedie kubi</h2>
     <p>Bluetooth tiek izmantots tikai sarunai ar viedo kubu, ko izvēlaties savienot. Atrašanās vieta netiek vākta. Ja sūtāt atsauksmi par viedo kubu, tajā ir ziņojumi, ko jūsu kubs nosūtīja, lai mēs varētu panākt, ka tas darbojas.</p>
     <h2>Bērni</h2>
@@ -253,7 +284,7 @@ support:
     - "Vienmērīgs apgaismojums darbojas vislabāk: izvairieties no spilgtas lampas atspīduma uz uzlīmēm."
     - "Ja kāda uzlīme ir nepareiza, pieskarieties tai un nomainiet to pirms risināšanas."
   restore_title: Pro atjaunošana
-  restore_body: "Lietotnē atveriet cilni Jūs, tad Pro un pieskarieties Atjaunot pirkumu. Apple ierīcēs Pro darbojas arī visiem jūsu ģimenes koplietošanas grupā."
+  restore_body: "iPhone lietotnē atveriet cilni Iestatījumi, tad Pro un pieskarieties Atjaunot pirkumu. Mac vai iPad ierīcē tas atrodams Iestatījumos, sadaļā Pro. Pro darbojas arī visiem jūsu ģimenes koplietošanas grupā."
   form:
     kind: "Par ko ir runa?"
     kind_question: Jautājums

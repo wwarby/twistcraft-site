@@ -41,6 +41,26 @@ layout: base
       </div>
     </section>
 
+    <!-- Tour: real screenshots from the App Store build, swipeable on phones -->
+    <section class="section section--tour" id="tour" aria-labelledby="tour-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.tour.eyebrow }}</p>
+          <h2 class="section__title" id="tour-title">{{ t.tour.title }}</h2>
+          <p class="section__intro">{{ t.tour.intro }}</p>
+        </header>
+      </div>
+      <ol class="tour" aria-label="{{ t.tour.label }}" tabindex="0">
+        {%- for s in t.tour.shots %}
+        <li class="shot">
+          <div class="shot__phone"><img src="/assets/img/shots/iphone/{{ s.key }}.webp" srcset="/assets/img/shots/iphone/{{ s.key }}-sm.webp 330w, /assets/img/shots/iphone/{{ s.key }}-md.webp 495w, /assets/img/shots/iphone/{{ s.key }}.webp 660w" sizes="(max-width: 560px) 62vw, 260px" width="660" height="1434" alt="{{ s.title }}: {{ s.body }}" loading="lazy" decoding="async"></div>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.body }}</p>
+        </li>
+        {%- endfor %}
+      </ol>
+    </section>
+
     <!-- Scan -->
     <section class="section" id="scan" aria-labelledby="scan-title">
       <div class="wrap">
@@ -217,9 +237,33 @@ layout: base
         <div class="looks">
           {%- for l in t.looks.styles %}
           <figure class="look card">
-            <img src="/assets/img/styles/{{ l.key }}.webp" width="360" height="360" alt="" loading="lazy" decoding="async">
+            <img src="/assets/img/styles/{{ l.key }}.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
             <figcaption><h3>{{ l.name }}</h3><p>{{ l.body }}</p></figcaption>
           </figure>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Mac and iPad -->
+    <section class="section" id="mac" aria-labelledby="mac-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--mac">{{ t.desktop.eyebrow }}</p>
+          <h2 class="section__title" id="mac-title">{{ t.desktop.title }}</h2>
+          <p class="section__intro">{{ t.desktop.intro }}</p>
+        </header>
+        <div class="desktop">
+          <figure class="desktop__mac">
+            <img src="/assets/img/shots/mac.webp" srcset="/assets/img/shots/mac-sm.webp 960w, /assets/img/shots/mac.webp 1920w" sizes="(max-width: 1180px) 92vw, 1120px" width="1920" height="1200" alt="{{ t.desktop.label }}" loading="lazy" decoding="async">
+          </figure>
+          <figure class="desktop__ipad">
+            <img src="/assets/img/shots/ipad.webp" srcset="/assets/img/shots/ipad-sm.webp 600w, /assets/img/shots/ipad.webp 1200w" sizes="(max-width: 860px) 46vw, 400px" width="1200" height="900" alt="{{ t.desktop.ipad_label }}" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="features features--desktop">
+          {%- for f in t.desktop.items %}
+          <article class="feature card"><h3>{{ f.title }}</h3><p>{{ f.body }}</p></article>
           {%- endfor %}
         </div>
       </div>

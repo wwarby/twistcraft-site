@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Descarrega'l a l'App Store
-  badge_alt_play: Disponible a Google Play
-  platform: Per a iPhone, iPad, Mac i Android
+  platform: "Per a iPhone, iPad i Mac"
   language: Idioma
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "trencaclosques resolts, del 2x2 al 5x5" }
   - { value: "61", label: "idiomes" }
   - { value: "0", label: "anuncis, comptes ni subscripcions" }
+
+tour:
+  eyebrow: "Fes-hi un cop d'ull"
+  title: "El teu cub, a l'escenari."
+  intro: "Cada pantalla gira al voltant del cub: fes-lo girar amb un dit, mira com es mou i veuràs exactament què has de fer després. Llisca per recórrer l'app."
+  label: "Captures de pantalla de {app} a l'iPhone"
+  shots:
+    - { key: scan, title: "Escaneja en segons", body: "Ensenya-li cada cara i va omplint un cub en 3D mentre llegeix." }
+    - { key: player, title: "Mira cada gir", body: "Un reproductor 3D que pots girar, posar en pausa i recórrer pas a pas." }
+    - { key: guided, title: "La primera resolució, junts", body: "El teu propi cub, un petit pas cada vegada." }
+    - { key: paint, title: "O toca els colors", body: "Els adhesius que només poden ser d'un color s'omplen sols." }
+    - { key: puzzles, title: "Del 2x2 al 5x5 i més", body: "També Pyraminx i Skewb, tots per girar en 3D." }
+    - { key: lesson, title: "Lliçons clares i senzilles", body: "Principiant, CFOP, Roux i ZZ, practicats amb posicions sempre noves." }
+    - { key: case, title: "Cada cas explicat", body: "Com reconèixer-lo, què fa i altres maneres de resoldre'l." }
+    - { key: timer, title: "Un cronòmetre de debò", body: "Inspecció, mitjanes i millors marques personals." }
+    - { key: stats, title: "Mira com millores", body: "Ratxes, gràfics i objectius." }
+    - { key: styles, title: "Sis aspectes de cub", body: "Dels adhesius clàssics a un cub il·luminat per dins." }
 
 scan:
   eyebrow: Escaneja
@@ -76,6 +92,7 @@ solve:
   same_cube: "Totes dues resolen el mateix cub real, barrejat amb:"
   player_title: Un reproductor 3D fet per a les mans
   player:
+    - "Fes girar el cub amb un dit i toca dues vegades perquè torni lliscant a la seva posició"
     - "Reprodueix, pausa, avança pas a pas i recorre la línia de temps, d'un recorregut lent a sis vegades més ràpid"
     - "Els girs es mantenen suaus a qualsevol velocitat: anar més lent només allarga les pauses entre jugades"
     - "Una guia per agafar el cub: quin color tens al davant i quin a dalt"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Més trencaclosques
   title: No només el 3x3.
-  intro: "Escriu una barreja, tria'n una a l'atzar o pinta el trencaclosques perquè s'assembli al teu, i mira com es resol jugada a jugada. Cada trencaclosques té el seu propi cronòmetre i sessió. Forma part de Pro."
+  intro: "Tria el trencaclosques a la part superior de Resol. Escriu una barreja, tria'n una a l'atzar o pinta'l perquè s'assembli al teu, i mira com es resol jugada a jugada en un trencaclosques 3D que pots girar. Cada trencaclosques té el seu propi cronòmetre i sessió. Forma part de Pro."
   items:
     - { key: "2", name: "2x2", body: "La solució més curta possible, mai de més d'11 jugades." }
-    - { key: "4", name: "4x4", body: "No la més curta, però sempre correcta: primer les cantonades, després els centres i al final les arestes." }
-    - { key: "5", name: "5x5", body: "Aquest mateix camí segur del 4x4, per molt barrejat que estigui." }
+    - { key: "4", name: "4x4", body: "Primer els centres, després les parelles d'arestes i la resta com un 3x3: unes 85 jugades, i sempre correcta." }
+    - { key: "5", name: "5x5", body: "El mateix camí segur del 4x4, en unes 125 jugades, per molt barrejat que estigui." }
     - { key: "pyraminx", name: "Pyraminx", body: "La solució més curta possible, puntes incloses." }
     - { key: "skewb", name: "Skewb", body: "La solució més curta possible, mai de més d'11 jugades." }
 
 looks:
   eyebrow: Fes-lo teu
   title: Un cub amb tota la planta.
-  intro: "Cada peça està modelada amb arestes arrodonides i adhesius en relleu, i cada gir té un petit pes. Tria l'aspecte que més t'agradi. Amb Pro, també pots posar els teus propis colors als adhesius."
+  intro: "Cada peça és un autèntic bloc 3D, amb arestes arrodonides, ombres suaus i il·luminació d'estudi, i cada gir té un petit pes. Tria l'aspecte que més t'agradi. Amb Pro, tria els teus propis colors d'adhesiu d'una paleta de tons gel."
   styles:
     - { key: studio, name: Estudi, body: "Plàstic negre i adhesius setinats, com un cub clàssic" }
     - { key: speed, name: Sense adhesius, body: "Peces arrodonides de plàstic viu, com un cub de velocitat" }
     - { key: toon, name: Còmic, body: "Colors plans i intensos amb una brillantor lluent" }
     - { key: gel, name: Gel, body: "Adhesius com de gelatina amb els colors de {app}" }
+    - { key: led, name: "LED", body: "Brilla des de dins, com un llum" }
+    - { key: wellLoved, name: "Molt estimat", body: "Descolorit, ratllat i amb cinquanta anys" }
+
+desktop:
+  eyebrow: "Mac i iPad"
+  title: "Fet també per a la pantalla gran."
+  intro: "En un Mac o un iPad, {app} no és una app de mòbil estirada. Està organitzada com les apps d'escriptori que ja coneixes, amb el cub com a protagonista."
+  label: "{app} en un Mac, resolent un cub"
+  ipad_label: "{app} en un iPad, fent una lliçó"
+  items:
+    - { title: "Barra lateral i inspector", body: "Resol, Aprèn, Entrena i Biblioteca en una barra lateral, amb la barreja, la solució i la prova en un inspector al costat del cub." }
+    - { title: "Pensat per al teclat", body: "Escaneja, reprodueix, avança pas a pas i copia des de la barra de menús o amb dreceres. La barra espaiadora reprodueix i les fletxes avancen." }
+    - { title: "Una finestra de Configuració de debò", body: "En un Mac, la Configuració s'obre amb ⌘, com en qualsevol app de Mac: l'aspecte del teu cub, els seus colors, el resolutor i Pro." }
+    - { title: "Compra una vegada, fes-lo servir arreu", body: "Una sola compra de Pro funciona al teu iPhone, iPad i Mac, i per a tota la família." }
 
 pricing:
   eyebrow: Preus
@@ -202,13 +233,13 @@ faq:
     - q: "Quins cubs intel·ligents són compatibles?"
       a: "{app} està pensada per als cubs intel·ligents GAN (gen. 2 a 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube. La compatibilitat és en beta: encara no s'ha provat amb cubs reals, així que si el teu falla, envia comentaris des de l'app i ho arreglarem."
     - q: "En quins dispositius funciona?"
-      a: "iPhone i iPad amb iOS 18 o posterior, Mac amb macOS 15 o posterior, i telèfons i tauletes Android. Els cubs intel·ligents i els altres trencaclosques arriben primer a iPhone, iPad i Mac. Compra Pro una vegada a l'App Store i funciona a l'iPhone, l'iPad i el Mac."
+      a: "iPhone i iPad amb iOS 18 o posterior, i Mac amb macOS 15 o posterior. En un Mac o un iPad està pensada per a la pantalla gran, amb barra lateral, menús i dreceres de teclat. Compra Pro una vegada a l'App Store i funciona a l'iPhone, l'iPad i el Mac."
     - q: "M'ensenya o només el resol per mi?"
       a: "Totes dues coses. El mode Resol et mostra un camí curt. Resol-lo amb mi t'acompanya pas a pas amb el teu propi cub. Els cursos t'ensenyen Principiant, CFOP, Roux i ZZ en 3D, i Revisa el meu cub t'explica en quin punt ets de la teva pròpia resolució."
 
 cta:
   title: Agafa el cub.
-  body: "{app} és gratis a iPhone, iPad, Mac i Android."
+  body: "{app} és gratis a iPhone, iPad i Mac."
 
 footer:
   privacy: Privadesa
@@ -237,7 +268,7 @@ privacy:
     <h2>Informes d'error</h2>
     <p>Si l'app falla, s'envia a Sentry un informe amb els detalls tècnics de l'error perquè es pugui corregir. No conté cap informació personal.</p>
     <h2>Compres</h2>
-    <p>Pro es compra a l'App Store o a Google Play. El desenvolupador no veu mai les teves dades de pagament.</p>
+    <p>Pro es compra a través de l'App Store. El desenvolupador no veu mai les teves dades de pagament.</p>
     <h2>Cubs intel·ligents</h2>
     <p>El Bluetooth només s'utilitza per comunicar-se amb el cub intel·ligent que decideixes connectar. No es recull cap ubicació. Si envies comentaris sobre un cub intel·ligent, inclouen els missatges que ha enviat el cub, perquè el puguem fer funcionar.</p>
     <h2>Infants</h2>
@@ -255,7 +286,7 @@ support:
     - "Una llum uniforme va millor: evita que una llum forta es reflecteixi als adhesius."
     - "Si un adhesiu és incorrecte, toca'l per canviar-lo abans de resoldre."
   restore_title: Restaurar Pro
-  restore_body: "A l'app, obre la pestanya Tu, després Pro, i toca Restaura la compra. En dispositius Apple, Pro també funciona per a tothom del teu grup de Compartir en família."
+  restore_body: "A l'iPhone, obre la pestanya Configuració de l'app, després Pro, i toca Restaura la compra. En un Mac o un iPad, és a Configuració, dins de Pro. Pro també funciona per a tothom del teu grup de Compartir en família."
   form:
     kind: "De què es tracta?"
     kind_question: Pregunta

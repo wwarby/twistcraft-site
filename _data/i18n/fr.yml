@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Télécharger dans l'App Store
-  badge_alt_play: Disponible sur Google Play
-  platform: Pour iPhone, iPad, Mac et Android
+  platform: "Pour iPhone, iPad et Mac"
   language: Langue
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "casse-têtes résolus, du 2x2 au 5x5" }
   - { value: "61", label: "langues" }
   - { value: "0", label: "pub, compte ou abonnement" }
+
+tour:
+  eyebrow: "Aperçu"
+  title: "Votre cube, sur scène."
+  intro: "Chaque écran est pensé autour du cube : faites-le tourner du doigt, regardez-le pivoter et voyez exactement quoi faire ensuite. Faites défiler l'app."
+  label: "Captures d'écran de {app} sur iPhone"
+  shots:
+    - { key: scan, title: "Un scan en quelques secondes", body: "Montrez-lui chaque face : il remplit un cube 3D au fil de la lecture." }
+    - { key: player, title: "Chaque rotation, en 3D", body: "Un lecteur 3D que l'on fait pivoter, met en pause et suit pas à pas." }
+    - { key: guided, title: "Première résolution, ensemble", body: "Votre propre cube, une petite étape à la fois." }
+    - { key: paint, title: "Ou touchez les couleurs", body: "Les autocollants qui ne peuvent avoir qu'une couleur se remplissent tout seuls." }
+    - { key: puzzles, title: "Du 2x2 au 5x5, et plus", body: "Pyraminx et Skewb aussi, chacun à faire tourner en 3D." }
+    - { key: lesson, title: "Des cours en langage clair", body: "Débutant, CFOP, Roux et ZZ, pratiqués sur des positions toujours nouvelles." }
+    - { key: case, title: "Chaque cas expliqué", body: "Comment le repérer, ce qu'il fait et d'autres façons de le résoudre." }
+    - { key: timer, title: "Un vrai chrono", body: "Inspection, moyennes et records personnels." }
+    - { key: stats, title: "Voyez vos progrès", body: "Séries, graphiques et objectifs." }
+    - { key: styles, title: "Six styles de cube", body: "Des autocollants classiques à un cube éclairé de l'intérieur." }
 
 scan:
   eyebrow: Scanner
@@ -76,6 +92,7 @@ solve:
   same_cube: "Les deux résolvent le même vrai cube, mélangé avec :"
   player_title: Un lecteur 3D pensé pour les mains
   player:
+    - "Faites tourner le cube du doigt, et touchez deux fois pour qu'il glisse jusqu'à sa position de départ"
     - "Lecture, pause, pas à pas et défilement, d'une visite au ralenti jusqu'à six fois plus vite"
     - "Les rotations restent fluides à toute vitesse : plus lent, c'est simplement plus de pause entre les mouvements"
     - "Un guide de tenue : quelle couleur est face à vous et laquelle est dessus"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Plus de casse-têtes
   title: Pas seulement le 3x3.
-  intro: "Saisissez un mélange, choisissez-en un au hasard ou peignez le casse-tête pour qu'il ressemble au vôtre, puis regardez-le se résoudre mouvement après mouvement. Chaque casse-tête a son propre chrono et sa propre session. Inclus dans Pro."
+  intro: "Choisissez le casse-tête en haut de Résoudre. Saisissez un mélange, choisissez-en un au hasard ou peignez-le pour qu'il ressemble au vôtre, puis regardez-le se résoudre mouvement après mouvement sur un casse-tête 3D que vous pouvez faire tourner. Chaque casse-tête a son propre chrono et sa propre session. Inclus dans Pro."
   items:
     - { key: "2", name: "2x2", body: "La solution la plus courte possible, jamais plus de 11 mouvements." }
-    - { key: "4", name: "4x4", body: "Pas la plus courte, mais toujours juste : les coins d'abord, puis les centres, puis les arêtes." }
-    - { key: "5", name: "5x5", body: "La même méthode sûre que pour le 4x4, quel que soit le désordre." }
+    - { key: "4", name: "4x4", body: "Les centres, puis les paires d'arêtes, puis le reste comme un 3x3 : environ 85 mouvements, et toujours juste." }
+    - { key: "5", name: "5x5", body: "La même méthode sûre que pour le 4x4, en environ 125 mouvements, quel que soit le désordre." }
     - { key: "pyraminx", name: "Pyraminx", body: "La solution la plus courte possible, pointes comprises." }
     - { key: "skewb", name: "Skewb", body: "La solution la plus courte possible, jamais plus de 11 mouvements." }
 
 looks:
   eyebrow: Faites-le vôtre
   title: Un cube qui a de l'allure.
-  intro: "Chaque pièce est modélisée avec des arêtes arrondies et des autocollants en relief, et chaque rotation a un peu de poids. Choisissez le style qui vous plaît. Avec Pro, définissez aussi vos propres couleurs d'autocollants."
+  intro: "Chaque pièce est un vrai bloc en 3D, aux arêtes arrondies, avec des ombres douces et un éclairage de studio, et chaque rotation a un peu de poids. Choisissez le style qui vous plaît. Avec Pro, choisissez vos propres couleurs d'autocollants dans une palette de teintes gel."
   styles:
     - { key: studio, name: Studio, body: "Plastique noir et autocollants satinés, comme un cube classique" }
     - { key: speed, name: Sans autocollants, body: "Tuiles arrondies en plastique vif, comme un speedcube" }
     - { key: toon, name: Bande dessinée, body: "Des aplats francs avec un éclat brillant" }
     - { key: gel, name: Gel, body: "Des autocollants façon gelée aux couleurs de {app}" }
+    - { key: led, name: "LED", body: "Lumineux de l'intérieur, comme une lampe" }
+    - { key: wellLoved, name: "Bien usé", body: "Délavé, rayé et vieux de cinquante ans" }
+
+desktop:
+  eyebrow: "Mac et iPad"
+  title: "Fait aussi pour le grand écran."
+  intro: "Sur Mac ou iPad, {app} n'est pas une app de téléphone étirée. Il est organisé comme les apps de bureau que vous connaissez, avec le cube au centre de la scène."
+  label: "{app} sur un Mac, en train de résoudre un cube"
+  ipad_label: "{app} sur un iPad, en plein cours"
+  items:
+    - { title: "Barre latérale et inspecteur", body: "Résoudre, Apprendre, S'entraîner et Bibliothèque dans une barre latérale, avec le mélange, la solution et la preuve dans un inspecteur à côté du cube." }
+    - { title: "Le clavier d'abord", body: "Scannez, lancez, avancez pas à pas et copiez depuis la barre des menus ou avec des raccourcis. La barre d'espace lance la lecture, les flèches avancent pas à pas." }
+    - { title: "Une vraie fenêtre Réglages", body: "Sur Mac, les Réglages s'ouvrent avec ⌘, comme dans toute app Mac : le style de votre cube, ses couleurs, le solveur et Pro." }
+    - { title: "Achetez une fois, utilisez partout", body: "Un seul achat de Pro fonctionne sur votre iPhone, votre iPad et votre Mac, et pour toute votre famille." }
 
 pricing:
   eyebrow: Tarif
@@ -202,13 +233,13 @@ faq:
     - q: "Quels cubes connectés sont pris en charge ?"
       a: "{app} est conçu pour les cubes connectés GAN (gén. 2 à 4), MoYu AI et MoYu32, QiYi, Giiker et GoCube. La prise en charge est en bêta : elle n'a pas encore été testée sur de vrais cubes, alors si le vôtre se comporte mal, envoyez un avis depuis l'app et nous le corrigerons."
     - q: "Sur quels appareils fonctionne-t-il ?"
-      a: "iPhone et iPad sous iOS 18 ou ultérieur, Mac sous macOS 15 ou ultérieur, et téléphones et tablettes Android. Les cubes connectés et les autres casse-têtes arrivent d'abord sur iPhone, iPad et Mac. Achetez Pro une fois sur l'App Store et il fonctionne sur votre iPhone, votre iPad et votre Mac."
+      a: "iPhone et iPad sous iOS 18 ou ultérieur, et Mac sous macOS 15 ou ultérieur. Sur Mac ou iPad, il est organisé pour le grand écran, avec une barre latérale, des menus et des raccourcis clavier. Achetez Pro une fois sur l'App Store et il fonctionne sur votre iPhone, votre iPad et votre Mac."
     - q: "Est-ce qu'il m'apprend, ou il résout juste à ma place ?"
       a: "Les deux. Le mode Résoudre montre un chemin court. Résolvons-le ensemble vous guide pas à pas sur votre propre cube. Les cours enseignent Débutant, CFOP, Roux et ZZ en 3D, et Vérifier mon cube vous dit où vous en êtes dans votre propre résolution."
 
 cta:
   title: Prenez votre cube.
-  body: "{app} est gratuit sur iPhone, iPad, Mac et Android."
+  body: "{app} est gratuit sur iPhone, iPad et Mac."
 
 footer:
   privacy: Confidentialité
@@ -237,7 +268,7 @@ privacy:
     <h2>Rapports de plantage</h2>
     <p>Si l'app plante, un rapport contenant les détails techniques du plantage est envoyé à Sentry pour que le bogue soit corrigé. Il ne contient aucune information personnelle.</p>
     <h2>Achats</h2>
-    <p>Pro s'achète via l'App Store ou Google Play. Le développeur ne voit jamais vos informations de paiement.</p>
+    <p>Pro s'achète via l'App Store. Le développeur ne voit jamais vos informations de paiement.</p>
     <h2>Cubes connectés</h2>
     <p>Le Bluetooth sert uniquement à communiquer avec un cube connecté que vous choisissez de relier. Aucune position n'est collectée. Si vous envoyez un avis sur un cube connecté, il inclut les messages que votre cube a envoyés, pour que nous puissions le faire fonctionner.</p>
     <h2>Enfants</h2>
@@ -255,7 +286,7 @@ support:
     - "Une lumière uniforme donne les meilleurs résultats : évitez qu'une lampe vive se reflète sur les autocollants."
     - "Si un autocollant est faux, touchez-le pour le modifier avant de résoudre."
   restore_title: Restaurer Pro
-  restore_body: "Dans l'app, ouvrez l'onglet Vous, puis Pro, et touchez Restaurer l'achat. Sur les appareils Apple, Pro fonctionne aussi pour tous les membres de votre groupe de partage familial."
+  restore_body: "Sur iPhone, ouvrez l'onglet Réglages de l'app, puis Pro, et touchez Restaurer l'achat. Sur Mac ou iPad, c'est dans Réglages, sous Pro. Pro fonctionne aussi pour tous les membres de votre groupe de partage familial."
   form:
     kind: "De quoi s'agit-il ?"
     kind_question: Question

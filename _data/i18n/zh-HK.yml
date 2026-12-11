@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: 在 App Store 下載
-  badge_alt_play: 在 Google Play 下載
-  platform: 適用於 iPhone、iPad、Mac 同 Android
+  platform: "適用於 iPhone、iPad 同 Mac"
   language: 語言
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "種方塊可以還原，由2x2到5x5" }
   - { value: "61", label: "種語言" }
   - { value: "0", label: "廣告、帳戶或訂閱" }
+
+tour:
+  eyebrow: "睇一睇"
+  title: "你嘅魔術方塊，登上舞台。"
+  intro: "每個畫面都圍繞魔術方塊而設：用手指轉佢，睇住佢一步步轉，清楚知道下一步做乜。掃一掃睇下成個 App。"
+  label: "{app} 喺 iPhone 上嘅截圖"
+  shots:
+    - { key: scan, title: "幾秒掃描完成", body: "逐面俾佢睇，3D 方塊會一路讀一路填色。" }
+    - { key: player, title: "每一步都睇得清", body: "可以轉、可以暫停、可以逐步播放嘅 3D 播放器。" }
+    - { key: guided, title: "第一次還原，一齊嚟", body: "就用你手上嘅方塊，一次行一小步。" }
+    - { key: paint, title: "或者㩒一㩒填顏色", body: "只可能係某隻顏色嘅貼紙會自動填好。" }
+    - { key: puzzles, title: "由 2x2 到 5x5，仲有更多", body: "仲有 Pyraminx 同 Skewb，全部都可以喺 3D 入面轉。" }
+    - { key: lesson, title: "淺白易明嘅課程", body: "新手方法、CFOP、Roux 同 ZZ，每次都喺新局面上練習。" }
+    - { key: case, title: "每種情況都講清楚", body: "點樣認出佢、有咩作用，同埋其他解法。" }
+    - { key: timer, title: "正經嘅計時器", body: "觀察時間、平均成績同個人最佳。" }
+    - { key: stats, title: "睇住自己進步", body: "連續紀錄、圖表同目標。" }
+    - { key: styles, title: "六款方塊外觀", body: "由經典貼紙到由內而外發光嘅方塊。" }
 
 scan:
   eyebrow: 掃描
@@ -74,6 +90,7 @@ solve:
   same_cube: "兩種解法還原嘅係同一個真實方塊，打亂公式係："
   player_title: 為雙手而設嘅3D播放器
   player:
+    - "用手指轉動方塊，㩒兩下就順滑咁返回原位"
     - "播放、暫停、逐步、拖曳進度，由慢速示範到六倍速都得"
     - "任何速度下轉動都好流暢：慢，只係令每步之間停得耐啲"
     - "拿法提示：邊個顏色面向你，邊個顏色喺頂面"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: 更多益智玩具
   title: 唔止3x3。
-  intro: "輸入打亂公式，或者隨機揀一個，或者將方塊填成同你手上嘅一樣，然後一步一步睇佢被還原。每種方塊都有各自嘅計時器同紀錄。屬於 Pro 功能。"
+  intro: "喺「還原」頂部揀方塊。輸入打亂公式，或者隨機揀一個，或者將方塊填成同你手上嘅一樣，然後喺可以轉動嘅 3D 方塊上一步一步睇佢被還原。每種方塊都有各自嘅計時器同紀錄。屬於 Pro 功能。"
   items:
     - { key: "2", name: "2x2", body: "盡可能短嘅解法，最多唔超過11步。" }
-    - { key: "4", name: "4x4", body: "唔係最短，但一定正確：先角塊，再中心，最後邊塊。" }
-    - { key: "5", name: "5x5", body: "同4x4一樣穩陣嘅方法，無論幾亂都可以還原。" }
+    - { key: "4", name: "4x4", body: "先還原中心，再配對邊塊，其餘當 3x3 咁處理：大約 85 步，而且一定解得到。" }
+    - { key: "5", name: "5x5", body: "同 4x4 一樣穩陣，大約 125 步，幾亂都得。" }
     - { key: "pyraminx", name: "Pyraminx", body: "盡可能短嘅解法，連尖角都計埋。" }
     - { key: "skewb", name: "Skewb", body: "盡可能短嘅解法，最多唔超過11步。" }
 
 looks:
   eyebrow: 打造專屬風格
   title: 外觀一樣出色嘅魔術方塊。
-  intro: "每個方塊都有圓潤嘅邊緣同微微凸起嘅貼紙，每次轉動都有少少分量感。揀一種你鍾意嘅外觀。有咗 Pro，仲可以自訂貼紙顏色。"
+  intro: "每一粒都係真正嘅 3D 方塊，圓潤嘅邊角、柔和嘅陰影同影樓燈光，每次轉動都帶少少重量感。揀個你鍾意嘅外觀。有咗 Pro，仲可以喺啫喱色調色盤入面自選貼紙顏色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色膠身配緞面貼紙，好似經典魔術方塊" }
     - { key: speed, name: 無貼紙, body: "鮮亮塑膠嘅圓角色塊，好似競速魔術方塊" }
     - { key: toon, name: 卡通, body: "鮮明嘅純色，帶住亮澤嘅光感" }
     - { key: gel, name: 啫喱, body: "{app} 配色嘅啫喱質感貼紙" }
+    - { key: led, name: "LED", body: "由內而外發光，好似一盞燈" }
+    - { key: wellLoved, name: "老朋友", body: "甩色、花晒，已經五十歲" }
+
+desktop:
+  eyebrow: "Mac 同 iPad"
+  title: "大螢幕一樣出色。"
+  intro: "喺 Mac 或 iPad 上，{app} 唔係拉闊咗嘅手機 App。佢嘅版面就好似你熟悉嘅桌面 App，魔術方塊永遠係舞台中心。"
+  label: "{app} 喺 Mac 上還原方塊"
+  ipad_label: "{app} 喺 iPad 上講解課程"
+  items:
+    - { title: "側邊欄同檢閱器", body: "側邊欄有還原、學習、練習同公式資料庫，方塊旁邊嘅檢閱器顯示打亂公式、解法同證明。" }
+    - { title: "鍵盤優先", body: "喺選單列或者用快速鍵掃描、播放、單步同拷貝。空白鍵播放，方向鍵單步。" }
+    - { title: "真正嘅設定視窗", body: "喺 Mac 上，㩒 ⌘, 就打開設定，同所有 Mac App 一樣：方塊外觀、配色、解算器同 Pro。" }
+    - { title: "買一次，處處用", body: "買一次 Pro，就可以喺你嘅 iPhone、iPad 同 Mac 上用，全家都用得。" }
 
 pricing:
   eyebrow: 價錢
@@ -200,13 +231,13 @@ faq:
     - q: "支援邊啲智能魔方？"
       a: "{app} 為 GAN（gen 2 至 4）、MoYu AI、MoYu32、QiYi、Giiker 同 GoCube 智能魔方而設。目前係測試版，仲未用真實方塊測試過，所以如果你個方塊出現問題，請喺程式入面傳送意見回饋，我哋會修好佢。"
     - q: "可以喺邊啲裝置用？"
-      a: "iOS 18 或以上嘅 iPhone 同 iPad、macOS 15 或以上嘅 Mac，以及 Android 手機同平板電腦。智能魔方同其他益智玩具會先登陸 iPhone、iPad 同 Mac。喺 App Store 購買一次 Pro，就可以喺你嘅 iPhone、iPad 同 Mac 上使用。"
+      a: "行 iOS 18 或以上嘅 iPhone 同 iPad，同埋行 macOS 15 或以上嘅 Mac。喺 Mac 或 iPad 上，佢為大螢幕而設計，有側邊欄、選單同鍵盤快速鍵。喺 App Store 買一次 Pro，就可以喺你嘅 iPhone、iPad 同 Mac 上用。"
     - q: "係教我，定係直接幫我還原？"
       a: "兩樣都有。還原模式俾你一條捷徑，「跟我一起解」帶你一步步還原自己嘅方塊。課程用3D教你新手方法、CFOP、Roux 同 ZZ，「檢查我的方塊」就話你知自己嘅還原做到邊一步。"
 
 cta:
   title: 拎起你嘅方塊啦。
-  body: "{app} 喺 iPhone、iPad、Mac 同 Android 上免費使用。"
+  body: "{app} 喺 iPhone、iPad 同 Mac 上免費。"
 
 footer:
   privacy: 私隱
@@ -235,7 +266,7 @@ privacy:
     <h2>當機報告</h2>
     <p>如果程式當機，一份包含當機技術細節嘅報告會傳送俾 Sentry，以便修復問題。報告入面冇任何個人資料。</p>
     <h2>購買</h2>
-    <p>Pro 透過 App Store 或 Google Play 購買。開發者睇唔到你嘅付款資料。</p>
+    <p>Pro 透過 App Store 購買。開發者永遠睇唔到你嘅付款資料。</p>
     <h2>智能魔方</h2>
     <p>藍牙只用嚟同你揀選連接嘅智能魔方通訊。我哋唔會收集位置資料。如果你傳送智能魔方意見回饋，當中會包括方塊傳出嘅訊息，等我哋可以將佢修好。</p>
     <h2>兒童</h2>
@@ -253,7 +284,7 @@ support:
     - "光線均勻效果最好：避免明亮嘅燈光喺貼紙上反光。"
     - "如果某塊貼紙顏色唔啱，還原前㩒一下佢就可以修改。"
   restore_title: 還原 Pro
-  restore_body: "喺程式入面打開「我」分頁，再㩒 Pro，然後㩒「還原購買項目」。喺 Apple 裝置上，你「家人共享」群組入面嘅每個人都可以用 Pro。"
+  restore_body: "喺 iPhone 上，打開程式入面嘅「設定」分頁，再㩒 Pro，然後㩒「還原購買項目」。喺 Mac 或 iPad 上，佢喺「設定」入面嘅 Pro 下面。你「家人共享」群組入面嘅每個人都可以用 Pro。"
   form:
     kind: "係關於咩嘅？"
     kind_question: 問題

@@ -7,13 +7,13 @@
   "description": {{ t.meta.description | jsonify }},
   "applicationCategory": "UtilitiesApplication",
   "applicationSubCategory": "Puzzle cube solver and tutor",
-  "operatingSystem": "iOS 18, iPadOS 18, macOS 15, Android",
+  "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
   "url": "{{ site.url }}{{ base }}/",
   "image": "{{ site.url }}/assets/img/og.png",
   "inLanguage": {{ enabled_langs | jsonify }},
   "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
   "downloadUrl": "{{ site.store.url }}",
-  "installUrl": ["{{ site.store.url }}", "{{ site.store.play_url }}"],
+  "installUrl": "{{ site.store.url }}",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" }
 }
 </script>

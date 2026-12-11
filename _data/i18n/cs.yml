@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Stáhnout v App Store
-  badge_alt_play: Stáhnout z Google Play
-  platform: Pro iPhone, iPad, Mac a Android
+  platform: "Pro iPhone, iPad a Mac"
   language: Jazyk
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "hlavolamů k vyřešení, od 2x2 po 5x5" }
   - { value: "61", label: "jazyků" }
   - { value: "0", label: "reklam, účtů ani předplatných" }
+
+tour:
+  eyebrow: "Podívejte se"
+  title: "Vaše kostka na pódiu."
+  intro: "Každá obrazovka se točí kolem kostky: otáčejte jí prstem, sledujte, jak se točí, a vidíte přesně, co dál. Projeďte si aplikaci."
+  label: "Snímky obrazovky {app} na iPhonu"
+  shots:
+    - { key: scan, title: "Naskenováno za pár vteřin", body: "Ukažte jí každou stěnu a ona při čtení skládá 3D kostku." }
+    - { key: player, title: "Sledujte každý tah", body: "3D přehrávač, kterým můžete otáčet, pozastavit ho a procházet krok za krokem." }
+    - { key: guided, title: "První složení, společně", body: "Vaše vlastní kostka, jeden malý krok po druhém." }
+    - { key: paint, title: "Nebo barvy naťukejte", body: "Nálepky, které mohou mít jen jednu barvu, se doplní samy." }
+    - { key: puzzles, title: "Od 2x2 po 5x5 a dál", body: "Také Pyraminx a Skewb, všechny otočné ve 3D." }
+    - { key: lesson, title: "Lekce srozumitelně", body: "Začátečník, CFOP, Roux a ZZ, procvičované na stále nových pozicích." }
+    - { key: case, title: "Každý případ vysvětlený", body: "Jak ho poznat, co dělá a jak jinak ho vyřešit." }
+    - { key: timer, title: "Pořádný časovač", body: "Inspekce, průměry a osobní rekordy." }
+    - { key: stats, title: "Sledujte svůj pokrok", body: "Série, grafy a cíle." }
+    - { key: styles, title: "Šest vzhledů kostky", body: "Od klasických nálepek po kostku, která svítí zevnitř." }
 
 scan:
   eyebrow: Skenování
@@ -76,6 +92,7 @@ solve:
   same_cube: "Obě řešení platí pro stejnou skutečnou kostku, zamíchanou takto:"
   player_title: 3D přehrávač stvořený pro ruce
   player:
+    - "Otáčejte kostkou prstem a dvojím klepnutím ji pošlete plynule zpět domů"
     - "Přehrávání, pauza, krok a posun v čase, od pomalého výkladu po šestinásobnou rychlost"
     - "Otáčení zůstává plynulé při každé rychlosti: pomalejší znamená jen delší pauzy mezi tahy"
     - "Průvodce držením: která barva míří k vám a která je nahoře"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Další hlavolamy
   title: Nejen kostka 3x3.
-  intro: "Zadejte zamíchání, vyberte náhodné nebo hlavolam obarvěte, aby vypadal jako ten váš, a sledujte, jak se skládá tah po tahu. Každý hlavolam má vlastní časovač a vlastní sérii. Součást Pro."
+  intro: "Hlavolam vyberete nahoře v Řešení. Zadejte zamíchání, vyberte náhodné nebo ho obarvěte, aby vypadal jako ten váš, a sledujte, jak se skládá tah po tahu na 3D hlavolamu, kterým můžete otáčet. Každý hlavolam má vlastní časovač a vlastní sérii. Součást Pro."
   items:
     - { key: "2", name: "2x2", body: "Nejkratší možné řešení, nikdy víc než 11 tahů." }
-    - { key: "4", name: "4x4", body: "Ne nejkratší, ale vždy správné: nejdřív rohy, pak středy, nakonec hrany." }
-    - { key: "5", name: "5x5", body: "Stejně jistým postupem jako 4x4, ať je zamíchaná jakkoli." }
+    - { key: "4", name: "4x4", body: "Nejdřív středy, pak páry hran a zbytek jako 3x3: asi 85 tahů, a vždy správně." }
+    - { key: "5", name: "5x5", body: "Stejně jistým postupem jako 4x4, asi za 125 tahů, ať je zamíchaná jakkoli." }
     - { key: "pyraminx", name: "Pyraminx", body: "Nejkratší možné řešení, včetně špiček." }
     - { key: "skewb", name: "Skewb", body: "Nejkratší možné řešení, nikdy víc než 11 tahů." }
 
 looks:
   eyebrow: Udělejte si ji po svém
   title: Kostka, která vypadá k světu.
-  intro: "Každý kousek je vymodelovaný se zaoblenými hranami a vystouplými nálepkami a každé otočení má svou váhu. Vyberte si vzhled, který se vám líbí. S Pro si nastavíte i vlastní barvy nálepek."
+  intro: "Každý kousek je skutečný 3D blok se zaoblenými hranami, jemnými stíny a studiovým světlem a každé otočení má svou váhu. Vyberte si vzhled, který se vám líbí. S Pro si zvolíte vlastní barvy nálepek z palety gelových odstínů."
   styles:
     - { key: studio, name: Studio, body: "Černý plast a saténové nálepky jako u klasické kostky" }
     - { key: speed, name: Bez nálepek, body: "Zaoblené dlaždice zářivého plastu jako u závodní kostky" }
     - { key: toon, name: Kreslený, body: "Výrazné plné barvy s lesklým leskem" }
     - { key: gel, name: Gel, body: "Želé nálepky v barvách {app}" }
+    - { key: led, name: "LED", body: "Září zevnitř jako lampa" }
+    - { key: wellLoved, name: "Ošoupaná", body: "Vybledlá, poškrábaná a padesát let stará" }
+
+desktop:
+  eyebrow: "Mac a iPad"
+  title: "Stvořeno i pro velkou obrazovku."
+  intro: "Na Macu nebo iPadu není {app} roztažená mobilní aplikace. Je uspořádaná jako desktopové aplikace, které znáte, a kostka hraje hlavní roli."
+  label: "{app} na Macu při skládání kostky"
+  ipad_label: "{app} na iPadu při výuce lekce"
+  items:
+    - { title: "Postranní panel a inspektor", body: "Řešení, Učení, Trénink a Knihovna v postranním panelu, zamíchání, řešení a důkaz v inspektoru vedle kostky." }
+    - { title: "Klávesnice na prvním místě", body: "Skenujte, přehrávejte, krokujte a kopírujte z řádku nabídek nebo zkratkami. Mezerník přehrává, šipky krokují." }
+    - { title: "Skutečné okno Nastavení", body: "Na Macu se Nastavení otevře přes ⌘, jako v každé aplikaci pro Mac: vzhled kostky, její barvy, řešič a Pro." }
+    - { title: "Jednou koupit, používat všude", body: "Jeden nákup Pro funguje na iPhonu, iPadu i Macu, a pro celou vaši rodinu." }
 
 pricing:
   eyebrow: Ceny
@@ -202,13 +233,13 @@ faq:
     - q: "Které chytré kostky jsou podporované?"
       a: "{app} je stavěná pro chytré kostky GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube. Podpora je v betě: na skutečných kostkách se ještě nezkoušela, takže pokud se ta vaše chová divně, pošlete z aplikace zpětnou vazbu a opravíme to."
     - q: "Na kterých zařízeních běží?"
-      a: "Na iPhonu a iPadu s iOS 18 nebo novějším, na Macu s macOS 15 nebo novějším a na telefonech a tabletech s Androidem. Chytré kostky a další hlavolamy přijdou nejdřív na iPhone, iPad a Mac. Pro koupíte v App Store jednou a funguje na iPhonu, iPadu i Macu."
+      a: "Na iPhonu a iPadu s iOS 18 nebo novějším a na Macu s macOS 15 nebo novějším. Na Macu nebo iPadu je uspořádaná pro velkou obrazovku, s postranním panelem, nabídkami a klávesovými zkratkami. Pro koupíte v App Store jednou a funguje na iPhonu, iPadu i Macu."
     - q: "Učí mě, nebo ji jen složí za mě?"
       a: "Obojí. Režim řešení ukáže krátkou cestu. Složte ji se mnou vás provede vaší vlastní kostkou krok za krokem. Kurzy učí Beginner, CFOP, Roux a ZZ ve 3D a Zkontrolovat kostku vám řekne, kde ve vlastním skládání jste."
 
 cta:
   title: Vezměte kostku do ruky.
-  body: "{app} je zdarma na iPhonu, iPadu, Macu a Androidu."
+  body: "{app} je zdarma na iPhonu, iPadu a Macu."
 
 footer:
   privacy: Soukromí
@@ -237,7 +268,7 @@ privacy:
     <h2>Zprávy o pádech</h2>
     <p>Pokud aplikace spadne, odešle se do služby Sentry zpráva s technickými podrobnostmi pádu, aby se chyba dala opravit. Neobsahuje žádné osobní údaje.</p>
     <h2>Nákupy</h2>
-    <p>Pro se kupuje přes App Store nebo Google Play. Vývojář nikdy nevidí vaše platební údaje.</p>
+    <p>Pro se kupuje přes App Store. Vývojář vaše platební údaje nikdy nevidí.</p>
     <h2>Chytré kostky</h2>
     <p>Bluetooth se používá jen ke komunikaci s chytrou kostkou, kterou se sami rozhodnete připojit. Žádná poloha se nesbírá. Pokud pošlete zpětnou vazbu k chytré kostce, obsahuje zprávy, které vaše kostka poslala, abychom ji mohli zprovoznit.</p>
     <h2>Děti</h2>
@@ -255,7 +286,7 @@ support:
     - "Nejlépe funguje rovnoměrné světlo: vyhněte se jasné lampě odrážející se v nálepkách."
     - "Pokud je některá nálepka špatně, klepnutím ji před řešením změňte."
   restore_title: Obnovení Pro
-  restore_body: "V aplikaci otevřete kartu Vy, pak Pro a klepněte na Obnovit nákup. V zařízeních Apple funguje Pro i pro všechny ve vaší skupině Sdílení v rodině."
+  restore_body: "Na iPhonu otevřete v aplikaci kartu Nastavení, pak Pro a klepněte na Obnovit nákup. Na Macu nebo iPadu to najdete v Nastavení pod Pro. Pro funguje i pro všechny ve vaší skupině Sdílení v rodině."
   form:
     kind: "O co jde?"
     kind_question: Otázka

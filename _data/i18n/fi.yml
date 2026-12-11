@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Lataa App Storesta
-  badge_alt_play: Hanki Google Playsta
-  platform: iPhonelle, iPadille, Macille ja Androidille
+  platform: "iPhonelle, iPadille ja Macille"
   language: Kieli
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "pulmaa ratkeaa, 2x2:sta 5x5:een" }
   - { value: "61", label: "kieltä" }
   - { value: "0", label: "mainosta, tiliä tai tilausta" }
+
+tour:
+  eyebrow: "Kurkista sisään"
+  title: "Kuutiosi lavalla."
+  intro: "Jokainen näkymä on rakennettu kuution ympärille: pyöritä sitä sormella, katso sen kääntyvän ja näe tarkalleen, mitä tehdä seuraavaksi. Selaa sovellusta pyyhkäisemällä."
+  label: "Kuvakaappauksia {app}-sovelluksesta iPhonella"
+  shots:
+    - { key: scan, title: "Skannaa sekunneissa", body: "Näytä sille jokainen tahko, niin se täyttää 3D-kuution sitä mukaa kuin lukee." }
+    - { key: player, title: "Katso jokainen käännös", body: "3D-soitin, jota voi pyörittää, pysäyttää ja selata askel kerrallaan." }
+    - { key: guided, title: "Ensimmäinen ratkaisu yhdessä", body: "Oma kuutiosi, pieni askel kerrallaan." }
+    - { key: paint, title: "Tai napauta värit", body: "Tarrat, jotka voivat olla vain yhtä väriä, täyttyvät itsestään." }
+    - { key: puzzles, title: "2x2:sta 5x5:een ja enemmän", body: "Myös Pyraminx ja Skewb, ja jokaista voi pyörittää 3D:nä." }
+    - { key: lesson, title: "Oppitunnit selkokielellä", body: "Aloittelija, CFOP, Roux ja ZZ, harjoiteltuina aina uusilla asetelmilla." }
+    - { key: case, title: "Jokainen tapaus selitettynä", body: "Miten sen tunnistaa, mitä se tekee ja muita tapoja ratkaista se." }
+    - { key: timer, title: "Kunnon ajastin", body: "Tarkasteluaika, keskiarvot ja omat ennätykset." }
+    - { key: stats, title: "Näe kehityksesi", body: "Putket, kaaviot ja tavoitteet." }
+    - { key: styles, title: "Kuusi kuution ulkoasua", body: "Klassisista tarroista sisältä hehkuvaan kuutioon." }
 
 scan:
   eyebrow: Skannaus
@@ -74,6 +90,7 @@ solve:
   same_cube: "Molemmat ratkaisevat saman oikean kuution, joka on sekoitettu näin:"
   player_title: 3D-soitin, joka on tehty käsille
   player:
+    - "Pyöritä kuutiota sormella ja kaksoisnapauta, niin se liukuu takaisin alkuasentoon"
     - "Toista, tauota, askella ja selaa, hitaasta läpikäynnistä kuusi kertaa nopeampaan"
     - "Käännöt pysyvät sulavina joka nopeudella: hitaampi tarkoittaa vain pidempiä taukoja siirtojen välillä"
     - "Pitoapu: mikä väri on sinua kohti ja mikä päällä"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Lisää pulmia
   title: Ei pelkkä 3x3.
-  intro: "Kirjoita sekoitus, valitse satunnainen tai väritä pulma omasi näköiseksi, ja katso sen ratkeavan siirto siirrolta. Jokaisella pulmalla on oma ajastimensa ja istuntonsa. Osa Proa."
+  intro: "Valitse pulma Ratkaise-näkymän yläreunasta. Kirjoita sekoitus, valitse satunnainen tai väritä pulma omasi näköiseksi, ja katso sen ratkeavan siirto siirrolta 3D-pulmassa, jota voit pyörittää. Jokaisella pulmalla on oma ajastimensa ja istuntonsa. Osa Proa."
   items:
     - { key: "2", name: "2x2", body: "Lyhin mahdollinen ratkaisu, enintään 11 siirtoa." }
-    - { key: "4", name: "4x4", body: "Ei lyhin, mutta aina oikea: ensin kulmat, sitten keskukset ja lopuksi särmät." }
-    - { key: "5", name: "5x5", body: "Sama varma tapa kuin 4x4:ssä, olipa kuutio kuinka sekaisin tahansa." }
+    - { key: "4", name: "4x4", body: "Ensin keskukset, sitten särmäparit ja loput kuin 3x3:ssa: noin 85 siirtoa, ja aina oikein." }
+    - { key: "5", name: "5x5", body: "Sama varma tapa kuin 4x4:ssä, noin 125 siirrossa, olipa kuutio kuinka sekaisin tahansa." }
     - { key: "pyraminx", name: "Pyraminx", body: "Lyhin mahdollinen ratkaisu, kärkineen kaikkineen." }
     - { key: "skewb", name: "Skewb", body: "Lyhin mahdollinen ratkaisu, enintään 11 siirtoa." }
 
 looks:
   eyebrow: Tee siitä omasi
   title: Kuutio, joka näyttää hyvältä.
-  intro: "Jokainen pala on mallinnettu pyöristetyin reunoin ja kohotetuin tarroin, ja jokaisessa käännössä on pientä painoa. Valitse ulkoasu, josta pidät. Prolla voit asettaa myös omat tarrojen värit."
+  intro: "Jokainen pala on aito 3D-kappale pyöristetyin reunoin, pehmein varjoin ja studiovalaistuksin, ja jokaisessa käännössä on pientä painoa. Valitse ulkoasu, josta pidät. Prolla valitset omat tarravärit geelisävyjen paletista."
   styles:
     - { key: studio, name: Studio, body: "Musta muovi ja satiinipintaiset tarrat, kuten klassisessa kuutiossa" }
     - { key: speed, name: Tarraton, body: "Pyöristetyt laatat kirkasta muovia, kuten nopeuskuutiossa" }
     - { key: toon, name: Sarjakuva, body: "Rohkeat tasaiset värit kiiltävällä pinnalla" }
     - { key: gel, name: Geeli, body: "Hyytelömäiset tarrat {app}-väreissä" }
+    - { key: led, name: "LED", body: "Hehkuu sisältä kuin lamppu" }
+    - { key: wellLoved, name: "Rakas ja kulunut", body: "Haalistunut, naarmuinen ja viisikymmentä vuotta vanha" }
+
+desktop:
+  eyebrow: "Mac ja iPad"
+  title: "Tehty myös isolle näytölle."
+  intro: "Macilla tai iPadilla {app} ei ole venytetty puhelinsovellus. Se on aseteltu kuin tutut työpöytäsovellukset, ja kuutio on keskipisteessä."
+  label: "{app} Macilla ratkaisemassa kuutiota"
+  ipad_label: "{app} iPadilla opettamassa oppituntia"
+  items:
+    - { title: "Sivupalkki ja tarkastin", body: "Ratkaise, Opi, Harjoittele ja Kirjasto sivupalkissa, ja sekoitus, ratkaisu ja todistus tarkastimessa kuution vieressä." }
+    - { title: "Näppäimistö edellä", body: "Skannaa, toista, askella ja kopioi valikkoriviltä tai pikanäppäimillä. Välilyönti toistaa, nuolet askeltavat." }
+    - { title: "Oikea Asetukset-ikkuna", body: "Macilla Asetukset aukeavat näppäilyllä ⌘, kuten missä tahansa Mac-sovelluksessa: kuution ulkoasu, sen värit, ratkaisija ja Pro." }
+    - { title: "Osta kerran, käytä kaikkialla", body: "Yksi Pro-osto toimii iPhonella, iPadilla ja Macilla, ja koko perheellesi." }
 
 pricing:
   eyebrow: Hinta
@@ -200,13 +231,13 @@ faq:
     - q: "Mitä älykuutioita tuetaan?"
       a: "{app} on tehty GAN-älykuutioille (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ja GoCube. Tuki on betavaiheessa: sitä ei ole vielä testattu oikeilla kuutioilla, joten jos omasi temppuilee, lähetä palautetta sovelluksesta, niin korjaamme asian."
     - q: "Millä laitteilla se toimii?"
-      a: "iPhonella ja iPadilla, joissa on iOS 18 tai uudempi, Macilla, jossa on macOS 15 tai uudempi, sekä Android-puhelimilla ja -tableteilla. Älykuutiot ja muut pulmat tulevat ensin iPhonelle, iPadille ja Macille. Osta Pro kerran App Storesta, niin se toimii iPhonella, iPadilla ja Macilla."
+      a: "iPhonella ja iPadilla, joissa on iOS 18 tai uudempi, ja Macilla, jossa on macOS 15 tai uudempi. Macilla ja iPadilla se on aseteltu isolle näytölle, ja siinä on sivupalkki, valikot ja pikanäppäimet. Osta Pro kerran App Storesta, niin se toimii iPhonella, iPadilla ja Macilla."
     - q: "Opettaako se vai ratkaiseeko se vain puolestani?"
       a: "Molempia. Ratkaisutila näyttää lyhyen reitin. Ratkaise se kanssani opastaa sinua oman kuutiosi kanssa askel askeleelta. Kurssit opettavat Beginner-, CFOP-, Roux- ja ZZ-menetelmät 3D:nä, ja Tarkista kuutioni kertoo, missä olet omassa ratkaisussasi."
 
 cta:
   title: Tartu kuutioosi.
-  body: "{app} on ilmainen iPhonella, iPadilla, Macilla ja Androidilla."
+  body: "{app} on ilmainen iPhonella, iPadilla ja Macilla."
 
 footer:
   privacy: Tietosuoja
@@ -235,7 +266,7 @@ privacy:
     <h2>Kaatumisraportit</h2>
     <p>Jos sovellus kaatuu, kaatumisen tekniset tiedot sisältävä raportti lähetetään Sentrylle, jotta vika voidaan korjata. Se ei sisällä henkilötietoja.</p>
     <h2>Ostokset</h2>
-    <p>Pro ostetaan App Storesta tai Google Playsta. Kehittäjä ei koskaan näe maksutietojasi.</p>
+    <p>Pro ostetaan App Storesta. Kehittäjä ei koskaan näe maksutietojasi.</p>
     <h2>Älykuutiot</h2>
     <p>Bluetoothia käytetään vain yhteyteen valitsemasi älykuution kanssa. Sijaintia ei kerätä. Jos lähetät älykuutiopalautetta, se sisältää kuutiosi lähettämät viestit, jotta saamme sen toimimaan.</p>
     <h2>Lapset</h2>
@@ -253,7 +284,7 @@ support:
     - "Tasainen valo toimii parhaiten: vältä kirkasta lamppua, joka heijastuu tarroista."
     - "Jos jokin tarra on väärin, napauta sitä ja muuta ennen ratkaisua."
   restore_title: Pron palauttaminen
-  restore_body: "Avaa sovelluksessa Sinä-välilehti, sitten Pro, ja napauta Palauta osto. Apple-laitteilla Pro toimii myös kaikille perhejaon ryhmäsi jäsenille."
+  restore_body: "Avaa iPhonella sovelluksen Asetukset-välilehti, sitten Pro, ja napauta Palauta osto. Macilla ja iPadilla se löytyy Asetuksista Pron alta. Pro toimii myös kaikille perhejaon ryhmäsi jäsenille."
   form:
     kind: "Mistä on kyse?"
     kind_question: Kysymys

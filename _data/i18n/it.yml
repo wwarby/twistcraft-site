@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Scarica dall'App Store
-  badge_alt_play: Disponibile su Google Play
-  platform: Per iPhone, iPad, Mac e Android
+  platform: "Per iPhone, iPad e Mac"
   language: Lingua
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "puzzle risolti, dal 2x2 al 5x5" }
   - { value: "61", label: "lingue" }
   - { value: "0", label: "pubblicità, account o abbonamenti" }
+
+tour:
+  eyebrow: "Dai un'occhiata"
+  title: "Il tuo cubo, sul palco."
+  intro: "Ogni schermata è costruita attorno al cubo: giralo con un dito, guardalo ruotare e scopri esattamente cosa fare dopo. Scorri per vedere l'app."
+  label: "Screenshot di {app} su iPhone"
+  shots:
+    - { key: scan, title: "Scansione in pochi secondi", body: "Mostragli ogni faccia e riempie un cubo 3D mentre legge." }
+    - { key: player, title: "Guarda ogni mossa", body: "Un player 3D che puoi ruotare, mettere in pausa e seguire passo passo." }
+    - { key: guided, title: "La prima risoluzione, insieme", body: "Il tuo cubo, un piccolo passo alla volta." }
+    - { key: paint, title: "Oppure tocca i colori", body: "Gli adesivi che possono avere un solo colore si completano da soli." }
+    - { key: puzzles, title: "Dal 2x2 al 5x5 e oltre", body: "Anche Pyraminx e Skewb, tutti da ruotare in 3D." }
+    - { key: lesson, title: "Lezioni in parole semplici", body: "Principiante, CFOP, Roux e ZZ, con esercizi su posizioni sempre nuove." }
+    - { key: case, title: "Ogni caso spiegato", body: "Come riconoscerlo, cosa fa e altri modi per risolverlo." }
+    - { key: timer, title: "Un timer come si deve", body: "Ispezione, medie e record personali." }
+    - { key: stats, title: "Guarda i tuoi progressi", body: "Serie, grafici e obiettivi." }
+    - { key: styles, title: "Sei stili di cubo", body: "Dagli adesivi classici a un cubo illuminato dall'interno." }
 
 scan:
   eyebrow: Scansiona
@@ -76,6 +92,7 @@ solve:
   same_cube: "Entrambe risolvono lo stesso cubo vero, mescolato con:"
   player_title: Un player 3D pensato per le mani
   player:
+    - "Ruota il cubo con un dito e tocca due volte per farlo tornare scivolando alla posizione iniziale"
     - "Riproduci, metti in pausa, vai passo passo e scorri, da una camminata lenta fino a sei volte più veloce"
     - "Le rotazioni restano fluide a ogni velocità: più lento significa solo pause più lunghe tra le mosse"
     - "Una guida su come tenerlo: quale colore hai di fronte e quale è sopra"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Altri puzzle
   title: Non solo il 3x3.
-  intro: "Scrivi uno scramble, scegline uno casuale o colora il puzzle perché sia uguale al tuo, poi guardalo risolversi mossa dopo mossa. Ogni puzzle ha il suo timer e la sua sessione. Incluso in Pro."
+  intro: "Scegli il puzzle in alto in Risolvi. Scrivi uno scramble, scegline uno casuale o colora il puzzle perché sia uguale al tuo, poi guardalo risolversi mossa dopo mossa su un puzzle 3D che puoi ruotare. Ogni puzzle ha il suo timer e la sua sessione. Incluso in Pro."
   items:
     - { key: "2", name: "2x2", body: "La soluzione più breve possibile, mai più di 11 mosse." }
-    - { key: "4", name: "4x4", body: "Non la più breve, ma sempre giusta: prima gli angoli, poi i centri, poi gli spigoli." }
-    - { key: "5", name: "5x5", body: "Lo stesso metodo sicuro del 4x4, per quanto sia mescolato." }
+    - { key: "4", name: "4x4", body: "Prima i centri, poi le coppie di spigoli, poi il resto come un 3x3: circa 85 mosse, e sempre giusta." }
+    - { key: "5", name: "5x5", body: "Lo stesso metodo sicuro del 4x4, in circa 125 mosse, per quanto sia mescolato." }
     - { key: "pyraminx", name: "Pyraminx", body: "La soluzione più breve possibile, punte comprese." }
     - { key: "skewb", name: "Skewb", body: "La soluzione più breve possibile, mai più di 11 mosse." }
 
 looks:
   eyebrow: Rendilo tuo
   title: Un cubo che ha un bell'aspetto.
-  intro: "Ogni pezzo è modellato con spigoli arrotondati e adesivi in rilievo, e ogni rotazione ha un po' di peso. Scegli l'aspetto che preferisci. Con Pro puoi impostare anche i colori degli adesivi."
+  intro: "Ogni pezzo è un vero blocco 3D, con spigoli arrotondati, ombre morbide e luci da studio, e ogni rotazione ha un po' di peso. Scegli l'aspetto che preferisci. Con Pro scegli i colori degli adesivi da una tavolozza di tonalità gel."
   styles:
     - { key: studio, name: Studio, body: "Plastica nera e adesivi satinati, come un cubo classico" }
     - { key: speed, name: Senza adesivi, body: "Tessere arrotondate di plastica vivace, come uno speedcube" }
     - { key: toon, name: Fumetto, body: "Colori piatti e decisi con una lucentezza brillante" }
     - { key: gel, name: Gel, body: "Adesivi gelatinosi nei colori di {app}" }
+    - { key: led, name: "LED", body: "Si illumina dall'interno, come una lampada" }
+    - { key: wellLoved, name: "Vissuto", body: "Sbiadito, graffiato e con cinquant'anni sulle spalle" }
+
+desktop:
+  eyebrow: "Mac e iPad"
+  title: "Pensato anche per lo schermo grande."
+  intro: "Su Mac o iPad, {app} non è un'app per telefono allargata. È organizzata come le app desktop che conosci, con il cubo al centro della scena."
+  label: "{app} su un Mac, mentre risolve un cubo"
+  ipad_label: "{app} su un iPad, durante una lezione"
+  items:
+    - { title: "Barra laterale e Inspector", body: "Risolvi, Impara, Allenati e Libreria in una barra laterale, con scramble, soluzione e prova in un Inspector accanto al cubo." }
+    - { title: "Prima la tastiera", body: "Scansiona, riproduci, avanza e copia dalla barra dei menu o con le scorciatoie. La barra spaziatrice avvia, le frecce avanzano di una mossa." }
+    - { title: "Una vera finestra Impostazioni", body: "Su Mac, le Impostazioni si aprono con ⌘, come in ogni app per Mac: l'aspetto del cubo, i suoi colori, il risolutore e Pro." }
+    - { title: "Acquista una volta, usa ovunque", body: "Un solo acquisto di Pro funziona su iPhone, iPad e Mac, e per tutta la famiglia." }
 
 pricing:
   eyebrow: Prezzo
@@ -202,13 +233,13 @@ faq:
     - q: "Quali cubi smart sono supportati?"
       a: "{app} è pensato per i cubi smart GAN (gen 2-4), MoYu AI e MoYu32, QiYi, Giiker e GoCube. Il supporto è in beta: non è ancora stato provato su cubi veri, quindi se il tuo dà problemi, invia un feedback dall'app e lo sistemeremo."
     - q: "Su quali dispositivi funziona?"
-      a: "iPhone e iPad con iOS 18 o successivo, Mac con macOS 15 o successivo, e telefoni e tablet Android. I cubi smart e gli altri puzzle arrivano prima su iPhone, iPad e Mac. Acquista Pro una volta sull'App Store e funziona su iPhone, iPad e Mac."
+      a: "iPhone e iPad con iOS 18 o successivo, e Mac con macOS 15 o successivo. Su Mac o iPad è organizzata per lo schermo grande, con barra laterale, menu e scorciatoie da tastiera. Acquista Pro una volta sull'App Store e funziona su iPhone, iPad e Mac."
     - q: "Mi insegna o risolve soltanto al posto mio?"
       a: "Entrambe le cose. La modalità Risolvi mostra un percorso breve. Risolvilo con me ti guida passo dopo passo sul tuo cubo. I corsi insegnano Principianti, CFOP, Roux e ZZ in 3D, e Controlla il mio cubo ti dice a che punto sei nella tua risoluzione."
 
 cta:
   title: Prendi il tuo cubo.
-  body: "{app} è gratis su iPhone, iPad, Mac e Android."
+  body: "{app} è gratis su iPhone, iPad e Mac."
 
 footer:
   privacy: Privacy
@@ -237,7 +268,7 @@ privacy:
     <h2>Rapporti di arresto anomalo</h2>
     <p>Se l'app si arresta in modo anomalo, un rapporto con i dettagli tecnici dell'arresto viene inviato a Sentry per poter correggere il bug. Non contiene informazioni personali.</p>
     <h2>Acquisti</h2>
-    <p>Pro si acquista tramite l'App Store o Google Play. Lo sviluppatore non vede mai i tuoi dati di pagamento.</p>
+    <p>Pro si acquista tramite l'App Store. Lo sviluppatore non vede mai i tuoi dati di pagamento.</p>
     <h2>Cubi smart</h2>
     <p>Il Bluetooth serve solo per comunicare con un cubo smart che scegli di collegare. Non viene raccolta alcuna posizione. Se invii un feedback su un cubo smart, include i messaggi che il tuo cubo ha inviato, così possiamo farlo funzionare.</p>
     <h2>Bambini</h2>
@@ -255,7 +286,7 @@ support:
     - "Una luce uniforme funziona meglio: evita che una lampada forte si rifletta sugli adesivi."
     - "Se un adesivo è sbagliato, toccalo per cambiarlo prima di risolvere."
   restore_title: Ripristinare Pro
-  restore_body: "Nell'app apri la scheda Tu, poi Pro, e tocca Ripristina acquisto. Sui dispositivi Apple Pro funziona anche per tutti i componenti del tuo gruppo Condivisione in famiglia."
+  restore_body: "Su iPhone apri la scheda Impostazioni dell'app, poi Pro, e tocca Ripristina acquisto. Su Mac o iPad si trova in Impostazioni, sotto Pro. Pro funziona anche per tutti i componenti del tuo gruppo Condivisione in famiglia."
   form:
     kind: "Di cosa si tratta?"
     kind_question: Domanda

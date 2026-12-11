@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Hent i App Store
-  badge_alt_play: Hent på Google Play
-  platform: Til iPhone, iPad, Mac og Android
+  platform: "Til iPhone, iPad og Mac"
   language: Sprog
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "puslespil løst, fra 2x2 til 5x5" }
   - { value: "61", label: "sprog" }
   - { value: "0", label: "reklamer, konti eller abonnementer" }
+
+tour:
+  eyebrow: "Se selv"
+  title: "Din terning på scenen."
+  intro: "Hver skærm er bygget op om terningen: drej den med en finger, se den dreje, og se præcis hvad du skal gøre nu. Swipe dig gennem appen."
+  label: "Skærmbilleder af {app} på iPhone"
+  shots:
+    - { key: scan, title: "Scan på få sekunder", body: "Vis den hver side, så udfylder den en 3D-terning, mens den læser." }
+    - { key: player, title: "Se hvert drej", body: "En 3D-afspiller, du kan dreje, sætte på pause og gå trin for trin igennem." }
+    - { key: guided, title: "Første løsning, sammen", body: "Din egen terning, ét lille trin ad gangen." }
+    - { key: paint, title: "Eller tryk farverne ind", body: "Klistermærker, der kun kan have én farve, udfylder sig selv." }
+    - { key: puzzles, title: "Fra 2x2 til 5x5 og mere", body: "Også Pyraminx og Skewb, alle til at dreje i 3D." }
+    - { key: lesson, title: "Lektioner i klart sprog", body: "Begynder, CFOP, Roux og ZZ, øvet på nye stillinger hver gang." }
+    - { key: case, title: "Hvert tilfælde forklaret", body: "Hvordan du genkender det, hvad det gør, og andre måder at løse det på." }
+    - { key: timer, title: "Et rigtigt ur", body: "Inspektion, gennemsnit og personlige rekorder." }
+    - { key: stats, title: "Se dig selv blive bedre", body: "Stimer, grafer og mål." }
+    - { key: styles, title: "Seks terningudseender", body: "Fra klassiske klistermærker til en terning, der lyser indefra." }
 
 scan:
   eyebrow: Scan
@@ -74,6 +90,7 @@ solve:
   same_cube: "De løser begge den samme rigtige terning, blandet med:"
   player_title: En 3D-afspiller lavet til hænder
   player:
+    - "Drej terningen med en finger, og dobbelttryk for at sende den glidende hjem igen"
     - "Afspil, sæt på pause, gå trin for trin og skrub gennem tidslinjen, fra en rolig gennemgang til seks gange hurtigere"
     - "Drejene forbliver bløde ved enhver hastighed: langsommere betyder blot længere pauser mellem trækkene"
     - "En holdeguide: hvilken farve der vender mod dig, og hvilken der er øverst"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Flere puslespil
   title: Ikke kun 3x3.
-  intro: "Skriv en scramble, vælg en tilfældig, eller mal puslespillet, så det ligner dit, og se det løst træk for træk. Hvert puslespil har sit eget ur og sin egen session. Del af Pro."
+  intro: "Vælg puslespillet øverst i Løs. Skriv en scramble, vælg en tilfældig, eller mal det, så det ligner dit, og se det løst træk for træk på et 3D-puslespil, du kan dreje. Hvert puslespil har sit eget ur og sin egen session. Del af Pro."
   items:
     - { key: "2", name: "2x2", body: "Den kortest mulige løsning, aldrig mere end 11 træk." }
-    - { key: "4", name: "4x4", body: "Ikke den korteste, men altid rigtig: hjørnerne først, så midterne, så kanterne." }
-    - { key: "5", name: "5x5", body: "Samme sikre vej som 4x4, uanset hvor rodet det er." }
+    - { key: "4", name: "4x4", body: "Først midterne, så kantparrene, så resten som en 3x3: omkring 85 træk, og altid rigtigt." }
+    - { key: "5", name: "5x5", body: "Samme sikre vej som 4x4, på omkring 125 træk, uanset hvor rodet den er." }
     - { key: "pyraminx", name: "Pyraminx", body: "Den kortest mulige løsning, spidserne medregnet." }
     - { key: "skewb", name: "Skewb", body: "Den kortest mulige løsning, aldrig mere end 11 træk." }
 
 looks:
   eyebrow: Gør den til din
   title: En terning, der ser godt ud.
-  intro: "Hver brik er modelleret med afrundede kanter og hævede klistermærker, og hvert drej har lidt tyngde. Vælg det udseende, du kan lide. Med Pro kan du også vælge dine egne klistermærkefarver."
+  intro: "Hver brik er en ægte 3D-klods med afrundede kanter, bløde skygger og studielys, og hvert drej har lidt tyngde. Vælg det udseende, du kan lide. Med Pro vælger du dine egne klistermærkefarver fra en palet af gel-nuancer."
   styles:
     - { key: studio, name: Studie, body: "Sort plastik og satinklistermærker som en klassisk terning" }
     - { key: speed, name: Uden klistermærker, body: "Afrundede felter af klar plastik som en speedcube" }
     - { key: toon, name: Tegneserie, body: "Kraftige flade farver med en blank glans" }
     - { key: gel, name: Gel, body: "Gelé-agtige klistermærker i {app}s farver" }
+    - { key: led, name: "LED", body: "Lyser indefra som en lampe" }
+    - { key: wellLoved, name: "Elsket i årevis", body: "Falmet, ridset og halvtreds år gammel" }
+
+desktop:
+  eyebrow: "Mac og iPad"
+  title: "Også lavet til den store skærm."
+  intro: "På en Mac eller iPad er {app} ikke en strakt telefonapp. Den er bygget op som de skrivebordsapps, du kender, med terningen i centrum."
+  label: "{app} på en Mac, der løser en terning"
+  ipad_label: "{app} på en iPad, der underviser i en lektion"
+  items:
+    - { title: "Sidepanel og inspektør", body: "Løs, Lær, Træn og Bibliotek i et sidepanel, med scramble, løsning og bevis i en inspektør ved siden af terningen." }
+    - { title: "Tastaturet først", body: "Scan, afspil, gå trin for trin og kopiér fra menulinjen eller med genveje. Mellemrumstasten afspiller, piletasterne går et trin." }
+    - { title: "Et rigtigt indstillingsvindue", body: "På en Mac åbner Indstillinger med ⌘, som i enhver Mac-app: terningens udseende, dens farver, løseren og Pro." }
+    - { title: "Køb én gang, brug overalt", body: "Ét Pro-køb virker på din iPhone, iPad og Mac, og for hele familien." }
 
 pricing:
   eyebrow: Pris
@@ -200,13 +231,13 @@ faq:
     - q: "Hvilke smarte terninger understøttes?"
       a: "{app} er lavet til smarte terninger fra GAN (gen 2 til 4), MoYu AI og MoYu32, QiYi, Giiker og GoCube. Understøttelsen er i beta: den er ikke afprøvet på rigtige terninger endnu, så hvis din driller, så send feedback fra appen, så retter vi det."
     - q: "Hvilke enheder kører den på?"
-      a: "iPhone og iPad med iOS 18 eller nyere, Mac med macOS 15 eller nyere samt Android-telefoner og -tablets. Smarte terninger og de andre puslespil kommer først til iPhone, iPad og Mac. Køb Pro én gang i App Store, så virker det på din iPhone, iPad og Mac."
+      a: "iPhone og iPad med iOS 18 eller nyere samt Mac med macOS 15 eller nyere. På en Mac eller iPad er den bygget til den store skærm med sidepanel, menuer og tastaturgenveje. Køb Pro én gang i App Store, så virker det på din iPhone, iPad og Mac."
     - q: "Lærer den mig det, eller løser den det bare for mig?"
       a: "Begge dele. Løs-tilstanden viser en kort vej. Løs den med mig fører dig gennem din egen terning trin for trin. Kurserne underviser i Begynder, CFOP, Roux og ZZ i 3D, og Tjek min terning fortæller dig, hvor du er i din egen løsning."
 
 cta:
   title: Tag din terning frem.
-  body: "{app} er gratis på iPhone, iPad, Mac og Android."
+  body: "{app} er gratis på iPhone, iPad og Mac."
 
 footer:
   privacy: Privatliv
@@ -235,7 +266,7 @@ privacy:
     <h2>Nedbrudsrapporter</h2>
     <p>Hvis appen går ned, sendes en rapport med tekniske detaljer om nedbruddet til Sentry, så fejlen kan rettes. Den indeholder ingen personlige oplysninger.</p>
     <h2>Køb</h2>
-    <p>Pro købes via App Store eller Google Play. Udvikleren ser aldrig dine betalingsoplysninger.</p>
+    <p>Pro købes gennem App Store. Udvikleren ser aldrig dine betalingsoplysninger.</p>
     <h2>Smarte terninger</h2>
     <p>Bluetooth bruges kun til at tale med en smart terning, du selv vælger at forbinde. Der indsamles ingen lokation. Hvis du sender feedback om en smart terning, indeholder den de beskeder, din terning sendte, så vi kan få den til at virke.</p>
     <h2>Børn</h2>
@@ -253,7 +284,7 @@ support:
     - "Jævnt lys virker bedst: undgå en skarp lampe, der spejler sig i klistermærkerne."
     - "Hvis et klistermærke er forkert, så tryk på det for at ændre det, før du løser."
   restore_title: Gendan Pro
-  restore_body: "Åbn fanen Dig i appen, derefter Pro, og tryk på Gendan køb. På Apple-enheder gælder Pro også for alle i din Familiedeling-gruppe."
+  restore_body: "På iPhone skal du åbne fanen Indstillinger i appen, derefter Pro, og trykke på Gendan køb. På en Mac eller iPad finder du det under Pro i Indstillinger. Pro gælder også for alle i din Familiedeling-gruppe."
   form:
     kind: "Hvad drejer det sig om?"
     kind_question: Spørgsmål

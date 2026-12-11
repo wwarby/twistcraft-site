@@ -1,7 +1,7 @@
 # Twistcraft website
 
 The marketing site for [Twistcraft](https://twistcraft.wwarby.com), a 3x3 cube solver, tutor and
-timer for iPhone, iPad, Mac and Android. Plain Jekyll on GitHub Pages, mirroring the Rainbow
+timer for iPhone, iPad and Mac. Plain Jekyll on GitHub Pages, mirroring the Rainbow
 Yatzy site: one `_data/i18n/<code>.yml` per language, `{app}`-style placeholders filled from
 `_config.yml`, hreflang alternates and a sitemap for every enabled language.
 

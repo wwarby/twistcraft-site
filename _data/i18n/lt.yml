@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Atsisiųskite iš App Store
-  badge_alt_play: Gaukite per Google Play
-  platform: iPhone, iPad, Mac ir Android
+  platform: "iPhone, iPad ir Mac"
   language: Kalba
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "galvosūkiai, nuo 2x2 iki 5x5" }
   - { value: "61", label: "kalba" }
   - { value: "0", label: "reklamų, paskyrų ar prenumeratų" }
+
+tour:
+  eyebrow: "Apsižvalgykite"
+  title: "Jūsų kubas scenoje."
+  intro: "Kiekvienas ekranas sukurtas aplink kubą: pasukite jį pirštu, stebėkite, kaip jis sukasi, ir matykite, ką tiksliai daryti toliau. Peržvelkite programėlę."
+  label: "{app} ekrano nuotraukos iPhone"
+  shots:
+    - { key: scan, title: "Nuskaitymas per kelias sekundes", body: "Parodykite kiekvieną sieną, ir 3D kubas pildosi skaitant." }
+    - { key: player, title: "Matykite kiekvieną posūkį", body: "3D grotuvas, kurį galima sukti, pristabdyti ir peržiūrėti po žingsnį." }
+    - { key: guided, title: "Pirmasis sprendimas kartu", body: "Jūsų pačių kubas, po vieną mažą žingsnelį." }
+    - { key: paint, title: "Arba įspalvinkite paliesdami", body: "Lipdukai, kurie gali būti tik vienos spalvos, užsipildo patys." }
+    - { key: puzzles, title: "Nuo 2x2 iki 5x5 ir daugiau", body: "Taip pat Pyraminx ir Skewb, visus galima sukti 3D." }
+    - { key: lesson, title: "Pamokos paprasta kalba", body: "Beginner, CFOP, Roux ir ZZ, praktikuojami vis naujose pozicijose." }
+    - { key: case, title: "Paaiškintas kiekvienas atvejis", body: "Kaip jį atpažinti, ką jis daro ir kaip kitaip jį išspręsti." }
+    - { key: timer, title: "Tikras laikmatis", body: "Apžiūra, vidurkiai ir asmeniniai rekordai." }
+    - { key: stats, title: "Matykite savo pažangą", body: "Serijos, diagramos ir tikslai." }
+    - { key: styles, title: "Šeši kubo stiliai", body: "Nuo klasikinių lipdukų iki kubo, švytinčio iš vidaus." }
 
 scan:
   eyebrow: Skenuoti
@@ -74,6 +90,7 @@ solve:
   same_cube: "Abu išdėlioja tą patį tikrą kubą, sumaišytą taip:"
   player_title: 3D grotuvas, sukurtas rankoms
   player:
+    - "Sukite kubą pirštu, o dukart bakstelėkite, kad jis sklandžiai grįžtų į vietą"
     - "Groti, pristabdyti, žengti po žingsnį ir vartyti, nuo lėto perėjimo iki šešis kartus greitesnio tempo"
     - "Posūkiai išlieka sklandūs bet kokiu greičiu: lėčiau reiškia tik ilgesnes pauzes tarp ėjimų"
     - "Laikymo vadovas: kuri spalva atsukta į jus ir kuri viršuje"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Daugiau galvosūkių
   title: Ne tik 3x3.
-  intro: "Įveskite maišymą, pasirinkite atsitiktinį arba nuspalvinkite galvosūkį kaip savo ir stebėkite, kaip jis dėliojamas ėjimas po ėjimo. Kiekvienas galvosūkis turi savo laikmatį ir seansą. Pro dalis."
+  intro: "Galvosūkį pasirinkite Spręsti ekrano viršuje. Įveskite maišymą, pasirinkite atsitiktinį arba nuspalvinkite jį kaip savo ir stebėkite, kaip jis išsprendžiamas ėjimas po ėjimo, 3D galvosūkyje, kurį galima sukti. Kiekvienas galvosūkis turi savo laikmatį ir seansą. Pro dalis."
   items:
     - { key: "2", name: "2x2", body: "Trumpiausias įmanomas sprendimas, niekada ne daugiau kaip 11 ėjimų." }
-    - { key: "4", name: "4x4", body: "Ne trumpiausias, bet visada teisingas: pirmiausia kampai, tada centrai, tada kraštai." }
-    - { key: "5", name: "5x5", body: "Tas pats patikimas kelias kaip su 4x4, kad ir kaip būtų sumaišytas." }
+    - { key: "4", name: "4x4", body: "Centrai, tada kraštinių poros, o likusi dalis kaip 3x3: apie 85 ėjimus ir visada teisingai." }
+    - { key: "5", name: "5x5", body: "Tas pats patikimas kelias kaip su 4x4, apie 125 ėjimus, kad ir kaip būtų sumaišytas." }
     - { key: "pyraminx", name: "Pyraminx", body: "Trumpiausias įmanomas sprendimas, kartu su smaigaliais." }
     - { key: "skewb", name: "Skewb", body: "Trumpiausias įmanomas sprendimas, niekada ne daugiau kaip 11 ėjimų." }
 
 looks:
   eyebrow: Padarykite savo
   title: Kubas, kuris gražiai atrodo.
-  intro: "Kiekviena detalė sumodeliuota su suapvalintais kraštais ir iškiliais lipdukais, o kiekvienas posūkis turi šiek tiek svorio. Pasirinkite patinkantį vaizdą. Su Pro galite nustatyti ir savo lipdukų spalvas."
+  intro: "Kiekviena detalė yra tikras 3D blokas su suapvalintais kraštais, švelniais šešėliais ir studijos apšvietimu, o kiekvienas posūkis turi šiek tiek svorio. Pasirinkite patinkantį stilių. Su Pro lipdukų spalvas galite rinktis patys iš gelinių atspalvių paletės."
   styles:
     - { key: studio, name: Studija, body: "Juodas plastikas ir satininiai lipdukai kaip klasikiniame kube" }
     - { key: speed, name: Be lipdukų, body: "Suapvalintos ryškaus plastiko plytelės kaip greitajame kube" }
     - { key: toon, name: Animacinis, body: "Drąsios plokščios spalvos su blizgesiu" }
     - { key: gel, name: Gelis, body: "Drebučių pavidalo lipdukai {app} spalvomis" }
+    - { key: led, name: "LED", body: "Švyti iš vidaus lyg lempa" }
+    - { key: wellLoved, name: "Mylėtas ir naudotas", body: "Išblukęs, apsibraižęs ir penkiasdešimties metų senumo" }
+
+desktop:
+  eyebrow: "Mac ir iPad"
+  title: "Sukurta ir dideliam ekranui."
+  intro: "Mac ar iPad {app} nėra ištempta telefono programėlė. Ji išdėstyta kaip jums įprastos stalinių kompiuterių programos, o kubas užima pagrindinę sceną."
+  label: "{app} Mac kompiuteryje sprendžia kubą"
+  ipad_label: "{app} iPad veda pamoką"
+  items:
+    - { title: "Šoninė juosta ir inspektorius", body: "Spręsti, Mokytis, Treniruotis ir Biblioteka šoninėje juostoje, o maišymas, sprendimas ir įrodymas inspektoriuje šalia kubo." }
+    - { title: "Pirmiausia klaviatūra", body: "Nuskaitykite, paleiskite, ženkite po žingsnį ir kopijuokite iš meniu juostos arba spartiaisiais klavišais. Tarpo klavišas paleidžia, rodyklės žengia po žingsnį." }
+    - { title: "Tikras nustatymų langas", body: "Mac kompiuteryje nustatymai atsidaro su ⌘, kaip bet kurioje Mac programoje: kubo stilius, jo spalvos, sprendiklis ir Pro." }
+    - { title: "Pirkite kartą, naudokite visur", body: "Vienas Pro pirkinys veikia jūsų iPhone, iPad ir Mac, ir visai jūsų šeimai." }
 
 pricing:
   eyebrow: Kaina
@@ -200,13 +231,13 @@ faq:
     - q: "Kurie išmanieji kubai palaikomi?"
       a: "{app} sukurta išmaniesiems kubams GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ir GoCube. Palaikymas yra beta: jis dar neišbandytas su tikrais kubais, tad jei jūsiškis elgiasi keistai, atsiųskite atsiliepimą iš programėlės ir mes pataisysime."
     - q: "Kuriuose įrenginiuose tai veikia?"
-      a: "iPhone ir iPad su iOS 18 ar naujesne, Mac su macOS 15 ar naujesne bei Android telefonuose ir planšetėse. Išmanieji kubai ir kiti galvosūkiai pirmiausia atkeliauja į iPhone, iPad ir Mac. Nusipirkite Pro vieną kartą App Store, ir jis veiks jūsų iPhone, iPad ir Mac."
+      a: "iPhone ir iPad su iOS 18 ar naujesne, Mac su macOS 15 ar naujesne. Mac ar iPad programėlė išdėstyta dideliam ekranui, su šonine juosta, meniu ir spartiaisiais klavišais. Nusipirkite Pro vieną kartą App Store, ir jis veiks jūsų iPhone, iPad ir Mac."
     - q: "Ar tai mane moko, ar tiesiog išsprendžia už mane?"
       a: "Abu. Sprendimo režimas parodo trumpą kelią. Dėliokime kartu žingsnis po žingsnio veda per jūsų pačių kubą. Kursai moko Beginner, CFOP, Roux ir ZZ 3D, o Patikrinti mano kubą pasako, kur esate savo išdėliojime."
 
 cta:
   title: Pasiimkite savo kubą.
-  body: "{app} nemokama iPhone, iPad, Mac ir Android."
+  body: "{app} nemokama iPhone, iPad ir Mac."
 
 footer:
   privacy: Privatumas
@@ -235,7 +266,7 @@ privacy:
     <h2>Strigčių ataskaitos</h2>
     <p>Jei programėlė sugenda, ataskaita su techninėmis strigties detalėmis siunčiama Sentry, kad klaidą būtų galima ištaisyti. Joje nėra asmeninės informacijos.</p>
     <h2>Pirkiniai</h2>
-    <p>Pro perkamas per App Store arba Google Play. Kūrėjas niekada nemato jūsų mokėjimo duomenų.</p>
+    <p>Pro perkamas per App Store. Kūrėjas niekada nemato jūsų mokėjimo duomenų.</p>
     <h2>Išmanieji kubai</h2>
     <p>„Bluetooth“ naudojamas tik bendrauti su išmaniuoju kubu, kurį pasirenkate prijungti. Vieta nerenkama. Jei siunčiate atsiliepimą apie išmanųjį kubą, jame yra žinutės, kurias atsiuntė jūsų kubas, kad galėtume priversti jį veikti.</p>
     <h2>Vaikai</h2>
@@ -253,7 +284,7 @@ support:
     - "Vienodas apšvietimas veikia geriausiai: venkite ryškios lempos atspindžių nuo lipdukų."
     - "Jei lipdukas klaidingas, palieskite jį ir pakeiskite prieš sprendžiant."
   restore_title: Pro atkūrimas
-  restore_body: "Programėlėje atidarykite skirtuką Jūs, tada Pro ir palieskite Atkurti pirkinį. Apple įrenginiuose Pro veikia ir visiems jūsų šeimos dalijimosi grupėje."
+  restore_body: "iPhone programėlėje atidarykite skirtuką Nustatymai, tada Pro ir palieskite Atkurti pirkinį. Mac ar iPad tai rasite Nustatymuose, skiltyje Pro. Pro veikia ir visiems jūsų šeimos dalijimosi grupėje."
   form:
     kind: "Dėl ko rašote?"
     kind_question: Klausimas

@@ -32,8 +32,7 @@ nav:
 
 store:
   badge_alt: Download on the App Store
-  badge_alt_play: Get it on Google Play
-  platform: For iPhone, iPad, Mac and Android
+  platform: For iPhone, iPad and Mac
   language: Language
 
 hero:
@@ -55,6 +54,23 @@ numbers:
   - { value: "6", label: "puzzles solved, from 2x2 to 5x5" }
   - { value: "61", label: "languages" }
   - { value: "0", label: "ads, accounts or subscriptions" }
+
+tour:
+  eyebrow: Take a look
+  title: Your cube, on a stage.
+  intro: "Every screen is built around the cube: spin it with a finger, watch it turn, and see exactly what to do next. Swipe through the app."
+  label: "Screenshots of {app} on iPhone"
+  shots:
+    - { key: scan, title: "Scan in seconds", body: "Show it each face and it fills in a 3D cube as it reads." }
+    - { key: player, title: "Watch every turn", body: "A 3D player you can spin, pause and step through." }
+    - { key: guided, title: "First solve, together", body: "Your own cube, one small step at a time." }
+    - { key: paint, title: "Or tap in the colours", body: "Stickers that can only be one colour fill themselves in." }
+    - { key: puzzles, title: "2x2 to 5x5 and more", body: "Pyraminx and Skewb too, each spinnable in 3D." }
+    - { key: lesson, title: "Lessons in plain English", body: "Beginner, CFOP, Roux and ZZ, practised on fresh positions." }
+    - { key: case, title: "Every case explained", body: "How to spot it, what it does and other ways to solve it." }
+    - { key: timer, title: "A proper timer", body: "Inspection, averages and personal bests." }
+    - { key: stats, title: "See yourself improve", body: "Streaks, charts and goals." }
+    - { key: styles, title: "Six cube looks", body: "From classic stickers to a cube lit from inside." }
 
 scan:
   eyebrow: Scan
@@ -83,6 +99,7 @@ solve:
   same_cube: "Both solve the same real cube, scrambled with:"
   player_title: A 3D player made for hands
   player:
+    - "Spin the cube with a finger, and double-tap to send it gliding home"
     - "Play, pause, step and scrub, from a slow walk-through to six times faster"
     - "Turns stay smooth at every speed: slower simply means longer pauses between moves"
     - "A hold guide: which colour faces you and which is on top"
@@ -152,23 +169,37 @@ smart:
 puzzles:
   eyebrow: More puzzles
   title: Not just the 3x3.
-  intro: "Type a scramble, pick a random one or paint the puzzle to look like yours, then watch it solved move by move. Each puzzle has its own timer and session. Part of Pro."
+  intro: "Pick the puzzle at the top of Solve. Type a scramble, pick a random one or paint it to look like yours, then watch it solved move by move on a 3D puzzle you can spin. Each puzzle has its own timer and session. Part of Pro."
   items:
     - { key: "2", name: "2x2", body: "The shortest possible solution, never more than 11 moves." }
-    - { key: "4", name: "4x4", body: "Not the shortest, but always right: corners first, then centres, then the edges." }
-    - { key: "5", name: "5x5", body: "The same sure-footed way as the 4x4, however mixed up it is." }
+    - { key: "4", name: "4x4", body: "Centres, then edge pairs, then the rest like a 3x3: about 85 moves, and always right." }
+    - { key: "5", name: "5x5", body: "The same sure-footed way as the 4x4, in about 125 moves, however mixed up it is." }
     - { key: "pyraminx", name: "Pyraminx", body: "The shortest possible solution, tips and all." }
     - { key: "skewb", name: "Skewb", body: "The shortest possible solution, never more than 11 moves." }
 
 looks:
   eyebrow: Make it yours
   title: A cube that looks the part.
-  intro: "Every piece is modelled with rounded edges and raised stickers, and every turn has a little weight to it. Pick the look you like. With Pro, set your own sticker colours too."
+  intro: "Every piece is a real 3D block, with rounded edges, soft shadows and studio lighting, and every turn has a little weight to it. Pick the look you like. With Pro, choose your own sticker colours from a palette of gel shades."
   styles:
     - { key: studio, name: Studio, body: "Black plastic and satin stickers, like a classic cube" }
     - { key: speed, name: Stickerless, body: "Rounded tiles of bright plastic, like a speed cube" }
     - { key: toon, name: Cartoon, body: "Bold flat colours with a glossy shine" }
     - { key: gel, name: Gel, body: "Jelly-like stickers in {app} colours" }
+    - { key: led, name: LED, body: "Glowing from inside, like a lamp" }
+    - { key: wellLoved, name: Well loved, body: "Faded, scratched and fifty years old" }
+
+desktop:
+  eyebrow: Mac and iPad
+  title: Made for the big screen too.
+  intro: "On a Mac or an iPad, {app} isn't a stretched phone app. It's laid out like the desktop apps you know, with the cube taking centre stage."
+  label: "{app} on a Mac, solving a cube"
+  ipad_label: "{app} on an iPad, teaching a lesson"
+  items:
+    - { title: "Sidebar and inspector", body: "Solve, Learn, Train and Library in a sidebar, with the scramble, solution and proof in an inspector beside the cube." }
+    - { title: "Keyboard first", body: "Scan, play, step and copy from the menu bar or with shortcuts. The space bar plays, the arrows step." }
+    - { title: "A real Settings window", body: "On a Mac, Settings opens with ⌘, like any Mac app: your cube's look, its colours, the solver and Pro." }
+    - { title: "Buy once, use everywhere", body: "One Pro purchase works on your iPhone, iPad and Mac, and for your whole family." }
 
 pricing:
   eyebrow: Pricing
@@ -209,13 +240,13 @@ faq:
     - q: "Which smart cubes are supported?"
       a: "{app} is built for GAN (gen 2 to 4), MoYu AI and MoYu32, QiYi, Giiker and GoCube smart cubes. Support is in beta: it hasn't been tested on real cubes yet, so if yours misbehaves, send feedback from the app and we'll fix it."
     - q: "Which devices does it run on?"
-      a: "iPhone and iPad with iOS 18 or later, Macs with macOS 15 or later, and Android phones and tablets. Smart cubes and the other puzzles come to iPhone, iPad and Mac first. Buy Pro once on the App Store and it works on your iPhone, iPad and Mac."
+      a: "iPhone and iPad with iOS 18 or later, and Macs with macOS 15 or later. On a Mac or an iPad it's laid out for the big screen, with a sidebar, menus and keyboard shortcuts. Buy Pro once on the App Store and it works on your iPhone, iPad and Mac."
     - q: "Does it teach me, or just solve it for me?"
       a: "Both. Solve mode shows a short path. Solve it with me walks you through your own cube step by step. The courses teach Beginner, CFOP, Roux and ZZ in 3D, and Check my cube tells you where you are in your own solve."
 
 cta:
   title: Pick up your cube.
-  body: "{app} is free on iPhone, iPad, Mac and Android."
+  body: "{app} is free on iPhone, iPad and Mac."
 
 footer:
   privacy: Privacy
@@ -244,7 +275,7 @@ privacy:
     <h2>Crash reports</h2>
     <p>If the app crashes, a report with technical details of the crash is sent to Sentry so the bug can be fixed. It contains no personal information.</p>
     <h2>Purchases</h2>
-    <p>Pro is bought through the App Store or Google Play. The developer never sees your payment details.</p>
+    <p>Pro is bought through the App Store. The developer never sees your payment details.</p>
     <h2>Smart cubes</h2>
     <p>Bluetooth is used only to talk to a smart cube you choose to connect. No location is collected. If you send smart cube feedback, it includes the messages your cube sent, so we can make it work.</p>
     <h2>Children</h2>
@@ -262,7 +293,7 @@ support:
     - "Even light works best: avoid a bright lamp reflecting off the stickers."
     - "If a sticker is wrong, tap it to change it before solving."
   restore_title: Restoring Pro
-  restore_body: "In the app, open the You tab, then Pro, and tap Restore purchase. On Apple devices, Pro also works for everyone in your Family Sharing group."
+  restore_body: "On iPhone, open the Settings tab in the app, then Pro, and tap Restore purchase. On a Mac or an iPad, it's in Settings under Pro. Pro also works for everyone in your Family Sharing group."
   form:
     kind: "What's it about?"
     kind_question: Question

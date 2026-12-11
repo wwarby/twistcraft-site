@@ -386,14 +386,14 @@ button { font: inherit; color: inherit; }
 @media (max-width: 340px) { .puzzles { grid-template-columns: 1fr; } }
 
 /* Cube looks */
-.looks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.looks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .look { margin: 0; overflow: hidden; display: grid; }
 .look img { width: 100%; height: auto; aspect-ratio: 1; display: block; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .look figcaption { margin-block-start: -28px; position: relative; }
 .look figcaption { padding: 18px 22px 22px; }
 .look h3 { font-size: 1.1rem; margin-block-end: 4px; }
 .look p { color: var(--text-2); font-size: .94rem; }
-@media (max-width: 1040px) { .looks { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) { .looks { grid-template-columns: repeat(2, 1fr); } }
 /* With every language on, the header picker shrinks to its globe on phones: the select covers it, invisible, so a tap opens the native list. */
 .lang select { max-width: 13em; text-overflow: ellipsis; }
 @media (max-width: 600px) { .lang--nav { padding: 8px; } .lang--nav select { position: absolute; inset: 0; width: 100%; opacity: 0; } }
@@ -402,3 +402,30 @@ h1, h2, h3, .doc__body, .card { overflow-wrap: break-word; hyphens: auto; }
 .solutions > *, .features > *, .puzzles > *, .looks > * { min-width: 0; }
 /* Cube notation always reads left to right, so R' keeps its prime after the letter in RTL pages. */
 .strip li, .moves span, .stage-row__moves, .solutions__scramble code, .stage-row__name em { direction: ltr; unicode-bidi: isolate; }
+
+/* Tour: real iPhone screenshots in a row that scrolls sideways, snapping to each phone */
+.section--tour { padding-block-end: clamp(40px, 6vw, 80px); }
+.tour { list-style: none; margin: 0; display: flex; gap: clamp(18px, 2.4vw, 30px); overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  padding: 8px max(24px, calc((100vw - var(--wrap)) / 2 + 24px)) 28px; scroll-padding-inline: max(24px, calc((100vw - var(--wrap)) / 2 + 24px));
+  scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / .18) transparent; }
+.tour:focus-visible { outline: 2px solid var(--violet); outline-offset: -2px; }
+.shot { flex: 0 0 260px; scroll-snap-align: start; }
+.shot__phone { position: relative; border-radius: 40px; padding: 7px; background: linear-gradient(160deg, #3A3C6E, #15173D 45%, #0B0B14);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14), inset 0 1px 0 rgb(255 255 255 / .25), 0 40px 70px -30px rgb(0 0 0 / .85), 0 0 60px -20px rgb(139 108 255 / .35);
+  transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.shot__phone img { display: block; width: 100%; height: auto; border-radius: 33px; background: var(--night); }
+@media (hover: hover) { .shot:hover .shot__phone { transform: translateY(-6px); } }
+.shot h3 { font-size: 1.02rem; margin: 18px 4px 4px; }
+.shot p { color: var(--text-2); font-size: .92rem; margin-inline: 4px; }
+@media (max-width: 560px) { .shot { flex-basis: 62vw; } .shot__phone { border-radius: 34px; } .shot__phone img { border-radius: 28px; } }
+
+/* Mac and iPad: the Mac window with an iPad leaning in front of its corner */
+.eyebrow--mac { color: #C9B8FF; }
+.desktop { position: relative; margin-block-end: clamp(40px, 6vw, 72px); padding-block-end: clamp(56px, 13vw, 150px); padding-inline-end: clamp(0px, 4vw, 48px); }
+.desktop figure { margin: 0; }
+.desktop img { display: block; width: 100%; height: auto; }
+.desktop__mac img { border-radius: 14px; box-shadow: 0 0 0 1px rgb(255 255 255 / .12), 0 50px 120px -40px rgb(0 0 0 / .9), 0 0 120px -40px rgb(139 108 255 / .4); }
+.desktop__ipad { position: absolute; inset-inline-end: 0; inset-block-end: 0; width: min(32%, 380px); border-radius: 26px; padding: 9px;
+  background: linear-gradient(160deg, #3A3C6E, #15173D 45%, #0B0B14); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14), 0 40px 80px -30px rgb(0 0 0 / .9); }
+.desktop__ipad img { border-radius: 18px; }
+@media (max-width: 560px) { .desktop__ipad { width: 48%; border-radius: 18px; padding: 6px; } .desktop__ipad img { border-radius: 12px; } .desktop__mac img { border-radius: 8px; } }

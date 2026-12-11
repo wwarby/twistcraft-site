@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Laden im App Store
-  badge_alt_play: Jetzt bei Google Play
-  platform: Für iPhone, iPad, Mac und Android
+  platform: "Für iPhone, iPad und Mac"
   language: Sprache
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "Puzzles lösbar, von 2x2 bis 5x5" }
   - { value: "61", label: "Sprachen" }
   - { value: "0", label: "Werbung, Konten oder Abos" }
+
+tour:
+  eyebrow: "Ein erster Blick"
+  title: "Dein Würfel auf der Bühne."
+  intro: "Jeder Bildschirm dreht sich um den Würfel: Dreh ihn mit dem Finger, sieh ihm beim Drehen zu und erkenne genau, was als Nächstes kommt. Wisch dich durch die App."
+  label: "Bildschirmfotos von {app} auf dem iPhone"
+  shots:
+    - { key: scan, title: "In Sekunden gescannt", body: "Zeig ihm jede Seite, und schon füllt sich ein 3D-Würfel, während er liest." }
+    - { key: player, title: "Jede Drehung sehen", body: "Ein 3D-Player zum Drehen, Pausieren und schrittweisen Durchgehen." }
+    - { key: guided, title: "Die erste Lösung, gemeinsam", body: "Dein eigener Würfel, ein kleiner Schritt nach dem anderen." }
+    - { key: paint, title: "Oder Farben antippen", body: "Sticker, die nur eine Farbe haben können, füllen sich von selbst." }
+    - { key: puzzles, title: "Von 2x2 bis 5x5 und mehr", body: "Auch Pyraminx und Skewb, jeweils in 3D drehbar." }
+    - { key: lesson, title: "Lektionen in klaren Worten", body: "Anfänger, CFOP, Roux und ZZ, geübt an immer neuen Stellungen." }
+    - { key: case, title: "Jeder Fall erklärt", body: "Wie du ihn erkennst, was er bewirkt und wie man ihn noch lösen kann." }
+    - { key: timer, title: "Ein richtiger Timer", body: "Inspektion, Durchschnitte und persönliche Bestzeiten." }
+    - { key: stats, title: "Sieh deine Fortschritte", body: "Serien, Diagramme und Ziele." }
+    - { key: styles, title: "Sechs Würfel-Looks", body: "Von klassischen Stickern bis zum Würfel, der von innen leuchtet." }
 
 scan:
   eyebrow: Scannen
@@ -76,6 +92,7 @@ solve:
   same_cube: "Beide lösen denselben echten Würfel, verdreht mit:"
   player_title: Ein 3D-Player für deine Hände
   player:
+    - "Dreh den Würfel mit dem Finger, und tippe doppelt, damit er sanft in seine Ausgangslage zurückgleitet"
     - "Abspielen, pausieren, Schritt für Schritt und vor- oder zurückspulen, vom langsamen Durchgehen bis zu sechsfachem Tempo"
     - "Die Drehungen bleiben bei jedem Tempo flüssig: Langsamer heißt nur längere Pausen zwischen den Zügen"
     - "Eine Haltehilfe: welche Farbe zu dir zeigt und welche oben liegt"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Weitere Puzzles
   title: Nicht nur der 3x3.
-  intro: "Gib einen Scramble ein, wähle einen zufälligen oder male das Puzzle so an, dass es deinem gleicht, und sieh zu, wie es Zug für Zug gelöst wird. Jedes Puzzle hat seinen eigenen Timer und seine eigene Sitzung. Teil von Pro."
+  intro: "Wähle das Puzzle oben in Lösen. Gib einen Scramble ein, wähle einen zufälligen oder male es so an, dass es deinem gleicht, und sieh zu, wie es Zug für Zug auf einem drehbaren 3D-Puzzle gelöst wird. Jedes Puzzle hat seinen eigenen Timer und seine eigene Sitzung. Teil von Pro."
   items:
     - { key: "2", name: "2x2", body: "Die kürzestmögliche Lösung, nie mehr als 11 Züge." }
-    - { key: "4", name: "4x4", body: "Nicht die kürzeste, aber immer richtig: erst die Ecken, dann die Mitten, dann die Kanten." }
-    - { key: "5", name: "5x5", body: "Derselbe sichere Weg wie beim 4x4, egal wie durcheinander er ist." }
+    - { key: "4", name: "4x4", body: "Erst die Mitten, dann die Kantenpaare, dann der Rest wie beim 3x3: etwa 85 Züge, und immer richtig." }
+    - { key: "5", name: "5x5", body: "Derselbe sichere Weg wie beim 4x4, in etwa 125 Zügen, egal wie durcheinander er ist." }
     - { key: "pyraminx", name: "Pyraminx", body: "Die kürzestmögliche Lösung, samt Spitzen." }
     - { key: "skewb", name: "Skewb", body: "Die kürzestmögliche Lösung, nie mehr als 11 Züge." }
 
 looks:
   eyebrow: Mach ihn zu deinem
   title: Ein Würfel, der was hermacht.
-  intro: "Jedes Teil ist mit abgerundeten Kanten und erhabenen Stickern modelliert, und jede Drehung hat ein bisschen Gewicht. Such dir den Look aus, der dir gefällt. Mit Pro legst du auch eigene Stickerfarben fest."
+  intro: "Jedes Teil ist ein echter 3D-Block mit abgerundeten Kanten, weichen Schatten und Studiolicht, und jede Drehung hat ein bisschen Gewicht. Such dir den Look aus, der dir gefällt. Mit Pro wählst du eigene Stickerfarben aus einer Palette von Gel-Tönen."
   styles:
     - { key: studio, name: Studio, body: "Schwarzer Kunststoff und seidenmatte Sticker, wie ein klassischer Würfel" }
     - { key: speed, name: Ohne Sticker, body: "Abgerundete Kacheln aus leuchtendem Kunststoff wie bei einem Speedcube" }
     - { key: toon, name: Comic, body: "Kräftige, flache Farben mit glänzendem Schimmer" }
     - { key: gel, name: Gel, body: "Gelartige Sticker in den Farben von {app}" }
+    - { key: led, name: "LED", body: "Leuchtet von innen wie eine Lampe" }
+    - { key: wellLoved, name: "Heiß geliebt", body: "Verblasst, zerkratzt und fünfzig Jahre alt" }
+
+desktop:
+  eyebrow: "Mac und iPad"
+  title: "Auch für den großen Bildschirm gemacht."
+  intro: "Auf dem Mac oder iPad ist {app} keine aufgeblasene Handy-App. Es ist aufgebaut wie die Desktop-Apps, die du kennst, und der Würfel steht im Mittelpunkt."
+  label: "{app} auf einem Mac beim Lösen eines Würfels"
+  ipad_label: "{app} auf einem iPad mit einer Lektion"
+  items:
+    - { title: "Seitenleiste und Inspektor", body: "Lösen, Lernen, Training und Bibliothek in einer Seitenleiste, dazu Scramble, Lösung und Beweis in einem Inspektor neben dem Würfel." }
+    - { title: "Tastatur zuerst", body: "Scannen, abspielen, Schritt für Schritt gehen und kopieren über die Menüleiste oder per Tastenkürzel. Die Leertaste spielt ab, die Pfeiltasten gehen schrittweise." }
+    - { title: "Ein echtes Einstellungsfenster", body: "Auf dem Mac öffnen sich die Einstellungen mit ⌘, wie bei jeder Mac-App: Look und Farben deines Würfels, der Löser und Pro." }
+    - { title: "Einmal kaufen, überall nutzen", body: "Ein Pro-Kauf gilt auf deinem iPhone, iPad und Mac, und für deine ganze Familie." }
 
 pricing:
   eyebrow: Preis
@@ -202,13 +233,13 @@ faq:
     - q: "Welche Smart Cubes werden unterstützt?"
       a: "{app} ist für die Smart Cubes von GAN (Gen. 2 bis 4), MoYu AI und MoYu32, QiYi, Giiker und GoCube gemacht. Die Unterstützung ist in der Beta: Sie wurde noch nicht an echten Würfeln getestet. Wenn deiner Probleme macht, schick Feedback aus der App, dann beheben wir es."
     - q: "Auf welchen Geräten läuft es?"
-      a: "iPhone und iPad mit iOS 18 oder neuer, Macs mit macOS 15 oder neuer sowie Android-Handys und -Tablets. Smart Cubes und die weiteren Puzzles kommen zuerst auf iPhone, iPad und Mac. Kauf Pro einmal im App Store, und es funktioniert auf deinem iPhone, iPad und Mac."
+      a: "iPhone und iPad mit iOS 18 oder neuer sowie Macs mit macOS 15 oder neuer. Auf dem Mac oder iPad ist es für den großen Bildschirm gestaltet, mit Seitenleiste, Menüs und Tastenkürzeln. Kauf Pro einmal im App Store, und es funktioniert auf deinem iPhone, iPad und Mac."
     - q: "Bringt es mir etwas bei oder löst es nur für mich?"
       a: "Beides. Der Lösen-Modus zeigt einen kurzen Weg. Löse ihn mit mir führt dich Schritt für Schritt durch deinen eigenen Würfel. Die Kurse lehren Anfänger, CFOP, Roux und ZZ in 3D, und Würfel prüfen sagt dir, wo du bei deiner eigenen Lösung stehst."
 
 cta:
   title: Schnapp dir deinen Würfel.
-  body: "{app} ist gratis auf iPhone, iPad, Mac und Android."
+  body: "{app} ist gratis auf iPhone, iPad und Mac."
 
 footer:
   privacy: Datenschutz
@@ -237,7 +268,7 @@ privacy:
     <h2>Absturzberichte</h2>
     <p>Stürzt die App ab, wird ein Bericht mit den technischen Details des Absturzes an Sentry gesendet, damit der Fehler behoben werden kann. Er enthält keine persönlichen Daten.</p>
     <h2>Käufe</h2>
-    <p>Pro wird über den App Store oder Google Play gekauft. Der Entwickler sieht deine Zahlungsdaten nie.</p>
+    <p>Pro wird über den App Store gekauft. Der Entwickler sieht deine Zahlungsdaten nie.</p>
     <h2>Smart Cubes</h2>
     <p>Bluetooth wird nur genutzt, um mit einem Smart Cube zu sprechen, den du selbst verbindest. Es wird kein Standort erfasst. Wenn du Feedback zu einem Smart Cube sendest, enthält es die Nachrichten, die dein Würfel gesendet hat, damit wir ihn zum Laufen bringen können.</p>
     <h2>Kinder</h2>
@@ -255,7 +286,7 @@ support:
     - "Gleichmäßiges Licht ist am besten: Vermeide eine helle Lampe, die sich in den Stickern spiegelt."
     - "Ist ein Sticker falsch, tipp ihn vor dem Lösen an und ändere ihn."
   restore_title: Pro wiederherstellen
-  restore_body: "Öffne in der App den Tab Du, dann Pro, und tippe auf Kauf wiederherstellen. Auf Apple-Geräten gilt Pro auch für alle in deiner Familienfreigabe."
+  restore_body: "Öffne auf dem iPhone in der App den Tab Einstellungen, dann Pro, und tippe auf Kauf wiederherstellen. Auf dem Mac oder iPad findest du es in den Einstellungen unter Pro. Pro gilt auch für alle in deiner Familienfreigabe."
   form:
     kind: "Worum geht es?"
     kind_question: Frage

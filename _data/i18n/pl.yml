@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Pobierz z App Store
-  badge_alt_play: Pobierz z Google Play
-  platform: Na iPhone'a, iPada, Maca i Androida
+  platform: "Na iPhone'a, iPada i Maca"
   language: Język
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "łamigłówek do ułożenia, od 2x2 do 5x5" }
   - { value: "61", label: "języków" }
   - { value: "0", label: "reklam, kont ani subskrypcji" }
+
+tour:
+  eyebrow: "Zajrzyj do środka"
+  title: "Twoja kostka na scenie."
+  intro: "Każdy ekran kręci się wokół kostki: obróć ją palcem, patrz, jak się obraca, i zobacz dokładnie, co zrobić dalej. Przewiń aplikację."
+  label: "Zrzuty ekranu {app} na iPhonie"
+  shots:
+    - { key: scan, title: "Skan w kilka sekund", body: "Pokaż każdą ścianę, a kostka 3D wypełnia się w miarę odczytu." }
+    - { key: player, title: "Zobacz każdy obrót", body: "Odtwarzacz 3D, który możesz obracać, pauzować i przechodzić krok po kroku." }
+    - { key: guided, title: "Pierwsze ułożenie, razem", body: "Twoja własna kostka, jeden mały krok naraz." }
+    - { key: paint, title: "Albo wystukaj kolory", body: "Naklejki, które mogą mieć tylko jeden kolor, wypełniają się same." }
+    - { key: puzzles, title: "Od 2x2 do 5x5 i więcej", body: "Także Pyraminx i Skewb, każdą obrócisz w 3D." }
+    - { key: lesson, title: "Lekcje prostym językiem", body: "Beginner, CFOP, Roux i ZZ, ćwiczone na wciąż nowych pozycjach." }
+    - { key: case, title: "Każdy przypadek wyjaśniony", body: "Jak go rozpoznać, co robi i jak inaczej go ułożyć." }
+    - { key: timer, title: "Prawdziwy stoper", body: "Inspekcja, średnie i rekordy osobiste." }
+    - { key: stats, title: "Zobacz swoje postępy", body: "Serie, wykresy i cele." }
+    - { key: styles, title: "Sześć wyglądów kostki", body: "Od klasycznych naklejek po kostkę świecącą od środka." }
 
 scan:
   eyebrow: Skan
@@ -74,6 +90,7 @@ solve:
   same_cube: "Oba rozwiązują tę samą prawdziwą kostkę, przemieszaną tak:"
   player_title: Odtwarzacz 3D stworzony dla dłoni
   player:
+    - "Obracaj kostkę palcem, a podwójne stuknięcie płynnie odsyła ją na miejsce"
     - "Odtwarzaj, pauzuj, przechodź krok po kroku i przewijaj, od powolnego przejścia po tempo sześć razy szybsze"
     - "Obroty pozostają płynne przy każdej prędkości: wolniej oznacza po prostu dłuższe przerwy między ruchami"
     - "Podpowiedź chwytu: który kolor jest zwrócony ku tobie, a który na górze"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Więcej łamigłówek
   title: Nie tylko 3x3.
-  intro: "Wpisz mieszanie, wylosuj je albo pomaluj łamigłówkę tak, by wyglądała jak twoja, i oglądaj, jak układa się ruch po ruchu. Każda łamigłówka ma własny stoper i sesję. Część wersji Pro."
+  intro: "Wybierz łamigłówkę na górze ekranu Rozwiąż. Wpisz mieszanie, wylosuj je albo pomaluj ją tak, by wyglądała jak twoja, i oglądaj, jak układa się ruch po ruchu na łamigłówce 3D, którą możesz obracać. Każda łamigłówka ma własny stoper i sesję. Część wersji Pro."
   items:
     - { key: "2", name: "2x2", body: "Najkrótsze możliwe rozwiązanie, nigdy więcej niż 11 ruchów." }
-    - { key: "4", name: "4x4", body: "Nie najkrótsze, ale zawsze dobre: najpierw narożniki, potem środki, a na końcu krawędzie." }
-    - { key: "5", name: "5x5", body: "Ta sama pewna droga co przy 4x4, choćby kostka była całkiem pomieszana." }
+    - { key: "4", name: "4x4", body: "Środki, potem pary krawędzi, a resztę jak 3x3: około 85 ruchów i zawsze dobrze." }
+    - { key: "5", name: "5x5", body: "Ta sama pewna droga co przy 4x4, w około 125 ruchach, choćby kostka była całkiem pomieszana." }
     - { key: "pyraminx", name: "Pyraminx", body: "Najkrótsze możliwe rozwiązanie, razem z wierzchołkami." }
     - { key: "skewb", name: "Skewb", body: "Najkrótsze możliwe rozwiązanie, nigdy więcej niż 11 ruchów." }
 
 looks:
   eyebrow: Zrób ją po swojemu
   title: Kostka, która wygląda znakomicie.
-  intro: "Każdy element ma zaokrąglone krawędzie i wypukłe naklejki, a każdy obrót ma w sobie odrobinę ciężaru. Wybierz wygląd, który lubisz. W wersji Pro ustawisz też własne kolory naklejek."
+  intro: "Każdy element to prawdziwy blok 3D, z zaokrąglonymi krawędziami, miękkimi cieniami i studyjnym światłem, a każdy obrót ma w sobie odrobinę ciężaru. Wybierz wygląd, który lubisz. W wersji Pro wybierzesz własne kolory naklejek z palety żelowych odcieni."
   styles:
     - { key: studio, name: Studio, body: "Czarny plastik i satynowe naklejki, jak w klasycznej kostce" }
     - { key: speed, name: Bez naklejek, body: "Zaokrąglone płytki z jaskrawego plastiku, jak w kostce speedcubingowej" }
     - { key: toon, name: Komiks, body: "Odważne, płaskie kolory z lśniącym połyskiem" }
     - { key: gel, name: Żel, body: "Galaretkowe naklejki w kolorach {app}" }
+    - { key: led, name: "LED", body: "Świeci od środka jak lampa" }
+    - { key: wellLoved, name: "Wysłużona", body: "Wyblakła, porysowana i pięćdziesięcioletnia" }
+
+desktop:
+  eyebrow: "Mac i iPad"
+  title: "Stworzona też na duży ekran."
+  intro: "Na Macu czy iPadzie {app} to nie rozciągnięta aplikacja z telefonu. Ma układ znanych ci aplikacji biurkowych, a kostka zajmuje środek sceny."
+  label: "{app} na Macu, układa kostkę"
+  ipad_label: "{app} na iPadzie, prowadzi lekcję"
+  items:
+    - { title: "Pasek boczny i inspektor", body: "Rozwiąż, Nauka, Trening i Biblioteka na pasku bocznym, a mieszanie, rozwiązanie i dowód w inspektorze obok kostki." }
+    - { title: "Najpierw klawiatura", body: "Skanuj, odtwarzaj, przechodź krok po kroku i kopiuj z paska menu albo skrótami. Spacja odtwarza, strzałki przechodzą o krok." }
+    - { title: "Prawdziwe okno ustawień", body: "Na Macu Ustawienia otwierasz skrótem ⌘, jak w każdej aplikacji na Maca: wygląd kostki, jej kolory, solver i Pro." }
+    - { title: "Kup raz, używaj wszędzie", body: "Jeden zakup Pro działa na twoim iPhonie, iPadzie i Macu, i dla całej rodziny." }
 
 pricing:
   eyebrow: Cena
@@ -200,13 +231,13 @@ faq:
     - q: "Jakie kostki inteligentne są obsługiwane?"
       a: "{app} powstał z myślą o kostkach inteligentnych GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker i GoCube. Obsługa jest w wersji beta: nie była jeszcze testowana na prawdziwych kostkach, więc jeśli twoja szwankuje, wyślij opinię z aplikacji, a to naprawimy."
     - q: "Na jakich urządzeniach działa?"
-      a: "Na iPhonie i iPadzie z iOS 18 lub nowszym, Macu z macOS 15 lub nowszym oraz na telefonach i tabletach z Androidem. Kostki inteligentne i pozostałe łamigłówki trafiają najpierw na iPhone'a, iPada i Maca. Kup Pro raz w App Store, a będzie działać na twoim iPhonie, iPadzie i Macu."
+      a: "iPhone i iPad z iOS 18 lub nowszym oraz Maki z macOS 15 lub nowszym. Na Macu i iPadzie układ jest dopasowany do dużego ekranu, z paskiem bocznym, menu i skrótami klawiszowymi. Kup Pro raz w App Store, a zadziała na twoim iPhonie, iPadzie i Macu."
     - q: "Czy mnie uczy, czy tylko układa za mnie?"
       a: "Jedno i drugie. Tryb rozwiązywania pokazuje krótką drogę. Ułóż ją ze mną prowadzi cię krok po kroku przez twoją własną kostkę. Kursy uczą metod Beginner, CFOP, Roux i ZZ w 3D, a Sprawdź moją kostkę mówi, w którym miejscu jesteś w swoim układaniu."
 
 cta:
   title: Weź kostkę do ręki.
-  body: "{app} jest darmowy na iPhone'a, iPada, Maca i Androida."
+  body: "{app} jest darmowy na iPhone'a, iPada i Maca."
 
 footer:
   privacy: Prywatność
@@ -235,7 +266,7 @@ privacy:
     <h2>Raporty o awariach</h2>
     <p>Jeśli aplikacja ulegnie awarii, raport z technicznymi szczegółami awarii jest wysyłany do Sentry, aby można było naprawić błąd. Nie zawiera danych osobowych.</p>
     <h2>Zakupy</h2>
-    <p>Pro kupuje się w App Store lub Google Play. Programista nigdy nie widzi twoich danych płatniczych.</p>
+    <p>Pro kupuje się w App Store. Twórca nigdy nie widzi twoich danych płatniczych.</p>
     <h2>Kostki inteligentne</h2>
     <p>Bluetooth służy wyłącznie do rozmowy z kostką inteligentną, którą wybierzesz do połączenia. Lokalizacja nie jest zbierana. Jeśli wyślesz opinię o kostce inteligentnej, zawiera ona wiadomości wysłane przez twoją kostkę, abyśmy mogli sprawić, by działała.</p>
     <h2>Dzieci</h2>
@@ -253,7 +284,7 @@ support:
     - "Najlepiej działa równe światło: unikaj jasnej lampy odbijającej się w naklejkach."
     - "Jeśli naklejka jest błędna, stuknij ją i zmień przed układaniem."
   restore_title: Przywracanie Pro
-  restore_body: "W aplikacji otwórz kartę Ty, potem Pro i stuknij Przywróć zakup. Na urządzeniach Apple Pro działa też dla wszystkich w twojej grupie Udostępniania rodzinnego."
+  restore_body: "Na iPhonie otwórz w aplikacji kartę Ustawienia, potem Pro i stuknij Przywróć zakup. Na Macu i iPadzie znajdziesz to w Ustawieniach, w sekcji Pro. Pro działa też dla wszystkich w twojej grupie Udostępniania rodzinnego."
   form:
     kind: "Czego to dotyczy?"
     kind_question: Pytanie

@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Preuzmi iz trgovine App Store
-  badge_alt_play: Preuzmi na Google Playu
-  platform: Za iPhone, iPad, Mac i Android
+  platform: "Za iPhone, iPad i Mac"
   language: Jezik
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "slagalica koje rješava, od 2x2 do 5x5" }
   - { value: "61", label: "jezik" }
   - { value: "0", label: "oglasa, računa ili pretplata" }
+
+tour:
+  eyebrow: "Pogledaj"
+  title: "Tvoja kocka, na pozornici."
+  intro: "Svaki zaslon izgrađen je oko kocke: zavrti je prstom, gledaj kako se okreće i vidi točno što dalje. Prođi kroz aplikaciju povlačenjem."
+  label: "Snimke zaslona aplikacije {app} na iPhoneu"
+  shots:
+    - { key: scan, title: "Skeniranje u sekundi", body: "Pokaži joj svaku stranu i ona dok čita popunjava 3D kocku." }
+    - { key: player, title: "Gledaj svaki okret", body: "3D reproduktor koji možeš vrtjeti, pauzirati i proći korak po korak." }
+    - { key: guided, title: "Prvo slaganje, zajedno", body: "Tvoja kocka, mali korak po korak." }
+    - { key: paint, title: "Ili dodirom unesi boje", body: "Naljepnice koje mogu biti samo jedne boje popune se same." }
+    - { key: puzzles, title: "Od 2x2 do 5x5 i više", body: "I Pyraminx i Skewb, a svaku možeš vrtjeti u 3D-u." }
+    - { key: lesson, title: "Lekcije jasnim jezikom", body: "Početnik, CFOP, Roux i ZZ, uz vježbu na uvijek novim položajima." }
+    - { key: case, title: "Svaki slučaj objašnjen", body: "Kako ga prepoznati, što radi i drugi načini rješavanja." }
+    - { key: timer, title: "Pravi mjerač vremena", body: "Inspekcija, prosjeci i osobni rekordi." }
+    - { key: stats, title: "Prati svoj napredak", body: "Nizovi, grafikoni i ciljevi." }
+    - { key: styles, title: "Šest izgleda kocke", body: "Od klasičnih naljepnica do kocke osvijetljene iznutra." }
 
 scan:
   eyebrow: Skeniranje
@@ -76,6 +92,7 @@ solve:
   same_cube: "Oba rješavaju istu pravu kocku, pomiješanu ovako:"
   player_title: 3D reprodukcija napravljena za ruke
   player:
+    - "Zavrti kocku prstom, a dvostrukim dodirom pusti je da klizne natrag na početni položaj"
     - "Reprodukcija, pauza, korak i premotavanje, od sporog vođenja do šest puta brže"
     - "Okreti ostaju glatki pri svakoj brzini: sporije znači samo dulje stanke između poteza"
     - "Vodič za držanje: koja je boja okrenuta prema tebi, a koja je gore"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Još slagalica
   title: Ne samo kocka 3x3.
-  intro: "Upiši miješanje, odaberi nasumično ili oboji slagalicu da izgleda kao tvoja, pa gledaj kako se slaže potez po potez. Svaka slagalica ima svoj mjerač vremena i svoju sesiju. Dio Pro verzije."
+  intro: "Odaberi slagalicu na vrhu zaslona Riješi. Upiši miješanje, odaberi nasumično ili oboji slagalicu da izgleda kao tvoja, pa gledaj kako se slaže potez po potez na 3D slagalici koju možeš vrtjeti. Svaka slagalica ima svoj mjerač vremena i svoju sesiju. Dio Pro verzije."
   items:
     - { key: "2", name: "2x2", body: "Najkraće moguće rješenje, nikad više od 11 poteza." }
-    - { key: "4", name: "4x4", body: "Ne najkraće, ali uvijek ispravno: prvo kutovi, zatim središta, na kraju bridovi." }
-    - { key: "5", name: "5x5", body: "Isti siguran postupak kao kod 4x4, koliko god bila pomiješana." }
+    - { key: "4", name: "4x4", body: "Prvo središta, zatim parovi bridova, a ostatak kao kod 3x3: oko 85 poteza, i uvijek ispravno." }
+    - { key: "5", name: "5x5", body: "Isti siguran postupak kao kod 4x4, u oko 125 poteza, koliko god bila pomiješana." }
     - { key: "pyraminx", name: "Pyraminx", body: "Najkraće moguće rješenje, uključujući vrhove." }
     - { key: "skewb", name: "Skewb", body: "Najkraće moguće rješenje, nikad više od 11 poteza." }
 
 looks:
   eyebrow: Učini je svojom
   title: Kocka koja izgleda sjajno.
-  intro: "Svaki dio modeliran je sa zaobljenim rubovima i izdignutim naljepnicama, a svaki okret ima svoju težinu. Odaberi izgled koji ti se sviđa. Uz Pro postavi i vlastite boje naljepnica."
+  intro: "Svaki dio pravi je 3D blok, sa zaobljenim rubovima, mekim sjenama i studijskom rasvjetom, a svaki okret ima svoju težinu. Odaberi izgled koji ti se sviđa. Uz Pro odaberi vlastite boje naljepnica iz palete gel nijansi."
   styles:
     - { key: studio, name: Studio, body: "Crna plastika i satenske naljepnice, kao klasična kocka" }
     - { key: speed, name: Bez naljepnica, body: "Zaobljene pločice jarke plastike, kao brzinska kocka" }
     - { key: toon, name: Strip, body: "Snažne ravne boje sa sjajnim odsjajem" }
     - { key: gel, name: Gel, body: "Želatinaste naljepnice u bojama aplikacije {app}" }
+    - { key: led, name: "LED", body: "Svijetli iznutra, poput svjetiljke" }
+    - { key: wellLoved, name: "Omiljen i star", body: "Izblijedjela, izgrebana i stara pedeset godina" }
+
+desktop:
+  eyebrow: "Mac i iPad"
+  title: "Stvorena i za veliki zaslon."
+  intro: "Na Macu ili iPadu {app} nije razvučena aplikacija za mobitel. Raspoređena je kao poznate aplikacije za računalo, a kocka je u središtu pozornosti."
+  label: "{app} na Macu rješava kocku"
+  ipad_label: "{app} na iPadu vodi lekciju"
+  items:
+    - { title: "Bočna traka i inspektor", body: "Riješi, Uči, Vježbaj i Knjižnica u bočnoj traci, a miješanje, rješenje i dokaz u inspektoru pokraj kocke." }
+    - { title: "Tipkovnica na prvom mjestu", body: "Skeniraj, reproduciraj, idi korak po korak i kopiraj iz trake s izbornicima ili prečacima. Razmaknica pokreće, strelice idu korak po korak." }
+    - { title: "Pravi prozor Postavki", body: "Na Macu se Postavke otvaraju s ⌘, kao u svakoj aplikaciji za Mac: izgled kocke, njezine boje, rješavač i Pro." }
+    - { title: "Kupi jednom, koristi svugdje", body: "Jedna kupnja Pro verzije radi na tvom iPhoneu, iPadu i Macu, i za cijelu obitelj." }
 
 pricing:
   eyebrow: Cijene
@@ -202,13 +233,13 @@ faq:
     - q: "Koje su pametne kocke podržane?"
       a: "{app} je napravljena za pametne kocke GAN (gen 2 do 4), MoYu AI i MoYu32, QiYi, Giiker i GoCube. Podrška je u beta verziji: još nije isprobana na pravim kockama, pa ako se tvoja čudno ponaša, pošalji povratne informacije iz aplikacije i popravit ćemo."
     - q: "Na kojim uređajima radi?"
-      a: "Na iPhoneu i iPadu s iOS-om 18 ili novijim, na Macovima s macOS-om 15 ili novijim te na Android telefonima i tabletima. Pametne kocke i druge slagalice stižu prvo na iPhone, iPad i Mac. Pro kupiš jednom u trgovini App Store i radi na tvom iPhoneu, iPadu i Macu."
+      a: "Na iPhoneu i iPadu s iOS-om 18 ili novijim te na Macovima s macOS-om 15 ili novijim. Na Macu ili iPadu prilagođena je velikom zaslonu, s bočnom trakom, izbornicima i tipkovnim prečacima. Pro kupiš jednom u trgovini App Store i radi na tvom iPhoneu, iPadu i Macu."
     - q: "Uči li me ili je samo složi umjesto mene?"
       a: "Oboje. Način rješavanja pokazuje kratak put. Složi je sa mnom vodi te korak po korak kroz tvoju kocku. Tečajevi uče Beginner, CFOP, Roux i ZZ u 3D, a Provjeri moju kocku kaže ti gdje si u svom slaganju."
 
 cta:
   title: Uzmi kocku u ruke.
-  body: "{app} je besplatna na iPhoneu, iPadu, Macu i Androidu."
+  body: "{app} je besplatna na iPhoneu, iPadu i Macu."
 
 footer:
   privacy: Privatnost
@@ -237,7 +268,7 @@ privacy:
     <h2>Izvješća o rušenju</h2>
     <p>Ako se aplikacija sruši, usluzi Sentry šalje se izvješće s tehničkim pojedinostima rušenja kako bi se pogreška mogla popraviti. Ne sadrži osobne podatke.</p>
     <h2>Kupnje</h2>
-    <p>Pro se kupuje preko trgovine App Store ili Google Play. Razvojni programer nikad ne vidi tvoje podatke o plaćanju.</p>
+    <p>Pro se kupuje preko trgovine App Store. Razvojni programer nikad ne vidi tvoje podatke o plaćanju.</p>
     <h2>Pametne kocke</h2>
     <p>Bluetooth se koristi samo za povezivanje s pametnom kockom koju odabereš. Lokacija se ne prikuplja. Ako pošalješ povratne informacije o pametnoj kocki, uključuju poruke koje je poslala tvoja kocka kako bismo je mogli natjerati da radi.</p>
     <h2>Djeca</h2>
@@ -255,7 +286,7 @@ support:
     - "Najbolje radi ravnomjerno svjetlo: izbjegavaj jaku lampu koja se odbija od naljepnica."
     - "Ako je neka naljepnica pogrešna, dodirni je i promijeni prije rješavanja."
   restore_title: Vraćanje Pro verzije
-  restore_body: "U aplikaciji otvori karticu Ti, zatim Pro i dodirni Vrati kupnju. Na Appleovim uređajima Pro radi i za sve u tvojoj grupi obiteljskog dijeljenja."
+  restore_body: "Na iPhoneu u aplikaciji otvori karticu Postavke, zatim Pro i dodirni Vrati kupnju. Na Macu ili iPadu nalazi se u Postavkama pod Pro. Pro radi i za sve u tvojoj grupi obiteljskog dijeljenja."
   form:
     kind: "O čemu se radi?"
     kind_question: Pitanje

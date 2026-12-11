@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Letöltés az App Store-ból
-  badge_alt_play: Szerezd meg a Google Play-en
-  platform: iPhone-ra, iPadre, Macre és Androidra
+  platform: "iPhone-ra, iPadre és Macre"
   language: Nyelv
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "kirakható puzzle, a 2x2-től az 5x5-ig" }
   - { value: "61", label: "nyelv" }
   - { value: "0", label: "reklám, fiók vagy előfizetés" }
+
+tour:
+  eyebrow: "Nézz körül"
+  title: "A kockád, színpadon."
+  intro: "Minden képernyő a kocka köré épül: forgasd az ujjaddal, nézd, ahogy fordul, és lásd pontosan, mi a következő lépés. Lapozz végig az appon."
+  label: "Képernyőképek a(z) {app} appról iPhone-on"
+  shots:
+    - { key: scan, title: "Szkennelés másodpercek alatt", body: "Mutasd meg neki az összes oldalt, és olvasás közben kitölt egy 3D-s kockát." }
+    - { key: player, title: "Lásd az összes forgatást", body: "3D-s lejátszó, amelyet forgathatsz, megállíthatsz és lépésenként végignézhetsz." }
+    - { key: guided, title: "Az első kirakás, együtt", body: "A saját kockád, apró lépésenként." }
+    - { key: paint, title: "Vagy koppintsd be a színeket", body: "Azok a matricák, amelyek csak egyféle színűek lehetnek, maguktól kitöltődnek." }
+    - { key: puzzles, title: "2x2-től 5x5-ig és tovább", body: "Pyraminx és Skewb is, mindegyik forgatható 3D-ben." }
+    - { key: lesson, title: "Érthető leckék", body: "Kezdő, CFOP, Roux és ZZ, mindig új állásokon gyakorolva." }
+    - { key: case, title: "Minden eset elmagyarázva", body: "Hogyan ismerd fel, mit csinál, és milyen más módon rakható ki." }
+    - { key: timer, title: "Igazi időmérő", body: "Inspekció, átlagok és egyéni csúcsok." }
+    - { key: stats, title: "Lásd a fejlődésed", body: "Sorozatok, grafikonok és célok." }
+    - { key: styles, title: "Hat kockastílus", body: "A klasszikus matricáktól a belülről világító kockáig." }
 
 scan:
   eyebrow: Szkennelés
@@ -76,6 +92,7 @@ solve:
   same_cube: "Mindkettő ugyanazt a valódi kockát rakja ki, amelyet így kevertünk össze:"
   player_title: Kézre szabott 3D lejátszó
   player:
+    - "Forgasd a kockát az ujjaddal, és dupla koppintásra visszasiklik a kiinduló helyzetébe"
     - "Lejátszás, szünet, lépésenkénti haladás és tekerés, a lassú végigvezetéstől a hatszoros sebességig"
     - "A forgatások minden sebességnél símák maradnak: a lassabb csak hosszabb szüneteket jelent a lépések között"
     - "Fogási segítség: melyik szín néz feléd, és melyik van felül"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: További puzzle-k
   title: Nem csak a 3x3.
-  intro: "Írj be egy keverést, válassz véletlenszerűt, vagy fesd ki a puzzle-t a tiédhez hasonlóra, aztán nézd, ahogy lépésről lépésre kirakódik. Minden puzzle-nek saját időmérője és menete van. A Pro része."
+  intro: "Válaszd ki a puzzle-t a Kirakás tetején. Írj be egy keverést, válassz véletlenszerűt, vagy fesd ki a puzzle-t a tiédhez hasonlóra, aztán nézd, ahogy lépésről lépésre kirakódik egy forgatható 3D-s puzzle-n. Minden puzzle-nek saját időmérője és menete van. A Pro része."
   items:
     - { key: "2", name: "2x2", body: "A lehető legrövidebb megoldás, soha nem több 11 lépésnél." }
-    - { key: "4", name: "4x4", body: "Nem a legrövidebb, de mindig helyes: először a sarkok, aztán a középpontok, végül az élek." }
-    - { key: "5", name: "5x5", body: "Ugyanaz a biztos kezű módszer, mint a 4x4-nél, bármilyen összekeveredett is." }
+    - { key: "4", name: "4x4", body: "Először a középpontok, aztán az élpárok, a többi pedig mint egy 3x3-on: kb. 85 lépés, és mindig helyes." }
+    - { key: "5", name: "5x5", body: "Ugyanaz a biztos kezű módszer, mint a 4x4-nél, kb. 125 lépésben, bármilyen összekeveredett is." }
     - { key: "pyraminx", name: "Pyraminx", body: "A lehető legrövidebb megoldás, a csúcsokkal együtt." }
     - { key: "skewb", name: "Skewb", body: "A lehető legrövidebb megoldás, soha nem több 11 lépésnél." }
 
 looks:
   eyebrow: Tedd a magadévá
   title: Kocka, amely úgy néz ki, ahogy kell.
-  intro: "Minden darab lekerekített élekkel és kiemelkedő matricákkal van modellezve, és minden forgatásnak van egy kis súlya. Válaszd ki a tetszőt. A Pro-val a matricák színeit is te állíthatod be."
+  intro: "Minden darab valódi 3D-s elem, lekerekített élekkel, lágy árnyékokkal és stúdióvilágítással, és minden forgatásnak van egy kis súlya. Válaszd ki a tetszőt. A Pro-val a matricák színeit is te választhatod ki zseléárnyalatok palettájáról."
   styles:
     - { key: studio, name: Stúdió, body: "Fekete műanyag és szatén matricák, mint egy klasszikus kockán" }
     - { key: speed, name: Matrica nélküli, body: "Lekerekített, élénk műanyag lapok, mint egy speedcube-on" }
     - { key: toon, name: Rajzfilm, body: "Merész, egyszínű lapok fényes csillogással" }
     - { key: gel, name: Zselé, body: "Zseléhez hasonló matricák a(z) {app} színeiben" }
+    - { key: led, name: "LED", body: "Belülről izzik, mint egy lámpa" }
+    - { key: wellLoved, name: "Agyonszeretett", body: "Kifakult, karcos és ötvenéves" }
+
+desktop:
+  eyebrow: "Mac és iPad"
+  title: "Nagy képernyőre is."
+  intro: "Macen vagy iPaden a(z) {app} nem egy felnagyított telefonos app. Úgy van elrendezve, mint a megszokott asztali appok, a kocka pedig a középpontban áll."
+  label: "A(z) {app} Macen, kocka kirakása közben"
+  ipad_label: "A(z) {app} iPaden, lecke közben"
+  items:
+    - { title: "Oldalsáv és részletek", body: "Kirakás, Tanulás, Edzés és Könyvtár az oldalsávon, a keverés, a megoldás és a bizonyítás pedig egy panelen a kocka mellett." }
+    - { title: "A billentyűzet az első", body: "Szkennelés, lejátszás, léptetés és másolás a menüsorból vagy billentyűparancsokkal. A szóköz lejátszik, a nyilak léptetnek." }
+    - { title: "Igazi Beállítások ablak", body: "Macen a Beállítások a ⌘, billentyűkkel nyílik, mint bármely Mac-appban: a kocka kinézete, színei, a megoldó és a Pro." }
+    - { title: "Vedd meg egyszer, használd mindenhol", body: "Egyetlen Pro-vásárlás működik iPhone-on, iPaden és Macen, és az egész családodnak." }
 
 pricing:
   eyebrow: Árak
@@ -202,13 +233,13 @@ faq:
     - q: "Mely okoskockákat támogatja?"
       a: "A(z) {app} a GAN (2–4. generáció), MoYu AI és MoYu32, QiYi, Giiker és GoCube okoskockákhoz készült. A támogatás béta: valódi kockákon még nem teszteltük, ezért ha a tiéd rosszul viselkedik, küldj visszajelzést az appból, és kijavítjuk."
     - q: "Min fut?"
-      a: "iOS 18 vagy újabb rendszerű iPhone-on és iPaden, macOS 15 vagy újabb rendszerű Macen, valamint Android-telefonokon és -táblagépeken. Az okoskockák és a további puzzle-k először iPhone-ra, iPadre és Macre érkeznek. Vedd meg a Pro-t egyszer az App Store-ban, és működik az iPhone-odon, iPaden és Macen is."
+      a: "iOS 18 vagy újabb rendszerű iPhone-on és iPaden, valamint macOS 15 vagy újabb rendszerű Macen. Macen és iPaden a nagy képernyőhöz igazodik, oldalsávval, menükkel és billentyűparancsokkal. Vedd meg a Pro-t egyszer az App Store-ban, és működik az iPhone-odon, iPaden és Macen is."
     - q: "Tanít is, vagy csak kirakja helyettem?"
       a: "Mindkettőt. A kirakás mód egy rövid utat mutat. A Rakjuk ki együtt lépésről lépésre végigvezet a saját kockádon. A tanfolyamok 3D-ben tanítják a Kezdő, CFOP, Roux és ZZ módszert, a Kockám ellenőrzése pedig megmondja, hol tartasz a saját kirakásodban."
 
 cta:
   title: Fogd a kezedbe a kockád.
-  body: "A(z) {app} ingyenes iPhone-on, iPaden, Macen és Androidon."
+  body: "A(z) {app} ingyenes iPhone-on, iPaden és Macen."
 
 footer:
   privacy: Adatvédelem
@@ -237,7 +268,7 @@ privacy:
     <h2>Összeomlási jelentések</h2>
     <p>Ha az app összeomlik, az összeomlás technikai részleteit tartalmazó jelentést küldünk a Sentrynek, hogy a hibát ki lehessen javítani. Nem tartalmaz személyes adatot.</p>
     <h2>Vásárlások</h2>
-    <p>A Pro-t az App Store-on vagy a Google Play-en keresztül veheted meg. A fejlesztő soha nem látja a fizetési adataidat.</p>
+    <p>A Pro-t az App Store-on keresztül veheted meg. A fejlesztő soha nem látja a fizetési adataidat.</p>
     <h2>Okoskockák</h2>
     <p>A Bluetooth csak arra szolgál, hogy az általad kiválasztott okoskockával kommunikáljon. Helyadatot nem gyűjtünk. Ha okoskocka-visszajelzést küldesz, az tartalmazza a kockád üzeneteit, hogy működésre bírhassuk.</p>
     <h2>Gyerekek</h2>
@@ -255,7 +286,7 @@ support:
     - "Az egyenletes fény a legjobb: kerüld, hogy egy erős lámpa tükröződjön a matricákon."
     - "Ha egy matrica rossz, koppints rá, és javítsd ki kirakás előtt."
   restore_title: A Pro visszaállítása
-  restore_body: "Az appban nyisd meg a Te lapot, majd a Pro-t, és koppints a Vásárlás visszaállítása gombra. Apple-eszközökön a Pro a Családi megosztási csoportod minden tagjának is működik."
+  restore_body: "iPhone-on nyisd meg az appban a Beállítások lapot, majd a Pro-t, és koppints a Vásárlás visszaállítása gombra. Macen vagy iPaden a Beállításokban, a Pro alatt találod. A Pro a Családi megosztási csoportod minden tagjának is működik."
   form:
     kind: "Miről van szó?"
     kind_question: Kérdés

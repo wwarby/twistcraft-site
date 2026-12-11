@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Descarcă din App Store
-  badge_alt_play: Disponibil pe Google Play
-  platform: Pentru iPhone, iPad, Mac și Android
+  platform: "Pentru iPhone, iPad și Mac"
   language: Limbă
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "puzzle-uri rezolvate, de la 2x2 la 5x5" }
   - { value: "61", label: "de limbi" }
   - { value: "0", label: "reclame, conturi sau abonamente" }
+
+tour:
+  eyebrow: "Aruncă o privire"
+  title: "Cubul tău, pe scenă."
+  intro: "Fiecare ecran e construit în jurul cubului: rotește-l cu degetul, privește-l cum se întoarce și vezi exact ce ai de făcut mai departe. Glisează prin aplicație."
+  label: "Capturi de ecran cu {app} pe iPhone"
+  shots:
+    - { key: scan, title: "Scanare în câteva secunde", body: "Arată-i fiecare față și un cub 3D se completează pe măsură ce citește." }
+    - { key: player, title: "Vezi fiecare rotire", body: "Un player 3D pe care îl poți roti, opri și parcurge pas cu pas." }
+    - { key: guided, title: "Prima rezolvare, împreună", body: "Propriul tău cub, câte un pas mic pe rând." }
+    - { key: paint, title: "Sau atinge culorile", body: "Autocolantele care pot avea o singură culoare se completează singure." }
+    - { key: puzzles, title: "De la 2x2 la 5x5 și nu numai", body: "Și Pyraminx, și Skewb, fiecare se poate roti în 3D." }
+    - { key: lesson, title: "Lecții pe înțelesul tuturor", body: "Beginner, CFOP, Roux și ZZ, exersate pe poziții mereu noi." }
+    - { key: case, title: "Fiecare caz explicat", body: "Cum îl recunoști, ce face și alte moduri de a-l rezolva." }
+    - { key: timer, title: "Un cronometru adevărat", body: "Inspecție, medii și recorduri personale." }
+    - { key: stats, title: "Vezi-ți progresul", body: "Serii, grafice și obiective." }
+    - { key: styles, title: "Șase aspecte de cub", body: "De la autocolante clasice la un cub luminat din interior." }
 
 scan:
   eyebrow: Scanare
@@ -74,6 +90,7 @@ solve:
   same_cube: "Amândouă rezolvă același cub real, amestecat cu:"
   player_title: Un player 3D făcut pentru mâini
   player:
+    - "Rotește cubul cu degetul și atinge de două ori ca să alunece lin înapoi la locul lui"
     - "Redare, pauză, pas și derulare: de la o parcurgere lentă până la de șase ori mai repede"
     - "Rotirile rămân fluide la orice viteză: mai încet înseamnă doar pauze mai lungi între mutări"
     - "Un ghid de ținere: ce culoare e spre tine și care e deasupra"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Mai multe puzzle-uri
   title: Nu doar 3x3.
-  intro: "Scrie un amestec, alege unul aleatoriu sau colorează puzzle-ul să arate ca al tău, apoi privește-l rezolvat mutare cu mutare. Fiecare puzzle are propriul cronometru și propria sesiune. Face parte din Pro."
+  intro: "Alege puzzle-ul din partea de sus a ecranului Rezolvare. Scrie un amestec, alege unul aleatoriu sau colorează-l să arate ca al tău, apoi privește-l rezolvat mutare cu mutare pe un puzzle 3D pe care îl poți roti. Fiecare puzzle are propriul cronometru și propria sesiune. Face parte din Pro."
   items:
     - { key: "2", name: "2x2", body: "Cea mai scurtă soluție posibilă, niciodată mai mult de 11 mutări." }
-    - { key: "4", name: "4x4", body: "Nu cea mai scurtă, dar mereu corectă: întâi colțurile, apoi centrele, apoi muchiile." }
-    - { key: "5", name: "5x5", body: "Același drum sigur ca la 4x4, oricât de amestecat ar fi." }
+    - { key: "4", name: "4x4", body: "Centrele, apoi perechile de muchii, apoi restul ca la 3x3: cam 85 de mutări și mereu corect." }
+    - { key: "5", name: "5x5", body: "Același drum sigur ca la 4x4, în cam 125 de mutări, oricât de amestecat ar fi." }
     - { key: "pyraminx", name: "Pyraminx", body: "Cea mai scurtă soluție posibilă, vârfurile incluse." }
     - { key: "skewb", name: "Skewb", body: "Cea mai scurtă soluție posibilă, niciodată mai mult de 11 mutări." }
 
 looks:
   eyebrow: Fă-l al tău
   title: Un cub care arată pe măsură.
-  intro: "Fiecare piesă e modelată cu muchii rotunjite și autocolante în relief, iar fiecare rotire are o anumită greutate. Alege aspectul care îți place. Cu Pro, poți seta și propriile culori ale autocolantelor."
+  intro: "Fiecare piesă e un bloc 3D adevărat, cu muchii rotunjite, umbre fine și lumină de studio, iar fiecare rotire are o anumită greutate. Alege aspectul care îți place. Cu Pro, alegi singur culorile autocolantelor dintr-o paletă de nuanțe de gel."
   styles:
     - { key: studio, name: Studio, body: "Plastic negru și autocolante satinate, ca un cub clasic" }
     - { key: speed, name: Fără autocolante, body: "Plăcuțe rotunjite din plastic viu, ca un cub de viteză" }
     - { key: toon, name: Desen animat, body: "Culori plate și îndrăznețe cu o strălucire lucioasă" }
     - { key: gel, name: Gel, body: "Autocolante ca jeleul în culorile {app}" }
+    - { key: led, name: "LED", body: "Strălucește din interior, ca o lampă" }
+    - { key: wellLoved, name: "Mult iubit", body: "Decolorat, zgâriat și vechi de cincizeci de ani" }
+
+desktop:
+  eyebrow: "Mac și iPad"
+  title: "Făcut și pentru ecranul mare."
+  intro: "Pe Mac sau iPad, {app} nu e o aplicație de telefon întinsă. E organizat ca aplicațiile desktop pe care le știi, cu cubul în centrul scenei."
+  label: "{app} pe un Mac, rezolvând un cub"
+  ipad_label: "{app} pe un iPad, predând o lecție"
+  items:
+    - { title: "Bară laterală și inspector", body: "Rezolvare, Învață, Antrenează și Bibliotecă într-o bară laterală, cu amestecul, soluția și dovada într-un inspector lângă cub." }
+    - { title: "Tastatura pe primul loc", body: "Scanează, redă, avansează pas cu pas și copiază din bara de meniuri sau cu scurtături. Bara de spațiu redă, săgețile avansează." }
+    - { title: "O fereastră de Configurări adevărată", body: "Pe Mac, Configurările se deschid cu ⌘, ca în orice aplicație Mac: aspectul cubului, culorile lui, solverul și Pro." }
+    - { title: "Cumperi o dată, folosești peste tot", body: "O singură achiziție Pro funcționează pe iPhone, iPad și Mac, și pentru toată familia." }
 
 pricing:
   eyebrow: Preț
@@ -200,13 +231,13 @@ faq:
     - q: "Ce cuburi inteligente sunt acceptate?"
       a: "{app} e făcut pentru cuburile inteligente GAN (generațiile 2–4), MoYu AI și MoYu32, QiYi, Giiker și GoCube. Suportul e în beta: nu a fost încă testat pe cuburi reale, deci dacă al tău se poartă ciudat, trimite feedback din aplicație și îl reparăm."
     - q: "Pe ce dispozitive rulează?"
-      a: "iPhone și iPad cu iOS 18 sau mai nou, Mac-uri cu macOS 15 sau mai nou, plus telefoane și tablete Android. Cuburile inteligente și celelalte puzzle-uri ajung întâi pe iPhone, iPad și Mac. Cumperi Pro o singură dată din App Store și funcționează pe iPhone, iPad și Mac."
+      a: "iPhone și iPad cu iOS 18 sau mai nou, și Mac-uri cu macOS 15 sau mai nou. Pe Mac sau iPad e organizat pentru ecranul mare, cu bară laterală, meniuri și scurtături de tastatură. Cumperi Pro o singură dată din App Store și funcționează pe iPhone, iPad și Mac."
     - q: "Mă învață sau doar îl rezolvă în locul meu?"
       a: "Ambele. Modul de rezolvare arată un drum scurt. «Rezolvă-l cu mine» te conduce pas cu pas pe propriul tău cub. Cursurile predau Beginner, CFOP, Roux și ZZ în 3D, iar «Verifică-mi cubul» îți spune unde ești în propria rezolvare."
 
 cta:
   title: Ia-ți cubul în mână.
-  body: "{app} e gratuit pe iPhone, iPad, Mac și Android."
+  body: "{app} e gratuit pe iPhone, iPad și Mac."
 
 footer:
   privacy: Confidențialitate
@@ -235,7 +266,7 @@ privacy:
     <h2>Rapoarte de blocare</h2>
     <p>Dacă aplicația se blochează, un raport cu detalii tehnice despre blocare este trimis către Sentry, pentru ca eroarea să poată fi reparată. Nu conține informații personale.</p>
     <h2>Achiziții</h2>
-    <p>Pro se cumpără prin App Store sau Google Play. Dezvoltatorul nu vede niciodată datele tale de plată.</p>
+    <p>Pro se cumpără prin App Store. Dezvoltatorul nu vede niciodată datele tale de plată.</p>
     <h2>Cuburi inteligente</h2>
     <p>Bluetooth este folosit doar pentru a comunica cu un cub inteligent pe care alegi să îl conectezi. Nu se colectează locația. Dacă trimiți feedback despre un cub inteligent, acesta include mesajele trimise de cubul tău, ca să putem face să funcționeze.</p>
     <h2>Copii</h2>
@@ -253,7 +284,7 @@ support:
     - "Lumina uniformă merge cel mai bine: evită o lampă puternică ce se reflectă în autocolante."
     - "Dacă un autocolant e greșit, atinge-l pentru a-l schimba înainte de rezolvare."
   restore_title: Restabilirea Pro
-  restore_body: "În aplicație, deschide fila «Tu», apoi Pro și atinge «Restabilește achiziția». Pe dispozitivele Apple, Pro funcționează și pentru toți cei din grupul tău de Partajare în familie."
+  restore_body: "Pe iPhone, deschide fila «Configurări» din aplicație, apoi Pro și atinge «Restabilește achiziția». Pe Mac sau iPad, o găsești în Configurări, la Pro. Pro funcționează și pentru toți cei din grupul tău de Partajare în familie."
   form:
     kind: "Despre ce e vorba?"
     kind_question: Întrebare

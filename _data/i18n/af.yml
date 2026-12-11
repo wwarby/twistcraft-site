@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Laai af in die App Store
-  badge_alt_play: Kry dit op Google Play
-  platform: Vir iPhone, iPad, Mac en Android
+  platform: "Vir iPhone, iPad en Mac"
   language: Taal
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "legkaarte opgelos, van 2x2 tot 5x5" }
   - { value: "61", label: "tale" }
   - { value: "0", label: "advertensies, rekeninge of intekeninge" }
+
+tour:
+  eyebrow: "Kyk gerus"
+  title: "Jou kubus op die verhoog."
+  intro: "Elke skerm is om die kubus gebou: draai dit met 'n vinger, kyk hoe dit draai, en sien presies wat om volgende te doen. Swiep deur die app."
+  label: "Skermkiekies van {app} op iPhone"
+  shots:
+    - { key: scan, title: "Skandeer in sekondes", body: "Wys dit elke kant en dit vul 'n 3D-kubus in terwyl dit lees." }
+    - { key: player, title: "Sien elke draai", body: "'n 3D-speler wat jy kan draai, onderbreek en stap vir stap deurgaan." }
+    - { key: guided, title: "Eerste oplossing, saam", body: "Jou eie kubus, een klein stappie op 'n slag." }
+    - { key: paint, title: "Of tik die kleure in", body: "Plakkers wat net een kleur kan wees, vul hulself in." }
+    - { key: puzzles, title: "2x2 tot 5x5 en meer", body: "Ook Pyraminx en Skewb, elkeen draaibaar in 3D." }
+    - { key: lesson, title: "Lesse in gewone taal", body: "Beginner, CFOP, Roux en ZZ, geoefen op telkens nuwe posisies." }
+    - { key: case, title: "Elke geval verduidelik", body: "Hoe om dit raak te sien, wat dit doen en ander maniere om dit op te los." }
+    - { key: timer, title: "'n Regte tydtaker", body: "Inspeksie, gemiddeldes en persoonlike bestes." }
+    - { key: stats, title: "Sien hoe jy verbeter", body: "Reekse, grafieke en doelwitte." }
+    - { key: styles, title: "Ses kubusvoorkomste", body: "Van klassieke plakkers tot 'n kubus wat van binne af gloei." }
 
 scan:
   eyebrow: Skandeer
@@ -76,6 +92,7 @@ solve:
   same_cube: "Albei los dieselfde regte kubus op, geskommel met:"
   player_title: "'n 3D-speler gemaak vir hande"
   player:
+    - "Draai die kubus met 'n vinger, en dubbeltik om dit terug huis toe te laat gly"
     - "Speel, onderbreek, gaan stap vir stap en skuif, van 'n stadige deurloop tot ses keer vinniger"
     - "Draaie bly glad teen elke spoed: stadiger beteken bloot langer pouses tussen draaie"
     - "'n Vashou-gids: watter kleur na jou kyk en watter bo is"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Meer legkaarte
   title: Nie net die 3x3 nie.
-  intro: "Tik 'n skommeling in, kies 'n ewekansige een of verf die legkaart om soos joune te lyk, en kyk dan hoe dit draai vir draai opgelos word. Elke legkaart het sy eie tydtaker en sessie. Deel van Pro."
+  intro: "Kies die legkaart bo-aan Los op. Tik 'n skommeling in, kies 'n ewekansige een of verf dit om soos joune te lyk, en kyk dan hoe dit draai vir draai opgelos word op 'n 3D-legkaart wat jy kan draai. Elke legkaart het sy eie tydtaker en sessie. Deel van Pro."
   items:
     - { key: "2", name: "2x2", body: "Die kortste moontlike oplossing, nooit meer as 11 draaie nie." }
-    - { key: "4", name: "4x4", body: "Nie die kortste nie, maar altyd reg: hoeke eerste, dan middelpunte, dan die rande." }
-    - { key: "5", name: "5x5", body: "Dieselfde seker manier as die 4x4, hoe deurmekaar dit ook al is." }
+    - { key: "4", name: "4x4", body: "Middelpunte eerste, dan randpare, dan die res soos 'n 3x3: sowat 85 draaie, en altyd reg." }
+    - { key: "5", name: "5x5", body: "Dieselfde seker manier as die 4x4, in sowat 125 draaie, hoe deurmekaar dit ook al is." }
     - { key: "pyraminx", name: "Pyraminx", body: "Die kortste moontlike oplossing, punte en al." }
     - { key: "skewb", name: "Skewb", body: "Die kortste moontlike oplossing, nooit meer as 11 draaie nie." }
 
 looks:
   eyebrow: Maak dit joune
   title: "'n Kubus wat die rol speel."
-  intro: "Elke stuk is gemodelleer met geronde rande en verhewe plakkers, en elke draai het 'n bietjie gewig. Kies die voorkoms wat jy hou. Met Pro kan jy ook jou eie plakkerkleure stel."
+  intro: "Elke stuk is 'n regte 3D-blok met geronde rande, sagte skaduwees en ateljeebeligting, en elke draai het 'n bietjie gewig. Kies die voorkoms wat jy hou. Met Pro kies jy jou eie plakkerkleure uit 'n palet van jelskakerings."
   styles:
     - { key: studio, name: Ateljee, body: "Swart plastiek en satynplakkers, soos 'n klassieke kubus" }
     - { key: speed, name: Sonder plakkers, body: "Geronde teëls van helder plastiek, soos 'n spoedkubus" }
     - { key: toon, name: Spotprent, body: "Helder plat kleure met 'n blink glans" }
     - { key: gel, name: Jel, body: "Jellieagtige plakkers in {app}-kleure" }
+    - { key: led, name: "LED", body: "Gloei van binne, soos 'n lamp" }
+    - { key: wellLoved, name: "Gekoester", body: "Verbleik, gekrap en vyftig jaar oud" }
+
+desktop:
+  eyebrow: "Mac en iPad"
+  title: "Ook vir die groot skerm gemaak."
+  intro: "Op 'n Mac of iPad is {app} nie 'n uitgerekte foonapp nie. Dit is uitgelê soos die rekenaarapps wat jy ken, met die kubus as middelpunt."
+  label: "{app} op 'n Mac wat 'n kubus oplos"
+  ipad_label: "{app} op 'n iPad wat 'n les gee"
+  items:
+    - { title: "Kantbalk en inspekteur", body: "Los op, Leer, Oefen en Biblioteek in 'n kantbalk, met die skommeling, oplossing en bewys in 'n inspekteur langs die kubus." }
+    - { title: "Sleutelbord eerste", body: "Skandeer, speel, stap en kopieer vanaf die kieslysbalk of met kortpaaie. Die spasiebalk speel, die pyltjies stap." }
+    - { title: "'n Regte Instellings-venster", body: "Op 'n Mac maak Instellings oop met ⌘, soos in enige Mac-app: jou kubus se voorkoms, sy kleure, die oplosser en Pro." }
+    - { title: "Koop een keer, gebruik oral", body: "Een Pro-aankoop werk op jou iPhone, iPad en Mac, en vir jou hele gesin." }
 
 pricing:
   eyebrow: Prys
@@ -202,13 +233,13 @@ faq:
     - q: "Watter slim kubusse word ondersteun?"
       a: "{app} is gebou vir GAN- (gen 2 tot 4), MoYu AI-, MoYu32-, QiYi-, Giiker- en GoCube-slimkubusse. Ondersteuning is in beta: dit is nog nie op regte kubusse getoets nie, so as joune hom sleg gedra, stuur terugvoer uit die app en ons sal dit regmaak."
     - q: "Op watter toestelle werk dit?"
-      a: "iPhone en iPad met iOS 18 of nuwer, Macs met macOS 15 of nuwer, en Android-foons en -tablette. Slim kubusse en die ander legkaarte kom eers op iPhone, iPad en Mac. Koop Pro een keer in die App Store en dit werk op jou iPhone, iPad en Mac."
+      a: "iPhone en iPad met iOS 18 of nuwer, en Macs met macOS 15 of nuwer. Op 'n Mac of iPad is dit vir die groot skerm uitgelê, met 'n kantbalk, kieslyste en sleutelbordkortpaaie. Koop Pro een keer in die App Store en dit werk op jou iPhone, iPad en Mac."
     - q: "Leer dit my, of los dit net vir my op?"
       a: "Albei. Los-op-modus wys 'n kort pad. Los dit saam met my op lei jou stap vir stap deur jou eie kubus. Die kursusse leer jou Beginner, CFOP, Roux en ZZ in 3D, en Kontroleer my kubus sê vir jou waar jy in jou eie oplossing is."
 
 cta:
   title: Tel jou kubus op.
-  body: "{app} is gratis op iPhone, iPad, Mac en Android."
+  body: "{app} is gratis op iPhone, iPad en Mac."
 
 footer:
   privacy: Privaatheid
@@ -237,7 +268,7 @@ privacy:
     <h2>Ineenstortingsverslae</h2>
     <p>As die app ineenstort, word 'n verslag met tegniese besonderhede van die ineenstorting na Sentry gestuur sodat die fout reggemaak kan word. Dit bevat geen persoonlike inligting nie.</p>
     <h2>Aankope</h2>
-    <p>Pro word deur die App Store of Google Play gekoop. Die ontwikkelaar sien nooit jou betaalbesonderhede nie.</p>
+    <p>Pro word deur die App Store gekoop. Die ontwikkelaar sien nooit jou betaalbesonderhede nie.</p>
     <h2>Slim kubusse</h2>
     <p>Bluetooth word net gebruik om met 'n slimkubus te praat wat jy kies om te koppel. Geen ligging word versamel nie. As jy slimkubus-terugvoer stuur, sluit dit die boodskappe in wat jou kubus gestuur het, sodat ons dit kan laat werk.</p>
     <h2>Kinders</h2>
@@ -255,7 +286,7 @@ support:
     - "Egalige lig werk die beste: vermy 'n helder lamp wat van die plakkers weerkaats."
     - "As 'n plakker verkeerd is, tik daarop om dit te verander voor jy oplos."
   restore_title: Herstel Pro
-  restore_body: "Maak in die app die Jy-oortjie oop, dan Pro, en tik Herstel aankoop. Op Apple-toestelle werk Pro ook vir almal in jou Gesinsdeling-groep."
+  restore_body: "Op iPhone, maak die Instellings-oortjie in die app oop, dan Pro, en tik Herstel aankoop. Op 'n Mac of iPad is dit in Instellings onder Pro. Pro werk ook vir almal in jou Gesinsdeling-groep."
   form:
     kind: "Waaroor gaan dit?"
     kind_question: Vraag

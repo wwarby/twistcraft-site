@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Descárgala en el App Store
-  badge_alt_play: Disponible en Google Play
-  platform: Para iPhone, iPad, Mac y Android
+  platform: "Para iPhone, iPad y Mac"
   language: Idioma
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "rompecabezas resueltos, del 2x2 al 5x5" }
   - { value: "61", label: "idiomas" }
   - { value: "0", label: "anuncios, cuentas ni suscripciones" }
+
+tour:
+  eyebrow: "Échale un vistazo"
+  title: "Tu cubo, en el escenario."
+  intro: "Cada pantalla gira en torno al cubo: hazlo girar con un dedo, míralo moverse y ve exactamente qué hacer después. Desliza para recorrer la app."
+  label: "Capturas de pantalla de {app} en iPhone"
+  shots:
+    - { key: scan, title: "Escanea en segundos", body: "Muéstrale cada cara y va completando un cubo en 3D mientras lee." }
+    - { key: player, title: "Mira cada giro", body: "Un reproductor 3D que puedes girar, pausar y recorrer paso a paso." }
+    - { key: guided, title: "Tu primera resolución, juntos", body: "Tu propio cubo, un pequeño paso cada vez." }
+    - { key: paint, title: "O toca los colores", body: "Las calcomanías que solo pueden ser de un color se rellenan solas." }
+    - { key: puzzles, title: "Del 2x2 al 5x5 y más", body: "También Pyraminx y Skewb, cada uno para girar en 3D." }
+    - { key: lesson, title: "Lecciones claras y sencillas", body: "Principiante, CFOP, Roux y ZZ, practicados con posiciones siempre nuevas." }
+    - { key: case, title: "Cada caso explicado", body: "Cómo reconocerlo, qué hace y otras formas de resolverlo." }
+    - { key: timer, title: "Un cronómetro de verdad", body: "Inspección, promedios y mejores marcas personales." }
+    - { key: stats, title: "Mira cómo mejoras", body: "Rachas, gráficos y objetivos." }
+    - { key: styles, title: "Seis aspectos de cubo", body: "De las calcomanías clásicas a un cubo iluminado por dentro." }
 
 scan:
   eyebrow: Escanear
@@ -76,6 +92,7 @@ solve:
   same_cube: "Ambas resuelven el mismo cubo real, mezclado con:"
   player_title: Un reproductor 3D pensado para las manos
   player:
+    - "Gira el cubo con un dedo y toca dos veces para que vuelva deslizándose a su sitio"
     - "Reproduce, pausa, avanza paso a paso y desplázate, desde un paseo lento hasta seis veces más rápido"
     - "Los giros se ven fluidos a cualquier velocidad: más lento solo significa pausas más largas entre movimientos"
     - "Una guía de agarre: qué color tienes de frente y cuál está arriba"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Más rompecabezas
   title: No solo el 3x3.
-  intro: "Escribe una mezcla, elige una al azar o pinta el rompecabezas para que se parezca al tuyo y míralo resolverse movimiento a movimiento. Cada rompecabezas tiene su propio cronómetro y su propia sesión. Incluido en Pro."
+  intro: "Elige el rompecabezas en la parte superior de Resolver. Escribe una mezcla, elige una al azar o píntalo para que se parezca al tuyo, y míralo resolverse movimiento a movimiento en un rompecabezas 3D que puedes girar. Cada rompecabezas tiene su propio cronómetro y su propia sesión. Incluido en Pro."
   items:
     - { key: "2", name: "2x2", body: "La solución más corta posible, nunca más de 11 movimientos." }
-    - { key: "4", name: "4x4", body: "No la más corta, pero siempre correcta: primero las esquinas, luego los centros y luego las aristas." }
-    - { key: "5", name: "5x5", body: "El mismo método seguro que el 4x4, por revuelto que esté." }
+    - { key: "4", name: "4x4", body: "Primero los centros, luego las parejas de aristas y el resto como un 3x3: unos 85 movimientos, y siempre correcto." }
+    - { key: "5", name: "5x5", body: "El mismo método seguro que el 4x4, en unos 125 movimientos, por revuelto que esté." }
     - { key: "pyraminx", name: "Pyraminx", body: "La solución más corta posible, con puntas y todo." }
     - { key: "skewb", name: "Skewb", body: "La solución más corta posible, nunca más de 11 movimientos." }
 
 looks:
   eyebrow: Hazlo tuyo
   title: Un cubo con buena pinta.
-  intro: "Cada pieza está modelada con aristas redondeadas y calcomanías en relieve, y cada giro tiene algo de peso. Elige el aspecto que más te guste. Con Pro, define también tus propios colores de calcomanía."
+  intro: "Cada pieza es un auténtico bloque 3D, con aristas redondeadas, sombras suaves e iluminación de estudio, y cada giro tiene algo de peso. Elige el aspecto que más te guste. Con Pro, elige tus propios colores de calcomanía en una paleta de tonos gel."
   styles:
     - { key: studio, name: Estudio, body: "Plástico negro y calcomanías satinadas, como un cubo clásico" }
     - { key: speed, name: Sin calcomanías, body: "Piezas redondeadas de plástico vivo, como un cubo de velocidad" }
     - { key: toon, name: Cómic, body: "Colores planos y atrevidos con un brillo lustroso" }
     - { key: gel, name: Gel, body: "Calcomanías de gelatina en los colores de {app}" }
+    - { key: led, name: "LED", body: "Brilla desde adentro, como una lámpara" }
+    - { key: wellLoved, name: "Muy querido", body: "Descolorido, rayado y con cincuenta años" }
+
+desktop:
+  eyebrow: "Mac y iPad"
+  title: "Hecho también para la pantalla grande."
+  intro: "En una Mac o un iPad, {app} no es una app de celular estirada. Está organizada como las apps de escritorio que ya conoces, con el cubo como protagonista."
+  label: "{app} en una Mac, resolviendo un cubo"
+  ipad_label: "{app} en un iPad, enseñando una lección"
+  items:
+    - { title: "Barra lateral e inspector", body: "Resolver, Aprender, Entrenar y Biblioteca en una barra lateral, con la mezcla, la solución y la prueba en un inspector junto al cubo." }
+    - { title: "Pensado para el teclado", body: "Escanea, reproduce, avanza paso a paso y copia desde la barra de menús o con atajos. La barra espaciadora reproduce y las flechas avanzan." }
+    - { title: "Una ventana de Configuración de verdad", body: "En una Mac, la Configuración se abre con ⌘, como en cualquier app de Mac: el aspecto de tu cubo, sus colores, el solucionador y Pro." }
+    - { title: "Compra una vez, úsalo en todas partes", body: "Una sola compra de Pro sirve en tu iPhone, iPad y Mac, y para toda tu familia." }
 
 pricing:
   eyebrow: Precio
@@ -202,13 +233,13 @@ faq:
     - q: "¿Qué cubos inteligentes son compatibles?"
       a: "{app} está hecha para los cubos inteligentes GAN (gen 2-4), MoYu AI y MoYu32, QiYi, Giiker y GoCube. La compatibilidad está en beta: aún no se ha probado con cubos reales, así que si el tuyo falla, envía comentarios desde la app y lo arreglaremos."
     - q: "¿En qué dispositivos funciona?"
-      a: "iPhone y iPad con iOS 18 o posterior, Mac con macOS 15 o posterior, y celulares y tabletas Android. Los cubos inteligentes y los demás rompecabezas llegan primero a iPhone, iPad y Mac. Compra Pro una vez en el App Store y funciona en tu iPhone, iPad y Mac."
+      a: "iPhone y iPad con iOS 18 o posterior, y Mac con macOS 15 o posterior. En una Mac o un iPad está pensada para la pantalla grande, con barra lateral, menús y atajos de teclado. Compra Pro una vez en el App Store y funciona en tu iPhone, iPad y Mac."
     - q: "¿Me enseña o solo lo resuelve por mí?"
       a: "Las dos cosas. El modo Resolver muestra un camino corto. Resuélvelo conmigo te guía paso a paso con tu propio cubo. Los cursos enseñan Principiantes, CFOP, Roux y ZZ en 3D, y Revisar mi cubo te dice en qué punto estás de tu propia resolución."
 
 cta:
   title: Toma tu cubo.
-  body: "{app} es gratis en iPhone, iPad, Mac y Android."
+  body: "{app} es gratis en iPhone, iPad y Mac."
 
 footer:
   privacy: Privacidad
@@ -237,7 +268,7 @@ privacy:
     <h2>Informes de fallos</h2>
     <p>Si la app falla, se envía a Sentry un informe con los detalles técnicos del fallo para poder corregir el error. No contiene información personal.</p>
     <h2>Compras</h2>
-    <p>Pro se compra a través del App Store o Google Play. El desarrollador nunca ve tus datos de pago.</p>
+    <p>Pro se compra a través del App Store. El desarrollador nunca ve tus datos de pago.</p>
     <h2>Cubos inteligentes</h2>
     <p>El Bluetooth se usa solo para hablar con un cubo inteligente que decidas conectar. No se recoge la ubicación. Si envías comentarios sobre un cubo inteligente, incluyen los mensajes que envió tu cubo, para que podamos hacerlo funcionar.</p>
     <h2>Menores</h2>
@@ -255,7 +286,7 @@ support:
     - "La luz uniforme funciona mejor: evita que una lámpara potente se refleje en las calcomanías."
     - "Si una calcomanía está mal, tócala para cambiarla antes de resolver."
   restore_title: Restaurar Pro
-  restore_body: "En la app, abre la pestaña Tú, luego Pro, y toca Restaurar compra. En los dispositivos Apple, Pro también funciona para todos los de tu grupo de Compartir en familia."
+  restore_body: "En el iPhone, abre la pestaña Configuración de la app, luego Pro, y toca Restaurar compra. En una Mac o un iPad, está en Configuración, dentro de Pro. Pro también funciona para todos los de tu grupo de Compartir en familia."
   form:
     kind: "¿De qué se trata?"
     kind_question: Pregunta

@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Prenesite iz trgovine App Store
-  badge_alt_play: Prenesite iz Googla Play
-  platform: Za iPhone, iPad, Mac in Android
+  platform: "Za iPhone, iPad in Mac"
   language: Jezik
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "ugank za reševanje, od 2x2 do 5x5" }
   - { value: "61", label: "jezikov" }
   - { value: "0", label: "oglasov, računov ali naročnin" }
+
+tour:
+  eyebrow: "Poglejte si"
+  title: "Vaša kocka na odru."
+  intro: "Vsak zaslon je zgrajen okoli kocke: zavrtite jo s prstom, glejte, kako se suče, in vedno natanko vedite, kaj sledi. Preletite aplikacijo."
+  label: "Posnetki zaslona {app} na iPhonu"
+  shots:
+    - { key: scan, title: "Skeniranje v sekundah", body: "Pokažite ji vsako ploskev in 3D kocka se sproti napolni z barvami." }
+    - { key: player, title: "Vsak vrtljaj na očeh", body: "3D predvajalnik, ki ga lahko vrtite, ustavite in greste skozi korak za korakom." }
+    - { key: guided, title: "Prva rešitev, skupaj", body: "Vaša lastna kocka, en majhen korak naenkrat." }
+    - { key: paint, title: "Ali pa barve vnesite s tapom", body: "Nalepke, ki so lahko le ene barve, se izpolnijo same." }
+    - { key: puzzles, title: "Od 2x2 do 5x5 in še več", body: "Tudi Pyraminx in Skewb, vsako lahko vrtite v 3D." }
+    - { key: lesson, title: "Lekcije po domače", body: "Beginner, CFOP, Roux in ZZ, vadba na vedno novih položajih." }
+    - { key: case, title: "Vsak primer pojasnjen", body: "Kako ga prepoznati, kaj naredi in kako ga še lahko rešite." }
+    - { key: timer, title: "Prava štoparica", body: "Inšpekcija, povprečja in osebni rekordi." }
+    - { key: stats, title: "Glejte, kako napredujete", body: "Nizi, grafi in cilji." }
+    - { key: styles, title: "Šest videzov kocke", body: "Od klasičnih nalepk do kocke, ki sveti od znotraj." }
 
 scan:
   eyebrow: Skeniranje
@@ -76,6 +92,7 @@ solve:
   same_cube: "Obe rešujeta isto pravo kocko, premešano z:"
   player_title: 3D predvajalnik, narejen za roke
   player:
+    - "Zavrtite kocko s prstom, z dvojnim tapom pa jo pošljite gladko domov"
     - "Predvajanje, premor, korak in drsenje, od počasnega vodenja do šestkrat hitreje"
     - "Vrtljaji ostanejo gladki pri vsaki hitrosti: počasneje pomeni le daljše premore med potezami"
     - "Vodič za držanje: katera barva je obrnjena k vam in katera je zgoraj"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Več ugank
   title: Ne samo kocka 3x3.
-  intro: "Vnesite premešanje, izberite naključno ali pobarvajte uganko, da bo videti kot vaša, nato jo poglejte rešeno potezo za potezo. Vsaka uganka ima svojo štoparico in svoj niz. Del paketa Pro."
+  intro: "Uganko izberite na vrhu Reševanja. Vnesite premešanje, izberite naključno ali pobarvajte uganko, da bo videti kot vaša, nato jo poglejte rešeno potezo za potezo na 3D uganki, ki jo lahko vrtite. Vsaka uganka ima svojo štoparico in svoj niz. Del paketa Pro."
   items:
     - { key: "2", name: "2x2", body: "Najkrajša možna rešitev, nikoli več kot 11 potez." }
-    - { key: "4", name: "4x4", body: "Ne najkrajša, a vedno prava: najprej vogali, nato središča, nazadnje robovi." }
-    - { key: "5", name: "5x5", body: "Enako zanesljiv postopek kot pri 4x4, ne glede na to, kako je premešana." }
+    - { key: "4", name: "4x4", body: "Najprej središča, nato pari robov, preostanek pa kot 3x3: približno 85 potez in vedno pravilno." }
+    - { key: "5", name: "5x5", body: "Enako zanesljivo kot 4x4, v približno 125 potezah, ne glede na to, kako je premešana." }
     - { key: "pyraminx", name: "Pyraminx", body: "Najkrajša možna rešitev, vključno s konicami." }
     - { key: "skewb", name: "Skewb", body: "Najkrajša možna rešitev, nikoli več kot 11 potez." }
 
 looks:
   eyebrow: Naredite jo svojo
   title: Kocka, ki je videti odlično.
-  intro: "Vsak kos je izdelan z zaobljenimi robovi in dvignjenimi nalepkami, vsak vrtljaj pa ima svojo težo. Izberite videz, ki vam je všeč. S Pro nastavite tudi lastne barve nalepk."
+  intro: "Vsak kos je pravi 3D blok z zaobljenimi robovi, mehkimi sencami in studijsko osvetlitvijo, vsak vrtljaj pa ima nekaj teže. Izberite videz, ki vam je všeč. S Pro izberete svoje barve nalepk iz palete gelnih odtenkov."
   styles:
     - { key: studio, name: Studio, body: "Črna plastika in satenaste nalepke kot pri klasični kocki" }
     - { key: speed, name: Brez nalepk, body: "Zaobljene ploščice živahne plastike kot pri hitrostni kocki" }
     - { key: toon, name: Risanka, body: "Krepke ploske barve z bleščečim sijajem" }
     - { key: gel, name: Gel, body: "Želejaste nalepke v barvah {app}" }
+    - { key: led, name: "LED", body: "Sveti od znotraj, kot svetilka" }
+    - { key: wellLoved, name: "Dobro uporabljena", body: "Zbledela, opraskana in stara petdeset let" }
+
+desktop:
+  eyebrow: "Mac in iPad"
+  title: "Narejena tudi za velik zaslon."
+  intro: "Na Macu ali iPadu {app} ni raztegnjena aplikacija za telefon. Urejena je kot namizne aplikacije, ki jih poznate, kocka pa je v središču odra."
+  label: "{app} na Macu rešuje kocko"
+  ipad_label: "{app} na iPadu poučuje lekcijo"
+  items:
+    - { title: "Stranska vrstica in inšpektor", body: "Reševanje, Učenje, Vadba in Knjižnica v stranski vrstici, premešanje, rešitev in dokaz pa v inšpektorju ob kocki." }
+    - { title: "Najprej tipkovnica", body: "Skenirajte, predvajajte, korakajte in kopirajte iz menijske vrstice ali z bližnjicami. Preslednica predvaja, puščice korakajo." }
+    - { title: "Pravo okno z nastavitvami", body: "Na Macu se Nastavitve odprejo s ⌘, kot v vsaki aplikaciji za Mac: videz kocke, njene barve, reševalnik in Pro." }
+    - { title: "Kupite enkrat, uporabljajte povsod", body: "En nakup Pro deluje na iPhonu, iPadu in Macu, pa še za vso vašo družino." }
 
 pricing:
   eyebrow: Cene
@@ -202,13 +233,13 @@ faq:
     - q: "Katere pametne kocke so podprte?"
       a: "{app} je narejena za pametne kocke GAN (gen 2 do 4), MoYu AI in MoYu32, QiYi, Giiker in GoCube. Podpora je v beta različici: še ni preizkušena na pravih kockah, zato nam, če se vaša čudno obnaša, pošljite povratne informacije iz aplikacije in bomo popravili."
     - q: "Na katerih napravah deluje?"
-      a: "Na iPhonu in iPadu z iOS 18 ali novejšim, na Macih z macOS 15 ali novejšim ter na telefonih in tablicah z Androidom. Pametne kocke in druge uganke pridejo najprej na iPhone, iPad in Mac. Pro kupite enkrat v App Store in deluje na iPhonu, iPadu in Macu."
+      a: "iPhone in iPad z iOS 18 ali novejšim ter Maci z macOS 15 ali novejšim. Na Macu ali iPadu je urejena za velik zaslon, s stransko vrstico, meniji in bližnjicami na tipkovnici. Pro kupite enkrat v App Storu in deluje na iPhonu, iPadu in Macu."
     - q: "Me uči ali jo samo reši namesto mene?"
       a: "Oboje. Način reševanja pokaže kratko pot. Sestaviva skupaj vas korak za korakom vodi skozi vašo kocko. Tečaji učijo Beginner, CFOP, Roux in ZZ v 3D, Preveri mojo kocko pa vam pove, kje ste pri svojem sestavljanju."
 
 cta:
   title: Vzemite kocko v roke.
-  body: "{app} je brezplačna na iPhonu, iPadu, Macu in Androidu."
+  body: "{app} je brezplačna za iPhone, iPad in Mac."
 
 footer:
   privacy: Zasebnost
@@ -237,7 +268,7 @@ privacy:
     <h2>Poročila o zrušitvah</h2>
     <p>Če se aplikacija zruši, se storitvi Sentry pošlje poročilo s tehničnimi podrobnostmi zrušitve, da je mogoče napako odpraviti. Ne vsebuje nobenih osebnih podatkov.</p>
     <h2>Nakupi</h2>
-    <p>Pro kupite prek trgovine App Store ali Google Play. Razvijalec nikoli ne vidi vaših plačilnih podatkov.</p>
+    <p>Pro se kupi prek App Stora. Razvijalec nikoli ne vidi vaših plačilnih podatkov.</p>
     <h2>Pametne kocke</h2>
     <p>Bluetooth se uporablja samo za povezavo s pametno kocko, ki jo izberete. Lokacija se ne zbira. Če pošljete povratne informacije o pametni kocki, vsebujejo sporočila, ki jih je poslala vaša kocka, da jo lahko spravimo do delovanja.</p>
     <h2>Otroci</h2>
@@ -255,7 +286,7 @@ support:
     - "Najbolje deluje enakomerna svetloba: izogibajte se močni svetilki, ki se odbija od nalepk."
     - "Če je nalepka napačna, jo pred reševanjem tapnite in spremenite."
   restore_title: Obnovitev paketa Pro
-  restore_body: "V aplikaciji odprite zavihek Vi, nato Pro in tapnite Obnovi nakup. Na napravah Apple Pro deluje tudi za vse v vaši skupini družinskega deljenja."
+  restore_body: "Na iPhonu v aplikaciji odprite zavihek Nastavitve, nato Pro in tapnite Obnovi nakup. Na Macu ali iPadu je to v Nastavitvah pod Pro. Pro deluje tudi za vse v vaši skupini družinskega deljenja."
   form:
     kind: "Za kaj gre?"
     kind_question: Vprašanje

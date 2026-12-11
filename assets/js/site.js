@@ -24,7 +24,7 @@
   });
 
   if ('IntersectionObserver' in window) {
-    var revealables = document.querySelectorAll('.section__head, .step, .viewfinder, .solution, .player, .learn, .extra, .feature, .timer, .plan, .qa');
+    var revealables = document.querySelectorAll('.section__head, .step, .viewfinder, .solution, .player, .learn, .extra, .feature, .timer, .plan, .qa, .look, .puzzle, .desktop figure');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }

@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: App Store'dan indirin
-  badge_alt_play: Google Play'den edinin
-  platform: iPhone, iPad, Mac ve Android için
+  platform: "iPhone, iPad ve Mac için"
   language: Dil
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "bulmaca çözülür, 2x2'den 5x5'e" }
   - { value: "61", label: "dil" }
   - { value: "0", label: "reklam, hesap ya da abonelik" }
+
+tour:
+  eyebrow: "Bir göz atın"
+  title: "Küpünüz sahnede."
+  intro: "Her ekran küpün etrafında kurulu: parmağınızla döndürün, dönüşünü izleyin ve sırada ne olduğunu tam olarak görün. Uygulamada gezinmek için kaydırın."
+  label: "iPhone'da {app} ekran görüntüleri"
+  shots:
+    - { key: scan, title: "Saniyeler içinde tarayın", body: "Her yüzü gösterin, okudukça 3D bir küp dolsun." }
+    - { key: player, title: "Her hamleyi izleyin", body: "Döndürebileceğiniz, duraklatabileceğiniz ve adım adım ilerletebileceğiniz bir 3D oynatıcı." }
+    - { key: guided, title: "İlk çözüm, birlikte", body: "Kendi küpünüz, her seferinde küçük bir adım." }
+    - { key: paint, title: "Ya da renklere dokunun", body: "Tek bir renk olabilecek çıkartmalar kendiliğinden dolar." }
+    - { key: puzzles, title: "2x2'den 5x5'e ve fazlası", body: "Pyraminx ve Skewb de var, hepsi 3D olarak döndürülebilir." }
+    - { key: lesson, title: "Anlaşılır dille dersler", body: "Başlangıç, CFOP, Roux ve ZZ, hep yeni pozisyonlarda pratikle." }
+    - { key: case, title: "Her durum açıklamalı", body: "Nasıl tanınır, ne yapar ve başka nasıl çözülür." }
+    - { key: timer, title: "Gerçek bir zamanlayıcı", body: "İnceleme, ortalamalar ve kişisel rekorlar." }
+    - { key: stats, title: "Gelişiminizi görün", body: "Seriler, grafikler ve hedefler." }
+    - { key: styles, title: "Altı küp görünümü", body: "Klasik çıkartmalardan içeriden ışıldayan bir küpe." }
 
 scan:
   eyebrow: Tara
@@ -76,6 +92,7 @@ solve:
   same_cube: "İkisi de şu karıştırmayla karışmış aynı gerçek küpü çözer:"
   player_title: Eller için yapılmış bir 3D oynatıcı
   player:
+    - "Küpü parmağınızla döndürün, çift dokunuşla da yumuşakça yerine dönsün"
     - "Oynat, duraklat, adım adım ilerle ve kaydır; yavaş bir anlatımdan altı kat hıza kadar"
     - "Dönüşler her hızda akıcı kalır: yavaş olması yalnızca hamleler arasındaki beklemeyi uzatır"
     - "Tutma rehberi: hangi renk size bakıyor, hangisi üstte"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Daha fazla bulmaca
   title: Yalnızca 3x3 değil.
-  intro: "Bir karıştırma yazın, rastgele birini seçin ya da bulmacayı sizinkine benzeyecek şekilde boyayın, sonra hamle hamle çözülüşünü izleyin. Her bulmacanın kendi zamanlayıcısı ve oturumu var. Pro'nun bir parçası."
+  intro: "Bulmacayı Çöz'ün en üstünden seçin. Bir karıştırma yazın, rastgele birini seçin ya da bulmacayı sizinkine benzeyecek şekilde boyayın, sonra döndürebileceğiniz bir 3D bulmacada hamle hamle çözülüşünü izleyin. Her bulmacanın kendi zamanlayıcısı ve oturumu var. Pro'nun bir parçası."
   items:
     - { key: "2", name: "2x2", body: "Mümkün olan en kısa çözüm, hiçbir zaman 11 hamleyi geçmez." }
-    - { key: "4", name: "4x4", body: "En kısası değil ama her zaman doğru: önce köşeler, sonra merkezler, sonra kenarlar." }
-    - { key: "5", name: "5x5", body: "4x4'le aynı sağlam yol, ne kadar karışık olursa olsun." }
+    - { key: "4", name: "4x4", body: "Önce merkezler, sonra kenar çiftleri, gerisi bir 3x3 gibi: yaklaşık 85 hamle ve her zaman doğru." }
+    - { key: "5", name: "5x5", body: "4x4 ile aynı sağlam yoldan, ne kadar karışık olursa olsun yaklaşık 125 hamlede." }
     - { key: "pyraminx", name: "Pyraminx", body: "Uçlar dahil, mümkün olan en kısa çözüm." }
     - { key: "skewb", name: "Skewb", body: "Mümkün olan en kısa çözüm, hiçbir zaman 11 hamleyi geçmez." }
 
 looks:
   eyebrow: Sizin olsun
   title: Havasına uygun görünen bir küp.
-  intro: "Her parça yuvarlatılmış kenarlar ve kabarık çıkartmalarla modellenir ve her dönüşün küçük bir ağırlığı vardır. Beğendiğiniz görünümü seçin. Pro ile kendi çıkartma renklerinizi de belirleyin."
+  intro: "Her parça yuvarlak kenarları, yumuşak gölgeleri ve stüdyo ışığıyla gerçek bir 3D blok, her hamlenin de hafif bir ağırlığı var. Beğendiğiniz görünümü seçin. Pro ile jel tonlarından oluşan bir paletten kendi çıkartma renklerinizi seçin."
   styles:
     - { key: studio, name: Stüdyo, body: "Siyah plastik ve saten çıkartmalar, klasik bir küp gibi" }
     - { key: speed, name: Çıkartmasız, body: "Parlak plastikten yuvarlak karolar, bir hız küpü gibi" }
     - { key: toon, name: Çizgi film, body: "Parlak bir ışıltıyla canlı düz renkler" }
     - { key: gel, name: Jel, body: "{app} renklerinde jöle gibi çıkartmalar" }
+    - { key: led, name: "LED", body: "Bir lamba gibi içeriden ışıldar" }
+    - { key: wellLoved, name: "Emektar", body: "Solmuş, çizilmiş ve elli yaşında" }
+
+desktop:
+  eyebrow: "Mac ve iPad"
+  title: "Büyük ekran için de tasarlandı."
+  intro: "Mac'te ya da iPad'de {app}, gerilmiş bir telefon uygulaması değil. Bildiğiniz masaüstü uygulamaları gibi düzenlenmiş, sahnenin merkezinde de küp var."
+  label: "Mac'te bir küp çözen {app}"
+  ipad_label: "iPad'de ders anlatan {app}"
+  items:
+    - { title: "Kenar çubuğu ve denetçi", body: "Çöz, Öğren, Antrenman ve Kitaplık bir kenar çubuğunda; karıştırma, çözüm ve kanıt ise küpün yanındaki denetçide." }
+    - { title: "Önce klavye", body: "Menü çubuğundan ya da kısayollarla tarayın, oynatın, adım atın ve kopyalayın. Boşluk tuşu oynatır, oklar adım atar." }
+    - { title: "Gerçek bir Ayarlar penceresi", body: "Mac'te Ayarlar, her Mac uygulamasında olduğu gibi ⌘, ile açılır: küpünüzün görünümü, renkleri, çözücü ve Pro." }
+    - { title: "Bir kez alın, her yerde kullanın", body: "Tek bir Pro satın alımı iPhone, iPad ve Mac'inizde, üstelik tüm aileniz için çalışır." }
 
 pricing:
   eyebrow: Fiyat
@@ -202,13 +233,13 @@ faq:
     - q: "Hangi akıllı küpler destekleniyor?"
       a: "{app}; GAN (2. ile 4. nesil), MoYu AI ve MoYu32, QiYi, Giiker ve GoCube akıllı küpleri için yapıldı. Destek beta aşamasında: gerçek küplerde henüz denenmedi, bu yüzden sizinki düzgün çalışmazsa uygulamadan geri bildirim gönderin, düzeltelim."
     - q: "Hangi cihazlarda çalışır?"
-      a: "iOS 18 veya üstü iPhone ve iPad'ler, macOS 15 veya üstü Mac'ler, Android telefonlar ve tabletler. Akıllı küpler ve diğer bulmacalar önce iPhone, iPad ve Mac'e gelir. Pro'yu App Store'dan bir kez satın alın; iPhone'unuzda, iPad'inizde ve Mac'inizde çalışsın."
+      a: "iOS 18 veya sonrası yüklü iPhone ve iPad'ler, macOS 15 veya sonrası yüklü Mac'ler. Mac'te ya da iPad'de kenar çubuğu, menüler ve klavye kısayollarıyla büyük ekrana göre düzenlenir. Pro'yu App Store'dan bir kez alın; iPhone, iPad ve Mac'inizde çalışır."
     - q: "Bana öğretiyor mu, yoksa yalnızca benim yerime mi çözüyor?"
       a: "İkisi de. Çöz modu kısa bir yol gösterir. Benimle çöz sizi kendi küpünüzde adım adım yönlendirir. Kurslar Başlangıç, CFOP, Roux ve ZZ'yi 3D olarak öğretir; Küpümü kontrol et ise kendi çözümünüzde neredesiniz söyler."
 
 cta:
   title: Küpünüzü elinize alın.
-  body: "{app} iPhone, iPad, Mac ve Android'de ücretsiz."
+  body: "{app}, iPhone, iPad ve Mac'te ücretsiz."
 
 footer:
   privacy: Gizlilik
@@ -237,7 +268,7 @@ privacy:
     <h2>Çökme raporları</h2>
     <p>Uygulama çökerse, hatanın düzeltilebilmesi için çökmenin teknik ayrıntılarını içeren bir rapor Sentry'ye gönderilir. Kişisel bilgi içermez.</p>
     <h2>Satın alımlar</h2>
-    <p>Pro, App Store veya Google Play üzerinden satın alınır. Geliştirici ödeme bilgilerinizi hiçbir zaman görmez.</p>
+    <p>Pro, App Store üzerinden satın alınır. Geliştirici ödeme bilgilerinizi asla görmez.</p>
     <h2>Akıllı küpler</h2>
     <p>Bluetooth yalnızca bağlamayı seçtiğiniz akıllı küple konuşmak için kullanılır. Konum toplanmaz. Akıllı küp geri bildirimi gönderirseniz, çalışmasını sağlayabilmemiz için küpünüzün gönderdiği mesajlar da içinde yer alır.</p>
     <h2>Çocuklar</h2>
@@ -255,7 +286,7 @@ support:
     - "Eşit ışık en iyisidir: çıkartmalara yansıyan parlak bir lambadan kaçının."
     - "Bir çıkartma yanlışsa, çözmeden önce dokunarak değiştirin."
   restore_title: Pro'yu geri yükleme
-  restore_body: "Uygulamada Sen sekmesini, sonra Pro'yu açın ve Satın Alımı Geri Yükle'ye dokunun. Apple cihazlarında Pro, Aile Paylaşımı grubunuzdaki herkes için de çalışır."
+  restore_body: "iPhone'da uygulamada Ayarlar sekmesini, sonra Pro'yu açın ve Satın Alımı Geri Yükle'ye dokunun. Mac'te ya da iPad'de Ayarlar'da Pro altında bulunur. Pro, Aile Paylaşımı grubunuzdaki herkes için de çalışır."
   form:
     kind: "Ne hakkında?"
     kind_question: Soru

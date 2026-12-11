@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Tải về trên App Store
-  badge_alt_play: Tải trên Google Play
-  platform: Dành cho iPhone, iPad, Mac và Android
+  platform: "Dành cho iPhone, iPad và Mac"
   language: Ngôn ngữ
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "câu đố giải được, từ 2x2 đến 5x5" }
   - { value: "61", label: "ngôn ngữ" }
   - { value: "0", label: "quảng cáo, tài khoản hay gói đăng ký" }
+
+tour:
+  eyebrow: "Xem thử"
+  title: "Khối của bạn, trên sân khấu."
+  intro: "Mọi màn hình đều xoay quanh khối: xoay nó bằng ngón tay, xem nó chuyển động và biết chính xác bước tiếp theo. Vuốt để xem qua ứng dụng."
+  label: "Ảnh chụp màn hình {app} trên iPhone"
+  shots:
+    - { key: scan, title: "Quét trong vài giây", body: "Đưa từng mặt ra, khối 3D sẽ được tô màu ngay khi ứng dụng đọc." }
+    - { key: player, title: "Xem từng nước xoay", body: "Trình phát 3D bạn có thể xoay, tạm dừng và đi từng bước." }
+    - { key: guided, title: "Lần giải đầu tiên, cùng nhau", body: "Chính khối của bạn, từng bước nhỏ một." }
+    - { key: paint, title: "Hoặc chạm để tô màu", body: "Nhãn dán chỉ có thể là một màu sẽ tự điền vào." }
+    - { key: puzzles, title: "Từ 2x2 đến 5x5 và hơn thế", body: "Cả Pyraminx và Skewb, đều xoay được trong 3D." }
+    - { key: lesson, title: "Bài học dễ hiểu", body: "Người mới, CFOP, Roux và ZZ, luyện trên các thế mới mỗi lần." }
+    - { key: case, title: "Giải thích từng trường hợp", body: "Cách nhận ra, tác dụng của nó và những cách giải khác." }
+    - { key: timer, title: "Đồng hồ bấm giờ đúng nghĩa", body: "Thời gian quan sát, điểm trung bình và kỷ lục cá nhân." }
+    - { key: stats, title: "Thấy mình tiến bộ", body: "Chuỗi ngày, biểu đồ và mục tiêu." }
+    - { key: styles, title: "Sáu kiểu khối", body: "Từ nhãn dán cổ điển đến khối phát sáng từ bên trong." }
 
 scan:
   eyebrow: Quét
@@ -74,6 +90,7 @@ solve:
   same_cube: "Cả hai cùng giải một khối thật, được xáo trộn bằng:"
   player_title: Trình phát 3D làm cho đôi tay
   player:
+    - "Xoay khối bằng ngón tay, chạm hai lần để nó lướt về vị trí ban đầu"
     - "Phát, tạm dừng, đi từng nước và tua, từ nhịp chậm rãi đến nhanh gấp sáu lần"
     - "Chuyển động luôn mượt ở mọi tốc độ: chậm hơn chỉ nghĩa là nghỉ lâu hơn giữa các nước"
     - "Hướng dẫn cách cầm: màu nào hướng về phía bạn và màu nào ở trên"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Thêm câu đố
   title: Không chỉ khối 3x3.
-  intro: "Nhập một scramble, chọn ngẫu nhiên hoặc tô câu đố giống của bạn, rồi xem nó được giải từng nước một. Mỗi câu đố có đồng hồ và phiên riêng. Thuộc gói Pro."
+  intro: "Chọn câu đố ở đầu mục Giải. Nhập một scramble, chọn ngẫu nhiên hoặc tô câu đố giống của bạn, rồi xem nó được giải từng nước một trên câu đố 3D bạn có thể xoay. Mỗi câu đố có đồng hồ và phiên riêng. Thuộc gói Pro."
   items:
     - { key: "2", name: "2x2", body: "Lời giải ngắn nhất có thể, không bao giờ quá 11 nước." }
-    - { key: "4", name: "4x4", body: "Không ngắn nhất, nhưng luôn đúng: góc trước, rồi tâm, rồi các cạnh." }
-    - { key: "5", name: "5x5", body: "Cùng cách chắc chắn như 4x4, dù khối rối đến đâu." }
+    - { key: "4", name: "4x4", body: "Trước là tâm, rồi ghép cặp cạnh, phần còn lại như 3x3: khoảng 85 nước và luôn đúng." }
+    - { key: "5", name: "5x5", body: "Chắc chắn như với 4x4, khoảng 125 nước, dù bị xáo trộn đến đâu." }
     - { key: "pyraminx", name: "Pyraminx", body: "Lời giải ngắn nhất có thể, tính cả các đỉnh nhỏ." }
     - { key: "skewb", name: "Skewb", body: "Lời giải ngắn nhất có thể, không bao giờ quá 11 nước." }
 
 looks:
   eyebrow: Làm cho riêng bạn
   title: Một khối trông đúng chất.
-  intro: "Mỗi mảnh được tạo mô hình với cạnh bo tròn và nhãn dán nổi, và mỗi lần xoay đều có chút trọng lượng. Chọn kiểu bạn thích. Với Pro, bạn còn đặt được màu nhãn dán của riêng mình."
+  intro: "Mỗi mảnh là một khối 3D thực sự, với cạnh bo tròn, bóng đổ mềm và ánh sáng studio, và mỗi nước xoay đều có chút trọng lượng. Chọn kiểu bạn thích. Với Pro, hãy tự chọn màu nhãn dán từ bảng sắc gel."
   styles:
     - { key: studio, name: Studio, body: "Nhựa đen và nhãn dán nhám mịn, như một khối kinh điển" }
     - { key: speed, name: Không nhãn dán, body: "Các ô nhựa tươi sáng bo tròn, như một khối tốc độ" }
     - { key: toon, name: Hoạt hình, body: "Màu phẳng đậm nét với độ bóng sáng" }
     - { key: gel, name: Gel, body: "Nhãn dán như thạch, mang màu của {app}" }
+    - { key: led, name: "LED", body: "Phát sáng từ bên trong, như một chiếc đèn" }
+    - { key: wellLoved, name: "Cũ mà quý", body: "Phai màu, trầy xước và đã năm mươi tuổi" }
+
+desktop:
+  eyebrow: "Mac và iPad"
+  title: "Cũng được làm cho màn hình lớn."
+  intro: "Trên Mac hay iPad, {app} không phải là một ứng dụng điện thoại bị kéo giãn. Nó được bố trí như những ứng dụng máy tính quen thuộc, với khối ở trung tâm sân khấu."
+  label: "{app} trên Mac đang giải một khối"
+  ipad_label: "{app} trên iPad đang dạy một bài học"
+  items:
+    - { title: "Thanh bên và bảng kiểm tra", body: "Giải, Học, Luyện tập và Thư viện trong thanh bên, cùng scramble, lời giải và chứng minh trong bảng kiểm tra cạnh khối." }
+    - { title: "Bàn phím là trên hết", body: "Quét, phát, đi từng bước và sao chép từ thanh menu hoặc bằng phím tắt. Phím cách để phát, phím mũi tên để đi từng bước." }
+    - { title: "Cửa sổ Cài đặt đúng nghĩa", body: "Trên Mac, Cài đặt mở bằng ⌘, như mọi ứng dụng Mac: giao diện khối, màu sắc, bộ giải và Pro." }
+    - { title: "Mua một lần, dùng mọi nơi", body: "Một lần mua Pro dùng được trên iPhone, iPad và Mac của bạn, cho cả gia đình." }
 
 pricing:
   eyebrow: Giá
@@ -200,13 +231,13 @@ faq:
     - q: "Hỗ trợ những khối thông minh nào?"
       a: "{app} được xây dựng cho các khối thông minh GAN (gen 2 đến 4), MoYu AI và MoYu32, QiYi, Giiker và GoCube. Hỗ trợ đang ở dạng beta: chưa được thử trên khối thật, nên nếu khối của bạn trục trặc, hãy gửi phản hồi từ ứng dụng và chúng tôi sẽ sửa."
     - q: "Nó chạy trên những thiết bị nào?"
-      a: "iPhone và iPad dùng iOS 18 trở lên, máy Mac dùng macOS 15 trở lên, cùng điện thoại và máy tính bảng Android. Khối thông minh và các câu đố khác sẽ có trên iPhone, iPad và Mac trước. Mua Pro một lần trên App Store là dùng được trên iPhone, iPad và Mac của bạn."
+      a: "iPhone và iPad chạy iOS 18 trở lên, và máy Mac chạy macOS 15 trở lên. Trên Mac hay iPad, ứng dụng được bố trí cho màn hình lớn, với thanh bên, menu và phím tắt. Mua Pro một lần trên App Store là dùng được trên iPhone, iPad và Mac của bạn."
     - q: "Nó dạy tôi, hay chỉ giải hộ?"
       a: "Cả hai. Chế độ giải cho bạn thấy một lối đi ngắn. Giải cùng tôi dẫn bạn đi qua khối của chính mình từng bước. Các khóa học dạy phương pháp cho người mới, CFOP, Roux và ZZ bằng 3D, còn Kiểm tra khối của tôi cho bạn biết mình đang ở đâu trong lần giải của mình."
 
 cta:
   title: Cầm khối của bạn lên nào.
-  body: "{app} miễn phí trên iPhone, iPad, Mac và Android."
+  body: "{app} miễn phí trên iPhone, iPad và Mac."
 
 footer:
   privacy: Quyền riêng tư
@@ -235,7 +266,7 @@ privacy:
     <h2>Báo cáo sự cố</h2>
     <p>Nếu ứng dụng gặp sự cố, một báo cáo chứa chi tiết kỹ thuật của sự cố được gửi đến Sentry để lỗi có thể được sửa. Báo cáo không chứa thông tin cá nhân.</p>
     <h2>Giao dịch mua</h2>
-    <p>Pro được mua qua App Store hoặc Google Play. Nhà phát triển không bao giờ thấy thông tin thanh toán của bạn.</p>
+    <p>Pro được mua qua App Store. Nhà phát triển không bao giờ thấy thông tin thanh toán của bạn.</p>
     <h2>Khối thông minh</h2>
     <p>Bluetooth chỉ được dùng để trò chuyện với khối thông minh bạn chọn kết nối. Không có dữ liệu vị trí nào được thu thập. Nếu bạn gửi phản hồi về khối thông minh, phản hồi sẽ kèm các tin nhắn khối của bạn đã gửi, để chúng tôi có thể làm cho nó hoạt động.</p>
     <h2>Trẻ em</h2>
@@ -253,7 +284,7 @@ support:
     - "Ánh sáng đều là tốt nhất: tránh đèn sáng phản chiếu lên các nhãn dán."
     - "Nếu một nhãn dán sai màu, hãy chạm vào nó để đổi trước khi giải."
   restore_title: Khôi phục Pro
-  restore_body: "Trong ứng dụng, mở tab Bạn, rồi Pro, và chạm Khôi phục giao dịch mua. Trên thiết bị Apple, Pro cũng dùng được cho mọi người trong nhóm Chia sẻ trong gia đình của bạn."
+  restore_body: "Trên iPhone, mở tab Cài đặt trong ứng dụng, rồi Pro, và chạm Khôi phục giao dịch mua. Trên Mac hay iPad, mục này nằm trong Cài đặt, phần Pro. Pro cũng dùng được cho mọi người trong nhóm Chia sẻ trong gia đình của bạn."
   form:
     kind: "Bạn muốn nói về điều gì?"
     kind_question: Câu hỏi

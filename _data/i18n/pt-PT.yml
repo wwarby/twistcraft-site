@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Transferir na App Store
-  badge_alt_play: Disponível no Google Play
-  platform: Para iPhone, iPad, Mac e Android
+  platform: "Para iPhone, iPad e Mac"
   language: Idioma
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "puzzles resolvidos, do 2x2 ao 5x5" }
   - { value: "61", label: "idiomas" }
   - { value: "0", label: "anúncios, contas ou subscrições" }
+
+tour:
+  eyebrow: "Espreite"
+  title: "O seu cubo, em palco."
+  intro: "Cada ecrã é construído à volta do cubo: rode-o com o dedo, veja-o girar e saiba exatamente o que fazer a seguir. Percorra a app."
+  label: "Capturas de ecrã do {app} no iPhone"
+  shots:
+    - { key: scan, title: "Digitalize em segundos", body: "Mostre cada face e um cubo 3D vai sendo preenchido à medida que lê." }
+    - { key: player, title: "Veja cada rotação", body: "Um leitor 3D que pode rodar, pausar e percorrer passo a passo." }
+    - { key: guided, title: "A primeira resolução, juntos", body: "O seu próprio cubo, um pequeno passo de cada vez." }
+    - { key: paint, title: "Ou toque nas cores", body: "Os autocolantes que só podem ter uma cor preenchem-se sozinhos." }
+    - { key: puzzles, title: "Do 2x2 ao 5x5 e mais", body: "Também Pyraminx e Skewb, todos rotativos em 3D." }
+    - { key: lesson, title: "Lições em linguagem simples", body: "Principiante, CFOP, Roux e ZZ, praticados em posições sempre novas." }
+    - { key: case, title: "Cada caso explicado", body: "Como o reconhecer, o que faz e outras formas de o resolver." }
+    - { key: timer, title: "Um cronómetro a sério", body: "Inspeção, médias e recordes pessoais." }
+    - { key: stats, title: "Veja-se a evoluir", body: "Sequências, gráficos e objetivos." }
+    - { key: styles, title: "Seis aspetos de cubo", body: "Dos autocolantes clássicos a um cubo iluminado por dentro." }
 
 scan:
   eyebrow: Digitalizar
@@ -74,6 +90,7 @@ solve:
   same_cube: "Ambas resolvem o mesmo cubo real, baralhado com:"
   player_title: Um leitor 3D feito para as suas mãos
   player:
+    - "Rode o cubo com um dedo e toque duas vezes para o fazer deslizar de volta ao lugar"
     - "Reproduza, pause, avance passo a passo e percorra a linha do tempo, de um ritmo lento até seis vezes mais rápido"
     - "As rotações mantêm-se suaves a qualquer velocidade: mais devagar significa apenas pausas mais longas entre movimentos"
     - "Um guia para pegar no cubo: que cor fica virada para si e qual fica em cima"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Mais puzzles
   title: Não só o 3x3.
-  intro: "Escreva uma baralhação, escolha uma aleatória ou pinte o puzzle igual ao seu e veja-o resolvido movimento a movimento. Cada puzzle tem o seu próprio cronómetro e a sua própria sessão. Faz parte do Pro."
+  intro: "Escolha o puzzle no topo de Resolver. Escreva uma baralhação, escolha uma aleatória ou pinte-o igual ao seu e veja-o resolvido movimento a movimento num puzzle 3D que pode rodar. Cada puzzle tem o seu próprio cronómetro e a sua própria sessão. Faz parte do Pro."
   items:
     - { key: "2", name: "2x2", body: "A solução mais curta possível, nunca com mais de 11 movimentos." }
-    - { key: "4", name: "4x4", body: "Não é a mais curta, mas está sempre certa: primeiro os cantos, depois os centros e por fim as arestas." }
-    - { key: "5", name: "5x5", body: "O mesmo caminho seguro do 4x4, por mais baralhado que esteja." }
+    - { key: "4", name: "4x4", body: "Os centros, depois os pares de arestas, e o resto como um 3x3: cerca de 85 movimentos, e sempre certo." }
+    - { key: "5", name: "5x5", body: "O mesmo caminho seguro do 4x4, em cerca de 125 movimentos, por mais baralhado que esteja." }
     - { key: "pyraminx", name: "Pyraminx", body: "A solução mais curta possível, pontas incluídas." }
     - { key: "skewb", name: "Skewb", body: "A solução mais curta possível, nunca com mais de 11 movimentos." }
 
 looks:
   eyebrow: Faça-o seu
   title: Um cubo com ar de cubo a sério.
-  intro: "Cada peça é modelada com arestas arredondadas e autocolantes em relevo, e cada rotação tem o seu peso. Escolha o aspeto de que mais gosta. Com o Pro, defina também as cores dos seus autocolantes."
+  intro: "Cada peça é um verdadeiro bloco 3D, com arestas arredondadas, sombras suaves e iluminação de estúdio, e cada rotação tem o seu peso. Escolha o aspeto de que mais gosta. Com o Pro, escolha as cores dos seus autocolantes numa paleta de tons de gel."
   styles:
     - { key: studio, name: Estúdio, body: "Plástico preto e autocolantes acetinados, como um cubo clássico" }
     - { key: speed, name: Sem autocolantes, body: "Peças arredondadas de plástico vivo, como um cubo de velocidade" }
     - { key: toon, name: Banda desenhada, body: "Cores lisas e fortes com um brilho reluzente" }
     - { key: gel, name: Gel, body: "Autocolantes como gelatina nas cores do {app}" }
+    - { key: led, name: "LED", body: "Brilha por dentro, como um candeeiro" }
+    - { key: wellLoved, name: "Muito usado", body: "Desbotado, riscado e com cinquenta anos" }
+
+desktop:
+  eyebrow: "Mac e iPad"
+  title: "Feito também para o ecrã grande."
+  intro: "No Mac ou no iPad, o {app} não é uma app de telemóvel esticada. Está organizado como as apps de computador que conhece, com o cubo no centro do palco."
+  label: "{app} num Mac, a resolver um cubo"
+  ipad_label: "{app} num iPad, a dar uma lição"
+  items:
+    - { title: "Barra lateral e inspetor", body: "Resolver, Aprender, Treinar e Biblioteca numa barra lateral, com a baralhação, a solução e a prova num inspetor ao lado do cubo." }
+    - { title: "Teclado primeiro", body: "Digitalize, reproduza, avance e copie a partir da barra de menus ou com atalhos. A barra de espaço reproduz, as setas avançam." }
+    - { title: "Uma verdadeira janela de Definições", body: "No Mac, as Definições abrem com ⌘, como em qualquer app do Mac: o aspeto do cubo, as cores, o solucionador e o Pro." }
+    - { title: "Compre uma vez, use em todo o lado", body: "Uma compra do Pro funciona no seu iPhone, iPad e Mac, e para toda a sua família." }
 
 pricing:
   eyebrow: Preços
@@ -200,13 +231,13 @@ faq:
     - q: "Que cubos inteligentes são suportados?"
       a: "O {app} foi feito para cubos inteligentes GAN (gen 2 a 4), MoYu AI e MoYu32, QiYi, Giiker e GoCube. O suporte está em beta: ainda não foi testado em cubos reais, por isso, se o seu se portar mal, envie comentários a partir da app e corrigimos."
     - q: "Em que dispositivos funciona?"
-      a: "iPhone e iPad com iOS 18 ou posterior, Macs com macOS 15 ou posterior, e telemóveis e tablets Android. Os cubos inteligentes e os outros puzzles chegam primeiro ao iPhone, iPad e Mac. Compre o Pro uma vez na App Store e funciona no seu iPhone, iPad e Mac."
+      a: "iPhone e iPad com iOS 18 ou posterior, e Macs com macOS 15 ou posterior. No Mac ou no iPad está organizado para o ecrã grande, com barra lateral, menus e atalhos de teclado. Compre o Pro uma vez na App Store e funciona no seu iPhone, iPad e Mac."
     - q: "Ensina-me, ou só resolve por mim?"
       a: "As duas coisas. O modo Resolver mostra um caminho curto. Resolva comigo guia-o pelo seu próprio cubo, passo a passo. Os cursos ensinam Principiante, CFOP, Roux e ZZ em 3D, e Verificar o meu cubo diz-lhe em que ponto está na sua própria resolução."
 
 cta:
   title: Pegue no seu cubo.
-  body: "O {app} é grátis no iPhone, iPad, Mac e Android."
+  body: "O {app} é grátis no iPhone, iPad e Mac."
 
 footer:
   privacy: Privacidade
@@ -235,7 +266,7 @@ privacy:
     <h2>Relatórios de falhas</h2>
     <p>Se a app falhar, é enviado ao Sentry um relatório com os detalhes técnicos da falha, para que o erro seja corrigido. Não contém informações pessoais.</p>
     <h2>Compras</h2>
-    <p>O Pro é comprado através da App Store ou do Google Play. O programador nunca vê os seus dados de pagamento.</p>
+    <p>O Pro é comprado através da App Store. O programador nunca vê os seus dados de pagamento.</p>
     <h2>Cubos inteligentes</h2>
     <p>O Bluetooth é usado apenas para comunicar com um cubo inteligente que escolha ligar. Não é recolhida nenhuma localização. Se enviar comentários sobre um cubo inteligente, estes incluem as mensagens que o cubo enviou, para podermos fazê-lo funcionar.</p>
     <h2>Crianças</h2>
@@ -253,7 +284,7 @@ support:
     - "Luz uniforme funciona melhor: evite um candeeiro forte a refletir nos autocolantes."
     - "Se um autocolante estiver errado, toque nele para o mudar antes de resolver."
   restore_title: Restaurar o Pro
-  restore_body: "Na app, abra o separador Você, depois Pro, e toque em Restaurar compra. Em dispositivos Apple, o Pro também vale para todos no seu grupo de Partilha em Família."
+  restore_body: "No iPhone, abra o separador Definições na app, depois Pro, e toque em Restaurar compra. No Mac ou no iPad, está em Definições, na secção Pro. O Pro também vale para todos no seu grupo de Partilha em Família."
   form:
     kind: "Sobre o que é?"
     kind_question: Pergunta

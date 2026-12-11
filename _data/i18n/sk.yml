@@ -25,8 +25,7 @@ nav:
 
 store:
   badge_alt: Stiahnuť v App Store
-  badge_alt_play: Stiahnuť z Google Play
-  platform: Pre iPhone, iPad, Mac a Android
+  platform: "Pre iPhone, iPad a Mac"
   language: Jazyk
 
 hero:
@@ -48,6 +47,23 @@ numbers:
   - { value: "6", label: "hlavolamov na vyriešenie, od 2x2 po 5x5" }
   - { value: "61", label: "jazykov" }
   - { value: "0", label: "reklám, účtov ani predplatných" }
+
+tour:
+  eyebrow: "Pozrite sa"
+  title: "Vaša kocka na scéne."
+  intro: "Každá obrazovka je postavená okolo kocky: otáčajte ňou prstom, sledujte, ako sa točí, a vždy presne vedzte, čo ďalej. Prelistujte si aplikáciu."
+  label: "Snímky obrazovky {app} na iPhone"
+  shots:
+    - { key: scan, title: "Sken za pár sekúnd", body: "Ukážte jej každú stenu a 3D kocka sa vypĺňa priamo pri čítaní." }
+    - { key: player, title: "Každý ťah na očiach", body: "3D prehrávač, ktorým môžete otáčať, pozastaviť ho a krokovať." }
+    - { key: guided, title: "Prvé zloženie spolu", body: "Vaša vlastná kocka, krôčik po krôčiku." }
+    - { key: paint, title: "Alebo ťuknutím zadajte farby", body: "Nálepky, ktoré môžu mať len jednu farbu, sa doplnia samy." }
+    - { key: puzzles, title: "Od 2x2 po 5x5 a ešte viac", body: "Aj Pyraminx a Skewb, každým môžete otáčať v 3D." }
+    - { key: lesson, title: "Lekcie jednoduchou rečou", body: "Beginner, CFOP, Roux a ZZ, precvičené na stále nových pozíciách." }
+    - { key: case, title: "Každý prípad vysvetlený", body: "Ako ho rozpoznať, čo robí a ako inak sa dá vyriešiť." }
+    - { key: timer, title: "Poriadny časovač", body: "Inšpekcia, priemery a osobné rekordy." }
+    - { key: stats, title: "Vidíte, ako sa zlepšujete", body: "Série, grafy a ciele." }
+    - { key: styles, title: "Šesť vzhľadov kocky", body: "Od klasických nálepiek po kocku, ktorá svieti zvnútra." }
 
 scan:
   eyebrow: Skenovanie
@@ -76,6 +92,7 @@ solve:
   same_cube: "Obe riešenia platia pre rovnakú skutočnú kocku, zamiešanú takto:"
   player_title: 3D prehrávač stvorený pre ruky
   player:
+    - "Otáčajte kockou prstom a dvojitým ťuknutím ju nechajte plynulo vrátiť domov"
     - "Prehrávanie, pauza, krok a posun v čase, od pomalého výkladu po šesťnásobnú rýchlosť"
     - "Otáčanie ostáva plynulé pri každej rýchlosti: pomalšie znamená len dlhšie pauzy medzi ťahmi"
     - "Sprievodca držaním: ktorá farba smeruje k vám a ktorá je hore"
@@ -145,23 +162,37 @@ smart:
 puzzles:
   eyebrow: Ďalšie hlavolamy
   title: Nielen kocka 3x3.
-  intro: "Zadajte zamiešanie, vyberte náhodné alebo hlavolam vyfarbite, aby vyzeral ako ten váš, a sledujte, ako sa skladá ťah po ťahu. Každý hlavolam má vlastný časovač a vlastnú reláciu. Súčasť Pro."
+  intro: "Hlavolam vyberte hore v časti Riešenie. Zadajte zamiešanie, vyberte náhodné alebo hlavolam vyfarbite, aby vyzeral ako ten váš, a sledujte, ako sa skladá ťah po ťahu na 3D hlavolame, ktorým môžete otáčať. Každý hlavolam má vlastný časovač a vlastnú reláciu. Súčasť Pro."
   items:
     - { key: "2", name: "2x2", body: "Najkratšie možné riešenie, nikdy viac ako 11 ťahov." }
-    - { key: "4", name: "4x4", body: "Nie najkratšie, ale vždy správne: najprv rohy, potom stredy, nakoniec hrany." }
-    - { key: "5", name: "5x5", body: "Rovnako istým postupom ako 4x4, nech je zamiešaná akokoľvek." }
+    - { key: "4", name: "4x4", body: "Najprv stredy, potom páry hrán a zvyšok ako 3x3: zhruba 85 ťahov a vždy správne." }
+    - { key: "5", name: "5x5", body: "Rovnako spoľahlivo ako 4x4, zhruba na 125 ťahov, nech je zamiešaná akokoľvek." }
     - { key: "pyraminx", name: "Pyraminx", body: "Najkratšie možné riešenie, vrátane hrotov." }
     - { key: "skewb", name: "Skewb", body: "Najkratšie možné riešenie, nikdy viac ako 11 ťahov." }
 
 looks:
   eyebrow: Urobte si ju po svojom
   title: Kocka, ktorá vyzerá úžasne.
-  intro: "Každý kúsok je vymodelovaný so zaoblenými hranami a vystupujúcimi nálepkami a každé otočenie má svoju váhu. Vyberte si vzhľad, ktorý sa vám páči. S Pro si nastavíte aj vlastné farby nálepiek."
+  intro: "Každý dielik je skutočný 3D blok so zaoblenými hranami, jemnými tieňmi a štúdiovým svetlom a každý ťah má svoju váhu. Vyberte si vzhľad, ktorý sa vám páči. S Pro si zvolíte vlastné farby nálepiek z palety gélových odtieňov."
   styles:
     - { key: studio, name: Štúdio, body: "Čierny plast a saténové nálepky ako pri klasickej kocke" }
     - { key: speed, name: Bez nálepiek, body: "Zaoblené dlaždice žiarivého plastu ako pri pretekárskej kocke" }
     - { key: toon, name: Kreslený, body: "Výrazné plné farby s lesklým leskom" }
     - { key: gel, name: Gél, body: "Želé nálepky vo farbách {app}" }
+    - { key: led, name: "LED", body: "Žiari zvnútra ako lampa" }
+    - { key: wellLoved, name: "Obohraná", body: "Vyblednutá, poškriabaná a päťdesiat rokov stará" }
+
+desktop:
+  eyebrow: "Mac a iPad"
+  title: "Stvorená aj pre veľkú obrazovku."
+  intro: "Na Macu či iPade nie je {app} roztiahnutá aplikácia z telefónu. Je usporiadaná ako desktopové aplikácie, ktoré poznáte, a kocka je v centre pozornosti."
+  label: "{app} na Macu rieši kocku"
+  ipad_label: "{app} na iPade učí lekciu"
+  items:
+    - { title: "Bočný panel a inšpektor", body: "Riešenie, Učenie, Tréning a Knižnica v bočnom paneli, a zamiešanie, riešenie a dôkaz v inšpektore vedľa kocky." }
+    - { title: "Najmä klávesnica", body: "Skenujte, prehrávajte, krokujte a kopírujte z lišty ponúk alebo skratkami. Medzerník prehráva, šípky krokujú." }
+    - { title: "Skutočné okno nastavení", body: "Na Macu sa Nastavenia otvárajú cez ⌘, ako v každej aplikácii pre Mac: vzhľad kocky, jej farby, riešič a Pro." }
+    - { title: "Kúpte raz, používajte všade", body: "Jeden nákup Pro funguje na iPhone, iPade aj Macu, a pre celú vašu rodinu." }
 
 pricing:
   eyebrow: Cenník
@@ -202,13 +233,13 @@ faq:
     - q: "Ktoré inteligentné kocky sú podporované?"
       a: "{app} je stavaná pre inteligentné kocky GAN (gen 2 až 4), MoYu AI a MoYu32, QiYi, Giiker a GoCube. Podpora je v beta verzii: na skutočných kockách sa ešte neskúšala, takže ak sa tá vaša správa čudne, pošlite z aplikácie spätnú väzbu a opravíme to."
     - q: "Na ktorých zariadeniach beží?"
-      a: "Na iPhone a iPade s iOS 18 alebo novším, na Macu s macOS 15 alebo novším a na telefónoch a tabletoch s Androidom. Inteligentné kocky a ďalšie hlavolamy prídu najprv na iPhone, iPad a Mac. Pro kúpite v App Store raz a funguje na iPhone, iPade aj Macu."
+      a: "iPhone a iPad so systémom iOS 18 alebo novším a Macy so systémom macOS 15 alebo novším. Na Macu či iPade je rozložená pre veľkú obrazovku, s bočným panelom, ponukami a klávesovými skratkami. Kúpte si Pro raz v App Store a funguje na iPhone, iPade aj Macu."
     - q: "Učí ma, alebo ju len zloží za mňa?"
       a: "Oboje. Režim riešenia ukáže krátku cestu. Zložme ju spolu vás prevedie vašou vlastnou kockou krok za krokom. Kurzy učia Beginner, CFOP, Roux a ZZ v 3D a Skontrolovať kocku vám povie, kde vo vlastnom skladaní ste."
 
 cta:
   title: Vezmite kocku do ruky.
-  body: "{app} je zadarmo na iPhone, iPade, Macu a Androide."
+  body: "{app} je zadarmo na iPhone, iPade a Macu."
 
 footer:
   privacy: Súkromie
@@ -237,7 +268,7 @@ privacy:
     <h2>Správy o pádoch</h2>
     <p>Ak aplikácia spadne, odošle sa do služby Sentry správa s technickými podrobnosťami pádu, aby sa chyba dala opraviť. Neobsahuje žiadne osobné údaje.</p>
     <h2>Nákupy</h2>
-    <p>Pro sa kupuje cez App Store alebo Google Play. Vývojár nikdy nevidí vaše platobné údaje.</p>
+    <p>Pro sa kupuje cez App Store. Vývojár nikdy nevidí vaše platobné údaje.</p>
     <h2>Inteligentné kocky</h2>
     <p>Bluetooth sa používa len na komunikáciu s inteligentnou kockou, ktorú sa sami rozhodnete pripojiť. Žiadna poloha sa nezbiera. Ak pošlete spätnú väzbu k inteligentnej kocke, obsahuje správy, ktoré vaša kocka poslala, aby sme ju mohli sfunkčniť.</p>
     <h2>Deti</h2>
@@ -255,7 +286,7 @@ support:
     - "Najlepšie funguje rovnomerné svetlo: vyhnite sa jasnej lampe odrážajúcej sa v nálepkách."
     - "Ak je niektorá nálepka zle, ťuknutím ju pred riešením zmeňte."
   restore_title: Obnovenie Pro
-  restore_body: "V aplikácii otvorte kartu Vy, potom Pro a ťuknite na Obnoviť nákup. V zariadeniach Apple funguje Pro aj pre všetkých vo vašej skupine Zdieľania v rodine."
+  restore_body: "Na iPhone otvorte v aplikácii kartu Nastavenia, potom Pro a ťuknite na Obnoviť nákup. Na Macu či iPade to nájdete v Nastaveniach pod Pro. Pro funguje aj pre všetkých vo vašej skupine Zdieľania v rodine."
   form:
     kind: "O čo ide?"
     kind_question: Otázka

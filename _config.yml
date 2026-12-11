@@ -13,13 +13,13 @@ app:
   bundle_id: com.wwarby.twistcraft
   launched: 2027
 
-# Store details. The download buttons link here: update url (and app_id, which turns on
-# Safari's Smart App Banner) once the app is live.
+# Store details. One App Store app for iPhone, iPad and Mac (Apple ID 6845022178). The download
+# buttons link to url; app_id turns on Safari's Smart App Banner: set it once the app is live.
+# Android isn't released yet, so the site doesn't offer it.
 store:
-  url: https://apps.apple.com/app/id0000000000   # placeholder until release
+  url: https://apps.apple.com/app/id6845022178
   app_id:
   currency: USD
-  play_url: https://play.google.com/store/apps/details?id=com.wwarby.twistcraft
 
 # Pro prices shown on the pricing card ({pro_price} launch, {pro_price_later} after).
 pro:

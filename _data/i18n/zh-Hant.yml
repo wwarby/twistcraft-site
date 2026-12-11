@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: 在 App Store 下載
-  badge_alt_play: 在 Google Play 取得
-  platform: 適用於 iPhone、iPad、Mac 與 Android
+  platform: "適用於 iPhone、iPad 和 Mac"
   language: 語言
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "種方塊可還原，從2x2到5x5" }
   - { value: "61", label: "種語言" }
   - { value: "0", label: "廣告、帳號或訂閱" }
+
+tour:
+  eyebrow: "看一看"
+  title: "你的方塊，站上舞台。"
+  intro: "每個畫面都圍繞方塊打造：用手指轉動它，看它一步步轉動，清楚知道下一步該做什麼。滑動瀏覽這款 App。"
+  label: "{app} 在 iPhone 上的截圖"
+  shots:
+    - { key: scan, title: "幾秒完成掃描", body: "逐面展示，3D 方塊會邊讀取邊填色。" }
+    - { key: player, title: "每一步都看得清", body: "可旋轉、暫停、逐步播放的 3D 播放器。" }
+    - { key: guided, title: "第一次還原，我們一起", body: "就用你手上的方塊，一次一小步。" }
+    - { key: paint, title: "或者點一點填顏色", body: "只可能是某種顏色的貼紙會自動填好。" }
+    - { key: puzzles, title: "從 2x2 到 5x5，還有更多", body: "還有 Pyraminx 和 Skewb，都能在 3D 中旋轉。" }
+    - { key: lesson, title: "淺顯易懂的課程", body: "入門方法、CFOP、Roux 和 ZZ，每次都在新局面上練習。" }
+    - { key: case, title: "每種情況都講清楚", body: "怎麼辨認、有什麼作用，以及其他解法。" }
+    - { key: timer, title: "專業的計時器", body: "觀察時間、平均成績與個人最佳。" }
+    - { key: stats, title: "看見自己的進步", body: "連續紀錄、圖表與目標。" }
+    - { key: styles, title: "六種方塊外觀", body: "從經典貼紙到由內而外發光的方塊。" }
 
 scan:
   eyebrow: 掃描
@@ -74,6 +90,7 @@ solve:
   same_cube: "兩種解法還原的是同一個真實方塊，打亂公式為："
   player_title: 為雙手設計的3D播放器
   player:
+    - "用手指轉動方塊，點兩下讓它平順歸位"
     - "播放、暫停、逐步、拖曳進度，從慢速示範到六倍速都行"
     - "任何速度下轉動都很流暢：慢，只是讓步與步之間停得更久"
     - "握持提示：哪個顏色面向你，哪個顏色在頂面"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: 更多益智方塊
   title: 不只是3x3。
-  intro: "輸入打亂公式，或隨機選一個，或把方塊塗成和你手上的一樣，然後一步一步看它被還原。每種方塊都有各自的計時器與紀錄。屬於 Pro 功能。"
+  intro: "在「還原」頂端選擇方塊。輸入打亂公式，或隨機選一個，或把方塊塗成和你手上的一樣，然後在可旋轉的 3D 方塊上一步一步看它被還原。每種方塊都有各自的計時器與紀錄。屬於 Pro 功能。"
   items:
     - { key: "2", name: "2x2", body: "盡可能短的解法，最多不超過11步。" }
-    - { key: "4", name: "4x4", body: "不是最短的，但一定正確：先角塊，再中心，最後邊塊。" }
-    - { key: "5", name: "5x5", body: "和4x4一樣穩妥的方法，不論多亂都能還原。" }
+    - { key: "4", name: "4x4", body: "先還原中心，再配對邊塊，其餘按 3x3 處理：約 85 步，而且一定解得出。" }
+    - { key: "5", name: "5x5", body: "和 4x4 一樣穩當，約 125 步，不管打得多亂。" }
     - { key: "pyraminx", name: "Pyraminx", body: "盡可能短的解法，連尖角也包括在內。" }
     - { key: "skewb", name: "Skewb", body: "盡可能短的解法，最多不超過11步。" }
 
 looks:
   eyebrow: 打造專屬風格
   title: 外觀同樣出色的魔術方塊。
-  intro: "每個方塊都有圓潤的邊緣與微微凸起的貼紙，每次轉動都帶點分量感。選一種你喜歡的外觀。有了 Pro，還能自訂貼紙顏色。"
+  intro: "每一塊都是真正的 3D 方塊，圓潤的邊角、柔和的陰影和攝影棚燈光，每次轉動都帶著一點分量。挑一個你喜歡的外觀。有了 Pro，還能從果凍色調色盤中自選貼紙顏色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色塑膠搭配緞面貼紙，像經典魔術方塊" }
     - { key: speed, name: 無貼紙, body: "鮮亮塑膠的圓角色塊，像競速魔術方塊" }
     - { key: toon, name: 卡通, body: "鮮明的純色，帶著亮澤的光感" }
     - { key: gel, name: 果凍, body: "{app} 配色的果凍質感貼紙" }
+    - { key: led, name: "LED", body: "由內而外發光，像一盞燈" }
+    - { key: wellLoved, name: "老夥伴", body: "褪了色、滿是刮痕，已有五十年" }
+
+desktop:
+  eyebrow: "Mac 和 iPad"
+  title: "大螢幕一樣出色。"
+  intro: "在 Mac 或 iPad 上，{app} 不是被拉寬的手機 App。它的版面就像你熟悉的桌面 App，方塊始終是舞台中心。"
+  label: "{app} 在 Mac 上還原方塊"
+  ipad_label: "{app} 在 iPad 上講解課程"
+  items:
+    - { title: "側邊欄與檢閱器", body: "側邊欄裡有還原、學習、訓練和公式資料庫，方塊旁的檢閱器顯示打亂公式、解法與證明。" }
+    - { title: "鍵盤優先", body: "從選單列或用快速鍵掃描、播放、單步和拷貝。空白鍵播放，方向鍵單步。" }
+    - { title: "真正的設定視窗", body: "在 Mac 上，按 ⌘, 打開設定，和所有 Mac App 一樣：方塊外觀、配色、解算器與 Pro。" }
+    - { title: "買一次，處處可用", body: "購買一次 Pro，就能在你的 iPhone、iPad 和 Mac 上使用，全家都能用。" }
 
 pricing:
   eyebrow: 價格
@@ -200,13 +231,13 @@ faq:
     - q: "支援哪些智慧魔術方塊？"
       a: "{app} 為 GAN（gen 2 至 4）、MoYu AI、MoYu32、QiYi、Giiker 與 GoCube 智慧魔術方塊而設計。目前為測試版，尚未用真實方塊測試過，所以如果你的方塊出現問題，請在 App 中傳送意見回饋，我們會修好。"
     - q: "可以在哪些裝置上使用？"
-      a: "iOS 18 以上的 iPhone 與 iPad、macOS 15 以上的 Mac，以及 Android 手機與平板。智慧魔術方塊與其他益智方塊會先登場於 iPhone、iPad 與 Mac。在 App Store 購買一次 Pro，就能在你的 iPhone、iPad 與 Mac 上使用。"
+      a: "執行 iOS 18 或以上版本的 iPhone 和 iPad，以及執行 macOS 15 或以上版本的 Mac。在 Mac 或 iPad 上，它為大螢幕而設計版面，有側邊欄、選單和鍵盤快速鍵。在 App Store 購買一次 Pro，就能在你的 iPhone、iPad 和 Mac 上使用。"
     - q: "是教我，還是直接幫我還原？"
       a: "兩者都有。還原模式給你一條捷徑，「跟我一起解」帶你一步步還原自己的方塊。課程用3D教你入門方法、CFOP、Roux 與 ZZ，「檢查我的方塊」則告訴你自己的還原做到了哪一步。"
 
 cta:
   title: 拿起你的方塊吧。
-  body: "{app} 在 iPhone、iPad、Mac 與 Android 上免費使用。"
+  body: "{app} 在 iPhone、iPad 和 Mac 上免費。"
 
 footer:
   privacy: 隱私權
@@ -235,7 +266,7 @@ privacy:
     <h2>當機報告</h2>
     <p>如果 App 當機，一份包含當機技術細節的報告會傳送給 Sentry，以便修復問題。報告中不含任何個人資訊。</p>
     <h2>購買</h2>
-    <p>Pro 透過 App Store 或 Google Play 購買。開發者看不到你的付款資料。</p>
+    <p>Pro 透過 App Store 購買。開發者永遠看不到你的付款資料。</p>
     <h2>智慧魔術方塊</h2>
     <p>藍牙只用於和你選擇連接的智慧魔術方塊通訊。我們不蒐集位置資訊。如果你傳送智慧魔術方塊意見回饋，其中會包含方塊傳出的訊息，讓我們能把它修好。</p>
     <h2>兒童</h2>
@@ -253,7 +284,7 @@ support:
     - "光線均勻效果最好：避免明亮的燈光在貼紙上反光。"
     - "如果某片貼紙顏色不對，還原前點一下它就能修改。"
   restore_title: 回復 Pro
-  restore_body: "在 App 中開啟「我」分頁，再點 Pro，然後點「回復購買項目」。在 Apple 裝置上，你的「家人共享」群組中的每個人也都能使用 Pro。"
+  restore_body: "在 iPhone 上，打開 App 中的「設定」分頁，再點 Pro，然後點「回復購買項目」。在 Mac 或 iPad 上，它位於「設定」中的 Pro 下。你的「家人共享」群組中的每個人也都能使用 Pro。"
   form:
     kind: "是關於什麼的？"
     kind_question: 問題

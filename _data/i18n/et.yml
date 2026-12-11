@@ -23,8 +23,7 @@ nav:
 
 store:
   badge_alt: Laadi alla App Store'ist
-  badge_alt_play: Hangi Google Play'st
-  platform: iPhone'ile, iPadile, Macile ja Androidile
+  platform: "iPhone'ile, iPadile ja Macile"
   language: Keel
 
 hero:
@@ -46,6 +45,23 @@ numbers:
   - { value: "6", label: "pusle lahendatakse, 2x2-st 5x5-ni" }
   - { value: "61", label: "keelt" }
   - { value: "0", label: "reklaami, kontot ega tellimust" }
+
+tour:
+  eyebrow: "Vaata lähemalt"
+  title: "Sinu kuubik laval."
+  intro: "Iga ekraan on ehitatud kuubiku ümber: keeruta seda sõrmega, vaata, kuidas see pöörab, ja näe täpselt, mida järgmiseks teha. Libista rakendus läbi."
+  label: "{app} ekraanipildid iPhone'is"
+  shots:
+    - { key: scan, title: "Skaneeri sekunditega", body: "Näita talle iga tahku ja ta täidab lugedes 3D-kuubiku." }
+    - { key: player, title: "Vaata iga pööret", body: "3D-mängija, mida saad keerutada, peatada ja samm-sammult läbida." }
+    - { key: guided, title: "Esimene lahendus, koos", body: "Sinu enda kuubik, üks väike samm korraga." }
+    - { key: paint, title: "Või puuduta värvid sisse", body: "Kleebised, mis saavad olla ainult üht värvi, täituvad ise." }
+    - { key: puzzles, title: "2x2-st 5x5-ni ja enamgi", body: "Ka Pyraminx ja Skewb, kõik 3D-s keerutatavad." }
+    - { key: lesson, title: "Tunnid selges keeles", body: "Algaja, CFOP, Roux ja ZZ, harjutatud iga kord uutel seisudel." }
+    - { key: case, title: "Iga juhtum lahti seletatud", body: "Kuidas seda ära tunda, mida see teeb ja kuidas veel lahendada." }
+    - { key: timer, title: "Korralik taimer", body: "Inspektsioon, keskmised ja isiklikud rekordid." }
+    - { key: stats, title: "Näe oma arengut", body: "Seeriad, graafikud ja eesmärgid." }
+    - { key: styles, title: "Kuus kuubiku välimust", body: "Klassikalistest kleebistest seestpoolt valgustatud kuubikuni." }
 
 scan:
   eyebrow: Skaneeri
@@ -74,6 +90,7 @@ solve:
   same_cube: "Mõlemad lahendavad sama päris kuubikut, mis on segatud nii:"
   player_title: Kätele tehtud 3D-mängija
   player:
+    - "Keeruta kuubikut sõrmega ja topeltpuuduta, et see libiseks tagasi algasendisse"
     - "Mängi, peata, astu ja kerri, aeglasest läbikäimisest kuus korda kiiremini"
     - "Pöörded jäävad sujuvaks igal kiirusel: aeglasem tähendab lihtsalt pikemaid pause käikude vahel"
     - "Hoidmisjuhis: milline värv on sinu poole ja milline peal"
@@ -143,23 +160,37 @@ smart:
 puzzles:
   eyebrow: Veel pusleid
   title: Mitte ainult 3x3.
-  intro: "Sisesta segamine, vali juhuslik või värvi pusle enda omaga sarnaseks ja vaata, kuidas see käik käigu haaval lahendatakse. Igal puslel on oma taimer ja seanss. Osa Prost."
+  intro: "Vali pusle vahelehe Lahenda ülaosast. Sisesta segamine, vali juhuslik või värvi pusle enda omaga sarnaseks ja vaata, kuidas see käik käigu haaval keerutatava 3D-pusle peal lahendatakse. Igal puslel on oma taimer ja seanss. Osa Prost."
   items:
     - { key: "2", name: "2x2", body: "Lühim võimalik lahendus, mitte kunagi üle 11 käigu." }
-    - { key: "4", name: "4x4", body: "Mitte lühim, aga alati õige: kõigepealt nurgad, siis keskmed, siis servad." }
-    - { key: "5", name: "5x5", body: "Sama kindel viis nagu 4x4 puhul, olgu see kui segi tahes." }
+    - { key: "4", name: "4x4", body: "Kõigepealt keskmed, siis servapaarid, siis ülejäänu nagu 3x3: umbes 85 käiku ja alati õige." }
+    - { key: "5", name: "5x5", body: "Sama kindel viis nagu 4x4 puhul, umbes 125 käiguga, olgu see kui segi tahes." }
     - { key: "pyraminx", name: "Pyraminx", body: "Lühim võimalik lahendus, tippudega kaasa arvatud." }
     - { key: "skewb", name: "Skewb", body: "Lühim võimalik lahendus, mitte kunagi üle 11 käigu." }
 
 looks:
   eyebrow: Tee see enda omaks
   title: Kuubik, mis näeb hea välja.
-  intro: "Iga tükk on modelleeritud ümardatud servade ja kõrgendatud kleebistega ning igal pöördel on veidi kaalu. Vali välimus, mis meeldib. Prooga saad määrata ka oma kleebisevärvid."
+  intro: "Iga tükk on päris 3D-klots ümardatud servade, pehmete varjude ja stuudiovalgusega ning igal pöördel on veidi kaalu. Vali välimus, mis meeldib. Prooga vali oma kleebisevärvid geelitoonide paletist."
   styles:
     - { key: studio, name: Stuudio, body: "Must plast ja satiinkleebised nagu klassikalisel kuubikul" }
     - { key: speed, name: Kleebisteta, body: "Ümardatud plaadid erksast plastist nagu kiirkuubikul" }
     - { key: toon, name: Koomiks, body: "Julged lamedad värvid läikega" }
     - { key: gel, name: Geel, body: "Tarretislaadsed kleebised {app} värvides" }
+    - { key: led, name: "LED", body: "Helendab seestpoolt nagu lamp" }
+    - { key: wellLoved, name: "Armastatud", body: "Pleekinud, kriimuline ja viiekümne aasta vanune" }
+
+desktop:
+  eyebrow: "Mac ja iPad"
+  title: "Tehtud ka suurele ekraanile."
+  intro: "Macis või iPadis ei ole {app} välja venitatud telefonirakendus. See on üles ehitatud nagu tuttavad töölauarakendused ja kuubik on tähelepanu keskmes."
+  label: "{app} Macis kuubikut lahendamas"
+  ipad_label: "{app} iPadis tundi andmas"
+  items:
+    - { title: "Külgriba ja inspektor", body: "Lahenda, Õpi, Treeni ja Raamatukogu külgribal ning segamine, lahendus ja tõestus inspektoris kuubiku kõrval." }
+    - { title: "Klaviatuur eespool", body: "Skaneeri, mängi, liigu sammu kaupa ja kopeeri menüüribalt või otseteedega. Tühikuklahv mängib, nooled liiguvad sammu kaupa." }
+    - { title: "Päris seadete aken", body: "Macis avanevad seaded klahvidega ⌘, nagu igas Maci rakenduses: kuubiku välimus, selle värvid, lahendaja ja Pro." }
+    - { title: "Osta korra, kasuta kõikjal", body: "Üks Pro ost töötab sinu iPhone'is, iPadis ja Macis ning kogu perele." }
 
 pricing:
   eyebrow: Hind
@@ -200,13 +231,13 @@ faq:
     - q: "Milliseid nutikuubikuid toetatakse?"
       a: "{app} on tehtud nutikuubikutele GAN (gen 2–4), MoYu AI, MoYu32, QiYi, Giiker ja GoCube. Tugi on beetas: seda pole veel päris kuubikutega testitud, nii et kui sinu oma jonnib, saada rakendusest tagasisidet ja me parandame selle."
     - q: "Millistes seadmetes see töötab?"
-      a: "iPhone'is ja iPadis, kus on iOS 18 või uuem, Macis, kus on macOS 15 või uuem, ning Androidi telefonides ja tahvelarvutites. Nutikuubikud ja teised pusled jõuavad esmalt iPhone'i, iPadi ja Maci. Osta Pro üks kord App Store'ist ja see töötab sinu iPhone'is, iPadis ja Macis."
+      a: "iPhone'is ja iPadis, kus on iOS 18 või uuem, ning Macis, kus on macOS 15 või uuem. Macis või iPadis on see kujundatud suurele ekraanile, külgriba, menüüde ja klaviatuuri otseteedega. Osta Pro üks kord App Store'ist ja see töötab sinu iPhone'is, iPadis ja Macis."
     - q: "Kas see õpetab mind või lahendab lihtsalt minu eest?"
       a: "Mõlemat. Lahendusrežiim näitab lühikest teed. Lahenda koos minuga juhatab sind samm-sammult läbi sinu enda kuubiku. Kursused õpetavad Beginner-, CFOP-, Roux- ja ZZ-meetodit 3D-s ning Kontrolli minu kuubikut ütleb, kus sa oma lahendusega oled."
 
 cta:
   title: Võta kuubik kätte.
-  body: "{app} on tasuta iPhone'is, iPadis, Macis ja Androidis."
+  body: "{app} on tasuta iPhone'is, iPadis ja Macis."
 
 footer:
   privacy: Privaatsus
@@ -235,7 +266,7 @@ privacy:
     <h2>Kokkujooksmise aruanded</h2>
     <p>Kui rakendus jookseb kokku, saadetakse Sentryle kokkujooksmise tehniliste üksikasjadega aruanne, et viga saaks parandada. See ei sisalda isikuandmeid.</p>
     <h2>Ostud</h2>
-    <p>Pro ostetakse App Store'ist või Google Play'st. Arendaja ei näe kunagi sinu makseandmeid.</p>
+    <p>Pro ostetakse App Store'i kaudu. Arendaja ei näe kunagi sinu makseandmeid.</p>
     <h2>Nutikuubikud</h2>
     <p>Bluetoothi kasutatakse ainult sinu valitud nutikuubikuga suhtlemiseks. Asukohta ei koguta. Kui saadad nutikuubiku tagasisidet, sisaldab see sinu kuubiku saadetud sõnumeid, et saaksime selle tööle panna.</p>
     <h2>Lapsed</h2>
@@ -253,7 +284,7 @@ support:
     - "Ühtlane valgus töötab kõige paremini: väldi eredat lampi, mis kleebistelt peegeldub."
     - "Kui kleebis on vale, puuduta seda ja muuda enne lahendamist."
   restore_title: Pro taastamine
-  restore_body: "Ava rakenduses vaheleht Sina, siis Pro ja puuduta Taasta ost. Apple'i seadmetes töötab Pro ka kõigile sinu perejagamise grupis."
+  restore_body: "Ava iPhone'is rakenduse vaheleht Seaded, siis Pro ja puuduta Taasta ost. Macis või iPadis leiad selle seadetest jaotise Pro alt. Pro töötab ka kõigile sinu perejagamise grupis."
   form:
     kind: "Millega on tegu?"
     kind_question: Küsimus

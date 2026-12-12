@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Elke geval verduidelik", body: "Hoe om dit raak te sien, wat dit doen en ander maniere om dit op te los." }
     - { key: timer, title: "'n Regte tydtaker", body: "Inspeksie, gemiddeldes en persoonlike bestes." }
     - { key: stats, title: "Sien hoe jy verbeter", body: "Reekse, grafieke en doelwitte." }
-    - { key: styles, title: "Ses kubusvoorkomste", body: "Van klassieke plakkers tot 'n kubus wat van binne af gloei." }
+    - { key: styles, title: "Agt kubusvoorkomste", body: "Van klassieke plakkers tot 'n kubus wat van binne af gloei." }
 
 scan:
   eyebrow: Skandeer
@@ -176,10 +176,12 @@ looks:
   intro: "Elke stuk is 'n regte 3D-blok met geronde rande, sagte skaduwees en ateljeebeligting, en elke draai het 'n bietjie gewig. Kies die voorkoms wat jy hou. Met Pro kies jy jou eie plakkerkleure uit 'n palet van jelskakerings."
   styles:
     - { key: studio, name: Ateljee, body: "Swart plastiek en satynplakkers, soos 'n klassieke kubus" }
-    - { key: speed, name: Sonder plakkers, body: "Geronde teëls van helder plastiek, soos 'n spoedkubus" }
+    - { key: speed, name: "Spoedkubus", body: "Geronde teëls van helder plastiek, soos 'n spoedkubus" }
     - { key: toon, name: Spotprent, body: "Helder plat kleure met 'n blink glans" }
     - { key: gel, name: Jel, body: "Jellieagtige plakkers in {app}-kleure" }
     - { key: led, name: "LED", body: "Gloei van binne, soos 'n lamp" }
+    - { key: metallic, name: "Metaal", body: "Spieëlblink kleure in 'n blink swart raam" }
+    - { key: psychedelic, name: "Psigedelies", body: "Neonrande en elektriese kleure wat gloei" }
     - { key: wellLoved, name: "Gekoester", body: "Verbleik, gekrap en vyftig jaar oud" }
 
 desktop:

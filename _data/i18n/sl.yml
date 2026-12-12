@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Vsak primer pojasnjen", body: "Kako ga prepoznati, kaj naredi in kako ga še lahko rešite." }
     - { key: timer, title: "Prava štoparica", body: "Inšpekcija, povprečja in osebni rekordi." }
     - { key: stats, title: "Glejte, kako napredujete", body: "Nizi, grafi in cilji." }
-    - { key: styles, title: "Šest videzov kocke", body: "Od klasičnih nalepk do kocke, ki sveti od znotraj." }
+    - { key: styles, title: "Osem videzov kocke", body: "Od klasičnih nalepk do kocke, ki sveti od znotraj." }
 
 scan:
   eyebrow: Skeniranje
@@ -176,10 +176,12 @@ looks:
   intro: "Vsak kos je pravi 3D blok z zaobljenimi robovi, mehkimi sencami in studijsko osvetlitvijo, vsak vrtljaj pa ima nekaj teže. Izberite videz, ki vam je všeč. S Pro izberete svoje barve nalepk iz palete gelnih odtenkov."
   styles:
     - { key: studio, name: Studio, body: "Črna plastika in satenaste nalepke kot pri klasični kocki" }
-    - { key: speed, name: Brez nalepk, body: "Zaobljene ploščice živahne plastike kot pri hitrostni kocki" }
+    - { key: speed, name: "Hitrostna kocka", body: "Zaobljene ploščice živahne plastike kot pri hitrostni kocki" }
     - { key: toon, name: Risanka, body: "Krepke ploske barve z bleščečim sijajem" }
     - { key: gel, name: Gel, body: "Želejaste nalepke v barvah {app}" }
     - { key: led, name: "LED", body: "Sveti od znotraj, kot svetilka" }
+    - { key: metallic, name: "Kovinski", body: "Zrcalno svetleče barve v svetlečem črnem okvirju" }
+    - { key: psychedelic, name: "Psihedelični", body: "Neonski robovi in žareče električne barve" }
     - { key: wellLoved, name: "Dobro uporabljena", body: "Zbledela, opraskana in stara petdeset let" }
 
 desktop:

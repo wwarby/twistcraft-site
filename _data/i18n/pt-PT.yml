@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Cada caso explicado", body: "Como o reconhecer, o que faz e outras formas de o resolver." }
     - { key: timer, title: "Um cronómetro a sério", body: "Inspeção, médias e recordes pessoais." }
     - { key: stats, title: "Veja-se a evoluir", body: "Sequências, gráficos e objetivos." }
-    - { key: styles, title: "Seis aspetos de cubo", body: "Dos autocolantes clássicos a um cubo iluminado por dentro." }
+    - { key: styles, title: "Oito aspetos de cubo", body: "Dos autocolantes clássicos a um cubo iluminado por dentro." }
 
 scan:
   eyebrow: Digitalizar
@@ -174,10 +174,12 @@ looks:
   intro: "Cada peça é um verdadeiro bloco 3D, com arestas arredondadas, sombras suaves e iluminação de estúdio, e cada rotação tem o seu peso. Escolha o aspeto de que mais gosta. Com o Pro, escolha as cores dos seus autocolantes numa paleta de tons de gel."
   styles:
     - { key: studio, name: Estúdio, body: "Plástico preto e autocolantes acetinados, como um cubo clássico" }
-    - { key: speed, name: Sem autocolantes, body: "Peças arredondadas de plástico vivo, como um cubo de velocidade" }
+    - { key: speed, name: "Cubo de velocidade", body: "Peças arredondadas de plástico vivo, como um cubo de velocidade" }
     - { key: toon, name: Banda desenhada, body: "Cores lisas e fortes com um brilho reluzente" }
     - { key: gel, name: Gel, body: "Autocolantes como gelatina nas cores do {app}" }
     - { key: led, name: "LED", body: "Brilha por dentro, como um candeeiro" }
+    - { key: metallic, name: "Metálico", body: "Cores espelhadas numa moldura preta brilhante" }
+    - { key: psychedelic, name: "Psicadélico", body: "Contornos néon e cores elétricas brilhantes" }
     - { key: wellLoved, name: "Muito usado", body: "Desbotado, riscado e com cinquenta anos" }
 
 desktop:

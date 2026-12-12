@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Jeder Fall erklärt", body: "Wie du ihn erkennst, was er bewirkt und wie man ihn noch lösen kann." }
     - { key: timer, title: "Ein richtiger Timer", body: "Inspektion, Durchschnitte und persönliche Bestzeiten." }
     - { key: stats, title: "Sieh deine Fortschritte", body: "Serien, Diagramme und Ziele." }
-    - { key: styles, title: "Sechs Würfel-Looks", body: "Von klassischen Stickern bis zum Würfel, der von innen leuchtet." }
+    - { key: styles, title: "Acht Würfel-Looks", body: "Von klassischen Stickern bis zum Würfel, der von innen leuchtet." }
 
 scan:
   eyebrow: Scannen
@@ -176,10 +176,12 @@ looks:
   intro: "Jedes Teil ist ein echter 3D-Block mit abgerundeten Kanten, weichen Schatten und Studiolicht, und jede Drehung hat ein bisschen Gewicht. Such dir den Look aus, der dir gefällt. Mit Pro wählst du eigene Stickerfarben aus einer Palette von Gel-Tönen."
   styles:
     - { key: studio, name: Studio, body: "Schwarzer Kunststoff und seidenmatte Sticker, wie ein klassischer Würfel" }
-    - { key: speed, name: Ohne Sticker, body: "Abgerundete Kacheln aus leuchtendem Kunststoff wie bei einem Speedcube" }
+    - { key: speed, name: "Speedcube", body: "Abgerundete Kacheln aus leuchtendem Kunststoff wie bei einem Speedcube" }
     - { key: toon, name: Comic, body: "Kräftige, flache Farben mit glänzendem Schimmer" }
     - { key: gel, name: Gel, body: "Gelartige Sticker in den Farben von {app}" }
     - { key: led, name: "LED", body: "Leuchtet von innen wie eine Lampe" }
+    - { key: metallic, name: "Metallic", body: "Spiegelglänzende Farben in glänzend schwarzem Rahmen" }
+    - { key: psychedelic, name: "Psychedelisch", body: "Neonkanten und leuchtende, elektrische Farben" }
     - { key: wellLoved, name: "Heiß geliebt", body: "Verblasst, zerkratzt und fünfzig Jahre alt" }
 
 desktop:

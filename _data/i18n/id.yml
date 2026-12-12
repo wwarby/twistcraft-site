@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Setiap kasus dijelaskan", body: "Cara mengenalinya, apa fungsinya, dan cara lain menyelesaikannya." }
     - { key: timer, title: "Timer sungguhan", body: "Inspeksi, rata-rata, dan rekor pribadi." }
     - { key: stats, title: "Lihat kemajuan Anda", body: "Rentetan, grafik, dan target." }
-    - { key: styles, title: "Enam tampilan kubus", body: "Dari stiker klasik hingga kubus yang menyala dari dalam." }
+    - { key: styles, title: "Delapan tampilan kubus", body: "Dari stiker klasik hingga kubus yang menyala dari dalam." }
 
 scan:
   eyebrow: Pindai
@@ -176,10 +176,12 @@ looks:
   intro: "Setiap keping adalah balok 3D sungguhan, dengan tepi membulat, bayangan lembut, dan pencahayaan studio, dan setiap putaran terasa punya bobot. Pilih tampilan yang Anda suka. Dengan Pro, pilih warna stiker sendiri dari palet nuansa gel."
   styles:
     - { key: studio, name: Studio, body: "Plastik hitam dan stiker satin, seperti kubus klasik" }
-    - { key: speed, name: Tanpa stiker, body: "Ubin bulat dari plastik cerah, seperti kubus speed" }
+    - { key: speed, name: "Kubus speed", body: "Ubin bulat dari plastik cerah, seperti kubus speed" }
     - { key: toon, name: Kartun, body: "Warna datar yang berani dengan kilau mengilap" }
     - { key: gel, name: Gel, body: "Stiker seperti jeli dalam warna {app}" }
     - { key: led, name: "LED", body: "Bercahaya dari dalam, seperti lampu" }
+    - { key: metallic, name: "Metalik", body: "Warna mengilap seperti cermin dalam bingkai hitam mengilap" }
+    - { key: psychedelic, name: "Psikedelik", body: "Tepi neon dan warna elektrik yang menyala" }
     - { key: wellLoved, name: "Kesayangan lama", body: "Pudar, tergores, dan berumur lima puluh tahun" }
 
 desktop:

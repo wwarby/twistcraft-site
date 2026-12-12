@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Her durum açıklamalı", body: "Nasıl tanınır, ne yapar ve başka nasıl çözülür." }
     - { key: timer, title: "Gerçek bir zamanlayıcı", body: "İnceleme, ortalamalar ve kişisel rekorlar." }
     - { key: stats, title: "Gelişiminizi görün", body: "Seriler, grafikler ve hedefler." }
-    - { key: styles, title: "Altı küp görünümü", body: "Klasik çıkartmalardan içeriden ışıldayan bir küpe." }
+    - { key: styles, title: "Sekiz küp görünümü", body: "Klasik çıkartmalardan içeriden ışıldayan bir küpe." }
 
 scan:
   eyebrow: Tara
@@ -176,10 +176,12 @@ looks:
   intro: "Her parça yuvarlak kenarları, yumuşak gölgeleri ve stüdyo ışığıyla gerçek bir 3D blok, her hamlenin de hafif bir ağırlığı var. Beğendiğiniz görünümü seçin. Pro ile jel tonlarından oluşan bir paletten kendi çıkartma renklerinizi seçin."
   styles:
     - { key: studio, name: Stüdyo, body: "Siyah plastik ve saten çıkartmalar, klasik bir küp gibi" }
-    - { key: speed, name: Çıkartmasız, body: "Parlak plastikten yuvarlak karolar, bir hız küpü gibi" }
+    - { key: speed, name: "Hız küpü", body: "Parlak plastikten yuvarlak karolar, bir hız küpü gibi" }
     - { key: toon, name: Çizgi film, body: "Parlak bir ışıltıyla canlı düz renkler" }
     - { key: gel, name: Jel, body: "{app} renklerinde jöle gibi çıkartmalar" }
     - { key: led, name: "LED", body: "Bir lamba gibi içeriden ışıldar" }
+    - { key: metallic, name: "Metalik", body: "Parlak siyah çerçevede ayna gibi parlayan renkler" }
+    - { key: psychedelic, name: "Psikedelik", body: "Neon kenarlar ve parlayan elektrik renkleri" }
     - { key: wellLoved, name: "Emektar", body: "Solmuş, çizilmiş ve elli yaşında" }
 
 desktop:

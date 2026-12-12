@@ -386,7 +386,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 340px) { .puzzles { grid-template-columns: 1fr; } }
 
 /* Cube looks */
-.looks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.looks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .look { margin: 0; overflow: hidden; display: grid; }
 .look img { width: 100%; height: auto; aspect-ratio: 1; display: block; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .look figcaption { margin-block-start: -28px; position: relative; }

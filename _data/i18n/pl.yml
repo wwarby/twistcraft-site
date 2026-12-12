@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Każdy przypadek wyjaśniony", body: "Jak go rozpoznać, co robi i jak inaczej go ułożyć." }
     - { key: timer, title: "Prawdziwy stoper", body: "Inspekcja, średnie i rekordy osobiste." }
     - { key: stats, title: "Zobacz swoje postępy", body: "Serie, wykresy i cele." }
-    - { key: styles, title: "Sześć wyglądów kostki", body: "Od klasycznych naklejek po kostkę świecącą od środka." }
+    - { key: styles, title: "Osiem wyglądów kostki", body: "Od klasycznych naklejek po kostkę świecącą od środka." }
 
 scan:
   eyebrow: Skan
@@ -174,10 +174,12 @@ looks:
   intro: "Każdy element to prawdziwy blok 3D, z zaokrąglonymi krawędziami, miękkimi cieniami i studyjnym światłem, a każdy obrót ma w sobie odrobinę ciężaru. Wybierz wygląd, który lubisz. W wersji Pro wybierzesz własne kolory naklejek z palety żelowych odcieni."
   styles:
     - { key: studio, name: Studio, body: "Czarny plastik i satynowe naklejki, jak w klasycznej kostce" }
-    - { key: speed, name: Bez naklejek, body: "Zaokrąglone płytki z jaskrawego plastiku, jak w kostce speedcubingowej" }
+    - { key: speed, name: "Kostka speedcube", body: "Zaokrąglone płytki z jaskrawego plastiku, jak w kostce speedcubingowej" }
     - { key: toon, name: Komiks, body: "Odważne, płaskie kolory z lśniącym połyskiem" }
     - { key: gel, name: Żel, body: "Galaretkowe naklejki w kolorach {app}" }
     - { key: led, name: "LED", body: "Świeci od środka jak lampa" }
+    - { key: metallic, name: "Metaliczna", body: "Lustrzane kolory w błyszczącej czarnej ramce" }
+    - { key: psychedelic, name: "Psychodeliczna", body: "Neonowe krawędzie i świecące elektryczne kolory" }
     - { key: wellLoved, name: "Wysłużona", body: "Wyblakła, porysowana i pięćdziesięcioletnia" }
 
 desktop:

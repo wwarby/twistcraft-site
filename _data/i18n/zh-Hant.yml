@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "每種情況都講清楚", body: "怎麼辨認、有什麼作用，以及其他解法。" }
     - { key: timer, title: "專業的計時器", body: "觀察時間、平均成績與個人最佳。" }
     - { key: stats, title: "看見自己的進步", body: "連續紀錄、圖表與目標。" }
-    - { key: styles, title: "六種方塊外觀", body: "從經典貼紙到由內而外發光的方塊。" }
+    - { key: styles, title: "八種方塊外觀", body: "從經典貼紙到由內而外發光的方塊。" }
 
 scan:
   eyebrow: 掃描
@@ -174,10 +174,12 @@ looks:
   intro: "每一塊都是真正的 3D 方塊，圓潤的邊角、柔和的陰影和攝影棚燈光，每次轉動都帶著一點分量。挑一個你喜歡的外觀。有了 Pro，還能從果凍色調色盤中自選貼紙顏色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色塑膠搭配緞面貼紙，像經典魔術方塊" }
-    - { key: speed, name: 無貼紙, body: "鮮亮塑膠的圓角色塊，像競速魔術方塊" }
+    - { key: speed, name: "競速魔方", body: "鮮亮塑膠的圓角色塊，像競速魔術方塊" }
     - { key: toon, name: 卡通, body: "鮮明的純色，帶著亮澤的光感" }
     - { key: gel, name: 果凍, body: "{app} 配色的果凍質感貼紙" }
     - { key: led, name: "LED", body: "由內而外發光，像一盞燈" }
+    - { key: metallic, name: "金屬", body: "亮黑邊框中如鏡面般閃亮的顏色" }
+    - { key: psychedelic, name: "迷幻", body: "霓虹邊框與發光的電光色彩" }
     - { key: wellLoved, name: "老夥伴", body: "褪了色、滿是刮痕，已有五十年" }
 
 desktop:

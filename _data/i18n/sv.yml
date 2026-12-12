@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Varje fall förklarat", body: "Hur du känner igen det, vad det gör och andra sätt att lösa det." }
     - { key: timer, title: "En riktig timer", body: "Inspektion, snitt och personbästa." }
     - { key: stats, title: "Se dig själv bli bättre", body: "Sviter, diagram och mål." }
-    - { key: styles, title: "Sex kubutseenden", body: "Från klassiska klistermärken till en kub som lyser inifrån." }
+    - { key: styles, title: "Åtta kubutseenden", body: "Från klassiska klistermärken till en kub som lyser inifrån." }
 
 scan:
   eyebrow: Skanna
@@ -174,10 +174,12 @@ looks:
   intro: "Varje bit är ett riktigt 3D-block, med rundade kanter, mjuka skuggor och studioljus, och varje vridning har lite tyngd. Välj det utseende du gillar. Med Pro väljer du egna klistermärkesfärger ur en palett av gelnyanser."
   styles:
     - { key: studio, name: Studio, body: "Svart plast och satinklistermärken, som en klassisk kub" }
-    - { key: speed, name: Utan klistermärken, body: "Rundade plattor av klar plast, som en speedcube" }
+    - { key: speed, name: "Speedcube", body: "Rundade plattor av klar plast, som en speedcube" }
     - { key: toon, name: Serie, body: "Djärva platta färger med blank glans" }
     - { key: gel, name: Gel, body: "Gelélika klistermärken i {app}s färger" }
     - { key: led, name: "LED", body: "Lyser inifrån, som en lampa" }
+    - { key: metallic, name: "Metallic", body: "Spegelblanka färger i en blank svart ram" }
+    - { key: psychedelic, name: "Psykedelisk", body: "Neonkanter och glödande elektriska färger" }
     - { key: wellLoved, name: "Välanvänd", body: "Blekt, repig och femtio år gammal" }
 
 desktop:

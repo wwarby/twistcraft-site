@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Chaque cas expliqué", body: "Comment le repérer, ce qu'il fait et d'autres façons de le résoudre." }
     - { key: timer, title: "Un vrai chrono", body: "Inspection, moyennes et records personnels." }
     - { key: stats, title: "Voyez vos progrès", body: "Séries, graphiques et objectifs." }
-    - { key: styles, title: "Six styles de cube", body: "Des autocollants classiques à un cube éclairé de l'intérieur." }
+    - { key: styles, title: "Huit styles de cube", body: "Des autocollants classiques à un cube éclairé de l'intérieur." }
 
 scan:
   eyebrow: Scanner
@@ -176,10 +176,12 @@ looks:
   intro: "Chaque pièce est un vrai bloc en 3D, aux arêtes arrondies, avec des ombres douces et un éclairage de studio, et chaque rotation a un peu de poids. Choisissez le style qui vous plaît. Avec Pro, choisissez vos propres couleurs d'autocollants dans une palette de teintes gel."
   styles:
     - { key: studio, name: Studio, body: "Plastique noir et autocollants satinés, comme un cube classique" }
-    - { key: speed, name: Sans autocollants, body: "Tuiles arrondies en plastique vif, comme un cube de vitesse" }
+    - { key: speed, name: "Speedcube", body: "Tuiles arrondies en plastique vif, comme un cube de vitesse" }
     - { key: toon, name: Bande dessinée, body: "Des aplats francs avec un éclat brillant" }
     - { key: gel, name: Gel, body: "Des autocollants façon gelée aux couleurs de {app}" }
     - { key: led, name: "DEL", body: "Lumineux de l'intérieur, comme une lampe" }
+    - { key: metallic, name: "Métallisé", body: "Des couleurs miroir dans un cadre noir lustré" }
+    - { key: psychedelic, name: "Psychédélique", body: "Des bords néon et des couleurs électriques lumineuses" }
     - { key: wellLoved, name: "Bien usé", body: "Délavé, rayé et vieux de cinquante ans" }
 
 desktop:

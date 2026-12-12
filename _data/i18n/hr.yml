@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Svaki slučaj objašnjen", body: "Kako ga prepoznati, što radi i drugi načini rješavanja." }
     - { key: timer, title: "Pravi mjerač vremena", body: "Inspekcija, prosjeci i osobni rekordi." }
     - { key: stats, title: "Prati svoj napredak", body: "Nizovi, grafikoni i ciljevi." }
-    - { key: styles, title: "Šest izgleda kocke", body: "Od klasičnih naljepnica do kocke osvijetljene iznutra." }
+    - { key: styles, title: "Osam izgleda kocke", body: "Od klasičnih naljepnica do kocke osvijetljene iznutra." }
 
 scan:
   eyebrow: Skeniranje
@@ -176,10 +176,12 @@ looks:
   intro: "Svaki dio pravi je 3D blok, sa zaobljenim rubovima, mekim sjenama i studijskom rasvjetom, a svaki okret ima svoju težinu. Odaberi izgled koji ti se sviđa. Uz Pro odaberi vlastite boje naljepnica iz palete gel nijansi."
   styles:
     - { key: studio, name: Studio, body: "Crna plastika i satenske naljepnice, kao klasična kocka" }
-    - { key: speed, name: Bez naljepnica, body: "Zaobljene pločice jarke plastike, kao brzinska kocka" }
+    - { key: speed, name: "Brza kocka", body: "Zaobljene pločice jarke plastike, kao brzinska kocka" }
     - { key: toon, name: Strip, body: "Snažne ravne boje sa sjajnim odsjajem" }
     - { key: gel, name: Gel, body: "Želatinaste naljepnice u bojama aplikacije {app}" }
     - { key: led, name: "LED", body: "Svijetli iznutra, poput svjetiljke" }
+    - { key: metallic, name: "Metalik", body: "Zrcalno sjajne boje u sjajnom crnom okviru" }
+    - { key: psychedelic, name: "Psihodelični", body: "Neonski rubovi i blistave električne boje" }
     - { key: wellLoved, name: "Omiljen i star", body: "Izblijedjela, izgrebana i stara pedeset godina" }
 
 desktop:

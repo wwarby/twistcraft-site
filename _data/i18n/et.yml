@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Iga juhtum lahti seletatud", body: "Kuidas seda ära tunda, mida see teeb ja kuidas veel lahendada." }
     - { key: timer, title: "Korralik taimer", body: "Inspektsioon, keskmised ja isiklikud rekordid." }
     - { key: stats, title: "Näe oma arengut", body: "Seeriad, graafikud ja eesmärgid." }
-    - { key: styles, title: "Kuus kuubiku välimust", body: "Klassikalistest kleebistest seestpoolt valgustatud kuubikuni." }
+    - { key: styles, title: "Kaheksa kuubiku välimust", body: "Klassikalistest kleebistest seestpoolt valgustatud kuubikuni." }
 
 scan:
   eyebrow: Skaneeri
@@ -174,10 +174,12 @@ looks:
   intro: "Iga tükk on päris 3D-klots ümardatud servade, pehmete varjude ja stuudiovalgusega ning igal pöördel on veidi kaalu. Vali välimus, mis meeldib. Prooga vali oma kleebisevärvid geelitoonide paletist."
   styles:
     - { key: studio, name: Stuudio, body: "Must plast ja satiinkleebised nagu klassikalisel kuubikul" }
-    - { key: speed, name: Kleebisteta, body: "Ümardatud plaadid erksast plastist nagu kiirkuubikul" }
+    - { key: speed, name: "Kiirkuubik", body: "Ümardatud plaadid erksast plastist nagu kiirkuubikul" }
     - { key: toon, name: Koomiks, body: "Julged lamedad värvid läikega" }
     - { key: gel, name: Geel, body: "Tarretislaadsed kleebised {app} värvides" }
     - { key: led, name: "LED", body: "Helendab seestpoolt nagu lamp" }
+    - { key: metallic, name: "Metalne", body: "Peegelläikega värvid läikivas mustas raamis" }
+    - { key: psychedelic, name: "Psühhedeelne", body: "Neoonservad ja hõõguvad elektrilised värvid" }
     - { key: wellLoved, name: "Armastatud", body: "Pleekinud, kriimuline ja viiekümne aasta vanune" }
 
 desktop:

@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Elke case uitgelegd", body: "Hoe je hem herkent, wat hij doet en andere manieren om hem op te lossen." }
     - { key: timer, title: "Een echte timer", body: "Inspectie, gemiddelden en persoonlijke records." }
     - { key: stats, title: "Zie jezelf vooruitgaan", body: "Reeksen, grafieken en doelen." }
-    - { key: styles, title: "Zes kubuslooks", body: "Van klassieke stickers tot een kubus die van binnenuit oplicht." }
+    - { key: styles, title: "Acht kubuslooks", body: "Van klassieke stickers tot een kubus die van binnenuit oplicht." }
 
 scan:
   eyebrow: Scannen
@@ -174,10 +174,12 @@ looks:
   intro: "Elk stukje is een echt 3D-blok, met afgeronde randen, zachte schaduwen en studiolicht, en elke draai heeft een beetje gewicht. Kies de look die je mooi vindt. Met Pro kies je je eigen stickerkleuren uit een palet van geltinten."
   styles:
     - { key: studio, name: Studio, body: "Zwart plastic en satijnen stickers, zoals een klassieke kubus" }
-    - { key: speed, name: Stickerloos, body: "Afgeronde tegels van fel plastic, zoals een speedcube" }
+    - { key: speed, name: "Speedcube", body: "Afgeronde tegels van fel plastic, zoals een speedcube" }
     - { key: toon, name: Cartoon, body: "Felle egale kleuren met een glanzende glans" }
     - { key: gel, name: Gel, body: "Stickers als gelei in de kleuren van {app}" }
     - { key: led, name: "LED", body: "Gloeit van binnenuit, als een lamp" }
+    - { key: metallic, name: "Metallic", body: "Spiegelglanzende kleuren in een glanzend zwart frame" }
+    - { key: psychedelic, name: "Psychedelisch", body: "Neonranden en gloeiende elektrische kleuren" }
     - { key: wellLoved, name: "Doorleefd", body: "Verbleekt, bekrast en vijftig jaar oud" }
 
 desktop:

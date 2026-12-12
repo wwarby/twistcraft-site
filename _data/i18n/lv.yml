@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Katrs gadījums izskaidrots", body: "Kā to pamanīt, ko tas dara un kā vēl to var atrisināt." }
     - { key: timer, title: "Īsts taimeris", body: "Apskate, vidējie rezultāti un personīgie rekordi." }
     - { key: stats, title: "Redziet savu progresu", body: "Sērijas, diagrammas un mērķi." }
-    - { key: styles, title: "Seši kuba izskati", body: "No klasiskām uzlīmēm līdz kubam, kas mirdz no iekšpuses." }
+    - { key: styles, title: "Astoņi kuba izskati", body: "No klasiskām uzlīmēm līdz kubam, kas mirdz no iekšpuses." }
 
 scan:
   eyebrow: Skenēt
@@ -174,10 +174,12 @@ looks:
   intro: "Katrs elements ir īsts 3D bloks ar noapaļotām malām, maigām ēnām un studijas apgaismojumu, un katram pagriezienam ir neliels svars. Izvēlieties izskatu, kas patīk. Ar Pro uzlīmju krāsas varat izvēlēties paši no gela toņu paletes."
   styles:
     - { key: studio, name: Studija, body: "Melna plastmasa un satīna uzlīmes kā klasiskam kubam" }
-    - { key: speed, name: Bez uzlīmēm, body: "Noapaļotas plāksnītes no spilgtas plastmasas kā ātrkubam" }
+    - { key: speed, name: "Ātruma kubs", body: "Noapaļotas plāksnītes no spilgtas plastmasas kā ātrkubam" }
     - { key: toon, name: Multfilma, body: "Spilgtas plakanas krāsas ar spīdīgu mirdzumu" }
     - { key: gel, name: Gels, body: "Želejai līdzīgas uzlīmes {app} krāsās" }
     - { key: led, name: "LED", body: "Mirdz no iekšpuses kā lampa" }
+    - { key: metallic, name: "Metālisks", body: "Spoguļspīdīgas krāsas spīdīgā melnā rāmī" }
+    - { key: psychedelic, name: "Psihedēlisks", body: "Neona malas un kvēlojošas elektriskas krāsas" }
     - { key: wellLoved, name: "Mīļots", body: "Izbalējis, saskrāpēts un piecdesmit gadus vecs" }
 
 desktop:

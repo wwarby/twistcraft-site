@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "每種情況都講清楚", body: "點樣認出佢、有咩作用，同埋其他解法。" }
     - { key: timer, title: "正經嘅計時器", body: "觀察時間、平均成績同個人最佳。" }
     - { key: stats, title: "睇住自己進步", body: "連續紀錄、圖表同目標。" }
-    - { key: styles, title: "六款方塊外觀", body: "由經典貼紙到由內而外發光嘅方塊。" }
+    - { key: styles, title: "八款方塊外觀", body: "由經典貼紙到由內而外發光嘅方塊。" }
 
 scan:
   eyebrow: 掃描
@@ -174,10 +174,12 @@ looks:
   intro: "每一粒都係真正嘅 3D 方塊，圓潤嘅邊角、柔和嘅陰影同影樓燈光，每次轉動都帶少少重量感。揀個你鍾意嘅外觀。有咗 Pro，仲可以喺啫喱色調色盤入面自選貼紙顏色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色膠身配緞面貼紙，好似經典魔術方塊" }
-    - { key: speed, name: 無貼紙, body: "鮮亮塑膠嘅圓角色塊，好似競速魔術方塊" }
+    - { key: speed, name: "競速魔方", body: "鮮亮塑膠嘅圓角色塊，好似競速魔術方塊" }
     - { key: toon, name: 卡通, body: "鮮明嘅純色，帶住亮澤嘅光感" }
     - { key: gel, name: 啫喱, body: "{app} 配色嘅啫喱質感貼紙" }
     - { key: led, name: "LED", body: "由內而外發光，好似一盞燈" }
+    - { key: metallic, name: "金屬", body: "光亮黑框中如鏡面般閃亮的顏色" }
+    - { key: psychedelic, name: "迷幻", body: "霓虹邊框與發光的電光色彩" }
     - { key: wellLoved, name: "老朋友", body: "甩色、花晒，已經五十歲" }
 
 desktop:

@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Každý případ vysvětlený", body: "Jak ho poznat, co dělá a jak jinak ho vyřešit." }
     - { key: timer, title: "Pořádný časovač", body: "Inspekce, průměry a osobní rekordy." }
     - { key: stats, title: "Sledujte svůj pokrok", body: "Série, grafy a cíle." }
-    - { key: styles, title: "Šest vzhledů kostky", body: "Od klasických nálepek po kostku, která svítí zevnitř." }
+    - { key: styles, title: "Osm vzhledů kostky", body: "Od klasických nálepek po kostku, která svítí zevnitř." }
 
 scan:
   eyebrow: Skenování
@@ -176,10 +176,12 @@ looks:
   intro: "Každý kousek je skutečný 3D blok se zaoblenými hranami, jemnými stíny a studiovým světlem a každé otočení má svou váhu. Vyberte si vzhled, který se vám líbí. S Pro si zvolíte vlastní barvy nálepek z palety gelových odstínů."
   styles:
     - { key: studio, name: Studio, body: "Černý plast a saténové nálepky jako u klasické kostky" }
-    - { key: speed, name: Bez nálepek, body: "Zaoblené dlaždice zářivého plastu jako u závodní kostky" }
+    - { key: speed, name: "Speed kostka", body: "Zaoblené dlaždice zářivého plastu jako u závodní kostky" }
     - { key: toon, name: Kreslený, body: "Výrazné plné barvy s lesklým leskem" }
     - { key: gel, name: Gel, body: "Želé nálepky v barvách {app}" }
     - { key: led, name: "LED", body: "Září zevnitř jako lampa" }
+    - { key: metallic, name: "Metalický", body: "Zrcadlově lesklé barvy v lesklém černém rámu" }
+    - { key: psychedelic, name: "Psychedelický", body: "Neonové okraje a zářivé elektrické barvy" }
     - { key: wellLoved, name: "Ošoupaná", body: "Vybledlá, poškrábaná a padesát let stará" }
 
 desktop:

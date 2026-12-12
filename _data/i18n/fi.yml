@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Jokainen tapaus selitettynä", body: "Miten sen tunnistaa, mitä se tekee ja muita tapoja ratkaista se." }
     - { key: timer, title: "Kunnon ajastin", body: "Tarkasteluaika, keskiarvot ja omat ennätykset." }
     - { key: stats, title: "Näe kehityksesi", body: "Putket, kaaviot ja tavoitteet." }
-    - { key: styles, title: "Kuusi kuution ulkoasua", body: "Klassisista tarroista sisältä hehkuvaan kuutioon." }
+    - { key: styles, title: "Kahdeksan kuution ulkoasua", body: "Klassisista tarroista sisältä hehkuvaan kuutioon." }
 
 scan:
   eyebrow: Skannaus
@@ -174,10 +174,12 @@ looks:
   intro: "Jokainen pala on aito 3D-kappale pyöristetyin reunoin, pehmein varjoin ja studiovalaistuksin, ja jokaisessa käännössä on pientä painoa. Valitse ulkoasu, josta pidät. Prolla valitset omat tarravärit geelisävyjen paletista."
   styles:
     - { key: studio, name: Studio, body: "Musta muovi ja satiinipintaiset tarrat, kuten klassisessa kuutiossa" }
-    - { key: speed, name: Tarraton, body: "Pyöristetyt laatat kirkasta muovia, kuten nopeuskuutiossa" }
+    - { key: speed, name: "Speedcube", body: "Pyöristetyt laatat kirkasta muovia, kuten nopeuskuutiossa" }
     - { key: toon, name: Sarjakuva, body: "Rohkeat tasaiset värit kiiltävällä pinnalla" }
     - { key: gel, name: Geeli, body: "Hyytelömäiset tarrat {app}-väreissä" }
     - { key: led, name: "LED", body: "Hehkuu sisältä kuin lamppu" }
+    - { key: metallic, name: "Metallinen", body: "Peilikirkkaat värit kiiltävässä mustassa kehyksessä" }
+    - { key: psychedelic, name: "Psykedeelinen", body: "Neonreunat ja hehkuvat sähköiset värit" }
     - { key: wellLoved, name: "Rakas ja kulunut", body: "Haalistunut, naarmuinen ja viisikymmentä vuotta vanha" }
 
 desktop:

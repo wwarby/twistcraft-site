@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Cada caso explicado", body: "Cómo reconocerlo, qué hace y otras formas de resolverlo." }
     - { key: timer, title: "Un cronómetro de verdad", body: "Inspección, medias y mejores marcas personales." }
     - { key: stats, title: "Mira cómo mejoras", body: "Rachas, gráficos y objetivos." }
-    - { key: styles, title: "Seis aspectos de cubo", body: "De las pegatinas clásicas a un cubo iluminado por dentro." }
+    - { key: styles, title: "Ocho aspectos de cubo", body: "De las pegatinas clásicas a un cubo iluminado por dentro." }
 
 scan:
   eyebrow: Escanear
@@ -176,10 +176,12 @@ looks:
   intro: "Cada pieza es un auténtico bloque 3D, con aristas redondeadas, sombras suaves e iluminación de estudio, y cada giro tiene algo de peso. Elige el aspecto que más te guste. Con Pro, elige tus propios colores de pegatina en una paleta de tonos gel."
   styles:
     - { key: studio, name: Estudio, body: "Plástico negro y pegatinas satinadas, como un cubo clásico" }
-    - { key: speed, name: Sin pegatinas, body: "Piezas redondeadas de plástico vivo, como un cubo de velocidad" }
+    - { key: speed, name: "Cubo de velocidad", body: "Piezas redondeadas de plástico vivo, como un cubo de velocidad" }
     - { key: toon, name: Cómic, body: "Colores planos y atrevidos con un brillo lustroso" }
     - { key: gel, name: Gel, body: "Pegatinas de gelatina en los colores de {app}" }
     - { key: led, name: "LED", body: "Brilla desde dentro, como una lámpara" }
+    - { key: metallic, name: "Metálico", body: "Colores brillantes como un espejo en un marco negro brillante" }
+    - { key: psychedelic, name: "Psicodélico", body: "Bordes de neón y colores eléctricos que brillan" }
     - { key: wellLoved, name: "Muy querido", body: "Descolorido, rayado y con cincuenta años" }
 
 desktop:

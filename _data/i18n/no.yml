@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Hver case forklart", body: "Hvordan du kjenner den igjen, hva den gjør og andre måter å løse den på." }
     - { key: timer, title: "En skikkelig timer", body: "Inspeksjon, snitt og personlige rekorder." }
     - { key: stats, title: "Se at du blir bedre", body: "Rekker, diagrammer og mål." }
-    - { key: styles, title: "Seks kubeutseender", body: "Fra klassiske klistremerker til en kube som lyser innenfra." }
+    - { key: styles, title: "Åtte kubeutseender", body: "Fra klassiske klistremerker til en kube som lyser innenfra." }
 
 scan:
   eyebrow: Skann
@@ -174,10 +174,12 @@ looks:
   intro: "Hver brikke er en ekte 3D-kloss, med avrundede kanter, myke skygger og studiolys, og hver vri har litt tyngde. Velg utseendet du liker. Med Pro velger du egne klistremerkefarger fra en palett med gelnyanser."
   styles:
     - { key: studio, name: Studio, body: "Svart plast og satengklistremerker, som en klassisk kube" }
-    - { key: speed, name: Uten klistremerker, body: "Avrundede fliser av klar plast, som en speedcube" }
+    - { key: speed, name: "Speedcube", body: "Avrundede fliser av klar plast, som en speedcube" }
     - { key: toon, name: Tegneserie, body: "Kraftige flate farger med blank glans" }
     - { key: gel, name: Gel, body: "Gelélignende klistremerker i {app}-farger" }
     - { key: led, name: "LED", body: "Lyser innenfra, som en lampe" }
+    - { key: metallic, name: "Metallisk", body: "Speilblanke farger i en blank svart ramme" }
+    - { key: psychedelic, name: "Psykedelisk", body: "Neonkanter og glødende elektriske farger" }
     - { key: wellLoved, name: "Godt brukt", body: "Falmet, ripete og femti år gammel" }
 
 desktop:

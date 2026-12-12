@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Každý prípad vysvetlený", body: "Ako ho rozpoznať, čo robí a ako inak sa dá vyriešiť." }
     - { key: timer, title: "Poriadny časovač", body: "Inšpekcia, priemery a osobné rekordy." }
     - { key: stats, title: "Vidíte, ako sa zlepšujete", body: "Série, grafy a ciele." }
-    - { key: styles, title: "Šesť vzhľadov kocky", body: "Od klasických nálepiek po kocku, ktorá svieti zvnútra." }
+    - { key: styles, title: "Osem vzhľadov kocky", body: "Od klasických nálepiek po kocku, ktorá svieti zvnútra." }
 
 scan:
   eyebrow: Skenovanie
@@ -176,10 +176,12 @@ looks:
   intro: "Každý dielik je skutočný 3D blok so zaoblenými hranami, jemnými tieňmi a štúdiovým svetlom a každý ťah má svoju váhu. Vyberte si vzhľad, ktorý sa vám páči. S Pro si zvolíte vlastné farby nálepiek z palety gélových odtieňov."
   styles:
     - { key: studio, name: Štúdio, body: "Čierny plast a saténové nálepky ako pri klasickej kocke" }
-    - { key: speed, name: Bez nálepiek, body: "Zaoblené dlaždice žiarivého plastu ako pri pretekárskej kocke" }
+    - { key: speed, name: "Speed kocka", body: "Zaoblené dlaždice žiarivého plastu ako pri pretekárskej kocke" }
     - { key: toon, name: Kreslený, body: "Výrazné plné farby s lesklým leskom" }
     - { key: gel, name: Gél, body: "Želé nálepky vo farbách {app}" }
     - { key: led, name: "LED", body: "Žiari zvnútra ako lampa" }
+    - { key: metallic, name: "Metalický", body: "Zrkadlovo lesklé farby v lesklom čiernom ráme" }
+    - { key: psychedelic, name: "Psychedelický", body: "Neónové okraje a žiarivé elektrické farby" }
     - { key: wellLoved, name: "Obohraná", body: "Vyblednutá, poškriabaná a päťdesiat rokov stará" }
 
 desktop:

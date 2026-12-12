@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Cada caso explicado", body: "Como reconhecê-lo, o que ele faz e outras formas de resolvê-lo." }
     - { key: timer, title: "Um timer de verdade", body: "Inspeção, médias e recordes pessoais." }
     - { key: stats, title: "Veja sua evolução", body: "Sequências, gráficos e metas." }
-    - { key: styles, title: "Seis visuais de cubo", body: "De adesivos clássicos a um cubo iluminado por dentro." }
+    - { key: styles, title: "Oito visuais de cubo", body: "De adesivos clássicos a um cubo iluminado por dentro." }
 
 scan:
   eyebrow: Escanear
@@ -174,10 +174,12 @@ looks:
   intro: "Cada peça é um bloco 3D de verdade, com bordas arredondadas, sombras suaves e iluminação de estúdio, e cada giro tem um certo peso. Escolha o visual de que você gosta. Com o Pro, escolha as cores dos seus adesivos em uma paleta de tons de gel."
   styles:
     - { key: studio, name: Estúdio, body: "Plástico preto e adesivos acetinados, como um cubo clássico" }
-    - { key: speed, name: Sem adesivos, body: "Peças arredondadas de plástico vivo, como um cubo de velocidade" }
+    - { key: speed, name: "Cubo de velocidade", body: "Peças arredondadas de plástico vivo, como um cubo de velocidade" }
     - { key: toon, name: Desenho, body: "Cores chapadas e fortes com um brilho reluzente" }
     - { key: gel, name: Gel, body: "Adesivos como gelatina nas cores do {app}" }
     - { key: led, name: "LED", body: "Brilha por dentro, como uma luminária" }
+    - { key: metallic, name: "Metálico", body: "Cores espelhadas em uma moldura preta brilhante" }
+    - { key: psychedelic, name: "Psicodélico", body: "Bordas neon e cores elétricas brilhantes" }
     - { key: wellLoved, name: "Bem surrado", body: "Desbotado, arranhado e com cinquenta anos" }
 
 desktop:

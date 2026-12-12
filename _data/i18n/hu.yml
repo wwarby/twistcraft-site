@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Minden eset elmagyarázva", body: "Hogyan ismerd fel, mit csinál, és milyen más módon rakható ki." }
     - { key: timer, title: "Igazi időmérő", body: "Inspekció, átlagok és egyéni csúcsok." }
     - { key: stats, title: "Lásd a fejlődésed", body: "Sorozatok, grafikonok és célok." }
-    - { key: styles, title: "Hat kockastílus", body: "A klasszikus matricáktól a belülről világító kockáig." }
+    - { key: styles, title: "Nyolc kockastílus", body: "A klasszikus matricáktól a belülről világító kockáig." }
 
 scan:
   eyebrow: Szkennelés
@@ -176,10 +176,12 @@ looks:
   intro: "Minden darab valódi 3D-s elem, lekerekített élekkel, lágy árnyékokkal és stúdióvilágítással, és minden forgatásnak van egy kis súlya. Válaszd ki a tetszőt. A Pro-val a matricák színeit is te választhatod ki zseléárnyalatok palettájáról."
   styles:
     - { key: studio, name: Stúdió, body: "Fekete műanyag és szatén matricák, mint egy klasszikus kockán" }
-    - { key: speed, name: Matrica nélküli, body: "Lekerekített, élénk műanyag lapok, mint egy speedcube-on" }
+    - { key: speed, name: "Speedkocka", body: "Lekerekített, élénk műanyag lapok, mint egy speedcube-on" }
     - { key: toon, name: Rajzfilm, body: "Merész, egyszínű lapok fényes csillogással" }
     - { key: gel, name: Zselé, body: "Zseléhez hasonló matricák a(z) {app} színeiben" }
     - { key: led, name: "LED", body: "Belülről izzik, mint egy lámpa" }
+    - { key: metallic, name: "Metálfényű", body: "Tükörfényes színek fényes fekete keretben" }
+    - { key: psychedelic, name: "Pszichedelikus", body: "Neonszegélyek és izzó, élénk színek" }
     - { key: wellLoved, name: "Agyonszeretett", body: "Kifakult, karcos és ötvenéves" }
 
 desktop:

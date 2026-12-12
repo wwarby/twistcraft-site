@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Setiap kes diterangkan", body: "Cara mengenal pastinya, apa yang ia lakukan dan cara lain untuk menyelesaikannya." }
     - { key: timer, title: "Pemasa yang sebenar", body: "Pemeriksaan, purata dan rekod peribadi." }
     - { key: stats, title: "Lihat diri anda bertambah baik", body: "Rentetan, carta dan matlamat." }
-    - { key: styles, title: "Enam rupa kiub", body: "Daripada pelekat klasik hingga kiub yang bercahaya dari dalam." }
+    - { key: styles, title: "Lapan rupa kiub", body: "Daripada pelekat klasik hingga kiub yang bercahaya dari dalam." }
 
 scan:
   eyebrow: Imbas
@@ -176,10 +176,12 @@ looks:
   intro: "Setiap kepingan ialah blok 3D sebenar, dengan tepi bulat, bayang lembut dan pencahayaan studio, dan setiap pusingan terasa sedikit berat. Pilih rupa yang anda suka. Dengan Pro, pilih sendiri warna pelekat daripada palet rona gel."
   styles:
     - { key: studio, name: Studio, body: "Plastik hitam dan pelekat satin, seperti kiub klasik" }
-    - { key: speed, name: Tanpa pelekat, body: "Jubin bulat plastik terang, seperti kiub laju" }
+    - { key: speed, name: "Kiub laju", body: "Jubin bulat plastik terang, seperti kiub laju" }
     - { key: toon, name: Kartun, body: "Warna rata yang berani dengan kilauan berkilat" }
     - { key: gel, name: Gel, body: "Pelekat seperti jeli dalam warna {app}" }
     - { key: led, name: "LED", body: "Bercahaya dari dalam, seperti lampu" }
+    - { key: metallic, name: "Metalik", body: "Warna berkilat seperti cermin dalam bingkai hitam berkilat" }
+    - { key: psychedelic, name: "Psikedelik", body: "Tepi neon dan warna elektrik yang bercahaya" }
     - { key: wellLoved, name: "Kesayangan lama", body: "Pudar, calar dan berusia lima puluh tahun" }
 
 desktop:

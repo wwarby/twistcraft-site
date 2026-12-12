@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Hvert tilvik útskýrt", body: "Hvernig á að þekkja það, hvað það gerir og aðrar leiðir til að leysa það." }
     - { key: timer, title: "Alvöru skeiðklukka", body: "Skoðunartími, meðaltöl og persónuleg met." }
     - { key: stats, title: "Sjáðu framfarirnar", body: "Rákir, gröf og markmið." }
-    - { key: styles, title: "Sex útlit á kubbinn", body: "Frá klassískum límmiðum til kubbs sem lýsir innan frá." }
+    - { key: styles, title: "Átta útlit á kubbinn", body: "Frá klassískum límmiðum til kubbs sem lýsir innan frá." }
 
 scan:
   eyebrow: Skanna
@@ -174,10 +174,12 @@ looks:
   intro: "Hver biti er alvöru þrívíður kubbur með ávölum brúnum, mjúkum skuggum og stúdíólýsingu, og hver snúningur hefur örlitla þyngd. Veldu útlitið sem þér líkar. Með Pro velurðu þína eigin límmiðaliti úr litaspjaldi gelblæbrigða."
   styles:
     - { key: studio, name: Stúdíó, body: "Svart plast og satínlímmiðar, eins og á klassískum kubbi" }
-    - { key: speed, name: Án límmiða, body: "Ávalar flísar úr skæru plasti, eins og á hraðkubbi" }
+    - { key: speed, name: "Hraðakubbur", body: "Ávalar flísar úr skæru plasti, eins og á hraðkubbi" }
     - { key: toon, name: Teiknimynd, body: "Djarfir, flatir litir með gljáa" }
     - { key: gel, name: Gel, body: "Hlaupkenndir límmiðar í litum {app}" }
     - { key: led, name: "LED", body: "Glóir innan frá, eins og lampi" }
+    - { key: metallic, name: "Málmgljái", body: "Spegilgljáandi litir í gljáandi svörtum ramma" }
+    - { key: psychedelic, name: "Sýrður", body: "Neonbrúnir og glóandi rafmagnaðir litir" }
     - { key: wellLoved, name: "Vel elskaður", body: "Upplitaður, rispaður og fimmtíu ára gamall" }
 
 desktop:

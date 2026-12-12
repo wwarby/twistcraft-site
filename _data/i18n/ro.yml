@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Fiecare caz explicat", body: "Cum îl recunoști, ce face și alte moduri de a-l rezolva." }
     - { key: timer, title: "Un cronometru adevărat", body: "Inspecție, medii și recorduri personale." }
     - { key: stats, title: "Vezi-ți progresul", body: "Serii, grafice și obiective." }
-    - { key: styles, title: "Șase aspecte de cub", body: "De la autocolante clasice la un cub luminat din interior." }
+    - { key: styles, title: "Opt aspecte de cub", body: "De la autocolante clasice la un cub luminat din interior." }
 
 scan:
   eyebrow: Scanare
@@ -174,10 +174,12 @@ looks:
   intro: "Fiecare piesă e un bloc 3D adevărat, cu muchii rotunjite, umbre fine și lumină de studio, iar fiecare rotire are o anumită greutate. Alege aspectul care îți place. Cu Pro, alegi singur culorile autocolantelor dintr-o paletă de nuanțe de gel."
   styles:
     - { key: studio, name: Studio, body: "Plastic negru și autocolante satinate, ca un cub clasic" }
-    - { key: speed, name: Fără autocolante, body: "Plăcuțe rotunjite din plastic viu, ca un cub de viteză" }
+    - { key: speed, name: "Cub de viteză", body: "Plăcuțe rotunjite din plastic viu, ca un cub de viteză" }
     - { key: toon, name: Desen animat, body: "Culori plate și îndrăznețe cu o strălucire lucioasă" }
     - { key: gel, name: Gel, body: "Autocolante ca jeleul în culorile {app}" }
     - { key: led, name: "LED", body: "Strălucește din interior, ca o lampă" }
+    - { key: metallic, name: "Metalic", body: "Culori lucioase ca oglinda într-un cadru negru lucios" }
+    - { key: psychedelic, name: "Psihedelic", body: "Margini neon și culori electrice strălucitoare" }
     - { key: wellLoved, name: "Mult iubit", body: "Decolorat, zgâriat și vechi de cincizeci de ani" }
 
 desktop:

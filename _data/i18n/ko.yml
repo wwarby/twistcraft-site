@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "모든 케이스를 설명", body: "알아보는 법, 하는 일, 다른 풀이법까지." }
     - { key: timer, title: "제대로 된 타이머", body: "인스펙션, 평균, 개인 최고 기록." }
     - { key: stats, title: "실력이 느는 게 보여요", body: "연속 기록, 차트, 목표." }
-    - { key: styles, title: "여섯 가지 큐브 모양", body: "클래식한 스티커부터 안에서 빛나는 큐브까지." }
+    - { key: styles, title: "여덟 가지 큐브 모양", body: "클래식한 스티커부터 안에서 빛나는 큐브까지." }
 
 scan:
   eyebrow: 스캔
@@ -174,10 +174,12 @@ looks:
   intro: "모든 조각이 둥근 모서리와 부드러운 그림자, 스튜디오 조명을 갖춘 진짜 3D 블록이고, 돌릴 때마다 묵직한 손맛이 있어요. 마음에 드는 모양을 골라 보세요. Pro에서는 젤 색조 팔레트에서 스티커 색을 직접 고를 수 있어요."
   styles:
     - { key: studio, name: 스튜디오, body: "검은 플라스틱과 새틴 스티커, 클래식한 큐브처럼" }
-    - { key: speed, name: 스티커리스, body: "선명한 플라스틱의 둥근 타일, 스피드 큐브처럼" }
+    - { key: speed, name: "스피드 큐브", body: "선명한 플라스틱의 둥근 타일, 스피드 큐브처럼" }
     - { key: toon, name: 카툰, body: "또렷한 단색에 반짝이는 광택" }
     - { key: gel, name: 젤, body: "{app} 색으로 물든 젤리 같은 스티커" }
     - { key: led, name: "LED", body: "램프처럼 안에서부터 빛나요" }
+    - { key: metallic, name: "메탈릭", body: "광택 있는 검은 프레임에 거울처럼 빛나는 색" }
+    - { key: psychedelic, name: "사이키델릭", body: "네온 테두리와 빛나는 일렉트릭 컬러" }
     - { key: wellLoved, name: "손때 묻은", body: "빛바래고 긁힌, 오십 년 된 큐브" }
 
 desktop:

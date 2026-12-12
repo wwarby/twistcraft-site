@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Giải thích từng trường hợp", body: "Cách nhận ra, tác dụng của nó và những cách giải khác." }
     - { key: timer, title: "Đồng hồ bấm giờ đúng nghĩa", body: "Thời gian quan sát, điểm trung bình và kỷ lục cá nhân." }
     - { key: stats, title: "Thấy mình tiến bộ", body: "Chuỗi ngày, biểu đồ và mục tiêu." }
-    - { key: styles, title: "Sáu kiểu khối", body: "Từ nhãn dán cổ điển đến khối phát sáng từ bên trong." }
+    - { key: styles, title: "Tám kiểu khối", body: "Từ nhãn dán cổ điển đến khối phát sáng từ bên trong." }
 
 scan:
   eyebrow: Quét
@@ -174,10 +174,12 @@ looks:
   intro: "Mỗi mảnh là một khối 3D thực sự, với cạnh bo tròn, bóng đổ mềm và ánh sáng studio, và mỗi nước xoay đều có chút trọng lượng. Chọn kiểu bạn thích. Với Pro, hãy tự chọn màu nhãn dán từ bảng sắc gel."
   styles:
     - { key: studio, name: Studio, body: "Nhựa đen và nhãn dán nhám mịn, như một khối kinh điển" }
-    - { key: speed, name: Không nhãn dán, body: "Các ô nhựa tươi sáng bo tròn, như một khối tốc độ" }
+    - { key: speed, name: "Khối lập phương tốc độ", body: "Các ô nhựa tươi sáng bo tròn, như một khối tốc độ" }
     - { key: toon, name: Hoạt hình, body: "Màu phẳng đậm nét với độ bóng sáng" }
     - { key: gel, name: Gel, body: "Nhãn dán như thạch, mang màu của {app}" }
     - { key: led, name: "LED", body: "Phát sáng từ bên trong, như một chiếc đèn" }
+    - { key: metallic, name: "Ánh kim", body: "Màu sáng bóng như gương trong khung đen bóng" }
+    - { key: psychedelic, name: "Ảo giác", body: "Viền neon và màu điện rực sáng" }
     - { key: wellLoved, name: "Cũ mà quý", body: "Phai màu, trầy xước và đã năm mươi tuổi" }
 
 desktop:

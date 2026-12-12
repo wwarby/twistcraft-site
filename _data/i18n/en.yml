@@ -70,7 +70,7 @@ tour:
     - { key: case, title: "Every case explained", body: "How to spot it, what it does and other ways to solve it." }
     - { key: timer, title: "A proper timer", body: "Inspection, averages and personal bests." }
     - { key: stats, title: "See yourself improve", body: "Streaks, charts and goals." }
-    - { key: styles, title: "Six cube looks", body: "From classic stickers to a cube lit from inside." }
+    - { key: styles, title: "Eight cube looks", body: "From classic stickers to a cube lit from inside." }
 
 scan:
   eyebrow: Scan
@@ -183,10 +183,12 @@ looks:
   intro: "Every piece is a real 3D block, with rounded edges, soft shadows and studio lighting, and every turn has a little weight to it. Pick the look you like. With Pro, choose your own sticker colours from a palette of gel shades."
   styles:
     - { key: studio, name: Studio, body: "Black plastic and satin stickers, like a classic cube" }
-    - { key: speed, name: Stickerless, body: "Rounded tiles of bright plastic, like a speed cube" }
+    - { key: speed, name: "Speed cube", body: "Rounded tiles of bright plastic, like a speed cube" }
     - { key: toon, name: Cartoon, body: "Bold flat colours with a glossy shine" }
     - { key: gel, name: Gel, body: "Jelly-like stickers in {app} colours" }
     - { key: led, name: LED, body: "Glowing from inside, like a lamp" }
+    - { key: metallic, name: "Metallic", body: "Mirror-bright colours in a gloss black frame" }
+    - { key: psychedelic, name: "Psychedelic", body: "Neon edges and glowing electric colours" }
     - { key: wellLoved, name: Well loved, body: "Faded, scratched and fifty years old" }
 
 desktop:

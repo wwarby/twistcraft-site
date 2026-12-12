@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "每种情况都讲清楚", body: "怎么识别、有什么作用，以及其他解法。" }
     - { key: timer, title: "专业的计时器", body: "观察时间、平均成绩和个人最佳。" }
     - { key: stats, title: "看见自己的进步", body: "连续打卡、图表和目标。" }
-    - { key: styles, title: "六种魔方外观", body: "从经典贴纸到由内而外发光的魔方。" }
+    - { key: styles, title: "八种魔方外观", body: "从经典贴纸到由内而外发光的魔方。" }
 
 scan:
   eyebrow: 扫描
@@ -174,10 +174,12 @@ looks:
   intro: "每一块都是真正的 3D 方块，圆润的边角、柔和的阴影和影棚灯光，每次转动都带着一点分量。挑一个你喜欢的外观。有了 Pro，还能从果冻色调色板中自选贴纸颜色。"
   styles:
     - { key: studio, name: 工作室, body: "黑色塑料搭配缎面贴纸，像经典魔方" }
-    - { key: speed, name: 无贴纸, body: "鲜亮塑料的圆角色块，像竞速魔方" }
+    - { key: speed, name: "竞速魔方", body: "鲜亮塑料的圆角色块，像竞速魔方" }
     - { key: toon, name: 卡通, body: "鲜明的纯色，带着亮泽的光感" }
     - { key: gel, name: 果冻, body: "{app} 配色的果冻质感贴纸" }
     - { key: led, name: "LED", body: "由内而外发光，像一盏灯" }
+    - { key: metallic, name: "金属", body: "亮黑边框中镜面般闪亮的颜色" }
+    - { key: psychedelic, name: "迷幻", body: "霓虹边框与发光的电光色彩" }
     - { key: wellLoved, name: "老伙计", body: "褪了色、满是划痕，已有五十年" }
 
 desktop:

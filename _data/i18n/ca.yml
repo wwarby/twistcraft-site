@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Cada cas explicat", body: "Com reconèixer-lo, què fa i altres maneres de resoldre'l." }
     - { key: timer, title: "Un cronòmetre de debò", body: "Inspecció, mitjanes i millors marques personals." }
     - { key: stats, title: "Mira com millores", body: "Ratxes, gràfics i objectius." }
-    - { key: styles, title: "Sis aspectes de cub", body: "Dels adhesius clàssics a un cub il·luminat per dins." }
+    - { key: styles, title: "Vuit aspectes de cub", body: "Dels adhesius clàssics a un cub il·luminat per dins." }
 
 scan:
   eyebrow: Escaneja
@@ -176,10 +176,12 @@ looks:
   intro: "Cada peça és un autèntic bloc 3D, amb arestes arrodonides, ombres suaus i il·luminació d'estudi, i cada gir té un petit pes. Tria l'aspecte que més t'agradi. Amb Pro, tria els teus propis colors d'adhesiu d'una paleta de tons gel."
   styles:
     - { key: studio, name: Estudi, body: "Plàstic negre i adhesius setinats, com un cub clàssic" }
-    - { key: speed, name: Sense adhesius, body: "Peces arrodonides de plàstic viu, com un cub de velocitat" }
+    - { key: speed, name: "Cub de velocitat", body: "Peces arrodonides de plàstic viu, com un cub de velocitat" }
     - { key: toon, name: Còmic, body: "Colors plans i intensos amb una brillantor lluent" }
     - { key: gel, name: Gel, body: "Adhesius com de gelatina amb els colors de {app}" }
     - { key: led, name: "LED", body: "Brilla des de dins, com un llum" }
+    - { key: metallic, name: "Metàl·lic", body: "Colors brillants com un mirall en un marc negre lluent" }
+    - { key: psychedelic, name: "Psicodèlic", body: "Vores de neó i colors elèctrics que brillen" }
     - { key: wellLoved, name: "Molt estimat", body: "Descolorit, ratllat i amb cinquanta anys" }
 
 desktop:

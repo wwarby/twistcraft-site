@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Hvert tilfælde forklaret", body: "Hvordan du genkender det, hvad det gør, og andre måder at løse det på." }
     - { key: timer, title: "Et rigtigt ur", body: "Inspektion, gennemsnit og personlige rekorder." }
     - { key: stats, title: "Se dig selv blive bedre", body: "Stimer, grafer og mål." }
-    - { key: styles, title: "Seks terningudseender", body: "Fra klassiske klistermærker til en terning, der lyser indefra." }
+    - { key: styles, title: "Otte terningudseender", body: "Fra klassiske klistermærker til en terning, der lyser indefra." }
 
 scan:
   eyebrow: Scan
@@ -174,10 +174,12 @@ looks:
   intro: "Hver brik er en ægte 3D-klods med afrundede kanter, bløde skygger og studielys, og hvert drej har lidt tyngde. Vælg det udseende, du kan lide. Med Pro vælger du dine egne klistermærkefarver fra en palet af gel-nuancer."
   styles:
     - { key: studio, name: Studie, body: "Sort plastik og satinklistermærker som en klassisk terning" }
-    - { key: speed, name: Uden klistermærker, body: "Afrundede felter af klar plastik som en speedcube" }
+    - { key: speed, name: "Speedcube", body: "Afrundede felter af klar plastik som en speedcube" }
     - { key: toon, name: Tegneserie, body: "Kraftige flade farver med en blank glans" }
     - { key: gel, name: Gel, body: "Gelé-agtige klistermærker i {app}s farver" }
     - { key: led, name: "LED", body: "Lyser indefra som en lampe" }
+    - { key: metallic, name: "Metallisk", body: "Spejlblanke farver i en blank sort ramme" }
+    - { key: psychedelic, name: "Psykedelisk", body: "Neonkanter og glødende elektriske farver" }
     - { key: wellLoved, name: "Elsket i årevis", body: "Falmet, ridset og halvtreds år gammel" }
 
 desktop:

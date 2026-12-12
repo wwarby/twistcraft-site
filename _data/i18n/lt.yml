@@ -61,7 +61,7 @@ tour:
     - { key: case, title: "Paaiškintas kiekvienas atvejis", body: "Kaip jį atpažinti, ką jis daro ir kaip kitaip jį išspręsti." }
     - { key: timer, title: "Tikras laikmatis", body: "Apžiūra, vidurkiai ir asmeniniai rekordai." }
     - { key: stats, title: "Matykite savo pažangą", body: "Serijos, diagramos ir tikslai." }
-    - { key: styles, title: "Šeši kubo stiliai", body: "Nuo klasikinių lipdukų iki kubo, švytinčio iš vidaus." }
+    - { key: styles, title: "Aštuoni kubo stiliai", body: "Nuo klasikinių lipdukų iki kubo, švytinčio iš vidaus." }
 
 scan:
   eyebrow: Skenuoti
@@ -174,10 +174,12 @@ looks:
   intro: "Kiekviena detalė yra tikras 3D blokas su suapvalintais kraštais, švelniais šešėliais ir studijos apšvietimu, o kiekvienas posūkis turi šiek tiek svorio. Pasirinkite patinkantį stilių. Su Pro lipdukų spalvas galite rinktis patys iš gelinių atspalvių paletės."
   styles:
     - { key: studio, name: Studija, body: "Juodas plastikas ir satininiai lipdukai kaip klasikiniame kube" }
-    - { key: speed, name: Be lipdukų, body: "Suapvalintos ryškaus plastiko plytelės kaip greitajame kube" }
+    - { key: speed, name: "Greitasis kubas", body: "Suapvalintos ryškaus plastiko plytelės kaip greitajame kube" }
     - { key: toon, name: Animacinis, body: "Drąsios plokščios spalvos su blizgesiu" }
     - { key: gel, name: Gelis, body: "Drebučių pavidalo lipdukai {app} spalvomis" }
     - { key: led, name: "LED", body: "Švyti iš vidaus lyg lempa" }
+    - { key: metallic, name: "Metalinis", body: "Veidrodiškai blizgios spalvos blizgiame juodame rėme" }
+    - { key: psychedelic, name: "Psichodelinis", body: "Neoniniai kraštai ir švytinčios elektrinės spalvos" }
     - { key: wellLoved, name: "Mylėtas ir naudotas", body: "Išblukęs, apsibraižęs ir penkiasdešimties metų senumo" }
 
 desktop:

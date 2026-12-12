@@ -63,7 +63,7 @@ tour:
     - { key: case, title: "Ogni caso spiegato", body: "Come riconoscerlo, cosa fa e altri modi per risolverlo." }
     - { key: timer, title: "Un timer come si deve", body: "Ispezione, medie e record personali." }
     - { key: stats, title: "Guarda i tuoi progressi", body: "Serie, grafici e obiettivi." }
-    - { key: styles, title: "Sei stili di cubo", body: "Dagli adesivi classici a un cubo illuminato dall'interno." }
+    - { key: styles, title: "Otto stili di cubo", body: "Dagli adesivi classici a un cubo illuminato dall'interno." }
 
 scan:
   eyebrow: Scansiona
@@ -176,10 +176,12 @@ looks:
   intro: "Ogni pezzo è un vero blocco 3D, con spigoli arrotondati, ombre morbide e luci da studio, e ogni rotazione ha un po' di peso. Scegli l'aspetto che preferisci. Con Pro scegli i colori degli adesivi da una tavolozza di tonalità gel."
   styles:
     - { key: studio, name: Studio, body: "Plastica nera e adesivi satinati, come un cubo classico" }
-    - { key: speed, name: Senza adesivi, body: "Tessere arrotondate di plastica vivace, come uno speedcube" }
+    - { key: speed, name: "Cubo da speedcubing", body: "Tessere arrotondate di plastica vivace, come uno speedcube" }
     - { key: toon, name: Fumetto, body: "Colori piatti e decisi con una lucentezza brillante" }
     - { key: gel, name: Gel, body: "Adesivi gelatinosi nei colori di {app}" }
     - { key: led, name: "LED", body: "Si illumina dall'interno, come una lampada" }
+    - { key: metallic, name: "Metallizzato", body: "Colori a specchio in una cornice nera lucida" }
+    - { key: psychedelic, name: "Psichedelico", body: "Bordi al neon e colori elettrici luminosi" }
     - { key: wellLoved, name: "Vissuto", body: "Sbiadito, graffiato e con cinquant'anni sulle spalle" }
 
 desktop:

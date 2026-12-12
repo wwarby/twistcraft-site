@@ -9,6 +9,7 @@ Yatzy site: one `_data/i18n/<code>.yml` per language, `{app}`-style placeholders
 - `_data/demo.yml`: a real cube from the app's engine (its near-optimal and proven optimal
   solutions, and the same cube solved with each method). Regenerate it with the engine, never by hand.
 - `scripts/test-methods.cjs`: plays every method on the page's cube and checks it ends solved.
+- `scripts/icons.py <icon-1024.png>`: favicons, Apple touch icon and header marks from the app icon master.
 - `scripts/og.html`: source of `assets/img/og.png`.
 - `scripts/new-language.sh <code>`: page stubs for a new language. `scripts/check-i18n.py [code…]`
   checks every language against `en.yml` (keys, placeholders, HTML, text left in English).

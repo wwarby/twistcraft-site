@@ -3,9 +3,9 @@
 meta:
   locale: sv_SE
   title: "{app}: lös 3x3-kuben med kameran"
-  description: "Skanna din kub och se den lösas i 3D på cirka 20 drag. Lär dig Nybörjare, CFOP, Roux och ZZ och träna med en proffstimer. Gratis, utan reklam."
+  description: "Skanna din kub och se den lösas i 3D på cirka 20 drag. Lär dig Nybörjare, CFOP, Roux och ZZ och träna med en proffstimer. Pro gratis i 7 dagar. Utan reklam."
   og_title: "{app} · Visa kuben. Den visar vägen."
-  og_description: "Rikta kameran mot en blandad 3x3-kub och se en kort lösning i 3D. Lär dig sedan metoderna och träna som en speedcuber. Att lösa är gratis för alltid."
+  og_description: "Alla Pro-funktioner är gratis din första vecka. Rikta kameran mot en blandad 3x3-kub och se en kort lösning i 3D. Lär dig sedan metoderna och träna som en speedcuber."
   og_image_alt: "En kub med översta lagret mitt i en vridning och ett violett sken som kommer ur glipan"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Visa kuben.<br>Den visar vägen."
   tagline: Kubkompisen som löser, lär ut och tränar.
   lede: "Rikta kameran mot vilken blandad 3x3-kub som helst. {app} läser av varje klistermärke, hittar en lösning på cirka 20 drag på ett ögonblick och spelar upp den i 3D, en vridning i taget. När du vill lösa den själv lär den dig hur."
-  free_note: "Att lösa är gratis för alltid · Ingen reklam · Inget konto"
+  free_note: "Gratis att börja · 7 dagar Pro gratis · Ingen reklam"
   cube_label: "En levande 3D-kub: den blandar sig själv och sedan löser {app} den"
   status_solved: Löst
   status_scrambling: Blandar
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Pris
-  title: Att lösa är gratis. För alltid.
-  intro: "Ingen reklam, inget konto och ingen prenumeration. Pro är ett enda köp som låser upp allt annat, på alla dina enheter, för hela familjen."
+  title: "Börja gratis. Behåll det du behöver."
+  intro: "Alla funktioner är dina gratis i 7 dagar. Efter det fortsätter gratisversionen utan reklam och konto, och Pro är ett enda köp som låser upp allt annat, på alla dina enheter, för hela familjen."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Kameraskanning och målning för hand"
-    - "Lösningar på 21 drag eller färre, i 3D"
+    - "Alla Pro-funktioner gratis de första 7 dagarna"
+    - "Skanna eller måla 2 kuber per dag och se dem lösta i 3D"
+    - "Varje blandning du skriver in, löst på 21 drag eller färre"
     - "Lös den med mig och nybörjarkursen"
     - "Hela algoritmbiblioteket och 2-look-tränarna"
-    - "Timer, Dagens kub, serier och personbästa"
+    - "Timer, Dagens kub, serier, prestationer och mål"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Lanseringspris, sedan {pro_price_later}. Ett enda köp, ditt att behålla."
   pro_items:
+    - "Varje skannad eller målad kub löst, utan daglig gräns"
     - "Bevisat optimala lösningar"
     - "Lös steg för steg med Nybörjare, CFOP, Roux eller ZZ"
     - "Kurser i CFOP, Roux och ZZ, och alla tränare"
-    - "Diagram, mål och din historik från Dagens kub"
+    - "Diagram, veckoframsteg och din historik från Dagens kub"
     - "2x2, 4x4, 5x5, Pyraminx och Skewb"
-    - "Smarta kuber (Beta) och egna färger på klistermärkena"
+    - "Sex fler kubstilar, egna färger på klistermärkena och smarta kuber (Beta)"
   family: Familjedelning ingår
 
 faq:
   eyebrow: FAQ
   title: Bra frågor
   items:
-    - q: "Är det verkligen gratis att lösa?"
-      a: "Ja. Skanning, målning, lösning och 3D-spelaren är gratis utan gränser, reklam eller konto. Pro lägger till optimal lösning, lösning per metod, de avancerade kurserna och tränarna, diagram, andra pussel och smarta kuber."
+    - q: "Är det gratis?"
+      a: "Ja, för att börja med. Allt i Pro kan du prova gratis i 7 dagar. Efter det löser gratisversionen 2 skannade eller målade kuber per dag och alla blandningar du skriver in, och nybörjarkursen, timern och Dagens kub finns kvar, utan reklam och konto. Pro lägger till obegränsade lösningar, optimal lösning, lösning per metod, de avancerade kurserna och tränarna, diagram, fler kubstilar, andra pussel och smarta kuber."
     - q: "Fungerar det med min kub?"
       a: "Med vilken vanlig 3x3 som helst med sex olika färger. Färgerna läses över alla sex sidor tillsammans, så belysning och plastens nyanser förvirrar den inte. På en kub utan klistermärken trycker du på avtryckaren för varje sida, eftersom det inte finns några svarta linjer mellan färgerna som {app} kan hitta. Du kan alltid måla den för hand i stället."
     - q: "Vad betyder optimal?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Ta fram din kub.
-  body: "{app} är gratis på iPhone, iPad och Mac."
+  body: "{app} är gratis på iPhone, iPad och Mac, och Pro är gratis en vecka."
 
 footer:
   privacy: Integritet

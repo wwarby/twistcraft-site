@@ -3,9 +3,9 @@
 meta:
   locale: vi_VN
   title: "{app}: giải khối 3x3 bằng camera, dạy và bấm giờ"
-  description: "Quét khối, xem lời giải khoảng 20 nước bằng 3D. Học cách cho người mới, CFOP, Roux, ZZ và luyện tập với đồng hồ chuyên nghiệp. Miễn phí, không quảng cáo."
+  description: "Quét khối, xem lời giải khoảng 20 nước bằng 3D. Học Beginner, CFOP, Roux, ZZ và luyện tập với đồng hồ chuyên nghiệp. Dùng thử Pro miễn phí 7 ngày. Không quảng cáo."
   og_title: "{app} · Đưa khối cho nó xem. Nó chỉ đường cho bạn."
-  og_description: "Hướng camera vào khối 3x3 đã xáo trộn và xem lời giải ngắn bằng 3D. Sau đó học các phương pháp và luyện tập như một speedcuber. Giải khối luôn miễn phí."
+  og_description: "Tuần đầu, mọi tính năng của Pro đều miễn phí. Hướng camera vào khối 3x3 đã xáo trộn và xem lời giải ngắn bằng 3D. Sau đó học các phương pháp và luyện tập như một speedcuber."
   og_image_alt: "Một khối lập phương với tầng trên đang xoay dở và ánh sáng tím tỏa ra từ khe hở"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Đưa khối cho nó xem.<br>Nó chỉ đường cho bạn."
   tagline: "Người bạn đồng hành của khối 3x3: giải, dạy và luyện tập."
   lede: "Hướng camera vào bất kỳ khối 3x3 nào đã xáo trộn. {app} đọc từng nhãn dán, tìm ra lời giải khoảng 20 nước chỉ trong chớp mắt và chiếu lại bằng 3D, từng nước một. Khi bạn muốn tự giải, ứng dụng sẽ dạy bạn cách làm."
-  free_note: "Giải khối miễn phí mãi mãi · Không quảng cáo · Không cần tài khoản"
+  free_note: "Miễn phí khi bắt đầu · Pro miễn phí 7 ngày · Không quảng cáo"
   cube_label: "Một khối 3D sống động: nó tự xáo trộn, rồi {app} giải"
   status_solved: Đã giải
   status_scrambling: Đang xáo trộn
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Giá
-  title: Giải khối miễn phí. Mãi mãi.
-  intro: "Không quảng cáo, không tài khoản, không gói đăng ký. Pro là một lần mua mở khóa mọi thứ còn lại, trên mọi thiết bị bạn có, cho cả gia đình."
+  title: "Bắt đầu miễn phí. Giữ lại những gì bạn cần."
+  intro: "Mọi tính năng đều miễn phí với bạn trong 7 ngày. Sau đó, phiên bản miễn phí vẫn tiếp tục, không quảng cáo và không cần tài khoản. Pro là một lần mua mở khóa mọi thứ còn lại, trên mọi thiết bị bạn có, cho cả gia đình."
   free_name: Miễn phí
   free_price: "{free_price}"
   free_items:
-    - "Quét bằng camera và tô màu bằng tay"
-    - "Lời giải từ 21 nước trở xuống, bằng 3D"
-    - "Giải cùng tôi và khóa học cho người mới"
+    - "Mọi tính năng Pro miễn phí trong 7 ngày đầu"
+    - "Quét hoặc tô màu 2 khối mỗi ngày và xem chúng được giải bằng 3D"
+    - "Mọi xáo trộn bạn nhập, được giải trong 21 nước trở xuống"
+    - "Giải cùng tôi và khóa học Beginner"
     - "Toàn bộ thư viện thuật toán và bài luyện two-look"
-    - "Đồng hồ, Khối mỗi ngày, chuỗi luyện tập và kỷ lục cá nhân"
+    - "Đồng hồ, Khối mỗi ngày, chuỗi luyện tập, thành tích và mục tiêu"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Giá ra mắt, sau đó là {pro_price_later}. Mua một lần, dùng mãi."
   pro_items:
-    - "Lời giải đã chứng minh tối ưu"
-    - "Giải từng giai đoạn theo phương pháp cho người mới, CFOP, Roux hoặc ZZ"
-    - "Các khóa học CFOP, Roux và ZZ, cùng mọi bài luyện"
-    - "Biểu đồ, mục tiêu và lịch sử Khối mỗi ngày"
+    - "Mọi khối bạn quét hoặc tô màu đều được giải, không giới hạn mỗi ngày"
+    - "Lời giải đã chứng minh là tối ưu"
+    - "Giải từng bước với Beginner, CFOP, Roux hoặc ZZ"
+    - "Các khóa học CFOP, Roux, ZZ và mọi bài luyện"
+    - "Biểu đồ, tiến độ hằng tuần và lịch sử Khối mỗi ngày"
     - "2x2, 4x4, 5x5, Pyraminx và Skewb"
-    - "Khối thông minh (Beta) và màu nhãn dán của riêng bạn"
+    - "Thêm sáu kiểu khối, màu nhãn dán tùy chọn và khối thông minh (Beta)"
   family: Bao gồm Chia sẻ trong gia đình
 
 faq:
   eyebrow: Hỏi đáp
   title: Những câu hỏi hay
   items:
-    - q: "Giải khối có thực sự miễn phí không?"
-      a: "Có. Quét, tô màu, giải và trình phát 3D đều miễn phí, không giới hạn, không quảng cáo và không cần tài khoản. Pro bổ sung giải tối ưu, giải theo phương pháp, các khóa học và bài luyện nâng cao, biểu đồ, các câu đố khác và khối thông minh."
+    - q: "Có miễn phí không?"
+      a: "Có, để bắt đầu. Bạn có thể dùng thử toàn bộ Pro miễn phí trong 7 ngày. Sau đó, phiên bản miễn phí giải 2 khối được quét hoặc tô màu mỗi ngày và mọi xáo trộn bạn nhập, còn khóa học Beginner, đồng hồ và Khối mỗi ngày vẫn có, không quảng cáo và không cần tài khoản. Pro thêm giải không giới hạn, giải tối ưu, giải theo phương pháp, các khóa học và bài luyện nâng cao, biểu đồ, thêm kiểu khối, các câu đố khác và khối thông minh."
     - q: "Nó có dùng được với khối của tôi không?"
       a: "Mọi khối 3x3 tiêu chuẩn có sáu màu khác nhau. Màu được đọc trên cả sáu mặt cùng lúc, nên ánh sáng và sắc nhựa không làm nó nhầm. Với khối không nhãn dán, hãy chạm nút chụp cho từng mặt, vì giữa các màu không có đường đen để {app} tìm. Bạn luôn có thể tô bằng tay thay thế."
     - q: "Tối ưu nghĩa là gì?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Cầm khối của bạn lên nào.
-  body: "{app} miễn phí trên iPhone, iPad và Mac."
+  body: "{app} miễn phí trên iPhone, iPad và Mac, cùng Pro miễn phí một tuần."
 
 footer:
   privacy: Quyền riêng tư

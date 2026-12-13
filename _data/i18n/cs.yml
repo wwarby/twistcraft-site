@@ -5,9 +5,9 @@
 meta:
   locale: cs_CZ
   title: "{app}: řešič kostky 3x3 s kamerou, výuka a časovač"
-  description: "Naskenujte kostku a sledujte, jak se ve 3D složí zhruba na 20 tahů. Naučte se Beginner, CFOP, Roux a ZZ a trénujte s profi časovačem. Zdarma, bez reklam."
+  description: "Naskenujte kostku a sledujte, jak se ve 3D složí zhruba na 20 tahů. Naučte se Beginner, CFOP, Roux a ZZ a trénujte s profi časovačem. Pro vyzkoušejte 7 dní zdarma. Bez reklam."
   og_title: "{app} · Ukažte jí kostku. Ona ukáže cestu."
-  og_description: "Namiřte kameru na zamíchanou kostku 3x3 a uvidíte krátké řešení ve 3D. Pak se naučte metody a trénujte jako rychlostní skládači. Skládání je navždy zdarma."
+  og_description: "Namiřte kameru na zamíchanou kostku 3x3 a uvidíte krátké řešení ve 3D. Pak se naučte metody a trénujte jako rychlostní skládači. V prvním týdnu jsou všechny funkce zdarma."
   og_image_alt: "Hlavolamová kostka s horní vrstvou uprostřed otočení a fialovou září vycházející ze štěrbiny"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Ukažte jí kostku.<br>Ona ukáže cestu."
   tagline: Parťák pro kostku 3x3, který skládá, učí i trénuje.
   lede: "Namiřte kameru na libovolnou zamíchanou kostku 3x3. {app} přečte každou nálepku, během okamžiku najde řešení zhruba na 20 tahů a přehraje ho ve 3D, tah po tahu. A když ji chcete složit sami, naučí vás to."
-  free_note: "Skládání je navždy zdarma · Bez reklam · Bez účtu"
+  free_note: "Začít zdarma · 7 dní Pro zdarma · Bez reklam"
   cube_label: "Živá 3D kostka: sama se zamíchá a pak ji {app} složí"
   status_solved: Složeno
   status_scrambling: Míchání
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Ceny
-  title: Skládání je zdarma. Navždy.
-  intro: "Žádné reklamy, žádný účet, žádné předplatné. Pro je jediný nákup, který odemkne všechno ostatní, na každém vašem zařízení a pro celou rodinu."
+  title: "Začněte zdarma. Nechte si, co potřebujete."
+  intro: "Všechny funkce máte 7 dní zdarma. Poté bezplatná verze pokračuje bez reklam a bez účtu a Pro je jeden nákup, který odemkne vše ostatní na každém vašem zařízení a pro celou rodinu."
   free_name: Zdarma
   free_price: "{free_price}"
   free_items:
-    - "Skenování kamerou a ruční obarvení"
-    - "Řešení o 21 tazích nebo méně ve 3D"
+    - "Všechny funkce Pro zdarma během prvních 7 dní"
+    - "Naskenujte nebo obarvěte 2 kostky denně a uvidíte je složené ve 3D"
+    - "Každé zamíchání, které napíšete, složené na 21 tahů nebo méně"
     - "Složte ji se mnou a kurz Beginner"
     - "Celá knihovna algoritmů a trenéři pro dva pohledy"
-    - "Časovač, Kostka dne, série a osobní rekordy"
+    - "Časovač, Kostka dne, série, úspěchy a cíle"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Úvodní cena, potom {pro_price_later}. Jeden nákup, navždy váš."
   pro_items:
+    - "Každá kostka, kterou naskenujete nebo obarvíte, složená bez denního limitu"
     - "Dokázaně optimální řešení"
-    - "Řešení fázi po fázi metodou Beginner, CFOP, Roux nebo ZZ"
+    - "Skládání fázi po fázi metodou Beginner, CFOP, Roux nebo ZZ"
     - "Kurzy CFOP, Roux a ZZ a všichni trenéři"
-    - "Grafy, cíle a historie Kostky dne"
+    - "Grafy, týdenní pokrok a historie Kostky dne"
     - "2x2, 4x4, 5x5, Pyraminx a Skewb"
-    - "Chytré kostky (Beta) a vlastní barvy nálepek"
+    - "Šest dalších stylů kostky, vlastní barvy nálepek a chytré kostky (Beta)"
   family: Včetně Sdílení v rodině
 
 faq:
   eyebrow: Časté dotazy
   title: Dobré otázky
   items:
-    - q: "Je skládání opravdu zdarma?"
-      a: "Ano. Skenování, obarvování, skládání i 3D přehrávač jsou zdarma, bez omezení, bez reklam a bez účtu. Pro přidává optimální řešení, řešení podle metod, pokročilé kurzy a trenéry, grafy, další hlavolamy a chytré kostky."
+    - q: "Je to zdarma?"
+      a: "Ano, na začátek. Všechno v Pro můžete vyzkoušet 7 dní zdarma. Poté bezplatná verze složí 2 naskenované nebo obarvené kostky denně a každé zamíchání, které napíšete, a zachová kurz Beginner, časovač a Kostku dne, bez reklam a účtu. Pro přidává neomezené skládání, optimální řešení, skládání podle metod, pokročilé kurzy a trenéry, grafy, další styly kostky, jiné hlavolamy a chytré kostky."
     - q: "Bude fungovat s mou kostkou?"
       a: "S každou běžnou kostkou 3x3 se šesti odlišnými barvami. Barvy se čtou společně přes všech šest stěn, takže osvětlení ani odstíny plastu aplikaci nezmátnou. U kostky bez nálepek klepněte na spoušť u každé stěny, protože mezi barvami nejsou černé čáry, které by {app} mohla najít. Vždy ji můžete obarvit i ručně."
     - q: "Co znamená optimální?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Vezměte kostku do ruky.
-  body: "{app} je zdarma na iPhonu, iPadu a Macu."
+  body: "{app} je zdarma ke stažení na iPhone, iPad a Mac, s týdnem Pro zdarma."
 
 footer:
   privacy: Soukromí

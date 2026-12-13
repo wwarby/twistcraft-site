@@ -5,9 +5,9 @@
 meta:
   locale: af_ZA
   title: "{app}: kubus-oplosser met kamera, tutor en tydtaker"
-  description: "Skandeer jou 3x3-kubus en kyk hoe dit in omtrent 20 draaie in 3D opgelos word. Leer vier metodes en oefen met 'n pro-tydtaker. Gratis, geen advertensies."
+  description: "Skandeer jou 3x3-kubus en sien hoe dit in omtrent 20 draaie in 3D opgelos word. Leer Beginner, CFOP, Roux en ZZ, en oefen met 'n pro-tydhouer. Probeer Pro 7 dae gratis. Geen advertensies."
   og_title: "{app} · Wys hom die kubus. Hy wys jou die pad."
-  og_description: "Rig jou kamera op 'n deurmekaar 3x3-kubus en sien 'n kort oplossing in 3D. Leer dan die metodes en oefen soos 'n spoedkubus-kampioen. Oplos bly vir altyd gratis."
+  og_description: "Rig jou kamera op 'n deurmekaar 3x3-kubus en sien 'n kort oplossing in 3D. Leer dan die metodes en oefen soos 'n spoedkubus-kampioen. Elke kenmerk is gratis in jou eerste week."
   og_image_alt: "'n Legkaartkubus met sy boonste laag halfpad gedraai en 'n pers gloed wat uit die spleet kom"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Wys hom die kubus.<br>Hy wys jou die pad."
   tagline: Die 3x3-kubusmaat wat oplos, leer en afrig.
   lede: "Rig jou kamera op enige deurmekaar 3x3-kubus. {app} lees elke plakker, vind in 'n japtrap 'n oplossing van omtrent 20 draaie en speel dit in 3D af, een draai op 'n slag. As jy dit self wil oplos, leer hy jou hoe."
-  free_note: "Oplos is vir altyd gratis · Geen advertensies · Geen rekening"
+  free_note: "Gratis om mee te begin · 7 dae Pro gratis · Geen advertensies"
   cube_label: "'n Lewendige 3D-kubus: dit skommel homself, dan los {app} dit op"
   status_solved: Opgelos
   status_scrambling: Skommel
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Prys
-  title: Oplos is gratis. Vir altyd.
-  intro: "Geen advertensies, geen rekening en geen intekening nie. Pro is een aankoop wat alles anders ontsluit, op elke toestel wat jy besit, vir jou hele gesin."
+  title: "Begin gratis. Hou wat jy nodig het."
+  intro: "Elke kenmerk is vir 7 dae gratis vir jou. Daarna gaan die gratis weergawe voort sonder advertensies en sonder rekening, en Pro is een aankoop wat al die res ontsluit, op elke toestel wat jy besit, vir jou hele gesin."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Kameraskandering en met die hand verf"
-    - "Oplossings van 21 draaie of minder, in 3D"
+    - "Elke Pro-kenmerk gratis vir jou eerste 7 dae"
+    - "Skandeer of verf 2 kubusse per dag en sien hulle in 3D opgelos"
+    - "Enige skommeling wat jy tik, opgelos in 21 draaie of minder"
     - "Los dit saam met my op en die Beginner-kursus"
     - "Die volledige algoritme-biblioteek en twee-kyk-afrigters"
-    - "Tydtaker, Daaglikse Kubus, reekse en persoonlike bestes"
+    - "Tydhouer, Daaglikse Kubus, reekse, toekennings en doelwitte"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Bekendstellingsprys, dan {pro_price_later}. Een aankoop, joune om te hou."
   pro_items:
+    - "Elke kubus wat jy skandeer of verf, opgelos, sonder daaglikse limiet"
     - "Bewese optimale oplossings"
-    - "Los stadium vir stadium op met Beginner, CFOP, Roux of ZZ"
+    - "Stadium vir stadium oplos met Beginner, CFOP, Roux of ZZ"
     - "CFOP-, Roux- en ZZ-kursusse, en elke afrigter"
-    - "Grafieke, doelwitte en jou Daaglikse Kubus-geskiedenis"
+    - "Grafieke, weeklikse vordering en jou Daaglikse Kubus-geskiedenis"
     - "2x2, 4x4, 5x5, Pyraminx en Skewb"
-    - "Slim kubusse (Beta) en jou eie plakkerkleure"
+    - "Ses bykomende kubusstyle, jou eie plakkerkleure en slim kubusse (Beta)"
   family: Gesinsdeling ingesluit
 
 faq:
   eyebrow: Vrae
   title: Goeie vrae
   items:
-    - q: "Is oplos regtig gratis?"
-      a: "Ja. Skandeer, verf, oplos en die 3D-speler is gratis sonder perke, sonder advertensies en sonder rekening. Pro voeg optimale oplossings, metode-oplossings, die gevorderde kursusse en afrigters, grafieke, ander legkaarte en slim kubusse by."
+    - q: "Is dit gratis?"
+      a: "Ja, om mee te begin. Jy kan alles in Pro gratis probeer vir 7 dae. Daarna los die gratis weergawe 2 geskandeerde of verfde kubusse per dag op, en enige skommeling wat jy tik, en hou die Beginner-kursus, die tydhouer en die Daaglikse Kubus, sonder advertensies en sonder rekening. Pro voeg onbeperkte oplossings, optimale oplossing, oplossing volgens metode, die gevorderde kursusse en afrigters, grafieke, meer kubusstyle, ander legkaarte en slim kubusse by."
     - q: "Sal dit met my kubus werk?"
       a: "Enige standaard 3x3 met ses onderskeibare kleure. Kleure word oor al ses kante saam gelees, so lig en skakerings van plastiek gooi dit nie van stryk af nie. Tik by 'n kubus sonder plakkers die sluiter vir elke kant, want daar is geen swart lyne tussen die kleure wat {app} kan vind nie. Jy kan dit altyd eerder met die hand verf."
     - q: "Wat beteken optimaal?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Tel jou kubus op.
-  body: "{app} is gratis op iPhone, iPad en Mac."
+  body: "{app} is gratis om af te laai op iPhone, iPad en Mac, met 'n gratis week van Pro."
 
 footer:
   privacy: Privaatheid

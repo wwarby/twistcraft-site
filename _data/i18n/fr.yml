@@ -5,9 +5,9 @@
 meta:
   locale: fr_FR
   title: "{app} : résolveur de cube par caméra, tuteur et chrono"
-  description: "Scannez votre cube 3x3 et regardez-le se résoudre en 3D en 20 mouvements environ. Apprenez Débutant, CFOP, Roux et ZZ, avec un chrono pro. Gratuit, sans pub."
+  description: "Scannez votre cube 3x3 et regardez-le se résoudre en 3D en une vingtaine de mouvements. Apprenez Débutant, CFOP, Roux et ZZ avec un chrono pro. Essayez Pro gratuitement pendant 7 jours. Sans pub."
   og_title: "{app} · Montrez-lui le cube. Il vous montre le chemin."
-  og_description: "Pointez la caméra sur un cube 3x3 mélangé et voyez une solution courte en 3D. Puis apprenez les méthodes et entraînez-vous comme un speedcuber. Résoudre reste gratuit, pour toujours."
+  og_description: "Pointez la caméra sur un cube 3x3 mélangé et voyez une solution courte en 3D. Puis apprenez les méthodes et entraînez-vous comme un speedcuber. Toutes les fonctions sont gratuites pendant votre première semaine."
   og_image_alt: "Un cube casse-tête dont la couche du haut est en plein pivot, avec une lueur violette qui s'échappe de l'interstice"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Montrez-lui le cube.<br>Il vous montre le chemin."
   tagline: "Le compagnon du cube 3x3 : il résout, enseigne et entraîne."
   lede: "Pointez la caméra sur n'importe quel cube 3x3 mélangé. {app} lit chaque autocollant, trouve en un clin d'œil une solution d'environ 20 mouvements et la joue en 3D, un quart de tour après l'autre. Quand vous voulez le résoudre vous-même, il vous apprend comment."
-  free_note: "Résoudre reste gratuit, pour toujours · Aucune pub · Aucun compte"
+  free_note: "Gratuit pour commencer · 7 jours de Pro gratuits · Aucune pub"
   cube_label: "Un cube 3D vivant : il se mélange tout seul, puis {app} le résout"
   status_solved: Résolu
   status_scrambling: Mélange en cours
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Tarif
-  title: Résoudre est gratuit. Pour toujours.
-  intro: "Pas de pub, pas de compte, pas d'abonnement. Pro est un achat unique qui débloque tout le reste, sur tous vos appareils, pour toute votre famille."
+  title: "Commencez gratuitement. Gardez ce dont vous avez besoin."
+  intro: "Toutes les fonctions sont à vous gratuitement pendant 7 jours. Ensuite, la version gratuite continue sans pub ni compte, et Pro est un achat unique qui débloque tout le reste, sur tous vos appareils, pour toute votre famille."
   free_name: Gratuit
   free_price: "{free_price}"
   free_items:
-    - "Scan par caméra et peinture à la main"
-    - "Solutions de 21 mouvements ou moins, en 3D"
+    - "Toutes les fonctions Pro gratuites pendant vos 7 premiers jours"
+    - "Scannez ou peignez 2 cubes par jour et voyez-les résolus en 3D"
+    - "Tout mélange que vous saisissez, résolu en 21 mouvements ou moins"
     - "Résolvons-le ensemble et le cours Débutant"
     - "Toute la bibliothèque d'algorithmes et les entraîneurs en deux temps"
-    - "Chrono, Cube du jour, séries et records personnels"
+    - "Chrono, Cube du jour, séries, réussites et objectifs"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Tarif de lancement, puis {pro_price_later}. Un seul achat, à vous pour toujours."
   pro_items:
+    - "Chaque cube scanné ou peint, résolu sans limite quotidienne"
     - "Solutions optimales prouvées"
     - "Résolution étape par étape avec Débutant, CFOP, Roux ou ZZ"
-    - "Les cours CFOP, Roux et ZZ, et tous les entraîneurs"
-    - "Graphiques, objectifs et historique du Cube du jour"
+    - "Cours CFOP, Roux et ZZ, et tous les entraîneurs"
+    - "Graphiques, progrès hebdomadaire et historique de votre Cube du jour"
     - "2x2, 4x4, 5x5, Pyraminx et Skewb"
-    - "Cubes connectés (Bêta) et vos propres couleurs d'autocollants"
+    - "Six autres styles de cube, vos propres couleurs d'autocollants et cubes connectés (Beta)"
   family: Partage familial inclus
 
 faq:
   eyebrow: FAQ
   title: Bonnes questions
   items:
-    - q: "Résoudre est-il vraiment gratuit ?"
-      a: "Oui. Le scan, la peinture, la résolution et le lecteur 3D sont gratuits, sans limite, sans pub et sans compte. Pro ajoute la résolution optimale, la résolution par méthode, les cours avancés et les entraîneurs, les graphiques, les autres casse-têtes et les cubes connectés."
+    - q: "Est-ce gratuit ?"
+      a: "Oui, pour commencer. Vous pouvez essayer tout Pro gratuitement pendant 7 jours. Ensuite, la version gratuite résout 2 cubes scannés ou peints par jour et tout mélange que vous saisissez, et conserve le cours Débutant, le chrono et le Cube du jour, sans pub et sans compte. Pro ajoute les résolutions illimitées, la résolution optimale, la résolution par méthode, les cours avancés et les entraîneurs, les graphiques, d'autres styles de cube, d'autres casse-tête et les cubes connectés."
     - q: "Fonctionnera-t-il avec mon cube ?"
       a: "Avec tout 3x3 standard à six couleurs distinctes. Les couleurs sont lues sur les six faces à la fois : l'éclairage et les nuances du plastique ne le perturbent pas. Sur un cube sans autocollants, touchez le déclencheur pour chaque face, car il n'y a pas de lignes noires entre les couleurs que {app} puisse repérer. Vous pouvez toujours le peindre à la main."
     - q: "Que veut dire optimal ?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Prenez votre cube.
-  body: "{app} est gratuit sur iPhone, iPad et Mac."
+  body: "{app} est gratuit sur iPhone, iPad et Mac, avec une semaine de Pro gratuite."
 
 footer:
   privacy: Confidentialité

@@ -5,9 +5,9 @@
 meta:
   locale: de_DE
   title: "{app}: Cube-Löser per Kamera, Tutor und Timer"
-  description: "Scanne deinen 3x3-Würfel und sieh ihn in etwa 20 Zügen in 3D gelöst. Lerne Anfänger, CFOP, Roux und ZZ und trainiere mit Profi-Timer. Gratis, ohne Werbung."
+  description: "Scanne deinen 3x3-Würfel und sieh ihn in etwa 20 Zügen in 3D gelöst. Lerne Anfänger, CFOP, Roux und ZZ und trainiere mit Profi-Timer. Probiere Pro 7 Tage gratis. Ohne Werbung."
   og_title: "{app} · Zeig ihm den Würfel. Er zeigt dir den Weg."
-  og_description: "Richte die Kamera auf einen verdrehten 3x3-Würfel und sieh eine kurze Lösung in 3D. Dann lerne die Methoden und trainiere wie ein Speedcuber. Lösen bleibt für immer gratis."
+  og_description: "Richte die Kamera auf einen verdrehten 3x3-Würfel und sieh eine kurze Lösung in 3D. Dann lerne die Methoden und trainiere wie ein Speedcuber. Jede Funktion ist in deiner ersten Woche gratis."
   og_image_alt: "Ein Zauberwürfel mit halb gedrehter oberer Ebene, aus dem Spalt strahlt ein violettes Leuchten"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Zeig ihm den Würfel.<br>Er zeigt dir den Weg."
   tagline: "Der Begleiter für deinen 3x3-Würfel: löst, lehrt und trainiert."
   lede: "Richte die Kamera auf einen beliebigen verdrehten 3x3-Würfel. {app} liest jeden Sticker, findet im Handumdrehen eine Lösung mit etwa 20 Zügen und spielt sie in 3D ab, Drehung für Drehung. Willst du ihn selbst lösen, zeigt es dir, wie."
-  free_note: "Lösen bleibt für immer gratis · Keine Werbung · Kein Konto"
+  free_note: "Kostenlos starten · 7 Tage Pro gratis · Keine Werbung"
   cube_label: "Ein lebendiger 3D-Würfel: Er verdreht sich selbst, dann löst {app} ihn"
   status_solved: Gelöst
   status_scrambling: Wird verdreht
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Preis
-  title: Lösen ist gratis. Für immer.
-  intro: "Keine Werbung, kein Konto, kein Abo. Pro ist ein einziger Kauf, der alles Weitere freischaltet, auf jedem deiner Geräte und für deine ganze Familie."
+  title: "Kostenlos starten. Behalte, was du brauchst."
+  intro: "Jede Funktion gehört dir 7 Tage lang gratis. Danach läuft die kostenlose Version ohne Werbung und ohne Konto weiter. Pro ist ein einziger Kauf, der alles Weitere freischaltet, auf jedem deiner Geräte und für deine ganze Familie."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Kamerascan und Ausmalen von Hand"
-    - "Lösungen mit höchstens 21 Zügen, in 3D"
+    - "Jede Pro-Funktion in deinen ersten 7 Tagen gratis"
+    - "Scanne oder male 2 Würfel am Tag und sieh sie in 3D gelöst"
+    - "Jeder Scramble, den du eingibst, in 21 Zügen oder weniger gelöst"
     - "Löse ihn mit mir und der Anfängerkurs"
     - "Die komplette Algorithmen-Bibliothek und die 2-Look-Trainer"
-    - "Timer, Tageswürfel, Serien und Bestleistungen"
+    - "Timer, Tageswürfel, Serien, Erfolge und Ziele"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Einführungspreis, danach {pro_price_later}. Ein Kauf, für immer deiner."
   pro_items:
+    - "Jeder Würfel, den du scannst oder ausmalst, gelöst, ohne Tageslimit"
     - "Beweisbar optimale Lösungen"
     - "Stufe für Stufe lösen mit Anfänger, CFOP, Roux oder ZZ"
     - "CFOP-, Roux- und ZZ-Kurse und alle Trainer"
-    - "Diagramme, Ziele und dein Verlauf im Tageswürfel"
+    - "Diagramme, wöchentlicher Fortschritt und dein Verlauf im Tageswürfel"
     - "2x2, 4x4, 5x5, Pyraminx und Skewb"
-    - "Smart Cubes (Beta) und eigene Stickerfarben"
+    - "Sechs weitere Würfel-Designs, eigene Stickerfarben und Smart Cubes (Beta)"
   family: Familienfreigabe inklusive
 
 faq:
   eyebrow: FAQ
   title: Gute Fragen
   items:
-    - q: "Ist Lösen wirklich gratis?"
-      a: "Ja. Scannen, Ausmalen, Lösen und der 3D-Player sind gratis, ohne Limits, ohne Werbung und ohne Konto. Pro bringt optimales Lösen, Lösen nach Methode, die weiterführenden Kurse und Trainer, Diagramme, weitere Puzzles und Smart Cubes dazu."
+    - q: "Ist es gratis?"
+      a: "Ja, zum Einstieg. Du kannst alles in Pro 7 Tage lang gratis testen. Danach löst die kostenlose Version 2 gescannte oder ausgemalte Würfel am Tag und jeden Scramble, den du eingibst, und behält den Anfängerkurs, den Timer und den Tageswürfel, ohne Werbung und ohne Konto. Pro bringt unbegrenzte Lösungen, optimales Lösen, Lösen nach Methode, die weiterführenden Kurse und Trainer, Diagramme, weitere Würfel-Designs, andere Puzzles und Smart Cubes dazu."
     - q: "Funktioniert es mit meinem Würfel?"
       a: "Mit jedem Standard-3x3 mit sechs verschiedenen Farben. Die Farben werden über alle sechs Seiten zusammen gelesen, deshalb bringen Licht und Kunststofftöne es nicht aus dem Takt. Bei einem Würfel ohne Sticker tippst du für jede Seite auf den Auslöser, denn zwischen den Farben gibt es keine schwarzen Linien, die {app} finden könnte. Du kannst ihn immer auch von Hand ausmalen."
     - q: "Was heißt optimal?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Schnapp dir deinen Würfel.
-  body: "{app} ist gratis auf iPhone, iPad und Mac."
+  body: "{app} ist gratis für iPhone, iPad und Mac, mit einer Woche Pro gratis."
 
 footer:
   privacy: Datenschutz

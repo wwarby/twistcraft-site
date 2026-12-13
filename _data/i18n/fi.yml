@@ -3,9 +3,9 @@
 meta:
   locale: fi_FI
   title: "{app}: 3x3-kuution ratkaisija, opettaja ja ajastin"
-  description: "Skannaa pulmakuutiosi ja katso se ratkaistuna 3D:nä noin 20 siirrolla. Opettele Beginner, CFOP, Roux ja ZZ ja harjoittele ajastimella. Ilmainen, ei mainoksia."
+  description: "Skannaa kuutiosi ja katso, kuinka se ratkeaa 3D:ssä noin 20 siirrolla. Opi Beginner, CFOP, Roux ja ZZ ja harjoittele ammattilaisajastimella. Kokeile Pro ilmaiseksi 7 päivää. Ei mainoksia."
   og_title: "{app} · Näytä sille kuutio. Se näyttää tien."
-  og_description: "Osoita kameralla sekoitettua 3x3-kuutiota ja näe lyhyt ratkaisu 3D:nä. Opettele sitten menetelmät ja harjoittele kuin nopeuskuutioilija. Ratkaiseminen on ilmaista aina."
+  og_description: "Osoita kamera sekoitettuun 3x3-kuutioon ja katso lyhyt ratkaisu 3D:ssä. Opi sitten menetelmät ja harjoittele kuin nopeakuutioija. Kaikki ominaisuudet ovat ilmaisia ensimmäisen viikon ajan."
   og_image_alt: "Pulmakuutio, jonka ylin kerros on kesken kääntöä ja raosta hohtaa violetti valo"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Näytä sille kuutio.<br>Se näyttää tien."
   tagline: 3x3-kuution kumppani, joka ratkaisee, opettaa ja valmentaa.
   lede: "Osoita kameralla mitä tahansa sekoitettua 3x3-kuutiota. {app} lukee jokaisen tarran, löytää noin 20 siirron ratkaisun silmänräpäyksessä ja näyttää sen 3D:nä, yksi käännös kerrallaan. Kun haluat ratkaista kuution itse, se opettaa sinulle miten."
-  free_note: "Ratkaiseminen on ilmaista aina · Ei mainoksia · Ei tiliä"
+  free_note: "Aloitus ilmaiseksi · 7 päivää Pro ilmaiseksi · Ei mainoksia"
   cube_label: "Elävä 3D-kuutio: se sekoittaa itsensä ja {app} ratkaisee sen"
   status_solved: Ratkaistu
   status_scrambling: Sekoitetaan
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Hinta
-  title: Ratkaiseminen on ilmaista. Aina.
-  intro: "Ei mainoksia, ei tiliä eikä tilausta. Pro on kertaostos, joka avaa kaiken muun jokaisella omistamallasi laitteella koko perheellesi."
+  title: "Aloita ilmaiseksi. Pidä se, mitä tarvitset."
+  intro: "Kaikki ominaisuudet ovat sinun ilmaiseksi 7 päivän ajan. Sen jälkeen ilmainen versio jatkuu ilman mainoksia ja tiliä, ja Pro on kertaostos, joka avaa kaiken muun jokaisella omistamallasi laitteella koko perheellesi."
   free_name: Ilmainen
   free_price: "{free_price}"
   free_items:
-    - "Kameraskannaus ja käsin väritys"
-    - "Enintään 21 siirron ratkaisut 3D:nä"
+    - "Kaikki Pro-ominaisuudet ilmaiseksi ensimmäiset 7 päivää"
+    - "Skannaa tai väritä 2 kuutiota päivässä ja katso ne ratkaistuina 3D:nä"
+    - "Jokainen kirjoittamasi sekoitus ratkaistuna 21 siirrolla tai vähemmällä"
     - "Ratkaise se kanssani ja Beginner-kurssi"
     - "Koko algoritmikirjasto ja kahden katsauksen harjoittelijat"
-    - "Ajastin, Päivän kuutio, putket ja ennätykset"
+    - "Ajastin, Päivän kuutio, putket, saavutukset ja tavoitteet"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Julkaisuhinta, sen jälkeen {pro_price_later}. Kertaostos, jonka pidät."
   pro_items:
+    - "Jokainen skannattu tai väritetty kuutio ratkaistuna ilman päivärajaa"
     - "Todistetusti optimaaliset ratkaisut"
     - "Ratkaisu vaihe vaiheelta Beginner-, CFOP-, Roux- tai ZZ-menetelmällä"
     - "CFOP-, Roux- ja ZZ-kurssit sekä kaikki harjoittelijat"
-    - "Kaaviot, tavoitteet ja Päivän kuution historia"
+    - "Kaaviot, viikkoedistyminen ja Päivän kuution historia"
     - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
-    - "Älykuutiot (Beta) ja omat tarrojen värit"
+    - "Kuusi lisäkuutiotyyliä, omat tarrojen värit ja älykuutiot (Beta)"
   family: Perhejako mukana
 
 faq:
   eyebrow: UKK
   title: Hyviä kysymyksiä
   items:
-    - q: "Onko ratkaiseminen oikeasti ilmaista?"
-      a: "Kyllä. Skannaus, väritys, ratkaisu ja 3D-soitin ovat ilmaisia ilman rajoja, mainoksia tai tiliä. Pro lisää optimaalisen ratkaisun, menetelmäratkaisun, edistyneet kurssit ja harjoittelijat, kaaviot, muut pulmat ja älykuutiot."
+    - q: "Onko se ilmainen?"
+      a: "Kyllä, aluksi. Voit kokeilla kaikkea Pro-versiota ilmaiseksi 7 päivän ajan. Sen jälkeen ilmainen versio ratkaisee 2 skannattua tai väritettyä kuutiota päivässä ja jokaisen kirjoittamasi sekoituksen sekä säilyttää Beginner-kurssin, ajastimen ja Päivän kuution ilman mainoksia ja tiliä. Pro lisää rajattomat ratkaisut, optimaalisen ratkaisun, menetelmäratkaisun, edistyneet kurssit ja harjoittelijat, kaaviot, lisää kuutiotyylejä, muut pulmat ja älykuutiot."
     - q: "Toimiiko se minun kuutioni kanssa?"
       a: "Kaikilla tavallisilla 3x3-kuutioilla, joissa on kuusi erillistä väriä. Värit luetaan kaikilta kuudelta sivulta yhdessä, joten valo ja muovin sävyt eivät hämää. Tarrattomassa kuutiossa napauta suljinta jokaisen sivun kohdalla, koska väreistä ei löydy mustia viivoja, joita {app} voisi etsiä. Voit aina värittää kuution myös käsin."
     - q: "Mitä optimaalinen tarkoittaa?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Tartu kuutioosi.
-  body: "{app} on ilmainen iPhonella, iPadilla ja Macilla."
+  body: "{app} on ilmainen iPhonelle, iPadille ja Macille, ja mukana on yksi viikko Pro-versiota ilmaiseksi."
 
 footer:
   privacy: Tietosuoja

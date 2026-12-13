@@ -3,9 +3,9 @@
 meta:
   locale: pt_PT
   title: "{app}: resolva o cubo 3x3 com a câmara"
-  description: "Digitalize o seu cubo e veja-o resolvido em 3D em cerca de 20 movimentos. Aprenda CFOP, Roux e ZZ e treine com cronómetro. Grátis, sem anúncios."
+  description: "Digitalize o seu cubo e veja-o resolvido em 3D em cerca de 20 movimentos. Aprenda CFOP, Roux e ZZ e treine com cronómetro. Pro grátis durante 7 dias. Sem anúncios."
   og_title: "{app} · Mostre-lhe o cubo. Ele mostra-lhe o caminho."
-  og_description: "Aponte a câmara a um cubo 3x3 baralhado e veja uma solução curta em 3D. Depois aprenda os métodos e treine como um speedcuber. Resolver é grátis para sempre."
+  og_description: "Na primeira semana, todas as funcionalidades do Pro são grátis. Aponte a câmara a um cubo 3x3 baralhado e veja uma solução curta em 3D. Depois aprenda os métodos e treine como um speedcuber."
   og_image_alt: "Um cubo com a camada de cima a meio de uma rotação e um brilho violeta a sair da fresta"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Mostre-lhe o cubo.<br>Ele mostra-lhe o caminho."
   tagline: O companheiro do cubo 3x3 que resolve, ensina e treina.
   lede: "Aponte a câmara a qualquer cubo 3x3 baralhado. O {app} lê cada autocolante, encontra uma solução de cerca de 20 movimentos num piscar de olhos e mostra-a em 3D, uma rotação de cada vez. Quando quiser resolvê-lo sozinho, ensina-lhe como."
-  free_note: "Resolver é grátis para sempre · Sem anúncios · Sem conta"
+  free_note: "Grátis para começar · 7 dias de Pro grátis · Sem anúncios"
   cube_label: "Um cubo 3D em direto: baralha-se sozinho e depois o {app} resolve-o"
   status_solved: Resolvido
   status_scrambling: A baralhar
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Preços
-  title: Resolver é grátis. Para sempre.
-  intro: "Sem anúncios, sem conta e sem subscrição. O Pro é uma compra única que desbloqueia tudo o resto, em todos os dispositivos que tem, para a família inteira."
+  title: "Comece grátis. Fique com o que precisa."
+  intro: "Todas as funcionalidades são suas grátis durante 7 dias. Depois disso, a versão grátis continua sem anúncios nem conta, e o Pro é uma compra única que desbloqueia tudo o resto, em todos os dispositivos que tem, para a família inteira."
   free_name: Grátis
   free_price: "{free_price}"
   free_items:
-    - "Digitalização pela câmara e pintura à mão"
-    - "Soluções de 21 movimentos ou menos, em 3D"
+    - "Todas as funcionalidades Pro grátis nos primeiros 7 dias"
+    - "Digitalize ou pinte 2 cubos por dia e veja-os resolvidos em 3D"
+    - "Qualquer baralhamento que escreva, resolvido em 21 movimentos ou menos"
     - "Resolva comigo e o curso para principiantes"
     - "A biblioteca completa de algoritmos e os treinadores 2-look"
-    - "Cronómetro, Cubo diário, sequências e recordes pessoais"
+    - "Cronómetro, Cubo diário, sequências, conquistas e objetivos"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Preço de lançamento, depois {pro_price_later}. Uma compra única, sua para sempre."
   pro_items:
-    - "Soluções comprovadamente ideais"
+    - "Todos os cubos que digitalizar ou pintar resolvidos, sem limite diário"
+    - "Soluções comprovadamente ótimas"
     - "Resolva etapa a etapa com Principiante, CFOP, Roux ou ZZ"
     - "Cursos de CFOP, Roux e ZZ, e todos os treinadores"
-    - "Gráficos, objetivos e o histórico do seu Cubo diário"
+    - "Gráficos, progresso semanal e o histórico do seu Cubo diário"
     - "2x2, 4x4, 5x5, Pyraminx e Skewb"
-    - "Cubos inteligentes (Beta) e as suas próprias cores de autocolantes"
+    - "Mais seis estilos de cubo, as suas próprias cores de autocolantes e cubos inteligentes (Beta)"
   family: Partilha em Família incluída
 
 faq:
   eyebrow: FAQ
   title: Boas perguntas
   items:
-    - q: "Resolver é mesmo grátis?"
-      a: "Sim. Digitalizar, pintar, resolver e o leitor 3D são grátis, sem limites, sem anúncios e sem conta. O Pro acrescenta a resolução ideal, a resolução por método, os cursos avançados e os treinadores, gráficos, outros puzzles e cubos inteligentes."
+    - q: "É grátis?"
+      a: "Sim, para começar. Pode experimentar tudo o que é Pro grátis durante 7 dias. Depois disso, a versão grátis resolve 2 cubos digitalizados ou pintados por dia e qualquer baralhamento que escreva, e mantém o curso para principiantes, o cronómetro e o Cubo diário, sem anúncios nem conta. O Pro acrescenta resolução ilimitada, resolução ótima, resolução por método, os cursos avançados e os treinadores, gráficos, mais estilos de cubo, outros puzzles e cubos inteligentes."
     - q: "Funciona com o meu cubo?"
       a: "Com qualquer 3x3 normal de seis cores distintas. As cores são lidas nas seis faces em conjunto, por isso a iluminação e o tom do plástico não o enganam. Num cubo sem autocolantes, toque no obturador a cada face, porque não há linhas pretas entre as cores para o {app} encontrar. Pode sempre pintá-lo à mão."
     - q: "O que significa ideal?"

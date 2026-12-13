@@ -5,9 +5,9 @@
 meta:
   locale: sk_SK
   title: "{app}: riešič kocky 3x3 s kamerou, výuka a časovač"
-  description: "Naskenujte kocku a sledujte, ako sa v 3D zloží zhruba na 20 ťahov. Naučte sa Beginner, CFOP, Roux a ZZ a trénujte s profi časovačom. Zadarmo, bez reklám."
+  description: "Naskenujte kocku a sledujte, ako sa v 3D zloží zhruba na 20 ťahov. Naučte sa Beginner, CFOP, Roux a ZZ a trénujte s profesionálnym časovačom. Pro 7 dní zadarmo. Bez reklám."
   og_title: "{app} · Ukážte jej kocku. Ona ukáže cestu."
-  og_description: "Namierte kameru na zamiešanú kocku 3x3 a uvidíte krátke riešenie v 3D. Potom sa naučte metódy a trénujte ako rýchlostní skladači. Skladanie je navždy zadarmo."
+  og_description: "Prvý týždeň sú všetky funkcie Pro zadarmo. Namierte kameru na zamiešanú kocku 3x3 a uvidíte krátke riešenie v 3D. Potom sa naučte metódy a trénujte ako rýchlostní skladači."
   og_image_alt: "Hlavolamová kocka s hornou vrstvou uprostred otáčania a fialovou žiarou vychádzajúcou zo škáry"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Ukážte jej kocku.<br>Ona ukáže cestu."
   tagline: Parťák pre kocku 3x3, ktorý skladá, učí aj trénuje.
   lede: "Namierte kameru na ľubovoľnú zamiešanú kocku 3x3. {app} prečíta každú nálepku, v okamihu nájde riešenie zhruba na 20 ťahov a prehrá ho v 3D, ťah po ťahu. A keď ju chcete zložiť sami, naučí vás to."
-  free_note: "Skladanie je navždy zadarmo · Bez reklám · Bez účtu"
+  free_note: "Zadarmo na štart · Pro 7 dní zadarmo · Bez reklám"
   cube_label: "Živá 3D kocka: sama sa zamieša a potom ju {app} zloží"
   status_solved: Zložená
   status_scrambling: Miešanie
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Cenník
-  title: Skladanie je zadarmo. Navždy.
-  intro: "Žiadne reklamy, žiadny účet, žiadne predplatné. Pro je jediný nákup, ktorý odomkne všetko ostatné, na každom vašom zariadení a pre celú rodinu."
+  title: "Začnite zadarmo. Ponechajte si, čo potrebujete."
+  intro: "Všetky funkcie sú vaše zadarmo 7 dní. Potom bezplatná verzia pokračuje bez reklám a účtu a Pro je jediný nákup, ktorý odomkne všetko ostatné, na každom vašom zariadení a pre celú rodinu."
   free_name: Zadarmo
   free_price: "{free_price}"
   free_items:
-    - "Skenovanie kamerou a ručné vyfarbenie"
-    - "Riešenia s 21 ťahmi alebo menej v 3D"
+    - "Všetky funkcie Pro zadarmo prvých 7 dní"
+    - "Naskenujte alebo vyfarbite 2 kocky denne a pozrite si ich vyriešené v 3D"
+    - "Ľubovoľné zamiešanie, ktoré zadáte, vyriešené na 21 ťahov alebo menej"
     - "Zložme ju spolu a kurz Beginner"
     - "Celá knižnica algoritmov a tréneri pre dva pohľady"
-    - "Časovač, Kocka dňa, série a osobné rekordy"
+    - "Časovač, Kocka dňa, série, úspechy a ciele"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Úvodná cena, potom {pro_price_later}. Jeden nákup, navždy váš."
   pro_items:
+    - "Každá naskenovaná alebo vyfarbená kocka vyriešená bez denného limitu"
     - "Dokázateľne optimálne riešenia"
     - "Riešenie fázu po fáze metódou Beginner, CFOP, Roux alebo ZZ"
     - "Kurzy CFOP, Roux a ZZ a všetci tréneri"
-    - "Grafy, ciele a história Kocky dňa"
+    - "Grafy, týždenný pokrok a história Kocky dňa"
     - "2x2, 4x4, 5x5, Pyraminx a Skewb"
-    - "Inteligentné kocky (Beta) a vlastné farby nálepiek"
+    - "Ďalších šesť štýlov kocky, vlastné farby nálepiek a inteligentné kocky (Beta)"
   family: Vrátane Zdieľania v rodine
 
 faq:
   eyebrow: Časté otázky
   title: Dobré otázky
   items:
-    - q: "Je skladanie naozaj zadarmo?"
-      a: "Áno. Skenovanie, vyfarbovanie, skladanie aj 3D prehrávač sú zadarmo, bez obmedzení, bez reklám a bez účtu. Pro pridáva optimálne riešenie, riešenie podľa metód, pokročilé kurzy a trénerov, grafy, ďalšie hlavolamy a inteligentné kocky."
+    - q: "Je to zadarmo?"
+      a: "Áno, na začiatok. Všetko z Pro môžete vyskúšať zadarmo 7 dní. Potom bezplatná verzia rieši 2 naskenované alebo vyfarbené kocky denne a ľubovoľné zamiešanie, ktoré zadáte, a kurz Beginner, časovač a Kocka dňa zostávajú, bez reklám a účtu. Pro pridáva neobmedzené riešenia, optimálne riešenie, riešenie podľa metód, pokročilé kurzy a trénerov, grafy, ďalšie štýly kocky, iné hlavolamy a inteligentné kocky."
     - q: "Bude fungovať s mojou kockou?"
       a: "S každou bežnou kockou 3x3 so šiestimi odlišnými farbami. Farby sa čítajú spoločne cez všetkých šesť stien, takže osvetlenie ani odtiene plastu aplikáciu nezmetú. Pri kocke bez nálepiek ťuknite na spúšť pri každej stene, pretože medzi farbami nie sú čierne čiary, ktoré by {app} mohla nájsť. Vždy ju môžete vyfarbiť aj ručne."
     - q: "Čo znamená optimálne?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Vezmite kocku do ruky.
-  body: "{app} je zadarmo na iPhone, iPade a Macu."
+  body: "{app} je zadarmo na iPhone, iPade a Macu, s týždňom Pro zadarmo."
 
 footer:
   privacy: Súkromie

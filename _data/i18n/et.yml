@@ -3,9 +3,9 @@
 meta:
   locale: et_EE
   title: "{app}: 3x3 kuubiku lahendaja, õpetaja ja taimer"
-  description: "Skaneeri pusle-kuubik ja vaata, kuidas see 3D-s umbes 20 käiguga lahendatakse. Õpi Beginner, CFOP, Roux ja ZZ ning treeni taimeriga. Tasuta, ilma reklaamideta."
+  description: "Skaneeri pusle-kuubik ja vaata, kuidas see 3D-s umbes 20 käiguga lahendatakse. Õpi Beginner, CFOP, Roux ja ZZ ning treeni taimeriga. Proovi Pro tasuta 7 päeva. Ilma reklaamideta."
   og_title: "{app} · Näita sellele kuubikut. See näitab sulle teed."
-  og_description: "Suuna kaamera segatud 3x3 kuubikule ja näe lühikest lahendust 3D-s. Seejärel õpi meetodeid ja treeni nagu kiirkuubik. Lahendamine on alati tasuta."
+  og_description: "Suuna kaamera segatud 3x3 kuubikule ja näe lühikest lahendust 3D-s. Seejärel õpi meetodeid ja treeni nagu kiirkuubik. Kõik funktsioonid on esimesel nädalal tasuta."
   og_image_alt: "Pusle-kuubik, mille ülemine kiht on keerutamise keskel ja piluga kiirgab lillat valgust"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Näita sellele kuubikut.<br>See näitab sulle teed."
   tagline: 3x3 kuubiku kaaslane, mis lahendab, õpetab ja treenib.
   lede: "Suuna kaamera mis tahes segatud 3x3 kuubikule. {app} loeb iga kleebise, leiab umbes 20 käigu pikkuse lahenduse silmapilguga ja mängib selle 3D-s ette, üks pööre korraga. Kui tahad kuubiku ise lahendada, õpetab see sulle, kuidas."
-  free_note: "Lahendamine on alati tasuta · Ilma reklaamideta · Ilma kontota"
+  free_note: "Alustamine on tasuta · 7 päeva Pro tasuta · Ilma reklaamideta"
   cube_label: "Elav 3D-kuubik: see segab end ise ja {app} lahendab selle"
   status_solved: Lahendatud
   status_scrambling: Segan
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Hind
-  title: Lahendamine on tasuta. Alati.
-  intro: "Ei mingeid reklaame, kontosid ega tellimust. Pro on üks ost, mis avab kõik ülejäänu igas sinu seadmes, kogu sinu perele."
+  title: "Alusta tasuta. Hoia alles see, mida vajad."
+  intro: "Kõik funktsioonid on sinu tasuta 7 päeva. Pärast seda jätkab tasuta versioon ilma reklaami ja kontota, ning Pro on üks ost, mis avab kõik ülejäänu igas sinu seadmes, kogu sinu perele."
   free_name: Tasuta
   free_price: "{free_price}"
   free_items:
-    - "Kaameraskaneerimine ja käsitsi värvimine"
-    - "Kuni 21-käigulised lahendused 3D-s"
+    - "Kõik Pro funktsioonid tasuta esimese 7 päeva jooksul"
+    - "Skaneeri või värvi 2 kuubikut päevas ja vaata neid 3D-s lahendatuna"
+    - "Iga sisestatud segamine lahendatud 21 käigu või vähemaga"
     - "Lahenda koos minuga ja Beginner-kursus"
     - "Kogu algoritmiraamatukogu ja kahe pilguga treenerid"
-    - "Taimer, Päeva kuubik, seeriad ja isiklikud rekordid"
+    - "Taimer, Päeva kuubik, seeriad, saavutused ja eesmärgid"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Turuletuleku hind, seejärel {pro_price_later}. Üks ost, jääb sulle."
   pro_items:
+    - "Iga skannitud või värvitud kuubik lahendatud, ilma päevase piirita"
     - "Tõestatult optimaalsed lahendused"
     - "Lahenda etapi kaupa Beginner-, CFOP-, Roux- või ZZ-meetodil"
     - "CFOP-, Roux- ja ZZ-kursused ning kõik treenerid"
-    - "Graafikud, eesmärgid ja Päeva kuubiku ajalugu"
+    - "Graafikud, nädala edenemine ja sinu Päeva kuubiku ajalugu"
     - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
-    - "Nutikuubikud (Beeta) ja sinu enda kleebisevärvid"
+    - "Kuus lisakuubiku stiili, sinu enda kleebisevärvid ja nutikuubikud (Beta)"
   family: Perejagamine kaasas
 
 faq:
   eyebrow: KKK
   title: Head küsimused
   items:
-    - q: "Kas lahendamine on tõesti tasuta?"
-      a: "Jah. Skaneerimine, värvimine, lahendamine ja 3D-mängija on tasuta ilma piirangute, reklaamide ja kontota. Pro lisab optimaalse lahendamise, meetodipõhise lahendamise, edasijõudnute kursused ja treenerid, graafikud, teised pusled ja nutikuubikud."
+    - q: "Kas see on tasuta?"
+      a: "Jah, alguseks. Kõike Pro-s saad proovida 7 päeva tasuta. Pärast seda lahendab tasuta versioon 2 skannitud või värvitud kuubikut päevas ja iga sisestatud segamise ning säilitab Beginner-kursuse, taimeri ja Päeva kuubiku, ilma reklaamide ja kontota. Pro lisab piiramatud lahendused, optimaalse lahendamise, meetodipõhise lahendamise, edasijõudnute kursused ja treenerid, graafikud, veel kuubiku stiile, teised pusled ja nutikuubikud."
     - q: "Kas see töötab minu kuubikuga?"
       a: "Iga tavalise 3x3-ga, millel on kuus erinevat värvi. Värve loetakse koos kõigilt kuuelt tahult, nii et valgus ja plasti toonid ei sega. Kleebisteta kuubikul puuduta iga tahu juures päästikut, sest värvide vahel pole musti jooni, mida {app} saaks otsida. Alati võid selle ka käsitsi värvida."
     - q: "Mida optimaalne tähendab?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Võta kuubik kätte.
-  body: "{app} on tasuta iPhone'is, iPadis ja Macis."
+  body: "{app} on tasuta iPhone'is, iPadis ja Macis, koos nädala tasuta Pro-ga."
 
 footer:
   privacy: Privaatsus

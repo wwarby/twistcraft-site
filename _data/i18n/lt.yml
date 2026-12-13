@@ -3,9 +3,9 @@
 meta:
   locale: lt_LT
   title: "{app}: 3x3 kubo sprendėjas, mokytojas ir laikmatis"
-  description: "Nuskaitykite kubą ir pamatykite 3D sprendimą maždaug per 20 ėjimų. Mokykitės Beginner, CFOP, Roux ir ZZ, treniruokitės su laikmačiu. Nemokamai, be reklamų."
+  description: "Nuskaitykite kubą ir pamatykite 3D sprendimą maždaug per 20 ėjimų. Mokykitės Beginner, CFOP, Roux ir ZZ, treniruokitės su laikmačiu. Pro 7 dienas nemokamai. Be reklamų."
   og_title: "{app} · Parodykite jam kubą. Jis parodys kelią."
-  og_description: "Nukreipkite kamerą į sumaišytą 3x3 kubą ir pamatykite trumpą sprendimą 3D. Tada išmokite metodus ir treniruokitės kaip greitasis kubininkas. Dėlioti visada nemokamai."
+  og_description: "Pirmą savaitę visos Pro funkcijos nemokamos. Nukreipkite kamerą į sumaišytą 3x3 kubą ir pamatykite trumpą sprendimą 3D. Tada išmokite metodus ir treniruokitės kaip greitasis kubininkas."
   og_image_alt: "Galvosūkio kubas, kurio viršutinis sluoksnis pusiaukelėje sukimo, o iš plyšio sklinda violetinis švytėjimas"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Parodykite jam kubą.<br>Jis parodys kelią."
   tagline: 3x3 kubo palydovas, kuris sprendžia, moko ir treniruoja.
   lede: "Nukreipkite kamerą į bet kurį sumaišytą 3x3 kubą. {app} perskaito kiekvieną lipduką, akimirksniu randa maždaug 20 ėjimų sprendimą ir parodo jį 3D, po vieną posūkį. Kai norėsite išdėlioti patys, jis išmokys, kaip."
-  free_note: "Dėlioti visada nemokamai · Be reklamų · Be paskyros"
+  free_note: "Dėlioti nemokamai · 7 dienos Pro nemokamai · Be reklamų"
   cube_label: "Gyvas 3D kubas: jis pats susimaišo, o {app} jį išdėlioja"
   status_solved: Išdėliotas
   status_scrambling: Maišoma
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Kaina
-  title: Dėlioti nemokamai. Visada.
-  intro: "Jokių reklamų, jokios paskyros ir jokios prenumeratos. Pro yra vienas pirkinys, atrakinantis visa kita visuose jūsų įrenginiuose visai šeimai."
+  title: "Pradėkite nemokamai. Pasilikite tai, ko reikia."
+  intro: "Visas funkcijas 7 dienas galite naudoti nemokamai. Vėliau nemokama versija lieka be reklamų ir be paskyros, o Pro – vienas pirkinys, atrakinantis visa kita visuose jūsų įrenginiuose visai šeimai."
   free_name: Nemokama
   free_price: "{free_price}"
   free_items:
-    - "Nuskaitymas kamera ir spalvinimas ranka"
-    - "Sprendimai iš 21 ėjimo ar mažiau, 3D"
+    - "Visos Pro funkcijos nemokamai pirmas 7 dienas"
+    - "Nuskaitykite arba nuspalvinkite 2 kubus per dieną ir pamatykite juos išspręstus 3D"
+    - "Bet kokį įvestą maišymą, išsprendžiamą per 21 ėjimą ar mažiau"
     - "Dėliokime kartu ir Beginner kursas"
     - "Visa algoritmų biblioteka ir dviejų žvilgsnių treniruokliai"
-    - "Laikmatis, Dienos kubas, serijos ir asmeniniai rekordai"
+    - "Laikmatis, Dienos kubas, serijos, pasiekimai ir tikslai"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Pradinė kaina, vėliau {pro_price_later}. Vienas pirkinys, jūsų visam laikui."
   pro_items:
+    - "Kiekvienas nuskaitytas ar nuspalvintas kubas išsprendžiamas be dienos ribos"
     - "Įrodytai optimalūs sprendimai"
     - "Spręskite etapais Beginner, CFOP, Roux ar ZZ metodu"
     - "CFOP, Roux ir ZZ kursai bei visi treniruokliai"
-    - "Diagramos, tikslai ir Dienos kubo istorija"
+    - "Diagramos, savaitės pažanga ir Dienos kubo istorija"
     - "2x2, 4x4, 5x5, Pyraminx ir Skewb"
-    - "Išmanieji kubai (Beta) ir jūsų pačių lipdukų spalvos"
+    - "Šeši papildomi kubo stiliai, jūsų lipdukų spalvos ir išmanieji kubai (Beta)"
   family: Šeimos dalijimasis įskaičiuotas
 
 faq:
   eyebrow: DUK
   title: Geri klausimai
   items:
-    - q: "Ar dėlioti tikrai nemokamai?"
-      a: "Taip. Nuskaitymas, spalvinimas, sprendimas ir 3D grotuvas nemokami, be apribojimų, reklamų ir paskyros. Pro prideda optimalų sprendimą, sprendimą pagal metodą, pažengusiųjų kursus ir treniruoklius, diagramas, kitus galvosūkius ir išmaniuosius kubus."
+    - q: "Ar tai nemokama?"
+      a: "Taip, pradžiai. Visą Pro galite išbandyti nemokamai 7 dienas. Vėliau nemokama versija išsprendžia 2 nuskaitytus ar nuspalvintus kubus per dieną ir bet kokį įvestą maišymą, be reklamų ir paskyros, ir paliekia Beginner kursą, laikmatį bei Dienos kubą. Pro prideda neribotus sprendimus, optimalų sprendimą, sprendimą pagal metodą, pažengusiuosius kursus ir treniruoklius, diagramas, daugiau kubo stilių, kitus galvosūkius ir išmaniuosius kubus."
     - q: "Ar tai veiks su mano kubu?"
       a: "Su bet kuriuo standartiniu 3x3 su šešiomis skirtingomis spalvomis. Spalvos skaitomos visuose šešiuose šonuose kartu, todėl apšvietimas ir plastiko atspalviai nesuklaidina. Kubui be lipdukų palieskite užraktą kiekvienai pusei, nes tarp spalvų nėra juodų linijų, kurių galėtų ieškoti {app}. Visada galite jį nuspalvinti ir ranka."
     - q: "Ką reiškia optimalus?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Pasiimkite savo kubą.
-  body: "{app} nemokama iPhone, iPad ir Mac."
+  body: "{app} nemokama iPhone, iPad ir Mac, o Pro – savaitę nemokamai."
 
 footer:
   privacy: Privatumas

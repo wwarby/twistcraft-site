@@ -3,9 +3,9 @@
 meta:
   locale: nl_NL
   title: "{app}: los de 3x3-kubus op met je camera"
-  description: "Scan je kubus en zie hem in 3D opgelost worden in ongeveer 20 zetten. Leer Beginner, CFOP, Roux en ZZ en train met een pro-timer. Gratis, zonder advertenties."
+  description: "Scan je kubus en zie hem in 3D oplossen in ongeveer 20 zetten. Leer Beginner, CFOP, Roux en ZZ en train met een pro-timer. Pro 7 dagen gratis. Geen advertenties."
   og_title: "{app} · Laat hem de kubus zien. Hij wijst je de weg."
-  og_description: "Richt je camera op een door elkaar gedraaide 3x3-kubus en zie een korte oplossing in 3D. Leer daarna de methoden en train als een speedcuber. Oplossen blijft altijd gratis."
+  og_description: "Alle Pro-functies gratis in je eerste week. Richt je camera op een door elkaar gehaalde 3x3-kubus en zie een korte oplossing in 3D. Leer daarna de methoden en train als een speedcuber."
   og_image_alt: "Een kubus met de bovenste laag halverwege een draai en een paarse gloed die uit de spleet komt"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Laat hem de kubus zien.<br>Hij wijst je de weg."
   tagline: Je 3x3-kubusmaatje dat oplost, uitlegt en traint.
   lede: "Richt je camera op elke door elkaar gedraaide 3x3-kubus. {app} leest elke sticker, vindt in een oogwenk een oplossing van ongeveer 20 zetten en speelt die in 3D af, draai voor draai. Wil je het zelf kunnen, dan leert hij het je."
-  free_note: "Oplossen is altijd gratis · Geen advertenties · Geen account"
+  free_note: "Gratis te beginnen · 7 dagen Pro gratis · Geen advertenties"
   cube_label: "Een levende 3D-kubus: hij schudt zichzelf door elkaar en {app} lost hem op"
   status_solved: Opgelost
   status_scrambling: Door elkaar draaien
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Prijzen
-  title: Oplossen is gratis. Altijd.
-  intro: "Geen advertenties, geen account en geen abonnement. Pro is één aankoop die al het andere ontgrendelt, op al je apparaten, voor je hele gezin."
+  title: "Begin gratis. Houd wat je nodig hebt."
+  intro: "Alle functies zijn 7 dagen gratis voor jou. Daarna gaat de gratis versie door zonder advertenties en account, en Pro is één aankoop die al het andere ontgrendelt, op al je apparaten, voor je hele gezin."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Camerascan en met de hand inkleuren"
-    - "Oplossingen van 21 zetten of minder, in 3D"
-    - "Los hem samen met mij op en de cursus voor beginners"
+    - "Alle Pro-functies 7 dagen gratis"
+    - "Scan of kleur 2 kubussen per dag en zie ze in 3D opgelost"
+    - "Elke scramble die je intypt, opgelost in 21 zetten of minder"
+    - "Los hem samen met mij op en de cursus Beginner"
     - "De volledige algoritmebibliotheek en de 2-look-trainers"
-    - "Timer, Dagelijkse kubus, reeksen en persoonlijke records"
+    - "Timer, Dagelijkse kubus, reeksen, prestaties en doelen"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Introductieprijs, daarna {pro_price_later}. Eén aankoop, voor altijd van jou."
   pro_items:
+    - "Elke gescande of ingekleurde kubus opgelost, zonder dagelijkse limiet"
     - "Bewezen optimale oplossingen"
-    - "Fase voor fase oplossen met Beginner, CFOP, Roux of ZZ"
+    - "Stap voor stap oplossen met Beginner, CFOP, Roux of ZZ"
     - "CFOP-, Roux- en ZZ-cursussen en alle trainers"
-    - "Grafieken, doelen en je geschiedenis van de Dagelijkse kubus"
+    - "Grafieken, wekelijkse voortgang en je geschiedenis van de Dagelijkse kubus"
     - "2x2, 4x4, 5x5, Pyraminx en Skewb"
-    - "Smart cubes (bèta) en je eigen stickerkleuren"
+    - "Zes extra kubusstijlen, je eigen stickerkleuren en smart cubes (bèta)"
   family: Delen met gezin inbegrepen
 
 faq:
   eyebrow: FAQ
   title: Goede vragen
   items:
-    - q: "Is oplossen echt gratis?"
-      a: "Ja. Scannen, inkleuren, oplossen en de 3D-speler zijn gratis, zonder limieten, advertenties of account. Pro voegt optimaal oplossen toe, oplossen per methode, de gevorderde cursussen en trainers, grafieken, andere puzzels en smart cubes."
+    - q: "Is het gratis?"
+      a: "Ja, om mee te beginnen. Alles in Pro kun je 7 dagen gratis proberen. Daarna lost de gratis versie 2 gescande of ingekleurde kubussen per dag op en elke scramble die je intypt, en blijven de cursus Beginner, de timer en de Dagelijkse kubus over, zonder advertenties en account. Pro voegt onbeperkt oplossen, optimaal oplossen, oplossen per methode, de gevorderde cursussen en trainers, grafieken, meer kubusstijlen, andere puzzels en smart cubes toe."
     - q: "Werkt het met mijn kubus?"
       a: "Met elke standaard 3x3 met zes verschillende kleuren. Kleuren worden over alle zes de zijden samen gelezen, dus licht en tinten plastic brengen hem niet in de war. Tik bij een stickerloze kubus bij elke zijde op de sluiterknop, want er zijn geen zwarte lijnen tussen de kleuren die {app} kan vinden. Je kunt hem altijd met de hand inkleuren."
     - q: "Wat betekent optimaal?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Pak je kubus erbij.
-  body: "{app} is gratis op iPhone, iPad en Mac."
+  body: "{app} is gratis op iPhone, iPad en Mac, met een gratis week Pro."
 
 footer:
   privacy: Privacy

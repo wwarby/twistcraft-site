@@ -5,9 +5,9 @@
 meta:
   locale: sl_SI
   title: "{app}: reševalec kocke 3x3 s kamero, učenje, štoparica"
-  description: "Skenirajte kocko in jo v 3D poglejte rešeno v približno 20 potezah. Naučite se Beginner, CFOP, Roux in ZZ ter vadite s štoparico. Brezplačno, brez oglasov."
+  description: "Skenirajte kocko in v 3D poglejte, kako se reši v približno 20 potezah. Naučite se Beginner, CFOP, Roux in ZZ ter vadite s štoparico. Pro 7 dni brezplačno. Brez oglasov."
   og_title: "{app} · Pokažite ji kocko. Ona vam pokaže pot."
-  og_description: "Usmerite kamero na premešano kocko 3x3 in v 3D poglejte kratko rešitev. Nato se naučite metod in vadite kot hitrostni sestavljalci. Reševanje je za vedno brezplačno."
+  og_description: "V prvem tednu so vse funkcije Pro brezplačne. Usmerite kamero na premešano kocko 3x3 in v 3D poglejte kratko rešitev. Nato se naučite metod in vadite kot hitrostni sestavljalci."
   og_image_alt: "Kocka uganka z zgornjo plastjo sredi vrtenja in vijoličnim sijajem, ki prihaja iz reže"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Pokažite ji kocko.<br>Ona vam pokaže pot."
   tagline: Spremljevalec za kocko 3x3, ki sestavlja, uči in trenira.
   lede: "Usmerite kamero na katero koli premešano kocko 3x3. {app} prebere vsako nalepko, v hipu najde rešitev v približno 20 potezah in jo predvaja v 3D, vrtljaj za vrtljajem. Ko jo želite sestaviti sami, vas to nauči."
-  free_note: "Reševanje je za vedno brezplačno · Brez oglasov · Brez računa"
+  free_note: "Brezplačen začetek · Pro 7 dni brezplačno · Brez oglasov"
   cube_label: "Živa 3D kocka: sama se premeša, nato jo {app} reši"
   status_solved: Rešeno
   status_scrambling: Mešanje
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Cene
-  title: Reševanje je brezplačno. Za vedno.
-  intro: "Brez oglasov, brez računa, brez naročnine. Pro je en sam nakup, ki odklene vse drugo, na vsaki vaši napravi in za vso družino."
+  title: "Začnite brezplačno. Obdržite, kar potrebujete."
+  intro: "Vse funkcije so vaše brezplačno 7 dni. Potem brezplačna različica ostane brez oglasov in računa, Pro pa je en sam nakup, ki odklene vse drugo, na vseh vaših napravah in za vso družino."
   free_name: Brezplačno
   free_price: "{free_price}"
   free_items:
-    - "Skeniranje s kamero in ročno barvanje"
-    - "Rešitve z 21 ali manj potezami v 3D"
-    - "Sestaviva skupaj in tečaj Beginner"
+    - "Vse funkcije Pro brezplačno prvih 7 dni"
+    - "Skenirajte ali pobarvajte 2 kocki na dan in ju poglejte rešeni v 3D"
+    - "Poljubno premešavanje, ki ga vnesete, rešeno z 21 potezami ali manj"
+    - "Sestavimo jo skupaj in tečaj Beginner"
     - "Celotna knjižnica algoritmov in trenerji za dva pogleda"
-    - "Štoparica, Kocka dneva, nizi in osebni rekordi"
+    - "Štoparica, Kocka dneva, nizi, dosežki in cilji"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Uvodna cena, nato {pro_price_later}. En nakup, za vedno vaš."
   pro_items:
+    - "Vsaka skenirana ali pobarvana kocka rešena brez dnevne omejitve"
     - "Dokazano optimalne rešitve"
-    - "Reševanje po fazah z metodo Beginner, CFOP, Roux ali ZZ"
+    - "Reševanje po fazah z Beginner, CFOP, Roux ali ZZ"
     - "Tečaji CFOP, Roux in ZZ ter vsi trenerji"
-    - "Grafi, cilji in zgodovina Kocke dneva"
+    - "Grafi, tedenski napredek in zgodovina Kocke dneva"
     - "2x2, 4x4, 5x5, Pyraminx in Skewb"
-    - "Pametne kocke (Beta) in lastne barve nalepk"
+    - "Še šest slogov kocke, lastne barve nalepk in pametne kocke (Beta)"
   family: Vključeno družinsko deljenje
 
 faq:
   eyebrow: Pogosta vprašanja
   title: Dobra vprašanja
   items:
-    - q: "Je reševanje res brezplačno?"
-      a: "Da. Skeniranje, barvanje, reševanje in 3D predvajalnik so brezplačni, brez omejitev, brez oglasov in brez računa. Pro doda optimalno reševanje, reševanje po metodah, napredne tečaje in trenerje, grafe, druge uganke in pametne kocke."
+    - q: "Ali je brezplačno?"
+      a: "Da, za začetek. Vse v Pro lahko 7 dni preizkusite brezplačno. Potem brezplačna različica reši 2 skenirani ali pobarvani kocki na dan in poljubno premešavanje, ki ga vnesete, ter ohrani tečaj Beginner, štoparico in Kocko dneva, brez oglasov in računa. Pro doda neomejeno reševanje, optimalno reševanje, reševanje po metodah, napredne tečaje in trenerje, grafe, več slogov kocke, druge uganke in pametne kocke."
     - q: "Bo delovalo z mojo kocko?"
       a: "Z vsako navadno kocko 3x3 s šestimi različnimi barvami. Barve se berejo skupaj čez vseh šest ploskev, zato osvetlitev in odtenki plastike ne motijo. Pri kocki brez nalepk tapnite sprožilec za vsako ploskev, ker med barvami ni črnih črt, ki bi jih {app} lahko našla. Vedno jo lahko pobarvate tudi ročno."
     - q: "Kaj pomeni optimalno?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Vzemite kocko v roke.
-  body: "{app} je brezplačna za iPhone, iPad in Mac."
+  body: "{app} je brezplačna za iPhone, iPad in Mac, Pro pa en teden brezplačno."
 
 footer:
   privacy: Zasebnost

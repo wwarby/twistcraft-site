@@ -3,9 +3,9 @@
 meta:
   locale: pl_PL
   title: "{app}: 3x3 z kamerą, nauka układania i stoper"
-  description: "Zeskanuj kostkę i zobacz, jak układa się ją w 3D w około 20 ruchach. Poznaj Beginner, CFOP, Roux i ZZ i trenuj ze stoperem. Za darmo, bez reklam."
+  description: "Zeskanuj kostkę i zobacz, jak zostaje ułożona w 3D w około 20 ruchach. Poznaj Beginner, CFOP, Roux i ZZ i trenuj ze stoperem. Pro przez 7 dni za darmo. Bez reklam."
   og_title: "{app} · Pokaż jej kostkę. Ona pokaże ci drogę."
-  og_description: "Skieruj aparat na przemieszaną kostkę 3x3 i zobacz krótkie rozwiązanie w 3D. Potem poznaj metody i trenuj jak speedcuber. Układanie jest darmowe na zawsze."
+  og_description: "Wszystkie funkcje Pro za darmo przez pierwszy tydzień. Skieruj aparat na przemieszaną kostkę 3x3 i zobacz krótkie rozwiązanie w 3D. Potem poznaj metody i trenuj jak speedcuber."
   og_image_alt: "Kostka logiczna z górną warstwą w połowie obrotu i fioletową poświatą wydobywającą się ze szczeliny"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Pokaż jej kostkę.<br>Ona pokaże ci drogę."
   tagline: Towarzysz kostki 3x3, który układa, uczy i trenuje.
   lede: "Skieruj aparat na dowolną przemieszaną kostkę 3x3. {app} odczytuje każdą naklejkę, w mgnieniu oka znajduje rozwiązanie w około 20 ruchach i odtwarza je w 3D, obrót po obrocie. Gdy zechcesz ułożyć kostkę samodzielnie, nauczy cię, jak to zrobić."
-  free_note: "Układanie darmowe na zawsze · Bez reklam · Bez konta"
+  free_note: "Darmowy start · 7 dni Pro za darmo · Bez reklam"
   cube_label: "Żywa kostka 3D: sama się miesza, a {app} ją układa"
   status_solved: Ułożona
   status_scrambling: Mieszanie
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Cena
-  title: Układanie jest darmowe. Na zawsze.
-  intro: "Bez reklam, bez konta i bez subskrypcji. Pro to jednorazowy zakup, który odblokowuje całą resztę na każdym twoim urządzeniu, dla całej rodziny."
+  title: "Zacznij za darmo. Zachowaj to, czego potrzebujesz."
+  intro: "Każda funkcja jest twoja za darmo przez 7 dni. Potem darmowa wersja działa dalej, bez reklam i konta, a Pro to jednorazowy zakup, który odblokowuje całą resztę na każdym twoim urządzeniu, dla całej rodziny."
   free_name: Za darmo
   free_price: "{free_price}"
   free_items:
-    - "Skanowanie aparatem i ręczne malowanie"
-    - "Rozwiązania w 21 ruchach lub mniej, w 3D"
+    - "Wszystkie funkcje Pro za darmo przez pierwsze 7 dni"
+    - "Skanuj lub maluj 2 kostki dziennie i zobacz je ułożone w 3D"
+    - "Dowolny wpisany scramble, ułożony w 21 ruchach lub mniej"
     - "Ułóż ją ze mną i kurs Beginner"
     - "Pełna biblioteka algorytmów i trenerzy dwuetapowi"
-    - "Stoper, Kostka dnia, serie i rekordy życiowe"
+    - "Stoper, Kostka dnia, serie, osiągnięcia i cele"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Cena na start, potem {pro_price_later}. Jeden zakup, zostaje z tobą na zawsze."
   pro_items:
+    - "Każda zeskanowana lub pomalowana kostka ułożona, bez dziennego limitu"
     - "Udowodnione optymalne rozwiązania"
     - "Układanie etap po etapie metodą Beginner, CFOP, Roux lub ZZ"
     - "Kursy CFOP, Roux i ZZ oraz wszyscy trenerzy"
-    - "Wykresy, cele i historia Kostki dnia"
+    - "Wykresy, tygodniowe postępy i historia Kostki dnia"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
-    - "Kostki inteligentne (Beta) i własne kolory naklejek"
+    - "Sześć kolejnych stylów kostki, własne kolory naklejek i kostki inteligentne (Beta)"
   family: Udostępnianie rodzinne w cenie
 
 faq:
   eyebrow: FAQ
   title: Dobre pytania
   items:
-    - q: "Czy układanie naprawdę jest darmowe?"
-      a: "Tak. Skanowanie, malowanie, układanie i odtwarzacz 3D są darmowe, bez limitów, reklam i konta. Pro dodaje optymalne rozwiązania, układanie metodami, zaawansowane kursy i trenerów, wykresy, inne łamigłówki i kostki inteligentne."
+    - q: "Czy to jest darmowe?"
+      a: "Tak, na start. Wszystko z Pro możesz wypróbować za darmo przez 7 dni. Potem darmowa wersja układa 2 zeskanowane lub pomalowane kostki dziennie i każdy wpisany scramble, a kurs Beginner, stoper i Kostka dnia zostają, bez reklam i konta. Pro dodaje nieograniczone układanie, optymalne rozwiązania, układanie metodami, zaawansowane kursy i trenerów, wykresy, więcej stylów kostki, inne łamigłówki i kostki inteligentne."
     - q: "Czy zadziała z moją kostką?"
       a: "Z każdą standardową kostką 3x3 o sześciu różnych kolorach. Kolory są odczytywane ze wszystkich sześciu ścianek razem, więc oświetlenie i odcienie plastiku go nie mylą. W kostce bez naklejek stuknij spust migawki przy każdej ściance, bo między kolorami nie ma czarnych linii, których {app} mógłby szukać. Zawsze możesz też pomalować ją ręcznie."
     - q: "Co znaczy optymalne?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Weź kostkę do ręki.
-  body: "{app} jest darmowy na iPhone'a, iPada i Maca."
+  body: "{app} jest darmowy na iPhone'a, iPada i Maca, a Pro przez tydzień za darmo."
 
 footer:
   privacy: Prywatność

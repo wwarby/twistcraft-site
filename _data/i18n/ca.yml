@@ -5,9 +5,9 @@
 meta:
   locale: ca_ES
   title: "{app}: resolutor de cubs amb càmera, tutor i cronòmetre"
-  description: "Escaneja el cub 3x3 i mira com es resol en 3D en unes 20 jugades. Aprèn Principiant, CFOP, Roux i ZZ i entrena amb un cronòmetre pro. Gratis, sense anuncis."
+  description: "Escaneja el cub 3x3 i mira com es resol en 3D en unes 20 jugades. Aprèn Principiant, CFOP, Roux i ZZ i entrena amb un cronòmetre pro. Prova Pro gratis durant 7 dies. Sense anuncis."
   og_title: "{app} · Ensenya-li el cub. Ell t'ensenya el camí."
-  og_description: "Apunta la càmera a un cub 3x3 barrejat i veges una solució curta en 3D. Després aprèn els mètodes i entrena com un speedcuber. Resoldre és gratis per sempre."
+  og_description: "Apunta la càmera a un cub 3x3 barrejat i veuràs una solució curta en 3D. Després aprèn els mètodes i entrena com un speedcuber. Totes les funcions són gratis la primera setmana."
   og_image_alt: "Un cub de trencaclosques amb la capa superior a mig girar i un resplendor violeta que surt de l'escletxa"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Ensenya-li el cub.<br>Ell t'ensenya el camí."
   tagline: El company del cub 3x3 que resol, ensenya i entrena.
   lede: "Apunta la càmera a qualsevol cub 3x3 barrejat. {app} llegeix tots els adhesius, troba en un tres i no res una solució d'unes 20 jugades i la reprodueix en 3D, un gir rere l'altre. Quan el vulguis resoldre tu mateix, t'ensenya com fer-ho."
-  free_note: "Resoldre és gratis per sempre · Sense anuncis · Sense compte"
+  free_note: "Gratis per començar · 7 dies de Pro gratis · Sense anuncis"
   cube_label: "Un cub 3D en directe: es barreja sol i després {app} el resol"
   status_solved: Resolt
   status_scrambling: Barrejant
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Preus
-  title: Resoldre és gratis. Per sempre.
-  intro: "Sense anuncis, sense compte i sense subscripció. Pro és una sola compra que desbloqueja tota la resta, a tots els teus dispositius, per a tota la teva família."
+  title: "Comença gratis. Queda't amb el que necessites."
+  intro: "Totes les funcions són teves gratis durant 7 dies. Després la versió gratuïta continua sense anuncis ni compte, i Pro és una sola compra que desbloqueja tota la resta, a tots els teus dispositius, per a tota la família."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Escaneig amb càmera i pintat a mà"
-    - "Solucions de 21 jugades o menys, en 3D"
+    - "Totes les funcions de Pro gratis durant els primers 7 dies"
+    - "Escaneja o pinta 2 cubs al dia i mira'ls resolts en 3D"
+    - "Qualsevol barreja que escriguis, resolta en 21 jugades o menys"
     - "Resol-lo amb mi i el curs Principiant"
     - "La biblioteca d'algorismes completa i els entrenadors de dos passos"
-    - "Cronòmetre, Cub diari, ratxes i millors marques"
+    - "Cronòmetre, Cub diari, ratxes, assoliments i objectius"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Preu de llançament, després {pro_price_later}. Una sola compra, teva per sempre."
   pro_items:
+    - "Cada cub que escanegis o pintis, resolt sense límit diari"
     - "Solucions òptimes demostrades"
     - "Resolució etapa per etapa amb Principiant, CFOP, Roux o ZZ"
     - "Cursos de CFOP, Roux i ZZ, i tots els entrenadors"
-    - "Gràfics, objectius i l'historial del Cub diari"
+    - "Gràfics, progrés setmanal i l'historial del Cub diari"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
-    - "Cubs intel·ligents (Beta) i colors d'adhesiu propis"
+    - "Sis estils de cub més, els teus propis colors d'adhesiu i cubs intel·ligents (Beta)"
   family: Inclou Compartir en família
 
 faq:
   eyebrow: Preguntes
   title: Bones preguntes
   items:
-    - q: "Resoldre és realment gratis?"
-      a: "Sí. L'escaneig, el pintat, la resolució i el reproductor 3D són gratuïts, sense límits, sense anuncis i sense compte. Pro afegeix la resolució òptima, la resolució per mètodes, els cursos avançats i els entrenadors, els gràfics, altres trencaclosques i els cubs intel·ligents."
+    - q: "És gratis?"
+      a: "Sí, per començar. Pots provar tot el que ofereix Pro gratis durant 7 dies. Després la versió gratuïta resol 2 cubs escanejats o pintats al dia i qualsevol barreja que escriguis, i manté el curs Principiant, el cronòmetre i el Cub diari, sense anuncis i sense compte. Pro afegeix resolucions il·limitades, la resolució òptima, la resolució per mètodes, els cursos avançats i els entrenadors, els gràfics, més estils de cub, altres trencaclosques i els cubs intel·ligents."
     - q: "Funcionarà amb el meu cub?"
       a: "Amb qualsevol 3x3 estàndard amb sis colors diferents. Els colors es llegeixen a les sis cares alhora, així que la llum i els matisos del plàstic no el despisten. En un cub sense adhesius, toca l'obturador a cada cara, perquè no hi ha línies negres entre els colors que {app} pugui trobar. Sempre el pots pintar a mà."
     - q: "Què vol dir òptima?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Agafa el cub.
-  body: "{app} és gratis a iPhone, iPad i Mac."
+  body: "{app} és gratis a iPhone, iPad i Mac, amb una setmana de Pro gratis."
 
 footer:
   privacy: Privadesa

@@ -5,9 +5,9 @@
 meta:
   locale: hu_HU
   title: "{app}: kockakirakó kamerával, oktató és időmérő"
-  description: "Szkenneld be a 3x3-as kockát, és nézd 3D-ben kirakódni nagyjából 20 lépésben. Tanulj négy módszert, edzz profi időmérővel. Ingyen, reklám nélkül."
+  description: "Szkenneld be a kockádat, és nézd, ahogy 3D-ben megoldódik nagyjából 20 lépésben. Tanuld meg a Kezdő, CFOP, Roux és ZZ módszert, és gyakorolj profi időmérővel. Próbáld ki a Pro-t 7 napig ingyen. Reklám nélkül."
   og_title: "{app} · Mutasd meg neki a kockát. Ő megmutatja az utat."
-  og_description: "Irányítsd a kamerát egy összekevert 3x3-as kockára, és nézd meg a rövid megoldást 3D-ben. Aztán tanuld meg a módszereket, és edzz úgy, mint egy speedcuber. A kirakás örökre ingyenes."
+  og_description: "Irányítsd a kamerát egy összekevert 3x3-as kockára, és lásd a rövid megoldást 3D-ben. Aztán tanuld meg a módszereket, és gyakorolj, mint egy speedcuber. Minden funkció ingyenes az első héten."
   og_image_alt: "Egy logikai kocka félig elforgatott felső réteggel, a résből lila fény szűrődik ki"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Mutasd meg neki a kockát.<br>Ő megmutatja az utat."
   tagline: A 3x3-as kocka társa, amely kirak, tanít és edz.
   lede: "Irányítsd a kamerát bármelyik összekevert 3x3-as kockára. A(z) {app} beolvassa az összes matricát, egy szempillantás alatt talál egy nagyjából 20 lépéses megoldást, és 3D-ben lejátssza, forgatásról forgatásra. Ha magad szeretnéd kirakni, megtanítja, hogyan."
-  free_note: "A kirakás örökre ingyenes · Reklám nélkül · Fiók nélkül"
+  free_note: "Kezdés ingyen · 7 nap Pro ingyen · Reklám nélkül"
   cube_label: "Élő 3D kocka: magától összekeveredik, aztán a(z) {app} kirakja"
   status_solved: Kirakva
   status_scrambling: Keverés
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Árak
-  title: A kirakás ingyenes. Örökre.
-  intro: "Reklám, fiók és előfizetés nélkül. A Pro egyetlen vásárlás, amely mindent kinyit, minden eszközödön, az egész családodnak."
+  title: "Kezdd ingyen. Tartsd meg, amire szükséged van."
+  intro: "Minden funkció 7 napig ingyen a tiéd. Utána az ingyenes verzió reklám és fiók nélkül folytatódik, a Pro pedig egyetlen vásárlás, amely minden más funkciót feloldja, minden eszközödön, az egész családodnak."
   free_name: Ingyenes
   free_price: "{free_price}"
   free_items:
-    - "Kameraszkennelés és kézi színezés"
-    - "Legfeljebb 21 lépéses megoldások 3D-ben"
+    - "A Pro minden funkciója ingyen az első 7 napban"
+    - "Naponta 2 kockát szkennelj vagy színezz, és lásd őket 3D-ben kirakva"
+    - "Bármilyen keverést, amit beírsz, 21 lépésen belül megold"
     - "Rakjuk ki együtt és a Kezdő tanfolyam"
-    - "A teljes algoritmuskönyvtár és a two-look edzők"
-    - "Időmérő, Napi kocka, sorozatok és egyéni csúcsok"
+    - "A teljes algoritmuskönyvtár és a két nézetes edzők"
+    - "Időmérő, Napi kocka, sorozatok, eredmények és célok"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Bevezető ár, utána {pro_price_later}. Egyetlen vásárlás, örökre a tiéd."
   pro_items:
+    - "Minden szkennelt vagy színezett kocka megoldva, napi korlát nélkül"
     - "Bizonyítottan optimális megoldások"
-    - "Lépcsőnkénti kirakás Kezdő, CFOP, Roux vagy ZZ módszerrel"
-    - "CFOP, Roux és ZZ tanfolyamok, és minden edző"
-    - "Grafikonok, célok és a Napi kocka előzményei"
+    - "Lépésenkénti kirakás Kezdő, CFOP, Roux vagy ZZ módszerrel"
+    - "CFOP, Roux és ZZ tanfolyamok és minden edző"
+    - "Grafikonok, heti haladás és a Napi kocka előzményei"
     - "2x2, 4x4, 5x5, Pyraminx és Skewb"
-    - "Okoskockák (Béta) és saját matricaszínek"
+    - "Hat további kockastílus, saját matricaszínek és okoskockák (Beta)"
   family: Családi megosztással együtt
 
 faq:
   eyebrow: GYIK
   title: Jó kérdések
   items:
-    - q: "Tényleg ingyenes a kirakás?"
-      a: "Igen. A szkennelés, a színezés, a kirakás és a 3D lejátszó korlátok, reklám és fiók nélkül ingyenes. A Pro az optimális kirakást, a módszeres kirakást, a haladó tanfolyamokat és edzőket, a grafikonokat, a további puzzle-ket és az okoskockákat adja hozzá."
+    - q: "Ingyenes?"
+      a: "Igen, kezdésnek. Mindent kipróbálhatsz a Pro-ból 7 napig ingyen. Utána az ingyenes verzió naponta 2 szkennelt vagy színezett kockát old meg, és minden beírt keverést, és megtartja a Kezdő tanfolyamot, az időmérőt és a Napi kockát, reklám és fiók nélkül. A Pro hozzáadja a korlátlan megoldásokat, az optimális kirakást, a módszeres kirakást, a haladó tanfolyamokat és edzőket, a grafikonokat, további kockastílusokat, más kirakósokat és az okoskockákat."
     - q: "Működik az én kockámmal?"
       a: "Bármelyik szabványos 3x3-assal, amelyen hat különböző szín van. A színeket mind a hat oldalról együtt olvassa le, így a fény és a műanyag árnyalata nem téveszti meg. Matrica nélküli kockánál minden oldalnál koppints a zárra, mert nincsenek fekete vonalak a színek között, amelyeket a(z) {app} megtalálhatna. Mindig kiszínezheted kézzel is."
     - q: "Mit jelent az optimális?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Fogd a kezedbe a kockád.
-  body: "A(z) {app} ingyenes iPhone-on, iPaden és Macen."
+  body: "A(z) {app} ingyenes iPhone-on, iPaden és Macen, egy hét Pro-val ingyen."
 
 footer:
   privacy: Adatvédelem

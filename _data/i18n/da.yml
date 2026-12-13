@@ -3,9 +3,9 @@
 meta:
   locale: da_DK
   title: "{app}: løs 3x3-terningen med kameraet"
-  description: "Scan din terning og se den løst i 3D på cirka 20 træk. Lær Begynder, CFOP, Roux og ZZ, og træn med et pro-ur. Gratis og uden reklamer."
+  description: "Scan din terning og se den løst i 3D på cirka 20 træk. Lær Begynder, CFOP, Roux og ZZ, og træn med et pro-ur. Prøv Pro gratis i 7 dage. Ingen reklamer."
   og_title: "{app} · Vis den terningen. Den viser dig vejen."
-  og_description: "Ret kameraet mod en blandet 3x3-terning, og se en kort løsning i 3D. Lær så metoderne, og træn som en speedcuber. Det er gratis at løse, for altid."
+  og_description: "Ret kameraet mod en blandet 3x3-terning, og se en kort løsning i 3D. Lær så metoderne og træn som en speedcuber. Alle funktioner er gratis i din første uge."
   og_image_alt: "En terning med det øverste lag midt i en drejning og et violet skær, der kommer ud af sprækken"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Vis den terningen.<br>Den viser dig vejen."
   tagline: Terningmakkeren, der løser, underviser og træner.
   lede: "Ret kameraet mod en hvilken som helst blandet 3x3-terning. {app} læser hvert klistermærke, finder en løsning på cirka 20 træk på et øjeblik og spiller den af i 3D, ét drej ad gangen. Når du vil løse den selv, lærer den dig hvordan."
-  free_note: "Det er gratis at løse, for altid · Ingen reklamer · Ingen konto"
+  free_note: "Gratis at starte · 7 dage Pro gratis · Ingen reklamer"
   cube_label: "En levende 3D-terning: den blander sig selv, og så løser {app} den"
   status_solved: Løst
   status_scrambling: Blander
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Pris
-  title: Det er gratis at løse. For altid.
-  intro: "Ingen reklamer, ingen konto og intet abonnement. Pro er ét køb, der låser alt det andet op, på alle dine enheder, for hele familien."
+  title: "Start gratis. Behold det, du har brug for."
+  intro: "Alle funktioner er gratis for dig i 7 dage. Derefter fortsætter gratisversionen uden reklamer og uden konto, og Pro er ét køb, der låser alt det andet op, på alle dine enheder, for hele familien."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Kamerascan og maling i hånden"
-    - "Løsninger på 21 træk eller færre, i 3D"
+    - "Alle Pro-funktioner gratis de første 7 dage"
+    - "Scan eller mal 2 terninger om dagen, og se dem løst i 3D"
+    - "Enhver scramble du skriver, løst på 21 træk eller færre"
     - "Løs den med mig og begynderkurset"
     - "Hele algoritmebiblioteket og 2-look-trænerne"
-    - "Ur, Dagens terning, striber og personlige rekorder"
+    - "Ur, Dagens terning, striber, resultater og mål"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Lanceringspris, derefter {pro_price_later}. Ét køb, dit for altid."
   pro_items:
-    - "Bevist optimale løsninger"
+    - "Alle terninger du scanner eller maler, løst uden daglig grænse"
+    - "Beviseligt optimale løsninger"
     - "Løs trin for trin med Begynder, CFOP, Roux eller ZZ"
     - "CFOP-, Roux- og ZZ-kurser og alle trænere"
-    - "Diagrammer, mål og din historik fra Dagens terning"
+    - "Diagrammer, ugentlige fremskridt og din historik fra Dagens terning"
     - "2x2, 4x4, 5x5, Pyraminx og Skewb"
-    - "Smarte terninger (Beta) og dine egne klistermærkefarver"
+    - "Seks flere terningstile, dine egne klistermærkefarver og smarte terninger (Beta)"
   family: Familiedeling inkluderet
 
 faq:
   eyebrow: FAQ
   title: Gode spørgsmål
   items:
-    - q: "Er det virkelig gratis at løse?"
-      a: "Ja. Scan, maling, løsning og 3D-afspilleren er gratis uden grænser, reklamer eller konto. Pro tilføjer optimal løsning, løsning efter metode, de avancerede kurser og trænere, diagrammer, andre puslespil og smarte terninger."
+    - q: "Er det gratis?"
+      a: "Ja, for at starte med. Du kan prøve alt i Pro gratis i 7 dage. Derefter løser gratisversionen 2 scannede eller malede terninger om dagen og enhver scramble du skriver, og den beholder begynderkurset, uret og Dagens terning, uden reklamer og uden konto. Pro tilføjer ubegrænsede løsninger, optimal løsning, løsning efter metode, de avancerede kurser og trænere, diagrammer, flere terningstile, andre puslespil og smarte terninger."
     - q: "Virker den med min terning?"
       a: "Med enhver almindelig 3x3 med seks forskellige farver. Farverne læses på tværs af alle seks sider samlet, så lys og plastikkens nuancer forvirrer den ikke. På en terning uden klistermærker trykker du på udløseren for hver side, fordi der ikke er sorte streger mellem farverne, som {app} kan finde. Du kan altid male den i hånden i stedet."
     - q: "Hvad betyder optimal?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Tag din terning frem.
-  body: "{app} er gratis på iPhone, iPad og Mac."
+  body: "{app} er gratis at hente på iPhone, iPad og Mac, med en gratis uge med Pro."
 
 footer:
   privacy: Privatliv

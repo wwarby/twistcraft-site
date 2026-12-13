@@ -5,9 +5,9 @@
 meta:
   locale: hr_HR
   title: "{app}: rješavač kocke 3x3 kamerom, učitelj, mjerač"
-  description: "Skeniraj kocku i gledaj kako se u 3D slaže u otprilike 20 poteza. Nauči Beginner, CFOP, Roux i ZZ te vježbaj uz mjerač vremena. Besplatno, bez oglasa."
+  description: "Skenirajte kocku i pogledajte kako se u 3D složi u oko 20 poteza. Naučite Beginner, CFOP, Roux i ZZ i vježbajte s profesionalnim mjeračem vremena. Isprobajte Pro besplatno 7 dana. Bez oglasa."
   og_title: "{app} · Pokaži joj kocku. Ona ti pokaže put."
-  og_description: "Usmjeri kameru na pomiješanu kocku 3x3 i vidi kratko rješenje u 3D. Zatim nauči metode i vježbaj kao brzinski slagači. Slaganje je zauvijek besplatno."
+  og_description: "Usmjeri kameru na pomiješanu kocku 3x3 i pogledaj kratko rješenje u 3D. Zatim nauči metode i vježbaj kao speedcuber. Sve značajke su besplatne tijekom tvog prvog tjedna."
   og_image_alt: "Kocka slagalica s gornjim slojem usred okretanja i ljubičastim sjajem koji izlazi iz proreza"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Pokaži joj kocku.<br>Ona ti pokaže put."
   tagline: Pratitelj za kocku 3x3 koji slaže, uči i trenira.
   lede: "Usmjeri kameru na bilo koju pomiješanu kocku 3x3. {app} pročita svaku naljepnicu, u tren oka pronađe rješenje od otprilike 20 poteza i pokaže ga u 3D, potez po potez. Kad je želiš složiti sam, nauči te kako."
-  free_note: "Slaganje je zauvijek besplatno · Bez oglasa · Bez računa"
+  free_note: "Besplatan početak · 7 dana Pro besplatno · Bez oglasa"
   cube_label: "Živa 3D kocka: sama se pomiješa, a zatim je {app} složi"
   status_solved: Složeno
   status_scrambling: Miješanje
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Cijene
-  title: Slaganje je besplatno. Zauvijek.
-  intro: "Bez oglasa, bez računa i bez pretplate. Pro je jedna kupnja koja otključava sve ostalo, na svakom tvom uređaju, za cijelu obitelj."
+  title: "Počni besplatno. Zadrži što ti treba."
+  intro: "Sve značajke su tvoje besplatno 7 dana. Nakon toga besplatna verzija nastavlja bez oglasa i računa, a Pro je jedna kupnja koja otključava sve ostalo, na svakom tvom uređaju, za cijelu obitelj."
   free_name: Besplatno
   free_price: "{free_price}"
   free_items:
-    - "Skeniranje kamerom i ručno bojenje"
-    - "Rješenja od 21 poteza ili manje u 3D"
+    - "Svaka Pro značajka besplatno tijekom prvih 7 dana"
+    - "Skeniraj ili oboji 2 kocke dnevno i pogledaj ih složene u 3D"
+    - "Svako miješanje koje upišeš, složeno u 21 potez ili manje"
     - "Složi je sa mnom i tečaj Beginner"
     - "Cijela knjižnica algoritama i treneri za dva pogleda"
-    - "Mjerač vremena, Kocka dana, nizovi i osobni rekordi"
+    - "Mjerač vremena, Kocka dana, nizovi, postignuća i ciljevi"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Uvodna cijena, zatim {pro_price_later}. Jedna kupnja, zauvijek tvoja."
   pro_items:
+    - "Svaka kocka koju skeniraš ili oslikaš, složena bez dnevnog ograničenja"
     - "Dokazano optimalna rješenja"
     - "Slaganje fazu po fazu metodom Beginner, CFOP, Roux ili ZZ"
     - "Tečajevi CFOP, Roux i ZZ te svi treneri"
-    - "Grafikoni, ciljevi i povijest Kocke dana"
+    - "Grafikoni, tjedni napredak i povijest tvoje Kocke dana"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
-    - "Pametne kocke (Beta) i vlastite boje naljepnica"
+    - "Još šest stilova kocke, vlastite boje naljepnica i pametne kocke (Beta)"
   family: Uključeno obiteljsko dijeljenje
 
 faq:
   eyebrow: Česta pitanja
   title: Dobra pitanja
   items:
-    - q: "Je li slaganje stvarno besplatno?"
-      a: "Da. Skeniranje, bojenje, slaganje i 3D reprodukcija besplatni su, bez ograničenja, bez oglasa i bez računa. Pro dodaje optimalno rješavanje, rješavanje po metodama, napredne tečajeve i trenere, grafikone, druge slagalice i pametne kocke."
+    - q: "Je li besplatno?"
+      a: "Da, za početak. Sve u Pro možeš isprobati besplatno 7 dana. Nakon toga besplatna verzija složi 2 skenirane ili oslikane kocke dnevno i svako miješanje koje upišeš, te zadržava tečaj Beginner, mjerač vremena i Kocku dana, bez oglasa i računa. Pro dodaje neograničena rješenja, optimalno rješavanje, rješavanje po metodama, napredne tečajeve i trenere, grafikone, još stilova kocke, druge slagalice i pametne kocke."
     - q: "Hoće li raditi s mojom kockom?"
       a: "S bilo kojom standardnom kockom 3x3 sa šest različitih boja. Boje se čitaju zajedno preko svih šest strana, pa ih osvjetljenje i nijanse plastike ne zbunjuju. Kod kocke bez naljepnica dodirni okidač za svaku stranu, jer između boja nema crnih linija koje bi {app} mogla pronaći. Uvijek je možeš obojiti i ručno."
     - q: "Što znači optimalno?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Uzmi kocku u ruke.
-  body: "{app} je besplatna na iPhoneu, iPadu i Macu."
+  body: "{app} je besplatna na iPhoneu, iPadu i Macu, uz besplatan tjedan Pro-a."
 
 footer:
   privacy: Privatnost

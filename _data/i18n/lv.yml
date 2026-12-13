@@ -3,9 +3,9 @@
 meta:
   locale: lv_LV
   title: "{app}: 3x3 kuba risinātājs, skolotājs un taimeris"
-  description: "Noskenējiet kubu un redziet 3D risinājumu apmēram 20 gājienos. Mācieties Beginner, CFOP, Roux un ZZ, trenējieties ar taimeri. Bez maksas, bez reklāmām."
+  description: "Noskenējiet kubu un redziet 3D risinājumu apmēram 20 gājienos. Apgūstiet Beginner, CFOP, Roux un ZZ, trenējieties ar taimeri. Pro 7 dienas bez maksas. Bez reklāmām."
   og_title: "{app} · Parādiet tam kubu. Tas parādīs ceļu."
-  og_description: "Pavērsiet kameru uz sajauktu 3x3 kubu un redziet īsu risinājumu 3D. Pēc tam apgūstiet metodes un trenējieties kā ātrkubotāji. Risināšana vienmēr ir bez maksas."
+  og_description: "Pirmajā nedēļā visas Pro funkcijas ir bez maksas. Pavērsiet kameru uz sajauktu 3x3 kubu un redziet īsu risinājumu 3D. Pēc tam apgūstiet metodes un trenējieties kā ātrkubotāji."
   og_image_alt: "Mīklas kubs ar augšējo kārtu pagrieziena vidū un violetu mirdzumu, kas spīd no spraugas"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Parādiet tam kubu.<br>Tas parādīs ceļu."
   tagline: 3x3 kuba palīgs, kas risina, māca un trenē.
   lede: "Pavērsiet kameru uz jebkuru sajauktu 3x3 kubu. {app} nolasa katru uzlīmi, acumirklī atrod apmēram 20 gājienu risinājumu un atskaņo to 3D, pa vienam pagriezienam. Kad vēlaties kubu atrisināt paši, tas iemāca, kā to darīt."
-  free_note: "Risināšana vienmēr bez maksas · Bez reklāmām · Bez konta"
+  free_note: "Bez maksas sākumā · 7 dienas Pro bez maksas · Bez reklāmām"
   cube_label: "Dzīvs 3D kubs: tas pats sajaucas, un {app} to atrisina"
   status_solved: Atrisināts
   status_scrambling: Jauc
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Cena
-  title: Risināšana ir bez maksas. Uz visiem laikiem.
-  intro: "Bez reklāmām, bez konta un bez abonementa. Pro ir viens pirkums, kas atver visu pārējo uz visām jūsu ierīcēm visai jūsu ģimenei."
+  title: "Sāciet bez maksas. Paturiet to, kas jums vajadzīgs."
+  intro: "Visas funkcijas ir jūsu bez maksas 7 dienas. Pēc tam bezmaksas versija turpinās bez reklāmām un konta, bet Pro ir viens pirkums, kas atver visu pārējo visās jūsu ierīcēs visai ģimenei."
   free_name: Bez maksas
   free_price: "{free_price}"
   free_items:
-    - "Skenēšana ar kameru un krāsošana ar roku"
-    - "Risinājumi ar 21 gājienu vai mazāk, 3D"
+    - "Visas Pro funkcijas bez maksas pirmās 7 dienas"
+    - "Skenējiet vai krāsojiet 2 kubus dienā un redziet tos 3D atrisinātus"
+    - "Jebkuru ievadītu sajaukumu, ko var atrisināt ar 21 gājienu vai mazāk"
     - "Saliksim kopā un Beginner kurss"
     - "Visa algoritmu bibliotēka un divu skatienu treneri"
-    - "Taimeris, Dienas kubs, sērijas un personiskie rekordi"
+    - "Taimeris, Dienas kubs, sērijas, sasniegumi un mērķi"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Ieviešanas cena, pēc tam {pro_price_later}. Viens pirkums, paliek jums."
   pro_items:
+    - "Katrs noskenētais vai krāsotais kubs atrisināts bez dienas ierobežojuma"
     - "Pierādīti optimāli risinājumi"
     - "Risināšana pa posmiem ar Beginner, CFOP, Roux vai ZZ"
     - "CFOP, Roux un ZZ kursi un visi treneri"
-    - "Diagrammas, mērķi un Dienas kuba vēsture"
+    - "Diagrammas, nedēļas progress un Dienas kuba vēsture"
     - "2x2, 4x4, 5x5, Pyraminx un Skewb"
-    - "Viedie kubi (Beta) un jūsu pašu uzlīmju krāsas"
+    - "Seši papildu kubu stili, jūsu pašu uzlīmju krāsas un viedie kubi (Beta)"
   family: Ģimenes koplietošana iekļauta
 
 faq:
   eyebrow: BUJ
   title: Labi jautājumi
   items:
-    - q: "Vai risināšana tiešām ir bez maksas?"
-      a: "Jā. Skenēšana, krāsošana, risināšana un 3D atskaņotājs ir bez maksas, bez ierobežojumiem, reklāmām un konta. Pro pievieno optimālo risināšanu, risināšanu pēc metodes, padziļinātos kursus un trenerus, diagrammas, citas mīklas un viedos kubus."
+    - q: "Vai tas ir bez maksas?"
+      a: "Jā, sākumā. Visu Pro varat izmēģināt bez maksas 7 dienas. Pēc tam bezmaksas versija atrisina 2 noskenētus vai krāsotus kubus dienā un jebkuru ievadītu sajaukumu, paturot Beginner kursu, taimeri un Dienas kubu, bez reklāmām un konta. Pro pievieno neierobežotus risinājumus, optimālo risināšanu, risināšanu pēc metodes, padziļinātos kursus un trenerus, diagrammas, vairāk kubu stilu, citas mīklas un viedos kubus."
     - q: "Vai tas darbosies ar manu kubu?"
       a: "Ar jebkuru standarta 3x3 ar sešām atšķirīgām krāsām. Krāsas tiek nolasītas visās sešās skaldnēs kopā, tāpēc apgaismojums un plastmasas toņi to nesajauc. Kubam bez uzlīmēm pieskarieties slēdzim katrai skaldnei, jo starp krāsām nav melnu līniju, ko {app} varētu atrast. Vienmēr varat to nokrāsot arī ar roku."
     - q: "Ko nozīmē optimāls?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Paņemiet kubu rokās.
-  body: "{app} ir bez maksas iPhone, iPad un Mac ierīcēm."
+  body: "{app} ir bez maksas iPhone, iPad un Mac ierīcēm, un Pro ir bez maksas nedēļu."
 
 footer:
   privacy: Privātums

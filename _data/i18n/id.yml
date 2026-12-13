@@ -5,9 +5,9 @@
 meta:
   locale: id_ID
   title: "{app}: Penyelesai Kubus Kamera, Tutor, Timer"
-  description: "Pindai kubus 3x3 Anda dan lihat ia terselesaikan dalam 3D dengan sekitar 20 putaran. Pelajari empat metode, latihan dengan timer pro. Gratis, tanpa iklan."
+  description: "Pindai kubus 3x3 Anda dan lihat kubus itu terselesaikan dalam 3D dalam sekitar 20 putaran. Pelajari Pemula, CFOP, Roux, dan ZZ, dan berlatih dengan timer pro. Coba Pro gratis selama 7 hari. Tanpa iklan."
   og_title: "{app} · Tunjukkan kubusnya. Ia menunjukkan jalannya."
-  og_description: "Arahkan kamera ke kubus 3x3 yang teracak dan lihat solusi singkat dalam 3D. Lalu pelajari metodenya dan berlatih seperti speedcuber. Menyelesaikan kubus gratis selamanya."
+  og_description: "Arahkan kamera ke kubus 3x3 yang teracak dan lihat solusi singkat dalam 3D. Lalu pelajari metodenya dan berlatih seperti speedcuber. Semua fitur gratis selama minggu pertama Anda."
   og_image_alt: "Sebuah kubus puzzle dengan lapisan atas yang setengah berputar dan cahaya ungu yang keluar dari celahnya"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Tunjukkan kubusnya.<br>Ia menunjukkan jalannya."
   tagline: Teman kubus 3x3 yang menyelesaikan, mengajar, dan melatih.
   lede: "Arahkan kamera ke kubus 3x3 yang teracak. {app} membaca setiap stiker, menemukan solusi sekitar 20 putaran dalam sekejap, lalu memainkannya dalam 3D, satu putaran demi satu putaran. Kalau Anda ingin menyelesaikannya sendiri, aplikasi ini mengajari caranya."
-  free_note: "Menyelesaikan gratis selamanya · Tanpa iklan · Tanpa akun"
+  free_note: "Gratis untuk memulai · 7 hari Pro gratis · Tanpa iklan"
   cube_label: "Kubus 3D langsung: mengacak dirinya sendiri, lalu {app} menyelesaikannya"
   status_solved: Selesai
   status_scrambling: Mengacak
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Harga
-  title: Menyelesaikan itu gratis. Selamanya.
-  intro: "Tanpa iklan, tanpa akun, dan tanpa langganan. Pro adalah satu kali pembelian yang membuka semua yang lain, di setiap perangkat yang Anda miliki, untuk seluruh keluarga."
+  title: "Mulai gratis. Simpan yang Anda butuhkan."
+  intro: "Semua fitur gratis untuk Anda selama 7 hari. Setelah itu, versi gratis tetap berjalan tanpa iklan dan tanpa akun, dan Pro adalah satu kali pembelian yang membuka semua yang lain, di setiap perangkat yang Anda miliki, untuk seluruh keluarga."
   free_name: Gratis
   free_price: "{free_price}"
   free_items:
-    - "Pindai kamera dan mewarnai dengan tangan"
-    - "Solusi 21 putaran atau kurang, dalam 3D"
+    - "Setiap fitur Pro gratis selama 7 hari pertama"
+    - "Pindai atau warnai 2 kubus per hari dan lihat terselesaikan dalam 3D"
+    - "Setiap pengacakan yang Anda ketik, terselesaikan dalam 21 putaran atau kurang"
     - "Selesaikan bersama saya dan kursus Pemula"
     - "Pustaka algoritma lengkap dan pelatih dua tahap"
-    - "Timer, Kubus Harian, streak, dan rekor pribadi"
+    - "Timer, Kubus Harian, streak, pencapaian, dan target"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Harga peluncuran, lalu {pro_price_later}. Sekali beli, milik Anda selamanya."
   pro_items:
+    - "Setiap kubus yang dipindai atau diwarnai terselesaikan, tanpa batas harian"
     - "Solusi optimal yang terbukti"
     - "Selesaikan tahap demi tahap dengan Pemula, CFOP, Roux, atau ZZ"
     - "Kursus CFOP, Roux, dan ZZ, serta setiap pelatih"
-    - "Grafik, target, dan riwayat Kubus Harian Anda"
+    - "Grafik, kemajuan mingguan, dan riwayat Kubus Harian Anda"
     - "2x2, 4x4, 5x5, Pyraminx, dan Skewb"
-    - "Kubus pintar (Beta) dan warna stiker buatan Anda sendiri"
+    - "Enam gaya kubus lagi, warna stiker Anda sendiri, dan kubus pintar (Beta)"
   family: Termasuk Berbagi Keluarga
 
 faq:
   eyebrow: FAQ
   title: Pertanyaan yang bagus
   items:
-    - q: "Apakah menyelesaikan kubus benar-benar gratis?"
-      a: "Ya. Memindai, mewarnai, menyelesaikan, dan pemutar 3D gratis tanpa batas, tanpa iklan, dan tanpa akun. Pro menambahkan penyelesaian optimal, penyelesaian dengan metode, kursus dan pelatih tingkat lanjut, grafik, puzzle lain, dan kubus pintar."
+    - q: "Apakah gratis?"
+      a: "Ya, untuk memulai. Anda bisa mencoba semua fitur Pro gratis selama 7 hari. Setelah itu, versi gratis menyelesaikan 2 kubus yang dipindai atau diwarnai per hari dan setiap pengacakan yang Anda ketik, serta tetap menyediakan kursus Pemula, timer, dan Kubus Harian, tanpa iklan dan tanpa akun. Pro menambahkan penyelesaian tanpa batas, penyelesaian optimal, penyelesaian dengan metode, kursus dan pelatih tingkat lanjut, grafik, gaya kubus lainnya, puzzle lain, dan kubus pintar."
     - q: "Apakah cocok dengan kubus saya?"
       a: "Kubus 3x3 standar mana pun dengan enam warna berbeda. Warna dibaca di keenam sisi sekaligus, jadi cahaya dan perbedaan nuansa plastik tidak mengecohnya. Pada kubus tanpa stiker, ketuk tombol rana untuk setiap sisi, karena tidak ada garis hitam di antara warna yang bisa ditemukan {app}. Anda selalu bisa mewarnainya dengan tangan."
     - q: "Apa arti optimal?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Ambil kubus Anda.
-  body: "{app} gratis di iPhone, iPad, dan Mac."
+  body: "{app} gratis diunduh di iPhone, iPad, dan Mac, dengan seminggu Pro gratis."
 
 footer:
   privacy: Privasi

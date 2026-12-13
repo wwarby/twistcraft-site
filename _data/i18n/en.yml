@@ -12,9 +12,9 @@ meta:
   locale: en_GB
   # Search results show about 60 characters of the title and 155 of the description.
   title: "{app}: 3x3 Cube Solver by Camera, Tutor and Timer"
-  description: "Scan your puzzle cube and watch it solved in 3D in about 20 moves. Learn Beginner, CFOP, Roux and ZZ, and train with a pro timer. Free, no ads."
+  description: "Scan your puzzle cube and watch it solved in 3D in about 20 moves. Learn Beginner, CFOP, Roux and ZZ, and train with a pro timer. Try Pro free for 7 days. No ads."
   og_title: "{app} · Show it the cube. It shows you the way."
-  og_description: "Point your camera at a scrambled 3x3 cube and see a short solution in 3D. Then learn the methods and train like a speedcuber. Solving is free forever."
+  og_description: "Point your camera at a scrambled 3x3 cube and see a short solution in 3D. Then learn the methods and train like a speedcuber. Every feature free for your first week."
   og_image_alt: "A puzzle cube with its top layer mid-twist and a violet glow coming out of the gap"
 
 nav:
@@ -40,7 +40,7 @@ hero:
   title: "Show it the cube.<br>It shows you the way."
   tagline: The 3x3 cube companion that solves, teaches and trains.
   lede: "Point your camera at any scrambled 3x3 cube. {app} reads every sticker, finds a solution of about 20 moves in a blink and plays it in 3D, one turn at a time. When you want to solve it yourself, it teaches you how."
-  free_note: "Solving is free forever · No ads · No account"
+  free_note: "Free to start · 7 days of Pro free · No ads"
   cube_label: "A live 3D cube: it scrambles itself, then {app} solves it"
   status_solved: Solved
   status_scrambling: Scrambling
@@ -205,34 +205,36 @@ desktop:
 
 pricing:
   eyebrow: Pricing
-  title: Solving is free. Forever.
-  intro: "No ads, no account and no subscription. Pro is one purchase that unlocks everything else, on every device you own, for your whole family."
+  title: "Start free. Keep what you need."
+  intro: "Every feature is yours free for 7 days. After that the free version carries on with no ads and no account, and Pro is one purchase that unlocks everything else, on every device you own, for your whole family."
   free_name: Free
   free_price: "{free_price}"
   free_items:
-    - "Camera scan and painting by hand"
-    - "Solutions of 21 moves or fewer, in 3D"
+    - "Every Pro feature free for your first 7 days"
+    - "Scan or paint 2 cubes a day and see them solved in 3D"
+    - "Any scramble you type, solved in 21 moves or fewer"
     - "Solve it with me and the Beginner course"
     - "The full algorithm library and two-look trainers"
-    - "Timer, Daily Cube, streaks and personal bests"
+    - "Timer, Daily Cube, streaks, achievements and goals"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Launch price, then {pro_price_later}. One purchase, yours to keep."
   pro_items:
+    - "Every cube you scan or paint solved, with no daily limit"
     - "Proven optimal solutions"
     - "Solve stage by stage with Beginner, CFOP, Roux or ZZ"
     - "CFOP, Roux and ZZ courses, and every trainer"
-    - "Charts, goals and your Daily Cube history"
+    - "Charts, weekly progress and your Daily Cube history"
     - "2x2, 4x4, 5x5, Pyraminx and Skewb"
-    - "Smart cubes (Beta) and your own sticker colours"
+    - "Six more cube styles, your own sticker colours and smart cubes (Beta)"
   family: Family Sharing included
 
 faq:
   eyebrow: FAQ
   title: Good questions
   items:
-    - q: "Is solving really free?"
-      a: "Yes. Scanning, painting, solving and the 3D player are free with no limits, no ads and no account. Pro adds optimal solving, method solving, the advanced courses and trainers, charts, other puzzles and smart cubes."
+    - q: "Is it free?"
+      a: "Yes, to start. You can try everything in Pro free for 7 days. After that the free version solves 2 scanned or painted cubes a day and any scramble you type, and keeps the Beginner course, the timer and the Daily Cube, with no ads and no account. Pro adds unlimited solves, optimal solving, method solving, the advanced courses and trainers, charts, more cube styles, other puzzles and smart cubes."
     - q: "Will it work with my cube?"
       a: "Any standard 3x3 with six distinct colours. Colours are read across all six faces together, so lighting and shades of plastic don't throw it off. On a stickerless cube, tap the shutter for each face, because there are no black lines between the colours for {app} to find. You can always paint it by hand instead."
     - q: "What does optimal mean?"
@@ -248,7 +250,7 @@ faq:
 
 cta:
   title: Pick up your cube.
-  body: "{app} is free on iPhone, iPad and Mac."
+  body: "{app} is free to download on iPhone, iPad and Mac, with a free week of Pro."
 
 footer:
   privacy: Privacy

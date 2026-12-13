@@ -5,9 +5,9 @@
 meta:
   locale: tr_TR
   title: "{app}: Kamerayla Küp Çözücü, Eğitmen ve Zamanlayıcı"
-  description: "3x3 küpünüzü tarayın, yaklaşık 20 hamlede 3D çözülüşünü izleyin. Dört yöntem öğrenin, profesyonel zamanlayıcıyla antrenman yapın. Ücretsiz, reklamsız."
+  description: "3x3 küpünüzü tarayın, yaklaşık 20 hamlede 3D çözülüşünü izleyin. Başlangıç, CFOP, Roux ve ZZ öğrenin, profesyonel zamanlayıcıyla antrenman yapın. Pro 7 gün ücretsiz. Reklamsız."
   og_title: "{app} · Küpü ona gösterin. Yolu o gösterir."
-  og_description: "Kamerayı karışık bir 3x3 küpe tutun ve kısa çözümü 3D olarak görün. Sonra yöntemleri öğrenin ve bir speedcuber gibi antrenman yapın. Çözmek sonsuza dek ücretsiz."
+  og_description: "Pro'nun tüm özellikleri ilk hafta ücretsiz. Kamerayı karışık bir 3x3 küpe tutun ve kısa çözümü 3D olarak görün. Sonra yöntemleri öğrenin ve bir speedcuber gibi antrenman yapın."
   og_image_alt: "Üst katmanı yarım dönmüş bir bulmaca küpü, aralıktan mor bir ışık sızıyor"
 
 nav:
@@ -33,7 +33,7 @@ hero:
   title: "Küpü ona gösterin.<br>Yolu o gösterir."
   tagline: Çözen, öğreten ve antrenman yaptıran 3x3 küp arkadaşınız.
   lede: "Kamerayı karışık herhangi bir 3x3 küpe tutun. {app} her çıkartmayı okur, göz açıp kapayana kadar yaklaşık 20 hamlelik bir çözüm bulur ve 3D olarak, tek tek hamleyle oynatır. Kendiniz çözmek istediğinizde nasıl yapılacağını öğretir."
-  free_note: "Çözmek sonsuza dek ücretsiz · Reklam yok · Hesap yok"
+  free_note: "Başlamak ücretsiz · 7 gün Pro ücretsiz · Reklam yok"
   cube_label: "Canlı bir 3D küp: kendi kendine karışıyor, sonra {app} çözüyor"
   status_solved: Çözüldü
   status_scrambling: Karışıyor
@@ -198,34 +198,36 @@ desktop:
 
 pricing:
   eyebrow: Fiyat
-  title: Çözmek ücretsiz. Sonsuza dek.
-  intro: "Reklam yok, hesap yok, abonelik yok. Pro, geri kalan her şeyin kilidini açan tek bir satın alımdır; sahip olduğunuz her cihazda, tüm aileniz için."
+  title: "Ücretsiz başlayın. İhtiyacınız olanı saklayın."
+  intro: "Her özellik 7 gün boyunca sizin için ücretsiz. Ardından ücretsiz sürüm reklamsız ve hesapsız devam eder; Pro ise geri kalan her şeyin kilidini açan tek bir satın alımdır: sahip olduğunuz her cihazda, tüm aileniz için."
   free_name: Ücretsiz
   free_price: "{free_price}"
   free_items:
-    - "Kamerayla tarama ve elle boyama"
-    - "21 veya daha az hamlelik çözümler, 3D olarak"
+    - "İlk 7 gün tüm Pro özellikleri ücretsiz"
+    - "Günde 2 küp tarayın veya boyayın, 3D olarak çözülüşünü görün"
+    - "Yazdığınız her karışım, 21 hamle veya daha azla çözülür"
     - "Benimle çöz ve Başlangıç kursu"
     - "Tüm algoritma kütüphanesi ve 2-look antrenörleri"
-    - "Zamanlayıcı, Günün Küpü, seriler ve kişisel rekorlar"
+    - "Zamanlayıcı, Günün Küpü, seriler, başarılar ve hedefler"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Lansman fiyatı, sonra {pro_price_later}. Tek satın alım, sonsuza dek sizin."
   pro_items:
+    - "Taradığınız veya boyadığınız her küp, günlük sınır olmadan çözülür"
     - "En iyi olduğu kanıtlanmış çözümler"
-    - "Başlangıç, CFOP, Roux ya da ZZ ile aşama aşama çözüm"
+    - "Başlangıç, CFOP, Roux veya ZZ ile aşama aşama çözüm"
     - "CFOP, Roux ve ZZ kursları ve tüm antrenörler"
-    - "Grafikler, hedefler ve Günün Küpü geçmişiniz"
+    - "Grafikler, haftalık ilerleme ve Günün Küpü geçmişiniz"
     - "2x2, 4x4, 5x5, Pyraminx ve Skewb"
-    - "Akıllı küpler (Beta) ve kendi çıkartma renkleriniz"
+    - "Altı küp stili daha, kendi çıkartma renkleriniz ve akıllı küpler (Beta)"
   family: Aile Paylaşımı dahil
 
 faq:
   eyebrow: SSS
   title: İyi sorular
   items:
-    - q: "Çözmek gerçekten ücretsiz mi?"
-      a: "Evet. Tarama, boyama, çözme ve 3D oynatıcı sınırsız, reklamsız ve hesapsız ücretsizdir. Pro; en iyi çözümü, yöntemle çözmeyi, ileri kursları ve antrenörleri, grafikleri, diğer bulmacaları ve akıllı küpleri ekler."
+    - q: "Ücretsiz mi?"
+      a: "Evet, başlangıç için. Pro'nun her şeyini 7 gün ücretsiz deneyebilirsiniz. Ardından ücretsiz sürüm, taradığınız veya boyadığınız günde 2 küpü ve yazdığınız her karışımı çözer; Başlangıç kursu, zamanlayıcı ve Günün Küpü ise reklamsız ve hesapsız kalır. Pro sınırsız çözüm, en iyi çözüm, yönteme göre çözüm, ileri kurslar ve antrenörler, grafikler, daha fazla küp stili, diğer bulmacalar ve akıllı küpler ekler."
     - q: "Benim küpümle çalışır mı?"
       a: "Altı ayrı renge sahip herhangi bir standart 3x3 ile. Renkler altı yüzün hepsinde birlikte okunur, bu yüzden ışık ve plastiğin tonları onu şaşırtmaz. Çıkartmasız bir küpte her yüz için deklanşöre dokunun, çünkü renkler arasında {app}'in bulabileceği siyah çizgiler yoktur. İsterseniz her zaman elle de boyayabilirsiniz."
     - q: "En iyi çözüm ne demek?"
@@ -241,7 +243,7 @@ faq:
 
 cta:
   title: Küpünüzü elinize alın.
-  body: "{app}, iPhone, iPad ve Mac'te ücretsiz."
+  body: "{app}, iPhone, iPad ve Mac'te ücretsiz; Pro bir hafta ücretsiz."
 
 footer:
   privacy: Gizlilik

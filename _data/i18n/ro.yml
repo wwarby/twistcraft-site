@@ -3,9 +3,9 @@
 meta:
   locale: ro_RO
   title: "{app}: rezolvă cubul 3x3 cu camera, lecții, cronometru"
-  description: "Scanează cubul și privește-l rezolvat în 3D în circa 20 de mutări. Învață Beginner, CFOP, Roux și ZZ și exersează cu un cronometru de pro. Gratuit, fără reclame."
+  description: "Scanează cubul și privește-l rezolvat în 3D în circa 20 de mutări. Învață Beginner, CFOP, Roux și ZZ și exersează cu un cronometru profesionist. Pro 7 zile gratuit. Fără reclame."
   og_title: "{app} · Arată-i cubul. Îți arată drumul."
-  og_description: "Îndreaptă camera spre un cub 3x3 amestecat și vezi o soluție scurtă în 3D. Apoi învață metodele și exersează ca un speedcuber. Rezolvarea e gratuită pentru totdeauna."
+  og_description: "În prima săptămână, toate funcțiile Pro sunt gratuite. Îndreaptă camera spre un cub 3x3 amestecat și vezi o soluție scurtă în 3D. Apoi învață metodele și exersează ca un speedcuber."
   og_image_alt: "Un cub cu stratul de sus în plină rotire și o strălucire violet ieșind din deschizătură"
 
 nav:
@@ -31,7 +31,7 @@ hero:
   title: "Arată-i cubul.<br>Îți arată drumul."
   tagline: "Tovarășul cubului 3x3: rezolvă, învață și antrenează."
   lede: "Îndreaptă camera spre orice cub 3x3 amestecat. {app} citește fiecare autocolant, găsește într-o clipă o soluție de circa 20 de mutări și o redă în 3D, o rotire pe rând. Când vrei să-l rezolvi singur, te învață și cum."
-  free_note: "Rezolvarea e gratuită pentru totdeauna · Fără reclame · Fără cont"
+  free_note: "Gratuit la început · Pro 7 zile gratis · Fără reclame"
   cube_label: "Un cub 3D în direct: se amestecă singur, apoi {app} îl rezolvă"
   status_solved: Rezolvat
   status_scrambling: Se amestecă
@@ -196,34 +196,36 @@ desktop:
 
 pricing:
   eyebrow: Preț
-  title: Rezolvarea e gratuită. Pentru totdeauna.
-  intro: "Fără reclame, fără cont și fără abonament. Pro e o singură achiziție care deblochează tot restul, pe fiecare dispozitiv al tău, pentru toată familia."
+  title: "Începe gratuit. Păstrează ce ai nevoie."
+  intro: "Toate funcțiile sunt ale tale gratuit timp de 7 zile. După aceea, versiunea gratuită continuă fără reclame și fără cont, iar Pro este o singură achiziție care deblochează tot restul, pe toate dispozitivele tale, pentru toată familia."
   free_name: Gratuit
   free_price: "{free_price}"
   free_items:
-    - "Scanare cu camera și colorare de mână"
-    - "Soluții de cel mult 21 de mutări, în 3D"
+    - "Toate funcțiile Pro gratuite în primele 7 zile"
+    - "Scanează sau colorează 2 cuburi pe zi și vezi-le rezolvate în 3D"
+    - "Orice amestec pe care îl introduci, rezolvat în cel mult 21 de mutări"
     - "Rezolvă-l cu mine și cursul Beginner"
     - "Biblioteca completă de algoritmi și antrenorii 2-look"
-    - "Cronometru, Cubul zilei, serii și recorduri personale"
+    - "Cronometru, Cubul zilei, serii, realizări și obiective"
   pro_name: Pro
   pro_price: "{pro_price}"
   pro_price_note: "Preț de lansare, apoi {pro_price_later}. O singură achiziție, a ta pentru totdeauna."
   pro_items:
+    - "Fiecare cub scanat sau colorat, rezolvat fără limită zilnică"
     - "Soluții optime demonstrate"
     - "Rezolvare etapă cu etapă cu Beginner, CFOP, Roux sau ZZ"
     - "Cursurile CFOP, Roux și ZZ și toți antrenorii"
-    - "Grafice, obiective și istoricul Cubului zilei"
+    - "Grafice, progres săptămânal și istoricul Cubului zilei"
     - "2x2, 4x4, 5x5, Pyraminx și Skewb"
-    - "Cuburi inteligente (Beta) și culori proprii pentru autocolante"
+    - "Șase stiluri suplimentare de cub, culori proprii pentru autocolante și cuburi inteligente (Beta)"
   family: Partajarea în familie inclusă
 
 faq:
   eyebrow: Întrebări
   title: Întrebări bune
   items:
-    - q: "Chiar e gratuită rezolvarea?"
-      a: "Da. Scanarea, colorarea, rezolvarea și playerul 3D sunt gratuite, fără limite, fără reclame și fără cont. Pro adaugă rezolvarea optimă, rezolvarea pe metode, cursurile avansate și antrenorii, graficele, alte puzzle-uri și cuburile inteligente."
+    - q: "Este gratuit?"
+      a: "Da, pentru început. Poți încerca tot ce ține de Pro gratuit timp de 7 zile. După aceea, versiunea gratuită rezolvă 2 cuburi scanate sau colorate pe zi și orice amestec introdus, iar cursul Beginner, cronometrul și Cubul zilei rămân, fără reclame și fără cont. Pro adaugă rezolvări nelimitate, rezolvarea optimă, rezolvarea pe metode, cursurile avansate și antrenorii, graficele, mai multe stiluri de cub, alte puzzle-uri și cuburi inteligente."
     - q: "Va merge cu cubul meu?"
       a: "Cu orice 3x3 standard cu șase culori distincte. Culorile sunt citite împreună pe toate cele șase fețe, așa că lumina și nuanțele plasticului nu-l încurcă. La un cub fără autocolante, atinge declanșatorul pentru fiecare față, fiindcă nu există linii negre între culori pe care {app} să le găsească. Îl poți colora oricând de mână."
     - q: "Ce înseamnă optim?"
@@ -239,7 +241,7 @@ faq:
 
 cta:
   title: Ia-ți cubul în mână.
-  body: "{app} e gratuit pe iPhone, iPad și Mac."
+  body: "{app} este gratuit pe iPhone, iPad și Mac, iar Pro este gratuit o săptămână."
 
 footer:
   privacy: Confidențialitate

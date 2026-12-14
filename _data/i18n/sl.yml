@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Reševanje
   title: Najkrajša pot domov, z dokazom.
-  intro: "Večina reševalcev se ustavi pri dobrem odgovoru. {app} vam takoj da rešitev z 21 ali manj potezami. S Pro išče naprej, dokler ne dokaže, da krajše ne obstaja."
+  intro: "Večina reševalcev se ustavi pri dobrem odgovoru. {app} vam takoj da rešitev z 21 ali manj potezami. S Pro en dotik poskrbi, da išče naprej, dokler ne dokaže, da krajše ne obstaja."
   near_label: Skoraj optimalno
   near_detail: "Najdeno v približno 20 milisekundah"
   optimal_label: Dokazano optimalno
@@ -96,7 +96,8 @@ solve:
     - "Predvajanje, premor, korak in drsenje, od počasnega vodenja do šestkrat hitreje"
     - "Vrtljaji ostanejo gladki pri vsaki hitrosti: počasneje pomeni le daljše premore med potezami"
     - "Vodič za držanje: katera barva je obrnjena k vam in katera je zgoraj"
-    - "S Pro kocko rešite po fazah po metodi Beginner, CFOP, Roux ali ZZ"
+    - "Vsaka poteza z enostavnimi besedami, ko začenjate: „Desna stran, zavrti navzgor“"
+    - "Kocko rešujte po fazah brezplačno po metodi Beginner ali s Pro po metodi CFOP, Roux ali ZZ"
     - "Rešitev z enim dotikom delite s prijateljem"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Štoparica, vaš napredek in vaje na enem mestu."
   streak: "Niz 12 dni"
   items:
-    - { title: "Tekmovalna štoparica", body: "Držite, spustite, sestavljajte. Izbirni 15-sekundni ogled z samodejnima +2 in DNF, deluje pa tudi preslednica." }
-    - { title: "Nizi in osebni rekordi", body: "Ao5, Ao12 in vaši najboljši časi, niz vadbe, ki odpusti en izpuščen dan na teden, in dosežki od prve sestavljene kocke do časa pod 20 sekund." }
-    - { title: "Premešanja naključnega stanja", body: "Poštena premešanja kot na tekmovanjih, po vsaki sestavi novo." }
+    - { title: "Tekmovalna štoparica", body: "Držite, spustite, sestavljajte, s poštenimi premešanji naključnega stanja, kot na tekmovanjih. Izbirni 15-sekundni ogled z samodejnima +2 in DNF, deluje pa tudi preslednica." }
+    - { title: "Nizi in osebni rekordi", body: "Ao5, Ao12 in vaši najboljši časi, ciljni čas, h kateremu težite, niz vadbe, ki odpusti en izpuščen dan na teden, in dosežki od prve sestavljene kocke do časa pod 20 sekund." }
+    - { title: "Vsaka sestava shranjena", body: "Vaši časi dan za dnem. Izbrišite napako ali dodajte +2 ali DNF, vaša povprečja in rekordi pa se temu prilagodijo." }
     - { title: "Kocka dneva", body: "Vsak dan eno premešanje za vse. Izmerite čas in poglejte, kje ste na lestvici Game Center." }
     - { title: "Trener algoritmov", body: "Vsak primer si ogledate enkrat, nato ga obujate z vedno manj namigi. Primeri, ki jih zgrešite, se vrnejo prej." }
     - { title: "Prepoznaj primer", body: "Vidite zadnjo plast, poimenujete primer. Hitro prepoznavanje prihrani več časa kot hitre roke." }
@@ -206,7 +207,7 @@ pricing:
     - "Vse funkcije Pro brezplačno prvih 7 dni"
     - "Skenirajte ali pobarvajte 2 kocki na dan in ju poglejte rešeni v 3D"
     - "Poljubno premešavanje, ki ga vnesete, rešeno z 21 potezami ali manj"
-    - "Sestavimo jo skupaj in tečaj Beginner"
+    - "Sestavimo jo skupaj, tečaj Beginner in rešitve Beginner po korakih"
     - "Celotna knjižnica algoritmov in trenerji za dva pogleda"
     - "Štoparica, Kocka dneva, nizi, dosežki in cilji"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Vsaka skenirana ali pobarvana kocka rešena brez dnevne omejitve"
     - "Dokazano optimalne rešitve"
-    - "Reševanje po fazah z Beginner, CFOP, Roux ali ZZ"
+    - "Reševanje po fazah s CFOP, Roux ali ZZ"
     - "Tečaji CFOP, Roux in ZZ ter vsi trenerji"
     - "Grafi, tedenski napredek in zgodovina Kocke dneva"
     - "2x2, 4x4, 5x5, Pyraminx in Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone in iPad z iOS 18 ali novejšim ter Maci z macOS 15 ali novejšim. Na Macu ali iPadu je urejena za velik zaslon, s stransko vrstico, meniji in bližnjicami na tipkovnici. Pro kupite enkrat v App Storu in deluje na iPhonu, iPadu in Macu."
     - q: "Me uči ali jo samo reši namesto mene?"
       a: "Oboje. Način reševanja pokaže kratko pot. Sestaviva skupaj vas korak za korakom vodi skozi vašo kocko. Tečaji učijo Beginner, CFOP, Roux in ZZ v 3D, Preveri mojo kocko pa vam pove, kje ste pri svojem sestavljanju."
+    - q: "Kocke še nikoli nisem sestavil. Je to zame?"
+      a: "Da. Ko jo prvič odprete, vas {app} vpraša, koliko znate. Izberite Beginner in vsak zaslon ostane preprost, z vsako potezo z enostavnimi besedami in metodo za začetnike brezplačno. Izberite Napredujoči ali Strokovnjak in metode, vaje ter statistika pridejo v ospredje. To lahko kadarkoli spremenite v Nastavitvah."
 
 cta:
   title: Vzemite kocko v roke.

@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Riešenie
   title: Najkratšia cesta domov, s dôkazom.
-  intro: "Väčšina riešičov skončí pri dobrom výsledku. {app} vám hneď dá riešenie s 21 ťahmi alebo menej. S Pro hľadá ďalej, kým nedokáže, že nič kratšie neexistuje."
+  intro: "Väčšina riešičov skončí pri dobrom výsledku. {app} vám hneď dá riešenie s 21 ťahmi alebo menej. S Pro jedným klepnutím pokračuje v hľadaní, kým nedokáže, že nič kratšie neexistuje."
   near_label: Takmer optimálne
   near_detail: "Nájdené zhruba za 20 milisekúnd"
   optimal_label: Dokázateľne optimálne
@@ -96,7 +96,8 @@ solve:
     - "Prehrávanie, pauza, krok a posun v čase, od pomalého výkladu po šesťnásobnú rýchlosť"
     - "Otáčanie ostáva plynulé pri každej rýchlosti: pomalšie znamená len dlhšie pauzy medzi ťahmi"
     - "Sprievodca držaním: ktorá farba smeruje k vám a ktorá je hore"
-    - "S Pro zložíte kocku fázu po fáze metódou Beginner, CFOP, Roux alebo ZZ"
+    - "Každý ťah jednoduchými slovami, keď začínate: „Pravá strana, otočte nahor“"
+    - "Zložte ju fázu po fáze metódou Beginner zadarmo, alebo metódou CFOP, Roux či ZZ s Pro"
     - "Riešenie pošlete kamarátovi jediným ťuknutím"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Časovač, váš pokrok a cvičenia na jednom mieste."
   streak: "Séria 12 dní"
   items:
-    - { title: "Súťažný časovač", body: "Podržte, pustite, skladajte. Voliteľná 15-sekundová obhliadka s automatickým +2 a DNF a funguje aj medzerník." }
-    - { title: "Série a osobné rekordy", body: "Ao5, Ao12 a vaše najlepšie časy, tréningová séria, ktorá odpustí jeden vynechaný deň v týždni, a úspechy od prvého zloženia po čas pod 20 sekúnd." }
-    - { title: "Zamiešania náhodného stavu", body: "Spravodlivé zamiešania ako na súťažiach, po každom zložení nové." }
+    - { title: "Súťažný časovač", body: "Podržte, pustite, skladajte, s férovými zamiešaniami náhodného stavu ako na súťažiach. Voliteľná 15-sekundová obhliadka s automatickým +2 a DNF, a funguje aj medzerník." }
+    - { title: "Série a osobné rekordy", body: "Ao5, Ao12 a vaše najlepšie časy, cieľový čas, ku ktorému sa môžete snažiť, tréningová séria, ktorá odpustí jeden vynechaný deň v týždni, a úspechy od prvého zloženia až po sub-20." }
+    - { title: "Každé skladanie, uložené", body: "Vaše časy deň po dni. Vymažte chybu alebo pridajte +2 či DNF a vaše priemery a rekordy sa prispôsobia." }
     - { title: "Kocka dňa", body: "Každý deň jedno zamiešanie pre všetkých. Zmerajte si čas a pozrite sa, kde ste v rebríčku Game Center." }
     - { title: "Tréner algoritmov", body: "Každý prípad si raz pozrite a potom ho vybavujte s čoraz menšou nápovedou. Prípady, ktoré nezvládnete, sa vracajú skôr." }
     - { title: "Rozpoznaj prípad", body: "Uvidíte poslednú vrstvu, pomenujete prípad. Rýchle rozpoznanie ušetrí viac času ako rýchle ruky." }
@@ -206,7 +207,7 @@ pricing:
     - "Všetky funkcie Pro zadarmo prvých 7 dní"
     - "Naskenujte alebo vyfarbite 2 kocky denne a pozrite si ich vyriešené v 3D"
     - "Ľubovoľné zamiešanie, ktoré zadáte, vyriešené na 21 ťahov alebo menej"
-    - "Zložme ju spolu a kurz Beginner"
+    - "Zložme ju spolu, kurz Beginner a riešenia Beginner krok za krokom"
     - "Celá knižnica algoritmov a tréneri pre dva pohľady"
     - "Časovač, Kocka dňa, série, úspechy a ciele"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Každá naskenovaná alebo vyfarbená kocka vyriešená bez denného limitu"
     - "Dokázateľne optimálne riešenia"
-    - "Riešenie fázu po fáze metódou Beginner, CFOP, Roux alebo ZZ"
+    - "Riešenie fázu po fáze metódou CFOP, Roux alebo ZZ"
     - "Kurzy CFOP, Roux a ZZ a všetci tréneri"
     - "Grafy, týždenný pokrok a história Kocky dňa"
     - "2x2, 4x4, 5x5, Pyraminx a Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone a iPad so systémom iOS 18 alebo novším a Macy so systémom macOS 15 alebo novším. Na Macu či iPade je rozložená pre veľkú obrazovku, s bočným panelom, ponukami a klávesovými skratkami. Kúpte si Pro raz v App Store a funguje na iPhone, iPade aj Macu."
     - q: "Učí ma, alebo ju len zloží za mňa?"
       a: "Oboje. Režim riešenia ukáže krátku cestu. Zložme ju spolu vás prevedie vašou vlastnou kockou krok za krokom. Kurzy učia Beginner, CFOP, Roux a ZZ v 3D a Skontrolovať kocku vám povie, kde vo vlastnom skladaní ste."
+    - q: "Nikdy som kocku nezložil. Je to pre mňa?"
+      a: "Áno. Keď ju prvýkrát otvoríte, {app} sa opýta, koľko viete. Vyberte Beginner a každá obrazovka zostane jednoduchá, každý ťah bude jednoduchými slovami a metóda pre začiatočníkov bude zadarmo. Vyberte Zlepšovanie alebo Expert a metódy, cvičenia a štatistiky sa dostanú do popredia. V nastaveniach to môžete kedykoľvek zmeniť."
 
 cta:
   title: Vezmite kocku do ruky.

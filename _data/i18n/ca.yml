@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Resol
   title: El camí més curt a casa, demostrat.
-  intro: "La majoria de resolutors s'aturen en una bona resposta. {app} te'n dona una de 21 jugades o menys a l'instant. Amb Pro, continua fins que pot demostrar que no n'hi ha cap de més curta."
+  intro: "La majoria de resolutors s'aturen en una bona resposta. {app} te'n dona una de 21 jugades o menys a l'instant. Amb Pro, un sol toc el fa continuar fins que pot demostrar que no n'hi ha cap de més curta."
   near_label: Gairebé òptima
   near_detail: "Trobada en uns 20 mil·lisegons"
   optimal_label: Òptima demostrada
@@ -96,7 +96,8 @@ solve:
     - "Reprodueix, pausa, avança pas a pas i recorre la línia de temps, d'un recorregut lent a sis vegades més ràpid"
     - "Els girs es mantenen suaus a qualsevol velocitat: anar més lent només allarga les pauses entre jugades"
     - "Una guia per agafar el cub: quin color tens al davant i quin a dalt"
-    - "Resol-lo etapa per etapa amb el mètode Principiant, CFOP, Roux o ZZ, amb Pro"
+    - "Cada moviment amb paraules senzilles quan comences: «Cara dreta, gira cap amunt»"
+    - "Resol-lo etapa per etapa amb el mètode Principiant de franc, o amb el mètode CFOP, Roux o ZZ amb Pro"
     - "Comparteix la solució amb un amic amb un sol toc"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "El cronòmetre, el teu progrés i els exercicis, tot en un sol lloc."
   streak: "Ratxa de 12 dies"
   items:
-    - { title: "Cronòmetre de competició", body: "Mantén premut, deixa anar, resol. Inspecció opcional de 15 segons amb +2 i DNF automàtics, i la barra espaiadora també funciona." }
-    - { title: "Ratxes i millors marques", body: "Ao5, Ao12 i les teves millors marques, una ratxa de pràctica que perdona un dia fallat a la setmana i fites des de la primera resolució fins a menys de 20 segons." }
-    - { title: "Barreges d'estat aleatori", body: "Barreges justes, com les de les competicions, una de nova després de cada resolució." }
+    - { title: "Cronòmetre de competició", body: "Mantén premut, deixa anar, resol, amb barreges d'estat aleatori justes com les de les competicions. Inspecció opcional de 15 segons amb +2 i DNF automàtics, i la barra espaiadora també funciona." }
+    - { title: "Ratxes i millors marques", body: "Ao5, Ao12 i les teves millors marques, un temps objectiu per aconseguir, una ratxa de pràctica que perdona un dia fallat a la setmana i fites des de la primera resolució fins a menys de 20 segons." }
+    - { title: "Cada resolució, guardada", body: "Els teus temps dia a dia. Esborra una relliscada, o afegeix +2 o DNF, i les teves mitjanes i millors marques se'n faran ressò." }
     - { title: "Cub diari", body: "Una barreja per a tothom cada dia. Cronometra-la i mira quina posició tens a la classificació de Game Center." }
     - { title: "Entrenador d'algorismes", body: "Mira cada cas una vegada i després recorda'l amb menys pistes cada cop. Els casos que falles tornen abans." }
     - { title: "Reconeix el cas", body: "Mira una última capa i digues el cas. Reconèixer ràpid estalvia més temps que tenir mans ràpides." }
@@ -206,7 +207,7 @@ pricing:
     - "Totes les funcions de Pro gratis durant els primers 7 dies"
     - "Escaneja o pinta 2 cubs al dia i mira'ls resolts en 3D"
     - "Qualsevol barreja que escriguis, resolta en 21 jugades o menys"
-    - "Resol-lo amb mi i el curs Principiant"
+    - "Resol-lo amb mi, el curs Principiant i les solucions pas a pas del Principiant"
     - "La biblioteca d'algorismes completa i els entrenadors de dos passos"
     - "Cronòmetre, Cub diari, ratxes, assoliments i objectius"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Cada cub que escanegis o pintis, resolt sense límit diari"
     - "Solucions òptimes demostrades"
-    - "Resolució etapa per etapa amb Principiant, CFOP, Roux o ZZ"
+    - "Resolució etapa per etapa amb CFOP, Roux o ZZ"
     - "Cursos de CFOP, Roux i ZZ, i tots els entrenadors"
     - "Gràfics, progrés setmanal i l'historial del Cub diari"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone i iPad amb iOS 18 o posterior, i Mac amb macOS 15 o posterior. En un Mac o un iPad està pensada per a la pantalla gran, amb barra lateral, menús i dreceres de teclat. Compra Pro una vegada a l'App Store i funciona a l'iPhone, l'iPad i el Mac."
     - q: "M'ensenya o només el resol per mi?"
       a: "Totes dues coses. El mode Resol et mostra un camí curt. Resol-lo amb mi t'acompanya pas a pas amb el teu propi cub. Els cursos t'ensenyen Principiant, CFOP, Roux i ZZ en 3D, i Revisa el meu cub t'explica en quin punt ets de la teva pròpia resolució."
+    - q: "Mai no he resolt un cub. És per a mi?"
+      a: "Sí. Quan l'obres per primera vegada, {app} et pregunta quant saps. Tria Principiant i cada pantalla es manté senzilla, amb cada moviment explicat en paraules simples i el mètode per a principiants gratuït. Tria Millorant o Expert i els mètodes, els exercicis i les estadístiques passen al primer pla. Ho pots canviar en qualsevol moment a Configuració."
 
 cta:
   title: Agafa el cub.

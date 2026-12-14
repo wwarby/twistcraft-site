@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Çöz
   title: Eve giden en kısa yol, kanıtlı.
-  intro: "Çoğu çözücü iyi bir cevapta durur. {app} size hemen 21 veya daha az hamlelik bir çözüm verir. Pro ile, daha kısasının olmadığını kanıtlayana kadar aramaya devam eder."
+  intro: "Çoğu çözücü iyi bir cevapta durur. {app} size hemen 21 veya daha az hamlelik bir çözüm verir. Pro ile tek dokunuşla, daha kısasının olmadığını kanıtlayana kadar aramaya devam eder."
   near_label: Neredeyse en iyi
   near_detail: "Yaklaşık 20 milisaniyede bulundu"
   optimal_label: En iyi olduğu kanıtlandı
@@ -96,7 +96,8 @@ solve:
     - "Oynat, duraklat, adım adım ilerle ve kaydır; yavaş bir anlatımdan altı kat hıza kadar"
     - "Dönüşler her hızda akıcı kalır: yavaş olması yalnızca hamleler arasındaki beklemeyi uzatır"
     - "Tutma rehberi: hangi renk size bakıyor, hangisi üstte"
-    - "Pro ile aşama aşama çözün: Başlangıç, CFOP, Roux ya da ZZ yöntemiyle"
+    - "Başlarken her hamle sade sözlerle: “Sağ yüz, yukarı çevir”"
+    - "Başlangıç yöntemiyle ücretsiz, ya da Pro ile CFOP, Roux veya ZZ yöntemiyle aşama aşama çözün"
     - "Çözümü tek dokunuşla bir arkadaşınızla paylaşın"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Zamanlayıcı, ilerlemeniz ve alıştırmalar, hepsi bir arada."
   streak: "12 günlük seri"
   items:
-    - { title: "Yarışma zamanlayıcısı", body: "Basılı tutun, bırakın, çözün. İsteğe bağlı 15 saniyelik gözlem; otomatik +2 ve DNF ile. Boşluk tuşu da çalışır." }
-    - { title: "Seriler ve kişisel rekorlar", body: "Ao5, Ao12 ve rekorlarınız, haftada bir kaçırılan günü bağışlayan bir antrenman serisi ve ilk çözümden 20 saniyenin altına kadar başarılar." }
-    - { title: "Rastgele durumlu karıştırmalar", body: "Yarışmalardakiler gibi adil karıştırmalar, her çözümden sonra yenisi." }
+    - { title: "Yarışma zamanlayıcısı", body: "Basılı tutun, bırakın, çözün; yarışmalardakiler gibi adil, rastgele durumlu karıştırmalarla. İsteğe bağlı 15 saniyelik gözlem; otomatik +2 ve DNF ile. Boşluk tuşu da çalışır." }
+    - { title: "Seriler ve kişisel rekorlar", body: "Ao5, Ao12 ve rekorlarınız, ulaşmak için bir hedef süre, haftada bir kaçırılan günü bağışlayan bir antrenman serisi ve ilk çözümden 20 saniyenin altına kadar başarılar." }
+    - { title: "Her çözüm kayıtlı", body: "Sürelerinizi gün gün görün. Bir hatayı silin ya da +2 veya DNF ekleyin; ortalamalarınız ve rekorlarınız buna göre güncellenir." }
     - { title: "Günün Küpü", body: "Her gün herkes için tek bir karıştırma. Süre tutun, sonra Game Center lider tablosunda nerede olduğunuzu görün." }
     - { title: "Algoritma antrenörü", body: "Her durumu bir kez izleyin, sonra her seferinde daha az ipucuyla hatırlayın. Kaçırdığınız durumlar daha erken geri gelir." }
     - { title: "Durumu tanı", body: "Bir son katmana bakın, durumun adını söyleyin. Hızlı tanıma, hızlı ellerden daha çok zaman kazandırır." }
@@ -206,7 +207,7 @@ pricing:
     - "İlk 7 gün tüm Pro özellikleri ücretsiz"
     - "Günde 2 küp tarayın veya boyayın, 3D olarak çözülüşünü görün"
     - "Yazdığınız her karışım, 21 hamle veya daha azla çözülür"
-    - "Benimle çöz ve Başlangıç kursu"
+    - "Benimle çöz, Başlangıç kursu ve adım adım Başlangıç çözümleri"
     - "Tüm algoritma kütüphanesi ve 2-look antrenörleri"
     - "Zamanlayıcı, Günün Küpü, seriler, başarılar ve hedefler"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Taradığınız veya boyadığınız her küp, günlük sınır olmadan çözülür"
     - "En iyi olduğu kanıtlanmış çözümler"
-    - "Başlangıç, CFOP, Roux veya ZZ ile aşama aşama çözüm"
+    - "CFOP, Roux veya ZZ ile aşama aşama çözüm"
     - "CFOP, Roux ve ZZ kursları ve tüm antrenörler"
     - "Grafikler, haftalık ilerleme ve Günün Küpü geçmişiniz"
     - "2x2, 4x4, 5x5, Pyraminx ve Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iOS 18 veya sonrası yüklü iPhone ve iPad'ler, macOS 15 veya sonrası yüklü Mac'ler. Mac'te ya da iPad'de kenar çubuğu, menüler ve klavye kısayollarıyla büyük ekrana göre düzenlenir. Pro'yu App Store'dan bir kez alın; iPhone, iPad ve Mac'inizde çalışır."
     - q: "Bana öğretiyor mu, yoksa yalnızca benim yerime mi çözüyor?"
       a: "İkisi de. Çöz modu kısa bir yol gösterir. Benimle çöz sizi kendi küpünüzde adım adım yönlendirir. Kurslar Başlangıç, CFOP, Roux ve ZZ'yi 3D olarak öğretir; Küpümü kontrol et ise kendi çözümünüzde neredesiniz söyler."
+    - q: "Hiç küp çözmedim. Bu benim için mi?"
+      a: "Evet. {app} ilk açıldığında ne kadar bildiğinizi sorar. Başlangıç seçerseniz her ekran sade kalır, her hamle sade sözlerle anlatılır ve başlangıç yöntemi ücretsizdir. Gelişen ya da Uzman seçerseniz yöntemler, alıştırmalar ve istatistikler öne çıkar. Bunu istediğiniz zaman Ayarlar'dan değiştirebilirsiniz."
 
 cta:
   title: Küpünüzü elinize alın.

@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Risolvi
   title: La strada più breve, dimostrata.
-  intro: "La maggior parte dei risolutori si ferma a una buona risposta. {app} te ne dà subito una di 21 mosse o meno. Con Pro continua finché non può dimostrare che non ne esiste una più corta."
+  intro: "La maggior parte dei risolutori si ferma a una buona risposta. {app} ti dà subito una soluzione di 21 mosse o meno. Con Pro, un tocco lo fa continuare a cercare finché non può dimostrare che non ne esiste una più corta."
   near_label: Quasi ottimale
   near_detail: "Trovata in circa 20 millisecondi"
   optimal_label: Ottimale dimostrata
@@ -96,7 +96,8 @@ solve:
     - "Riproduci, metti in pausa, vai passo passo e scorri, da una camminata lenta fino a sei volte più veloce"
     - "Le rotazioni restano fluide a ogni velocità: più lento significa solo pause più lunghe tra le mosse"
     - "Una guida su come tenerlo: quale colore hai di fronte e quale è sopra"
-    - "Risolvi fase per fase con il metodo Principianti, CFOP, Roux o ZZ, con Pro"
+    - "Ogni mossa in parole semplici quando si comincia: «Lato destro, gira verso l'alto»"
+    - "Risolvi fase per fase con il metodo Principianti gratis, oppure con il metodo CFOP, Roux o ZZ con Pro"
     - "Condividi la soluzione con un amico con un tocco"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Il timer, i tuoi progressi e gli esercizi, tutto in un posto."
   streak: "Serie di 12 giorni"
   items:
-    - { title: "Timer da gara", body: "Tieni premuto, rilascia, risolvi. Ispezione di 15 secondi facoltativa con +2 e DNF automatici, e funziona anche la barra spaziatrice." }
-    - { title: "Serie e record personali", body: "Ao5, Ao12 e i tuoi migliori tempi, una serie di allenamenti che perdona un giorno saltato a settimana e traguardi dalla prima risoluzione fino al sub-20." }
-    - { title: "Scramble a stato casuale", body: "Scramble equi come quelli delle gare, uno nuovo dopo ogni risoluzione." }
+    - { title: "Timer da gara", body: "Tieni premuto, rilascia, risolvi, con scramble a stato casuale equi come quelli delle gare. Ispezione di 15 secondi facoltativa con +2 e DNF automatici, e funziona anche la barra spaziatrice." }
+    - { title: "Serie e record personali", body: "Ao5, Ao12 e i tuoi migliori tempi, un tempo obiettivo da raggiungere, una serie di allenamenti che perdona un giorno saltato a settimana e traguardi dalla prima risoluzione fino al sub-20." }
+    - { title: "Ogni risoluzione, salvata", body: "I tuoi tempi giorno per giorno. Elimina un errore o aggiungi +2 o DNF, e medie e record si aggiornano di conseguenza." }
     - { title: "Cubo del giorno", body: "Uno scramble per tutti, ogni giorno. Cronometralo, poi guarda dove sei nella classifica di Game Center." }
     - { title: "Impara gli algoritmi", body: "Guarda ogni caso una volta, poi ricordalo con sempre meno suggerimenti. I casi sbagliati tornano prima." }
     - { title: "Riconosci il caso", body: "Guarda un ultimo strato, dai un nome al caso. Riconoscere in fretta fa risparmiare più tempo di avere mani veloci." }
@@ -206,7 +207,7 @@ pricing:
     - "Ogni funzione Pro gratis per i primi 7 giorni"
     - "Scansiona o colora 2 cubi al giorno e guardali risolti in 3D"
     - "Ogni mescolata che digiti, risolta in 21 mosse o meno"
-    - "Risolvilo con me e il corso per principianti"
+    - "Risolvilo con me, il corso Principianti e soluzioni passo passo per principianti"
     - "L'intera libreria di algoritmi e gli allenatori a due passaggi"
     - "Timer, Cubo del giorno, serie, traguardi e obiettivi"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Ogni cubo scansionato o colorato, risolto senza limite giornaliero"
     - "Soluzioni ottimali dimostrate"
-    - "Risolvi fase per fase con Principianti, CFOP, Roux o ZZ"
+    - "Risolvi fase per fase con CFOP, Roux o ZZ"
     - "I corsi CFOP, Roux e ZZ e tutti gli allenatori"
     - "Grafici, progressi settimanali e la cronologia del tuo Cubo del giorno"
     - "2x2, 4x4, 5x5, Pyraminx e Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone e iPad con iOS 18 o successivo, e Mac con macOS 15 o successivo. Su Mac o iPad è organizzata per lo schermo grande, con barra laterale, menu e scorciatoie da tastiera. Acquista Pro una volta sull'App Store e funziona su iPhone, iPad e Mac."
     - q: "Mi insegna o risolve soltanto al posto mio?"
       a: "Entrambe le cose. La modalità Risolvi mostra un percorso breve. Risolvilo con me ti guida passo dopo passo sul tuo cubo. I corsi insegnano Principianti, CFOP, Roux e ZZ in 3D, e Controlla il mio cubo ti dice a che punto sei nella tua risoluzione."
+    - q: "Non ho mai risolto un cubo. È per me?"
+      a: "Sì. Quando lo apri per la prima volta, {app} chiede quanto ne sai. Scegli Principianti e ogni schermata resta semplice, con ogni mossa in parole semplici e il metodo per principianti gratuito. Scegli Intermedio o Esperto e in primo piano compaiono metodi, esercizi e statistiche. Puoi cambiare in qualsiasi momento nelle Impostazioni."
 
 cta:
   title: Prendi il tuo cubo.

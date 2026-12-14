@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Risināt
   title: Īsākais ceļš mājup, pierādīts.
-  intro: "Lielākā daļa risinātāju apmierinās ar labu atbildi. {app} uzreiz dod risinājumu ar 21 gājienu vai mazāk. Ar Pro tas turpina, līdz var pierādīt, ka īsāka nav."
+  intro: "Lielākā daļa risinātāju apmierinās ar labu atbildi. {app} uzreiz dod risinājumu ar 21 gājienu vai mazāk. Ar Pro viens pieskāriens liek tam turpināt, līdz tas var pierādīt, ka īsāka nav."
   near_label: Gandrīz optimāls
   near_detail: "Atrasts apmēram 20 milisekundēs"
   optimal_label: Pierādīts kā optimāls
@@ -94,7 +94,8 @@ solve:
     - "Atskaņojiet, pauzējiet, pārslēdziet soļus un ritiniet, no lēnas pārgājiena līdz sešas reizes ātrākam tempam"
     - "Pagriezieni paliek vienmērīgi jebkurā ātrumā: lēnāk nozīmē tikai garākas pauzes starp gājieniem"
     - "Turēšanas norādes: kura krāsa ir pret jums un kura augšā"
-    - "Risiniet pa posmiem ar Beginner, CFOP, Roux vai ZZ metodi, izmantojot Pro"
+    - "Katrs gājiens vienkāršos vārdos, kad sāciet: „Labā puse, pagriezt uz augšu”"
+    - "Risiniet pa posmiem ar Beginner metodi bez maksas vai ar CFOP, Roux vai ZZ metodi ar Pro"
     - "Kopīgojiet risinājumu ar draugu ar vienu pieskārienu"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Taimeris, jūsu progress un treniņi, viss vienuviet."
   streak: "12 dienu sērija"
   items:
-    - { title: "Sacensību taimeris", body: "Turiet, atlaidiet, risiniet. Neobligāta 15 sekunžu apskate ar automātisku +2 un DNF, un darbojas arī atstarpes taustiņš." }
-    - { title: "Sērijas un personiskie rekordi", body: "Ao5, Ao12 un jūsu rekordi, treniņu sērija, kas piedod vienu izlaistu dienu nedēļā, un sasniegumi no pirmā risinājuma līdz zem 20 sekundēm." }
-    - { title: "Nejauša stāvokļa sajaukumi", body: "Godīgi sajaukumi kā sacensībās, jauns pēc katra risinājuma." }
+    - { title: "Sacensību taimeris", body: "Turiet, atlaidiet, risiniet, ar godīgiem nejauša stāvokļa sajaukumiem kā sacensībās. Neobligāta 15 sekunžu apskate ar automātisku +2 un DNF, un darbojas arī atstarpes taustiņš." }
+    - { title: "Sērijas un personiskie rekordi", body: "Ao5, Ao12 un jūsu rekordi, mērķa laiks, pēc kura tiekties, treniņu sērija, kas piedod vienu izlaistu dienu nedēļā, un sasniegumi no pirmā risinājuma līdz zem 20 sekundēm." }
+    - { title: "Katrs risinājums, saglabāts", body: "Jūsu laiki diena pēc dienas. Dzēsiet kļūdu vai pievienojiet +2 vai DNF, un vidējie rādītāji un rekordi seko." }
     - { title: "Dienas kubs", body: "Katru dienu viens sajaukums visiem. Ņemiet laiku un redziet, kur atrodaties Game Center līderu tabulā." }
     - { title: "Algoritmu treneris", body: "Noskatieties katru gadījumu vienreiz, tad atcerieties to ar arvien mazāk mājienu. Gadījumi, kurus palaižat garām, atgriežas ātrāk." }
     - { title: "Atpazīstiet gadījumu", body: "Paskatieties uz pēdējo kārtu, nosauciet gadījumu. Ātra atpazīšana ietaupa vairāk laika nekā ātras rokas." }
@@ -204,7 +205,7 @@ pricing:
     - "Visas Pro funkcijas bez maksas pirmās 7 dienas"
     - "Skenējiet vai krāsojiet 2 kubus dienā un redziet tos 3D atrisinātus"
     - "Jebkuru ievadītu sajaukumu, ko var atrisināt ar 21 gājienu vai mazāk"
-    - "Saliksim kopā un Beginner kurss"
+    - "Atrisināsim kopā, Beginner kurss un soli pa solim Beginner risinājumi"
     - "Visa algoritmu bibliotēka un divu skatienu treneri"
     - "Taimeris, Dienas kubs, sērijas, sasniegumi un mērķi"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Katrs noskenētais vai krāsotais kubs atrisināts bez dienas ierobežojuma"
     - "Pierādīti optimāli risinājumi"
-    - "Risināšana pa posmiem ar Beginner, CFOP, Roux vai ZZ"
+    - "Risināšana pa posmiem ar CFOP, Roux vai ZZ"
     - "CFOP, Roux un ZZ kursi un visi treneri"
     - "Diagrammas, nedēļas progress un Dienas kuba vēsture"
     - "2x2, 4x4, 5x5, Pyraminx un Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone un iPad ar iOS 18 vai jaunāku un Mac ar macOS 15 vai jaunāku. Mac vai iPad ierīcē tā ir izkārtota lielajam ekrānam, ar sānjoslu, izvēlnēm un īsinājumtaustiņiem. Nopērciet Pro vienreiz App Store, un tas darbosies jūsu iPhone, iPad un Mac."
     - q: "Vai tas mani māca, vai tikai atrisina manā vietā?"
       a: "Abus. Risināšanas režīms parāda īsu ceļu. Saliksim kopā soli pa solim pavada jūs cauri jūsu pašu kubam. Kursi māca Beginner, CFOP, Roux un ZZ 3D, un Pārbaudīt manu kubu pasaka, kurā vietā esat savā risinājumā."
+    - q: "Nekad neesmu atrisinājis kubu. Vai tas ir domāts man?"
+      a: "Jā. Pirmoreiz atverot, {app} jautā, cik daudz jūs zināt. Izvēlieties Beginner, un katrs ekrāns paliek vienkāršs, ar katru gājienu vienkāršos vārdos un iesācēju metodi bez maksas. Izvēlieties Pilnveidojas vai Eksperts, un metodes, vingrinājumi un statistika kļūst redzamāki. To varat mainīt jebkurā laikā iestatījumos."
 
 cta:
   title: Paņemiet kubu rokās.

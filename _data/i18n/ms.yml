@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Selesaikan
   title: Jalan terpendek pulang, dibuktikan.
-  intro: "Kebanyakan penyelesai berhenti pada jawapan yang baik. {app} memberi anda satu yang 21 pusingan atau kurang dengan segera. Dengan Pro, ia terus mencari sehingga dapat membuktikan tiada yang lebih pendek."
+  intro: "Kebanyakan penyelesai berhenti pada jawapan yang baik. {app} memberi anda penyelesaian 21 pusingan atau kurang dengan segera. Dengan Pro, satu ketikan sahaja membuatkannya terus mencari sehingga dapat membuktikan tiada yang lebih pendek."
   near_label: Hampir optimum
   near_detail: "Ditemui dalam kira-kira 20 milisaat"
   optimal_label: Terbukti optimum
@@ -96,7 +96,8 @@ solve:
     - "Main, jeda, langkah demi langkah dan seret garis masa, dari panduan perlahan hingga enam kali lebih laju"
     - "Pusingan kekal lancar pada setiap kelajuan: lebih perlahan hanya bermakna jeda lebih panjang antara pusingan"
     - "Panduan pegangan: warna mana menghadap anda dan mana yang di atas"
-    - "Selesaikan peringkat demi peringkat dengan cara Pemula, CFOP, Roux atau ZZ, dengan Pro"
+    - "Setiap langkah dalam perkataan mudah ketika anda baru bermula: “Sebelah kanan, pusingkan ke atas”"
+    - "Selesaikan peringkat demi peringkat dengan cara Pemula secara percuma, atau cara CFOP, Roux atau ZZ dengan Pro"
     - "Kongsi penyelesaian dengan rakan dengan satu ketikan"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Pemasa, kemajuan anda dan latih tubi, semuanya di satu tempat."
   streak: "Streak 12 hari"
   items:
-    - { title: "Pemasa pertandingan", body: "Tekan, lepas, selesaikan. Pemeriksaan 15 saat pilihan dengan +2 dan DNF automatik, dan bar ruang juga berfungsi." }
-    - { title: "Streak dan rekod peribadi", body: "Ao5, Ao12 dan rekod terbaik anda, streak latihan yang memaafkan satu hari terlepas seminggu, dan pencapaian dari penyelesaian pertama hingga bawah 20." }
-    - { title: "Scramble keadaan rawak", body: "Scramble yang adil seperti yang digunakan dalam pertandingan, yang baharu selepas setiap penyelesaian." }
+    - { title: "Pemasa pertandingan", body: "Tekan, lepas, selesaikan, dengan scramble keadaan rawak yang adil seperti yang digunakan dalam pertandingan. Pemeriksaan 15 saat pilihan dengan +2 dan DNF automatik, dan bar ruang juga berfungsi." }
+    - { title: "Streak dan rekod peribadi", body: "Ao5, Ao12 dan rekod terbaik anda, masa sasaran untuk dikejar, streak latihan yang memaafkan satu hari tertinggal seminggu, dan pencapaian dari penyelesaian pertama hingga sub-20." }
+    - { title: "Setiap penyelesaian, disimpan", body: "Masa anda hari demi hari. Padam satu kesilapan, atau tambah +2 atau DNF, dan purata serta rekod anda akan mengikut." }
     - { title: "Kiub Harian", body: "Satu scramble untuk semua orang setiap hari. Catat masanya, kemudian lihat kedudukan anda di papan pendahulu Game Center." }
     - { title: "Jurulatih algoritma", body: "Tonton setiap kes sekali, kemudian ingat semula dengan petunjuk yang semakin berkurang setiap kali. Kes yang anda terlepas akan kembali lebih awal." }
     - { title: "Kenal pasti kes", body: "Lihat lapisan terakhir, namakan kesnya. Pengecaman pantas menjimatkan lebih banyak masa daripada tangan pantas." }
@@ -206,7 +207,7 @@ pricing:
     - "Semua ciri Pro percuma pada 7 hari pertama"
     - "Imbas atau warnakan 2 kiub sehari dan lihat ia diselesaikan dalam 3D"
     - "Mana-mana kocakan yang anda taip, diselesaikan dalam 21 pusingan atau kurang"
-    - "Selesaikan bersama saya dan kursus Pemula"
+    - "Selesaikan bersama saya, kursus Pemula dan penyelesaian Pemula langkah demi langkah"
     - "Pustaka algoritma penuh dan jurulatih dua pandangan"
     - "Pemasa, Kiub Harian, streak, pencapaian dan sasaran"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Setiap kiub yang diimbas atau diwarnakan diselesaikan, tanpa had harian"
     - "Penyelesaian optimum yang terbukti"
-    - "Selesaikan peringkat demi peringkat dengan Pemula, CFOP, Roux atau ZZ"
+    - "Selesaikan peringkat demi peringkat dengan CFOP, Roux atau ZZ"
     - "Kursus CFOP, Roux dan ZZ, serta semua jurulatih"
     - "Carta, kemajuan mingguan dan sejarah Kiub Harian anda"
     - "2x2, 4x4, 5x5, Pyraminx dan Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone dan iPad dengan iOS 18 atau lebih baharu, dan Mac dengan macOS 15 atau lebih baharu. Pada Mac atau iPad ia disusun untuk skrin besar, dengan bar sisi, menu dan pintasan papan kekunci. Beli Pro sekali di App Store dan ia berfungsi pada iPhone, iPad dan Mac anda."
     - q: "Adakah ia mengajar saya, atau hanya menyelesaikannya untuk saya?"
       a: "Kedua-duanya. Mod Selesaikan menunjukkan jalan yang ringkas. Selesaikan bersama saya membimbing anda langkah demi langkah pada kiub anda sendiri. Kursus mengajar Pemula, CFOP, Roux dan ZZ dalam 3D, dan Semak kiub saya memberitahu anda di mana anda berada dalam penyelesaian anda sendiri."
+    - q: "Saya tidak pernah menyelesaikan kiub. Adakah ia untuk saya?"
+      a: "Ya. Apabila kali pertama dibuka, {app} bertanya sejauh mana anda tahu. Pilih Pemula dan setiap skrin dikekalkan ringkas, dengan setiap langkah dalam perkataan mudah dan kaedah pemula percuma. Pilih Bertambah baik atau Pakar dan kaedah, latihan serta statistik akan dipaparkan dahulu. Anda boleh menukarnya pada bila-bila masa dalam Tetapan."
 
 cta:
   title: Capai kiub anda.

@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Løs
   title: Den korteste vej hjem, bevist.
-  intro: "De fleste løsere stopper ved et godt svar. {app} giver dig med det samme en løsning på 21 træk eller færre. Med Pro fortsætter den, til den kan bevise, at der ikke findes noget kortere."
+  intro: "De fleste løsere stopper ved et godt svar. {app} giver dig straks en løsning på 21 træk eller færre. Med Pro klarer et enkelt tryk, at den fortsætter, til den kan bevise, at der ikke findes noget kortere."
   near_label: Næsten optimal
   near_detail: "Fundet på cirka 20 millisekunder"
   optimal_label: Bevist optimal
@@ -94,7 +94,8 @@ solve:
     - "Afspil, sæt på pause, gå trin for trin og skrub gennem tidslinjen, fra en rolig gennemgang til seks gange hurtigere"
     - "Drejene forbliver bløde ved enhver hastighed: langsommere betyder blot længere pauser mellem trækkene"
     - "En holdeguide: hvilken farve der vender mod dig, og hvilken der er øverst"
-    - "Løs trin for trin på Begynder-, CFOP-, Roux- eller ZZ-måden, med Pro"
+    - "Hvert træk med almindelige ord, når du er nybegynder: „Højre side, drej op“"
+    - "Løs trin for trin på Begynder-måden gratis, eller på CFOP-, Roux- eller ZZ-måden med Pro"
     - "Del løsningen med en ven med ét tryk"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Uret, dine fremskridt og øvelserne, alt samlet ét sted."
   streak: "12 dage i træk"
   items:
-    - { title: "Konkurrenceur", body: "Hold nede, slip, løs. Valgfri inspektion på 15 sekunder med automatisk +2 og DNF, og mellemrumstasten virker også." }
-    - { title: "Stribe og personlige rekorder", body: "Ao5, Ao12 og dine bedste, en træningsstribe der tilgiver én misset dag om ugen, og præstationer fra din første løsning til under 20 sekunder." }
-    - { title: "Scrambles med tilfældig stilling", body: "Fair scrambles som dem til konkurrencer, en ny efter hver løsning." }
+    - { title: "Konkurrenceur", body: "Hold nede, slip, løs, med retfærdige scrambles med tilfældig stilling som dem, der bruges i konkurrencer. Valgfri inspektion på 15 sekunder med automatisk +2 og DNF, og mellemrumstasten virker også." }
+    - { title: "Stribe og personlige rekorder", body: "Ao5, Ao12 og dine bedste, en måltid at sigte efter, en træningsstribe der tilgiver én misset dag om ugen, og præstationer fra din første løsning til sub-20." }
+    - { title: "Hver løsning, gemt", body: "Dine tider dag for dag. Slet en fejl, eller tilføj +2 eller DNF, så følger dine gennemsnit og bedste tider med." }
     - { title: "Dagens terning", body: "Én scramble til alle, hver dag. Tag tid, og se, hvor du ligger på Game Center-ranglisten." }
     - { title: "Algoritmetræner", body: "Se hvert tilfælde én gang, og husk det så med færre hints hver gang. Tilfælde, du misser, kommer tilbage hurtigere." }
     - { title: "Genkend tilfældet", body: "Se et sidste lag, og navngiv tilfældet. Hurtig genkendelse sparer mere tid end hurtige hænder." }
@@ -204,7 +205,7 @@ pricing:
     - "Alle Pro-funktioner gratis de første 7 dage"
     - "Scan eller mal 2 terninger om dagen, og se dem løst i 3D"
     - "Enhver scramble du skriver, løst på 21 træk eller færre"
-    - "Løs den med mig og begynderkurset"
+    - "Løs den med mig, Begynder-kurset og trin-for-trin-løsninger i Begynder"
     - "Hele algoritmebiblioteket og 2-look-trænerne"
     - "Ur, Dagens terning, striber, resultater og mål"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Alle terninger du scanner eller maler, løst uden daglig grænse"
     - "Beviseligt optimale løsninger"
-    - "Løs trin for trin med Begynder, CFOP, Roux eller ZZ"
+    - "Løs trin for trin med CFOP, Roux eller ZZ"
     - "CFOP-, Roux- og ZZ-kurser og alle trænere"
     - "Diagrammer, ugentlige fremskridt og din historik fra Dagens terning"
     - "2x2, 4x4, 5x5, Pyraminx og Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone og iPad med iOS 18 eller nyere samt Mac med macOS 15 eller nyere. På en Mac eller iPad er den bygget til den store skærm med sidepanel, menuer og tastaturgenveje. Køb Pro én gang i App Store, så virker det på din iPhone, iPad og Mac."
     - q: "Lærer den mig det, eller løser den det bare for mig?"
       a: "Begge dele. Løs-tilstanden viser en kort vej. Løs den med mig fører dig gennem din egen terning trin for trin. Kurserne underviser i Begynder, CFOP, Roux og ZZ i 3D, og Tjek min terning fortæller dig, hvor du er i din egen løsning."
+    - q: "Jeg har aldrig løst en terning. Er den noget for mig?"
+      a: "Ja. Når du åbner {app} første gang, spørger den, hvor meget du kan. Vælg Begynder, og alle skærme holder det enkelt, med hvert træk i klartekst og begynder-metoden gratis. Vælg Forbedring eller Ekspert, og metoderne, øvelserne og statistikken kommer frem. Du kan ændre det når som helst under Indstillinger."
 
 cta:
   title: Tag din terning frem.

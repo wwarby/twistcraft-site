@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Lösen
   title: Der kürzeste Weg nach Hause, bewiesen.
-  intro: "Die meisten Löser geben sich mit einer guten Antwort zufrieden. {app} liefert dir sofort eine mit höchstens 21 Zügen. Mit Pro sucht es weiter, bis es beweisen kann, dass es nichts Kürzeres gibt."
+  intro: "Die meisten Löser geben sich mit einer guten Antwort zufrieden. {app} liefert dir sofort eine mit höchstens 21 Zügen. Mit Pro reicht ein Tipp, und es sucht weiter, bis es beweisen kann, dass es nichts Kürzeres gibt."
   near_label: Fast optimal
   near_detail: "Gefunden in etwa 20 Millisekunden"
   optimal_label: Beweisbar optimal
@@ -96,7 +96,8 @@ solve:
     - "Abspielen, pausieren, Schritt für Schritt und vor- oder zurückspulen, vom langsamen Durchgehen bis zu sechsfachem Tempo"
     - "Die Drehungen bleiben bei jedem Tempo flüssig: Langsamer heißt nur längere Pausen zwischen den Zügen"
     - "Eine Haltehilfe: welche Farbe zu dir zeigt und welche oben liegt"
-    - "Mit Pro Stufe für Stufe lösen, nach der Anfänger-, CFOP-, Roux- oder ZZ-Methode"
+    - "Jeder Zug in einfachen Worten, wenn du anfängst: „Rechte Seite, nach oben drehen“"
+    - "Stufe für Stufe lösen: kostenlos nach der Anfängermethode oder mit Pro nach der CFOP-, Roux- oder ZZ-Methode"
     - "Die Lösung mit einem Tipp an Freunde schicken"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Timer, Fortschritt und Übungen, alles an einem Ort."
   streak: "12 Tage in Folge"
   items:
-    - { title: "Wettkampf-Timer", body: "Halten, loslassen, lösen. Auf Wunsch mit 15 Sekunden Inspektion samt automatischem +2 und DNF, und die Leertaste funktioniert auch." }
-    - { title: "Serien und Bestleistungen", body: "Ao5, Ao12 und deine Bestzeiten, eine Übungsserie, die einen verpassten Tag pro Woche verzeiht, und Erfolge vom ersten Lösen bis unter 20 Sekunden." }
-    - { title: "Zufallszustand-Scrambles", body: "Faire Scrambles wie im Wettkampf, nach jeder Lösung ein neuer." }
+    - { title: "Wettkampf-Timer", body: "Halten, loslassen, lösen, mit fairen Zufallszustand-Scrambles wie im Wettkampf. Auf Wunsch mit 15 Sekunden Inspektion samt automatischem +2 und DNF, und die Leertaste funktioniert auch." }
+    - { title: "Serien und Bestleistungen", body: "Ao5, Ao12 und deine Bestzeiten, ein Zeitziel zum Anpeilen, eine Übungsserie, die einen verpassten Tag pro Woche verzeiht, und Erfolge vom ersten Lösen bis unter 20 Sekunden." }
+    - { title: "Jede Lösung gespeichert", body: "Deine Zeiten Tag für Tag. Lösche einen Ausrutscher oder vergib +2 oder DNF, und deine Durchschnitte und Bestzeiten ziehen nach." }
     - { title: "Tageswürfel", body: "Jeden Tag ein Scramble für alle. Stopp die Zeit und sieh in der Game-Center-Bestenliste, wo du stehst." }
     - { title: "Algorithmen lernen", body: "Sieh dir jeden Fall einmal an und ruf ihn dann mit jedem Mal weniger Hinweisen ab. Fälle, die du verpasst, kommen früher wieder." }
     - { title: "Erkenne den Fall", body: "Sieh eine letzte Ebene, nenn den Fall. Schnelles Erkennen spart mehr Zeit als schnelle Hände." }
@@ -206,7 +207,7 @@ pricing:
     - "Jede Pro-Funktion in deinen ersten 7 Tagen gratis"
     - "Scanne oder male 2 Würfel am Tag und sieh sie in 3D gelöst"
     - "Jeder Scramble, den du eingibst, in 21 Zügen oder weniger gelöst"
-    - "Löse ihn mit mir und der Anfängerkurs"
+    - "Löse ihn mit mir, den Anfängerkurs und Schritt-für-Schritt-Lösungen für Anfänger"
     - "Die komplette Algorithmen-Bibliothek und die 2-Look-Trainer"
     - "Timer, Tageswürfel, Serien, Erfolge und Ziele"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Jeder Würfel, den du scannst oder ausmalst, gelöst, ohne Tageslimit"
     - "Beweisbar optimale Lösungen"
-    - "Stufe für Stufe lösen mit Anfänger, CFOP, Roux oder ZZ"
+    - "Stufe für Stufe lösen mit CFOP, Roux oder ZZ"
     - "CFOP-, Roux- und ZZ-Kurse und alle Trainer"
     - "Diagramme, wöchentlicher Fortschritt und dein Verlauf im Tageswürfel"
     - "2x2, 4x4, 5x5, Pyraminx und Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone und iPad mit iOS 18 oder neuer sowie Macs mit macOS 15 oder neuer. Auf dem Mac oder iPad ist es für den großen Bildschirm gestaltet, mit Seitenleiste, Menüs und Tastenkürzeln. Kauf Pro einmal im App Store, und es funktioniert auf deinem iPhone, iPad und Mac."
     - q: "Bringt es mir etwas bei oder löst es nur für mich?"
       a: "Beides. Der Lösen-Modus zeigt einen kurzen Weg. Löse ihn mit mir führt dich Schritt für Schritt durch deinen eigenen Würfel. Die Kurse lehren Anfänger, CFOP, Roux und ZZ in 3D, und Würfel prüfen sagt dir, wo du bei deiner eigenen Lösung stehst."
+    - q: "Ich habe noch nie einen Würfel gelöst. Ist das etwas für mich?"
+      a: "Ja. Wenn du {app} zum ersten Mal öffnest, fragt es, wie gut du dich auskennst. Wähle Anfänger, und jeder Bildschirm bleibt einfach, mit jedem Zug in einfachen Worten und der Anfängermethode kostenlos. Wähle Fortgeschritten oder Experte, und Methoden, Übungen und Statistiken rücken nach vorn. Du kannst das jederzeit in den Einstellungen ändern."
 
 cta:
   title: Schnapp dir deinen Würfel.

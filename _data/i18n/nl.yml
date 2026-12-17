@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Oplossen
   title: De kortste weg naar huis, bewezen.
-  intro: "De meeste oplossers stoppen bij een goed antwoord. {app} geeft je meteen een oplossing van 21 zetten of minder. Met Pro zoekt hij door tot hij kan bewijzen dat er niets korters bestaat."
+  intro: "De meeste oplossers stoppen bij een goed antwoord. {app} geeft je meteen een oplossing van 21 zetten of minder. Met Pro houdt één tik het zoeken gaande tot het kan bewijzen dat er niets korters bestaat."
   near_label: Bijna optimaal
   near_detail: "Gevonden in ongeveer 20 milliseconden"
   optimal_label: Bewezen optimaal
@@ -94,7 +94,8 @@ solve:
     - "Afspelen, pauzeren, stap voor stap en door de tijdlijn slepen, van een rustige wandeling tot zes keer sneller"
     - "Draaien blijft soepel op elke snelheid: langzamer betekent alleen langere pauzes tussen de zetten"
     - "Een houdgids: welke kleur naar je toe wijst en welke boven zit"
-    - "Los hem fase voor fase op met Beginner, CFOP, Roux of ZZ, met Pro"
+    - "Elke zet in gewone woorden als je begint: “Rechterkant, omhoog draaien”"
+    - "Los hem stap voor stap op met de Beginner-methode, gratis, of met de CFOP-, Roux- of ZZ-methode met Pro"
     - "Deel de oplossing met een vriend met één tik"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "De timer, je voortgang en de oefeningen, allemaal op één plek."
   streak: "Reeks van 12 dagen"
   items:
-    - { title: "Wedstrijdtimer", body: "Houd vast, laat los, los op. Optionele inspectie van 15 seconden met automatisch +2 en DNF, en de spatiebalk werkt ook." }
-    - { title: "Reeksen en persoonlijke records", body: "Ao5, Ao12 en je besten, een oefenreeks die één gemiste dag per week vergeeft, en prestaties van je eerste oplossing tot sub-20." }
-    - { title: "Scrambles met willekeurige stand", body: "Eerlijke scrambles zoals op wedstrijden, na elke oplossing een nieuwe." }
+    - { title: "Wedstrijdtimer", body: "Houd vast, laat los, los op, met eerlijke scrambles met willekeurige stand zoals op wedstrijden. Optionele inspectie van 15 seconden met automatisch +2 en DNF, en de spatiebalk werkt ook." }
+    - { title: "Reeksen en persoonlijke records", body: "Ao5, Ao12 en je besten, een doeltijd om naar te streven, een oefenreeks die één gemiste dag per week vergeeft, en prestaties van je eerste oplossing tot sub-20." }
+    - { title: "Elke oplossing bewaard", body: "Je tijden dag voor dag. Verwijder een misser of voeg +2 of DNF toe, en je gemiddelden en besten volgen." }
     - { title: "Dagelijkse kubus", body: "Elke dag één scramble voor iedereen. Neem de tijd op en zie waar je staat op het Game Center-klassement." }
     - { title: "Algoritmetrainer", body: "Bekijk elk geval één keer en haal het daarna op met steeds minder hints. Gevallen die je mist, komen sneller terug." }
     - { title: "Herken de case", body: "Zie een laatste laag, noem de case. Snel herkennen bespaart meer tijd dan snelle handen." }
@@ -204,7 +205,7 @@ pricing:
     - "Alle Pro-functies 7 dagen gratis"
     - "Scan of kleur 2 kubussen per dag en zie ze in 3D opgelost"
     - "Elke scramble die je intypt, opgelost in 21 zetten of minder"
-    - "Los hem samen met mij op en de cursus Beginner"
+    - "Los hem samen met mij op, de cursus Beginner en stap-voor-stap-oplossingen voor Beginner"
     - "De volledige algoritmebibliotheek en de 2-look-trainers"
     - "Timer, Dagelijkse kubus, reeksen, prestaties en doelen"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Elke gescande of ingekleurde kubus opgelost, zonder dagelijkse limiet"
     - "Bewezen optimale oplossingen"
-    - "Stap voor stap oplossen met Beginner, CFOP, Roux of ZZ"
+    - "Stap voor stap oplossen met CFOP, Roux of ZZ"
     - "CFOP-, Roux- en ZZ-cursussen en alle trainers"
     - "Grafieken, wekelijkse voortgang en je geschiedenis van de Dagelijkse kubus"
     - "2x2, 4x4, 5x5, Pyraminx en Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone en iPad met iOS 18 of nieuwer, en Macs met macOS 15 of nieuwer. Op een Mac of iPad is hij ingedeeld voor het grote scherm, met een navigatiekolom, menu's en sneltoetsen. Koop Pro één keer in de App Store en het werkt op je iPhone, iPad en Mac."
     - q: "Leert het me iets, of lost het alleen voor me op?"
       a: "Allebei. De oplosmodus toont een kort pad. Los hem samen met mij loopt met je door je eigen kubus, stap voor stap. De cursussen leren je Beginner, CFOP, Roux en ZZ in 3D, en Controleer mijn kubus vertelt je waar je staat in je eigen oplossing."
+    - q: "Ik heb nog nooit een kubus opgelost. Is dit iets voor mij?"
+      a: "Ja. Als je {app} voor het eerst opent, vraagt het hoeveel je al weet. Kies Beginner en elk scherm blijft eenvoudig, met elke zet in gewone woorden en de beginnersmethode gratis. Kies Verbeteren of Expert en de methodes, oefeningen en statistieken komen naar voren. Je kunt dit altijd wijzigen in Instellingen."
 
 cta:
   title: Pak je kubus erbij.

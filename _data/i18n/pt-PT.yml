@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Resolver
   title: O caminho mais curto para casa, comprovado.
-  intro: "A maioria dos resolvedores fica por uma boa resposta. O {app} dá-lhe logo uma solução de 21 movimentos ou menos. Com o Pro, continua até provar que não existe nenhuma mais curta."
+  intro: "A maioria dos resolvedores fica por uma boa resposta. O {app} dá-lhe logo uma solução de 21 movimentos ou menos. Com o Pro, um só toque mantém-no a procurar até provar que não existe nenhuma mais curta."
   near_label: Quase ideal
   near_detail: "Encontrada em cerca de 20 milissegundos"
   optimal_label: Comprovadamente ideal
@@ -94,7 +94,8 @@ solve:
     - "Reproduza, pause, avance passo a passo e percorra a linha do tempo, de um ritmo lento até seis vezes mais rápido"
     - "As rotações mantêm-se suaves a qualquer velocidade: mais devagar significa apenas pausas mais longas entre movimentos"
     - "Um guia para pegar no cubo: que cor fica virada para si e qual fica em cima"
-    - "Resolva etapa a etapa pelo método Principiante, CFOP, Roux ou ZZ, com o Pro"
+    - "Cada movimento em palavras simples quando está a começar: «Lado direito, rodar para cima»"
+    - "Resolva etapa a etapa pelo método Principiante, grátis, ou pelo CFOP, Roux ou ZZ, com o Pro"
     - "Partilhe a solução com um amigo com um toque"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "O cronómetro, o seu progresso e os treinos, tudo num só sítio."
   streak: "Sequência de 12 dias"
   items:
-    - { title: "Cronómetro de competição", body: "Mantenha premido, largue, resolva. Inspeção opcional de 15 segundos com +2 e DNF automáticos, e a barra de espaço também funciona." }
-    - { title: "Sequências e recordes pessoais", body: "Ao5, Ao12 e os seus melhores tempos, uma sequência de prática que perdoa um dia falhado por semana e conquistas da primeira resolução ao sub-20." }
-    - { title: "Baralhações de estado aleatório", body: "Baralhações justas, como as usadas em competições, uma nova depois de cada resolução." }
+    - { title: "Cronómetro de competição", body: "Mantenha premido, largue, resolva, com baralhações justas de estado aleatório como as das competições. Inspeção opcional de 15 segundos com +2 e DNF automáticos, e a barra de espaço também funciona." }
+    - { title: "Sequências e recordes pessoais", body: "Ao5, Ao12 e os seus melhores tempos, um tempo-alvo a atingir, uma sequência de prática que perdoa um dia falhado por semana e conquistas da primeira resolução até ao sub-20." }
+    - { title: "Cada resolução, guardada", body: "Os seus tempos dia a dia. Apague um erro ou acrescente +2 ou DNF, e as médias e os melhores tempos acompanham." }
     - { title: "Cubo diário", body: "Uma baralhação para todos, todos os dias. Cronometre-a e veja onde está na classificação do Game Center." }
     - { title: "Treinador de algoritmos", body: "Veja cada caso uma vez e depois recorde-o com cada vez menos ajudas. Os casos que falha voltam mais cedo." }
     - { title: "Identifique o caso", body: "Veja uma última camada e diga o caso. Reconhecer depressa poupa mais tempo do que mãos rápidas." }
@@ -204,7 +205,7 @@ pricing:
     - "Todas as funcionalidades Pro grátis nos primeiros 7 dias"
     - "Digitalize ou pinte 2 cubos por dia e veja-os resolvidos em 3D"
     - "Qualquer baralhamento que escreva, resolvido em 21 movimentos ou menos"
-    - "Resolva comigo e o curso para principiantes"
+    - "Resolva comigo, o curso para principiantes e soluções passo a passo de Principiante"
     - "A biblioteca completa de algoritmos e os treinadores 2-look"
     - "Cronómetro, Cubo diário, sequências, conquistas e objetivos"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Todos os cubos que digitalizar ou pintar resolvidos, sem limite diário"
     - "Soluções comprovadamente ótimas"
-    - "Resolva etapa a etapa com Principiante, CFOP, Roux ou ZZ"
+    - "Resolva etapa a etapa com CFOP, Roux ou ZZ"
     - "Cursos de CFOP, Roux e ZZ, e todos os treinadores"
     - "Gráficos, progresso semanal e o histórico do seu Cubo diário"
     - "2x2, 4x4, 5x5, Pyraminx e Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone e iPad com iOS 18 ou posterior, e Macs com macOS 15 ou posterior. No Mac ou no iPad está organizado para o ecrã grande, com barra lateral, menus e atalhos de teclado. Compre o Pro uma vez na App Store e funciona no seu iPhone, iPad e Mac."
     - q: "Ensina-me, ou só resolve por mim?"
       a: "As duas coisas. O modo Resolver mostra um caminho curto. Resolva comigo guia-o pelo seu próprio cubo, passo a passo. Os cursos ensinam Principiante, CFOP, Roux e ZZ em 3D, e Verificar o meu cubo diz-lhe em que ponto está na sua própria resolução."
+    - q: "Nunca resolvi um cubo. É para mim?"
+      a: "Sim. Quando o abre pela primeira vez, o {app} pergunta quanto sabe. Escolha Principiante e cada ecrã mantém-se simples, com cada movimento em palavras claras e o método para principiantes gratuito. Escolha Em evolução ou Especialista e os métodos, exercícios e estatísticas ganham destaque. Pode alterar isto em Definições a qualquer momento."
 
 cta:
   title: Pegue no seu cubo.

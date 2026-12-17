@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Selesaikan
   title: Jalan pulang tersingkat, terbukti.
-  intro: "Kebanyakan penyelesai berhenti di jawaban yang bagus. {app} langsung memberi Anda satu solusi 21 putaran atau kurang. Dengan Pro, aplikasi terus mencari sampai bisa membuktikan tidak ada yang lebih singkat."
+  intro: "Kebanyakan penyelesai berhenti di jawaban yang bagus. {app} langsung memberi Anda satu solusi 21 putaran atau kurang. Dengan Pro, satu ketukan membuatnya terus mencari sampai bisa membuktikan tidak ada yang lebih singkat."
   near_label: Hampir optimal
   near_detail: "Ditemukan dalam sekitar 20 milidetik"
   optimal_label: Terbukti optimal
@@ -96,7 +96,8 @@ solve:
     - "Putar, jeda, maju selangkah demi selangkah, dan geser lini masa, dari penelusuran lambat sampai enam kali lebih cepat"
     - "Putaran tetap mulus di setiap kecepatan: lebih lambat hanya berarti jeda antar putaran lebih panjang"
     - "Panduan memegang: warna mana yang menghadap Anda dan mana yang di atas"
-    - "Selesaikan tahap demi tahap dengan cara Pemula, CFOP, Roux, atau ZZ, dengan Pro"
+    - "Setiap putaran dengan kata-kata sederhana saat Anda baru mulai: “Sisi kanan, putar ke atas”"
+    - "Selesaikan tahap demi tahap dengan cara Pemula secara gratis, atau cara CFOP, Roux, atau ZZ dengan Pro"
     - "Bagikan solusinya ke teman dengan satu ketukan"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Timer, progres Anda, dan drill, semuanya di satu tempat."
   streak: "Streak 12 hari"
   items:
-    - { title: "Timer kompetisi", body: "Tahan, lepas, selesaikan. Inspeksi 15 detik opsional dengan +2 dan DNF otomatis, dan bilah spasi juga berfungsi." }
-    - { title: "Streak dan rekor pribadi", body: "Ao5, Ao12, dan rekor terbaik Anda, streak latihan yang memaafkan satu hari terlewat dalam seminggu, serta pencapaian dari penyelesaian pertama sampai di bawah 20." }
-    - { title: "Acakan status acak", body: "Acakan yang adil seperti yang dipakai dalam kompetisi, yang baru setelah setiap penyelesaian." }
+    - { title: "Timer kompetisi", body: "Tahan, lepas, selesaikan, dengan acakan status acak yang adil seperti yang dipakai di kompetisi. Inspeksi 15 detik opsional dengan +2 dan DNF otomatis, dan bilah spasi juga berfungsi." }
+    - { title: "Streak dan rekor pribadi", body: "Ao5, Ao12, dan rekor terbaik Anda, target waktu untuk dikejar, streak latihan yang memaafkan satu hari terlewat dalam seminggu, serta pencapaian dari penyelesaian pertama sampai sub-20." }
+    - { title: "Setiap penyelesaian, tersimpan", body: "Waktu Anda hari demi hari. Hapus satu kesalahan, atau tambahkan +2 atau DNF, dan rata-rata serta rekor Anda ikut berubah." }
     - { title: "Kubus Harian", body: "Satu acakan untuk semua orang setiap hari. Catat waktunya, lalu lihat posisi Anda di papan peringkat Game Center." }
     - { title: "Pelatih algoritma", body: "Tonton setiap kasus sekali, lalu ingat kembali dengan petunjuk yang makin sedikit setiap kali. Kasus yang terlewat akan kembali lebih cepat." }
     - { title: "Tebak kasusnya", body: "Lihat lapisan terakhir, sebutkan kasusnya. Pengenalan cepat menghemat lebih banyak waktu daripada tangan cepat." }
@@ -206,7 +207,7 @@ pricing:
     - "Setiap fitur Pro gratis selama 7 hari pertama"
     - "Pindai atau warnai 2 kubus per hari dan lihat terselesaikan dalam 3D"
     - "Setiap pengacakan yang Anda ketik, terselesaikan dalam 21 putaran atau kurang"
-    - "Selesaikan bersama saya dan kursus Pemula"
+    - "Selesaikan bersama saya, kursus Pemula, dan solusi Pemula langkah demi langkah"
     - "Pustaka algoritma lengkap dan pelatih dua tahap"
     - "Timer, Kubus Harian, streak, pencapaian, dan target"
   pro_name: Pro
@@ -240,6 +241,8 @@ faq:
       a: "iPhone dan iPad dengan iOS 18 atau lebih baru, serta Mac dengan macOS 15 atau lebih baru. Di Mac atau iPad, tata letaknya dibuat untuk layar besar, dengan bar samping, menu, dan pintasan papan ketik. Beli Pro sekali di App Store dan ia berfungsi di iPhone, iPad, dan Mac Anda."
     - q: "Apakah aplikasi ini mengajari saya, atau hanya menyelesaikannya untuk saya?"
       a: "Keduanya. Mode Selesaikan menunjukkan jalur singkat. Selesaikan bersama saya memandu Anda langkah demi langkah di kubus Anda sendiri. Kursus mengajarkan Pemula, CFOP, Roux, dan ZZ dalam 3D, dan Periksa kubus saya memberi tahu Anda sudah sampai di mana dalam penyelesaian Anda sendiri."
+    - q: "Saya belum pernah menyelesaikan kubus. Apakah ini untuk saya?"
+      a: "Ya. Saat pertama kali dibuka, {app} menanyakan seberapa banyak yang Anda ketahui. Pilih Pemula dan setiap layar dibuat sederhana, dengan tiap putaran dalam kata-kata biasa dan metode pemula gratis. Pilih Berkembang atau Ahli dan metode, latihan, serta statistik akan lebih menonjol. Anda bisa mengubahnya kapan saja di Pengaturan."
 
 cta:
   title: Ambil kubus Anda.

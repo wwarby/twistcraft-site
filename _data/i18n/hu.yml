@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Kirakás
   title: A legrövidebb út hazafelé, bizonyítva.
-  intro: "A legtöbb kirakóprogram megáll egy jó válasznál. A(z) {app} azonnal ad egy legfeljebb 21 lépésest. A Pro-val addig keres tovább, amíg be nem bizonyítja, hogy nincs rövidebb."
+  intro: "A legtöbb kirakóprogram megáll egy jó válasznál. A(z) {app} azonnal ad egy legfeljebb 21 lépésből álló megoldást. A Pro-val egy koppintás hatására addig keres tovább, amíg be nem bizonyítja, hogy nincs rövidebb."
   near_label: Közel optimális
   near_detail: "Nagyjából 20 ezredmásodperc alatt meglett"
   optimal_label: Bizonyítottan optimális
@@ -96,7 +96,8 @@ solve:
     - "Lejátszás, szünet, lépésenkénti haladás és tekerés, a lassú végigvezetéstől a hatszoros sebességig"
     - "A forgatások minden sebességnél símák maradnak: a lassabb csak hosszabb szüneteket jelent a lépések között"
     - "Fogási segítség: melyik szín néz feléd, és melyik van felül"
-    - "Rakd ki lépcsőnként a Kezdő, CFOP, Roux vagy ZZ módszerrel, a Pro-val"
+    - "Minden lépés egyszerű szavakkal, ha most kezded: „Jobb oldal, fordítsd felfelé”"
+    - "Rakd ki lépcsőnként ingyen a Kezdő módszerrel, vagy a CFOP, Roux vagy ZZ módszerrel a Pro-val"
     - "Oszd meg a megoldást egy barátoddal egyetlen koppintással"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Az időmérő, a haladásod és a gyakorlatok egy helyen."
   streak: "12 napos sorozat"
   items:
-    - { title: "Versenyidőmérő", body: "Tartsd, engedd el, rakd ki. Opcionális 15 másodperces inspekció automatikus +2-vel és DNF-fel, és a szóköz is működik." }
-    - { title: "Sorozatok és egyéni csúcsok", body: "Ao5, Ao12 és a csúcsaid, egy gyakorlási sorozat, amely heti egy kihagyott napot megbocsát, és eredmények az első kirakástól a 20 másodperc alattiig." }
-    - { title: "Véletlen állapotú keverések", body: "Tisztességes keverések, olyanok, mint a versenyeken, minden kirakás után egy új." }
+    - { title: "Versenyidőmérő", body: "Tartsd, engedd el, rakd ki, a versenyeken használthoz hasonló, tisztességes véletlen állapotú keverésekkel. Opcionális 15 másodperces inspekció automatikus +2-vel és DNF-fel, és a szóköz is működik." }
+    - { title: "Sorozatok és egyéni csúcsok", body: "Ao5, Ao12 és a csúcsaid, egy elérendő célidő, egy gyakorlási sorozat, amely heti egy kihagyott napot megbocsát, és eredmények az első kirakástól a 20 másodperc alattiig." }
+    - { title: "Minden kirakás, megőrizve", body: "Az idejeid napról napra. Törölj egy hibát, vagy adj hozzá +2-t vagy DNF-et, és az átlagaid és csúcsaid követik." }
     - { title: "Napi kocka", body: "Minden nap egy keverés mindenkinek. Mérd le az idődet, aztán nézd meg, hol állsz a Game Center ranglistáján." }
     - { title: "Algoritmusedző", body: "Nézd meg az egyes eseteket egyszer, aztán idézd fel egyre kevesebb segítséggel. Az elrontott esetek hamarabb visszatérnek." }
     - { title: "Ismerd fel az esetet", body: "Nézz egy utolsó réteget, és nevezd meg az esetet. A gyors felismerés több időt spórol, mint a gyors kéz." }
@@ -206,7 +207,7 @@ pricing:
     - "A Pro minden funkciója ingyen az első 7 napban"
     - "Naponta 2 kockát szkennelj vagy színezz, és lásd őket 3D-ben kirakva"
     - "Bármilyen keverést, amit beírsz, 21 lépésen belül megold"
-    - "Rakjuk ki együtt és a Kezdő tanfolyam"
+    - "Rakjuk ki együtt, a Kezdő tanfolyam és a lépésenkénti Kezdő megoldások"
     - "A teljes algoritmuskönyvtár és a két nézetes edzők"
     - "Időmérő, Napi kocka, sorozatok, eredmények és célok"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Minden szkennelt vagy színezett kocka megoldva, napi korlát nélkül"
     - "Bizonyítottan optimális megoldások"
-    - "Lépésenkénti kirakás Kezdő, CFOP, Roux vagy ZZ módszerrel"
+    - "Lépésenkénti kirakás CFOP, Roux vagy ZZ módszerrel"
     - "CFOP, Roux és ZZ tanfolyamok és minden edző"
     - "Grafikonok, heti haladás és a Napi kocka előzményei"
     - "2x2, 4x4, 5x5, Pyraminx és Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iOS 18 vagy újabb rendszerű iPhone-on és iPaden, valamint macOS 15 vagy újabb rendszerű Macen. Macen és iPaden a nagy képernyőhöz igazodik, oldalsávval, menükkel és billentyűparancsokkal. Vedd meg a Pro-t egyszer az App Store-ban, és működik az iPhone-odon, iPaden és Macen is."
     - q: "Tanít is, vagy csak kirakja helyettem?"
       a: "Mindkettőt. A kirakás mód egy rövid utat mutat. A Rakjuk ki együtt lépésről lépésre végigvezet a saját kockádon. A tanfolyamok 3D-ben tanítják a Kezdő, CFOP, Roux és ZZ módszert, a Kockám ellenőrzése pedig megmondja, hol tartasz a saját kirakásodban."
+    - q: "Még soha nem raktam ki kockát. Nekem való?"
+      a: "Igen. Amikor először megnyitod, a(z) {app} megkérdezi, mennyit tudsz. Válaszd a Kezdőt, és minden képernyő egyszerű marad, minden lépés egyszerű szavakkal, a kezdő módszer pedig ingyenes. Válaszd a Haladót vagy a Szakértőt, és előtérbe kerülnek a módszerek, gyakorlatok és statisztikák. Bármikor megváltoztathatod a Beállításokban."
 
 cta:
   title: Fogd a kezedbe a kockád.

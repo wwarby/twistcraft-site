@@ -14,7 +14,7 @@ layout: base
           <p class="hero__tagline">{{ t.hero.tagline }}</p>
           <p class="hero__lede">{{ t.hero.lede }}</p>
           <div class="hero__actions" id="get">
-            {% include store-button.html %}
+            {% include store-button.html placement="hero" %}
           </div>
           <p class="hero__note">{{ t.hero.free_note }} · {{ t.store.platform }}</p>
         </div>
@@ -316,6 +316,6 @@ layout: base
         <img src="/assets/img/mark-256.png" width="128" height="128" alt="" loading="lazy" class="closing__mark">
         <h2 class="section__title">{{ t.cta.title }}</h2>
         <p class="section__intro">{{ t.cta.body }}</p>
-        {% include store-button.html %}
+        {% include store-button.html placement="footer" %}
       </div>
     </section>

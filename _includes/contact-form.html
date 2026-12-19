@@ -4,7 +4,7 @@
   Expects t (the page's language) from i18n.html.
 {%- endcomment -%}
 {%- assign f = t.support.form -%}
-<form class="contact" id="contact-form" novalidate>
+<form class="contact" id="contact-form" data-analytics-form="contact" novalidate>
   <fieldset class="contact__kinds">
     <legend>{{ f.kind }}</legend>
     <label class="kind"><input type="radio" name="kind" value="question" checked><span>{{ f.kind_question }}</span></label>

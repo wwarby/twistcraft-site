@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Wenn du auf einem Apple-Gerät in Game Center angemeldet bist, werden deine Zeiten im Tageswürfel unter deinem Game-Center-Namen an die Bestenliste gesendet. Das übernimmt Apple.</p>
     <h2>Anonyme Nutzungszahlen</h2>
-    <p>{app} nutzt TelemetryDeck, um anonym zu zählen, wie Funktionen genutzt werden (zum Beispiel, wie viele Lösungen gestartet wurden). Es werden keine persönlichen Daten gesendet, keine Gerätekennungen, mit denen man dich identifizieren könnte, und nichts zu deinen Würfelfotos.</p>
+    <p>{app} und diese Website zählen anonym, wie Funktionen und Seiten genutzt werden (zum Beispiel, wie viele Lösungen gestartet oder welche Seite besucht wurde), damit sie verbessert werden können. Es werden keine persönlichen Daten gespeichert: kein Name, keine E-Mail-Adresse, kein Konto, keine Werbe- oder Gerätekennung, keine IP-Adresse und kein genauer Standort, auch nichts über deine Würfelfotos oder das, was du eingibst. Du kannst das in der App unter Einstellungen bei „Anonyme Nutzungsstatistik teilen“ ausschalten, und für diese Website hier: <a href="#" data-analytics-opt-out>meine Besuche nicht mehr zählen</a> oder <a href="#" data-analytics-opt-in>meine Besuche wieder zählen</a>.</p>
     <h2>Support-Nachrichten</h2>
     <p>Wenn du uns über das Support-Formular auf dieser Website oder in der App schreibst, werden deine Nachricht, angehängte Dateien und die E-Mail-Adresse, die du angibst (falls du eine angibst), per E-Mail an den Entwickler gesendet, damit wir antworten können. Nachrichten aus der App enthalten außerdem App-Version, Gerätemodell, Systemversion und Sprache, um bei Problemen zu helfen. Sonst wird nichts gesendet.</p>
     <h2>Absturzberichte</h2>

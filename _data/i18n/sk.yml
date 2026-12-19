@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Ak ste v zariadení Apple prihlásení do Game Center, vaše časy z Kocky dňa sa odosielajú do jeho rebríčka pod vaším menom v Game Center. Zabezpečuje to Apple.</p>
     <h2>Anonymné počty používania</h2>
-    <p>{app} používa TelemetryDeck, aby anonymne počítala, ako sa funkcie používajú (napríklad koľko skladaní sa začalo). Neodosiela žiadne osobné údaje, žiadne identifikátory zariadenia, ktoré by vás mohli identifikovať, a nič o fotkách vašej kocky.</p>
+    <p>{app} a táto webová stránka anonymne počítajú, ako sa používajú funkcie a stránky (napríklad koľko riešení bolo začatých alebo ktorá stránka bola navštívená), aby ich bolo možné vylepšovať. Neukladajú sa žiadne osobné údaje: žiadne meno, e-mailová adresa, účet, reklamný ani identifikátor zariadenia, IP adresa ani presná poloha a nič o fotografiách kocky alebo o tom, čo píšete. Môžete to vypnúť v aplikácii v Nastaveniach, „Zdieľať anonymné štatistiky používania“, a pre túto webovú stránku tu: <a href="#" data-analytics-opt-out>prestať počítať moje návštevy</a> alebo <a href="#" data-analytics-opt-in>znova počítať moje návštevy</a>.</p>
     <h2>Správy podpore</h2>
     <p>Ak nám napíšete cez formulár podpory na tomto webe alebo v aplikácii, vaša správa, prípadné priložené súbory a e-mailová adresa, ktorú uvediete (ak nejakú), sa odošlú vývojárovi e-mailom, aby sme vám mohli odpovedať. Správy z aplikácie obsahujú aj verziu aplikácie, model zariadenia, verziu systému a jazyk, aby sa problémy riešili ľahšie. Nič ďalšie sa neodosiela.</p>
     <h2>Správy o pádoch</h2>

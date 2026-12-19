@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Nếu bạn đã đăng nhập Game Center trên thiết bị Apple, thời gian Khối mỗi ngày của bạn được gửi lên bảng xếp hạng dưới tên Game Center của bạn. Phần này do Apple xử lý.</p>
     <h2>Số liệu sử dụng ẩn danh</h2>
-    <p>{app} dùng TelemetryDeck để đếm ẩn danh cách các tính năng được sử dụng (ví dụ, đã bắt đầu bao nhiêu lần giải). Ứng dụng không gửi thông tin cá nhân, không gửi mã định danh thiết bị có thể nhận ra bạn, và không gửi gì về ảnh khối của bạn.</p>
+    <p>{app} và trang web này đếm ẩn danh cách các tính năng và trang được sử dụng (ví dụ: đã bắt đầu bao nhiêu lượt giải hoặc trang nào đã được xem) để có thể cải thiện. Không lưu bất kỳ thông tin cá nhân nào: không tên, địa chỉ email, tài khoản, mã định danh quảng cáo hoặc thiết bị, địa chỉ IP hay vị trí chính xác, và không lưu gì về ảnh khối lập phương hay những gì bạn gõ. Bạn có thể tắt tùy chọn này trong ứng dụng, ở Cài đặt, „Chia sẻ thống kê sử dụng ẩn danh“, và với trang web này tại đây: <a href="#" data-analytics-opt-out>ngừng đếm lượt truy cập của tôi</a> hoặc <a href="#" data-analytics-opt-in>đếm lại lượt truy cập của tôi</a>.</p>
     <h2>Tin nhắn hỗ trợ</h2>
     <p>Nếu bạn viết cho chúng tôi qua biểu mẫu hỗ trợ trên trang này hoặc trong ứng dụng, tin nhắn, mọi tệp bạn đính kèm và địa chỉ email bạn cung cấp (nếu có) sẽ được gửi email cho nhà phát triển để chúng tôi trả lời. Tin nhắn từ ứng dụng còn kèm phiên bản ứng dụng, kiểu thiết bị, phiên bản hệ thống và ngôn ngữ, để giúp xử lý sự cố. Không có gì khác được gửi.</p>
     <h2>Báo cáo sự cố</h2>

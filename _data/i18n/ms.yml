@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Jika anda log masuk ke Game Center pada peranti Apple, masa Kiub Harian anda dihantar ke papan pendahulunya dengan nama Game Center anda. Perkara itu diuruskan oleh Apple.</p>
     <h2>Bilangan penggunaan tanpa nama</h2>
-    <p>{app} menggunakan TelemetryDeck untuk mengira, tanpa nama, bagaimana ciri digunakan (contohnya, berapa banyak penyelesaian dimulakan). Ia tidak menghantar maklumat peribadi, tiada pengecam peranti yang boleh mengenal pasti anda, dan tiada apa-apa tentang foto kiub anda.</p>
+    <p>{app} dan laman web ini mengira secara tanpa nama cara ciri dan halaman digunakan (contohnya, berapa banyak penyelesaian yang dimulakan atau halaman mana yang dilawati), supaya ia boleh diperbaiki. Tiada maklumat peribadi disimpan: tiada nama, alamat e-mel, akaun, pengecam pengiklanan atau peranti, alamat IP atau lokasi tepat, dan tiada apa-apa tentang foto kiub anda atau apa yang anda taip. Anda boleh mematikannya dalam apl di bawah Tetapan, “Kongsi statistik penggunaan tanpa nama”, dan untuk laman web ini di sini: <a href="#" data-analytics-opt-out>berhenti mengira lawatan saya</a> atau <a href="#" data-analytics-opt-in>kira semula lawatan saya</a>.</p>
     <h2>Mesej sokongan</h2>
     <p>Jika anda menulis kepada kami melalui borang sokongan di laman ini atau dalam aplikasi, mesej anda, sebarang fail yang anda lampirkan dan alamat e-mel yang anda berikan (jika ada) dihantar melalui e-mel kepada pembangun supaya kami boleh membalas. Mesej daripada aplikasi turut menyertakan versi aplikasi, model peranti, versi sistem dan bahasa, untuk membantu menyelesaikan masalah. Tiada apa-apa lagi yang dihantar.</p>
     <h2>Laporan ranap</h2>

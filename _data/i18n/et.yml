@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Kui oled Apple'i seadmes Game Centerisse sisse logitud, saadetakse sinu Päeva kuubiku ajad selle edetabelisse sinu Game Centeri nime all. Seda haldab Apple.</p>
     <h2>Anonüümsed kasutusarvud</h2>
-    <p>{app} kasutab TelemetryDecki, et anonüümselt lugeda, kuidas funktsioone kasutatakse (näiteks mitu lahendust alustati). See ei saada isikuandmeid, ei seadme tunnuseid, mis sind tuvastada võiksid, ega midagi sinu kuubiku fotode kohta.</p>
+    <p>{app} ja see veebileht loevad anonüümselt, kuidas funktsioone ja lehti kasutatakse (näiteks mitu lahendust on alustatud või millist lehte on külastatud), et neid saaks parandada. Isikuandmeid ei salvestata: ei nime, e-posti aadressi, kontot, reklaami- ega seadme tunnust, IP-aadressi ega täpset asukohta ning midagi kuubiku fotode ega sisestatava teksti kohta. Selle saab rakenduses välja lülitada jaotises Seaded, „Jaga anonüümset kasutusstatistikat“, ja selle veebilehe jaoks siin: <a href="#" data-analytics-opt-out>lõpeta minu külastuste lugemine</a> või <a href="#" data-analytics-opt-in>loe minu külastusi uuesti</a>.</p>
     <h2>Tugisõnumid</h2>
     <p>Kui kirjutad meile selle saidi või rakenduse tugivormi kaudu, saadetakse sinu sõnum, lisatud failid ja antud e-posti aadress (kui annad) arendajale e-kirjaga, et saaksime vastata. Rakendusest saadetud sõnumid sisaldavad ka rakenduse versiooni, seadme mudelit, süsteemi versiooni ja keelt, et probleemide lahendamisele kaasa aidata. Midagi muud ei saadeta.</p>
     <h2>Kokkujooksmise aruanded</h2>

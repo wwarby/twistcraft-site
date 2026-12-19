@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Ha be vagy jelentkezve a Game Centerbe egy Apple-eszközön, a Napi kocka időidet a Game Center-neveddel elküldjük a ranglistára. Ezt az Apple kezeli.</p>
     <h2>Névtelen használati számlálók</h2>
-    <p>A(z) {app} a TelemetryDeck szolgáltatást használja, hogy névtelenül megszámolja, hogyan használják a funkciókat (például hány kirakást indítottak el). Nem küld személyes adatot, olyan eszközazonosítót, amely azonosíthatna téged, és semmit a kockafotóidról.</p>
+    <p>Az {app} és ez a weboldal névtelenül számolja, hogyan használják a funkciókat és az oldalakat (például hány megoldást indítottak el, vagy melyik oldalt nézték meg), hogy javítani lehessen rajtuk. Nem tárolunk személyes adatot: sem nevet, e-mail-címet, fiókot, hirdetési vagy eszközazonosítót, IP-címet vagy pontos helyzetet, és semmit a kockáról készült fotóiddal vagy a begépelt szövegeddel kapcsolatban. Ezt az appban a Beállításoknál, a „Névtelen használati statisztika megosztása” lehetőségnél kapcsolhatod ki, a weboldalhoz pedig itt: <a href="#" data-analytics-opt-out>a látogatásaim számolásának leállítása</a> vagy <a href="#" data-analytics-opt-in>a látogatásaim újbóli számolása</a>.</p>
     <h2>Támogatási üzenetek</h2>
     <p>Ha az oldalon vagy az appban lévő támogatási űrlapon keresztül írsz nekünk, az üzeneted, a csatolt fájlok és a megadott e-mail-cím (ha van) e-mailben eljut a fejlesztőhöz, hogy válaszolhassunk. Az appból küldött üzenetek tartalmazzák az app verzióját, az eszköz típusát, a rendszer verzióját és a nyelvet is, hogy segítsenek a hibák felderítésében. Mást nem küldünk.</p>
     <h2>Összeomlási jelentések</h2>

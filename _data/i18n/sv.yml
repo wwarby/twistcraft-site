@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Om du är inloggad i Game Center på en Apple-enhet skickas dina tider från Dagens kub till topplistan under ditt Game Center-namn. Det sköts av Apple.</p>
     <h2>Anonyma användningsräkningar</h2>
-    <p>{app} använder TelemetryDeck för att anonymt räkna hur funktioner används (till exempel hur många lösningar som startats). Ingen personlig information skickas, inga enhets-ID som kan identifiera dig och ingenting om dina kubfoton.</p>
+    <p>{app} och den här webbplatsen räknar anonymt hur funktioner och sidor används (till exempel hur många lösningar som har startats eller vilken sida som har besökts), så att de kan förbättras. Ingen personlig information lagras: inget namn, ingen e-postadress, inget konto, ingen annons- eller enhetsidentifierare, ingen IP-adress eller exakt plats, och inget om dina kubbilder eller vad du skriver. Du kan stänga av detta i appen under Inställningar, ”Dela anonym användningsstatistik”, och för den här webbplatsen här: <a href="#" data-analytics-opt-out>sluta räkna mina besök</a> eller <a href="#" data-analytics-opt-in>räkna mina besök igen</a>.</p>
     <h2>Supportmeddelanden</h2>
     <p>Om du skriver till oss via supportformuläret på den här webbplatsen eller i appen mejlas ditt meddelande, eventuella bifogade filer och den e-postadress du anger (om du anger någon) till utvecklaren så att vi kan svara. Meddelanden från appen innehåller också appversion, enhetsmodell, systemversion och språk, som hjälp vid problem. Inget annat skickas.</p>
     <h2>Kraschrapporter</h2>

@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Jos olet kirjautunut Game Centeriin Apple-laitteella, Päivän kuution aikasi lähetetään sen tulostaulukkoon Game Center -nimelläsi. Sen hoitaa Apple.</p>
     <h2>Anonyymit käyttömäärät</h2>
-    <p>{app} käyttää TelemetryDeckiä laskeakseen anonyymisti, miten ominaisuuksia käytetään (esimerkiksi kuinka monta ratkaisua aloitettiin). Se ei lähetä henkilötietoja, ei laitetunnisteita, joilla sinut voisi tunnistaa, eikä mitään kuutiosi kuvista.</p>
+    <p>{app} ja tämä verkkosivusto laskevat nimettömästi, miten ominaisuuksia ja sivuja käytetään (esimerkiksi montako ratkaisua on aloitettu tai mitä sivua on käyty katsomassa), jotta niitä voidaan parantaa. Henkilötietoja ei tallenneta: ei nimeä, sähköpostiosoitetta, tiliä, mainos- tai laitetunnusta, IP-osoitetta eikä tarkkaa sijaintia, eikä mitään kuutiokuvistasi tai kirjoittamastasi tekstistä. Voit kytkeä tämän pois päältä sovelluksen Asetuksissa kohdasta „Jaa anonyymit käyttötilastot“, ja tältä verkkosivustolta täältä: <a href="#" data-analytics-opt-out>lopeta käyntieni laskeminen</a> tai <a href="#" data-analytics-opt-in>laske käyntini uudelleen</a>.</p>
     <h2>Tukiviestit</h2>
     <p>Jos kirjoitat meille tämän sivuston tai sovelluksen tukilomakkeella, viestisi, liittämäsi tiedostot ja antamasi sähköpostiosoite (jos annat) lähetetään sähköpostilla kehittäjälle, jotta voimme vastata. Sovelluksesta lähetettyihin viesteihin kuuluvat myös sovelluksen versio, laitemalli, järjestelmäversio ja kieli ongelmien selvittämiseksi. Muuta ei lähetetä.</p>
     <h2>Kaatumisraportit</h2>

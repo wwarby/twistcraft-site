@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Se você estiver conectado ao Game Center num aparelho Apple, seus tempos do Cubo do dia são enviados ao ranking com o seu nome do Game Center. Isso é gerenciado pela Apple.</p>
     <h2>Contagens anônimas de uso</h2>
-    <p>O {app} usa o TelemetryDeck para contar, de forma anônima, como os recursos são usados (por exemplo, quantas resoluções foram iniciadas). Ele não envia nenhuma informação pessoal, nenhum identificador de aparelho que possa identificar você e nada sobre as fotos do seu cubo.</p>
+    <p>{app} e este site contam, de forma anônima, como os recursos e as páginas são usados (por exemplo, quantas resoluções foram iniciadas ou qual página foi visitada), para que possam ser melhorados. Nenhuma informação pessoal é armazenada: nenhum nome, endereço de e-mail, conta, identificador de publicidade ou do dispositivo, endereço IP ou localização precisa, e nada sobre suas fotos do cubo ou o que você digita. Você pode desativar isso no app, em Configurações, “Compartilhar estatísticas de uso anônimas”, e para este site aqui: <a href="#" data-analytics-opt-out>parar de contar minhas visitas</a> ou <a href="#" data-analytics-opt-in>contar minhas visitas novamente</a>.</p>
     <h2>Mensagens de suporte</h2>
     <p>Se você nos escrever pelo formulário de suporte deste site ou do app, sua mensagem, os arquivos que anexar e o e-mail que informar (se informar) são enviados por e-mail ao desenvolvedor para que possamos responder. As mensagens enviadas pelo app incluem também a versão do app, o modelo do aparelho, a versão do sistema e o idioma, para ajudar a resolver problemas. Nada além disso é enviado.</p>
     <h2>Relatórios de falhas</h2>

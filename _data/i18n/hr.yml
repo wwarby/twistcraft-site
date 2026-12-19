@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Ako si na Appleovu uređaju prijavljen u Game Center, tvoja vremena iz Kocke dana šalju se na njegovu ljestvicu pod tvojim imenom u Game Centeru. Time upravlja Apple.</p>
     <h2>Anonimna brojanja korištenja</h2>
-    <p>{app} koristi TelemetryDeck za anonimno brojanje načina na koji se koriste značajke (na primjer, koliko je slaganja započeto). Ne šalje nikakve osobne podatke, nikakve identifikatore uređaja koji bi te mogli identificirati i ništa o fotografijama tvoje kocke.</p>
+    <p>{app} i ova web-stranica anonimno bilježe kako se koriste značajke i stranice (primjerice, koliko je rješavanja pokrenuto ili koja je stranica posjećena), kako bi se mogle poboljšati. Ne pohranjuju se osobni podaci: nikakvo ime, adresa e-pošte, račun, identifikator oglasa ili uređaja, IP adresa ni precizna lokacija, a ni išta o fotografijama vaše kocke ili o tome što upisujete. To možete isključiti u aplikaciji u Postavkama, „Dijeli anonimnu statistiku korištenja“, a za ovu web-stranicu ovdje: <a href="#" data-analytics-opt-out>prestani brojati moje posjete</a> ili <a href="#" data-analytics-opt-in>ponovno broji moje posjete</a>.</p>
     <h2>Poruke podršci</h2>
     <p>Ako nam pišeš preko obrasca za podršku na ovoj stranici ili u aplikaciji, tvoja poruka, sve priložene datoteke i adresa e-pošte koju navedeš (ako je navedeš) šalju se razvojnom programeru e-poštom kako bismo ti mogli odgovoriti. Poruke iz aplikacije uključuju i verziju aplikacije, model uređaja, verziju sustava i jezik, radi lakšeg rješavanja problema. Ništa drugo se ne šalje.</p>
     <h2>Izvješća o rušenju</h2>

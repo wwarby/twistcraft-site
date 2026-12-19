@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Jeśli korzystasz z Game Center na urządzeniu Apple, twoje czasy Kostki dnia są wysyłane do jego rankingu pod twoją nazwą w Game Center. Zajmuje się tym Apple.</p>
     <h2>Anonimowe liczniki użycia</h2>
-    <p>{app} używa TelemetryDeck, aby anonimowo liczyć, jak korzysta się z funkcji (na przykład ile ułożeń rozpoczęto). Nie wysyła żadnych danych osobowych, żadnych identyfikatorów urządzenia, które mogłyby cię zidentyfikować, ani niczego o zdjęciach twojej kostki.</p>
+    <p>{app} i ta strona internetowa anonimowo zliczają, jak wykorzystywane są funkcje i strony (na przykład ile rozwiązań zostało rozpoczętych lub jaka strona została odwiedzona), aby można je było ulepszać. Nie przechowujemy żadnych danych osobowych: ani imienia, adresu e-mail, konta, identyfikatora reklamowego ani urządzenia, adresu IP czy dokładnej lokalizacji, a także niczego o zdjęciach kostki ani o tym, co wpisujesz. Możesz to wyłączyć w aplikacji w Ustawieniach, „Udostępniaj anonimowe statystyki użycia”, a dla tej strony tutaj: <a href="#" data-analytics-opt-out>przestań zliczać moje wizyty</a> lub <a href="#" data-analytics-opt-in>zlicz moje wizyty ponownie</a>.</p>
     <h2>Wiadomości do pomocy</h2>
     <p>Jeśli piszesz do nas przez formularz pomocy na tej stronie lub w aplikacji, twoja wiadomość, dołączone pliki i podany adres e-mail (jeśli go podasz) są wysyłane e-mailem do programisty, abyśmy mogli odpowiedzieć. Wiadomości z aplikacji zawierają też wersję aplikacji, model urządzenia, wersję systemu i język, aby pomóc w rozwiązywaniu problemów. Nic więcej nie jest wysyłane.</p>
     <h2>Raporty o awariach</h2>

@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Ef þú notar Game Center á Apple-tæki eru tímar þínir í Kubbi dagsins sendir á stigatöfluna undir Game Center-nafninu þínu. Apple sér um það.</p>
     <h2>Nafnlausar notkunartölur</h2>
-    <p>{app} notar TelemetryDeck til að telja nafnlaust hvernig eiginleikar eru notaðir (til dæmis hversu margar lausnir voru hafnar). Það sendir engar persónuupplýsingar, engin tækjaauðkenni sem gætu auðkennt þig og ekkert um myndir af kubbnum þínum.</p>
+    <p>{app} og þessi vefsíða telja nafnlaust hvernig eiginleikar og síður eru notaðar (til dæmis hversu margar lausnir hafa verið hafnar eða hvaða síða var skoðuð), svo hægt sé að bæta þá. Engar persónuupplýsingar eru geymdar: ekkert nafn, netfang, aðgangur, auglýsinga- eða tækjaauðkenni, IP-tala eða nákvæm staðsetning, og ekkert um myndir af teningnum þínum eða það sem þú slærð inn. Þú getur slökkt á þessu í appinu undir Stillingar, „Deila nafnlausri notkunartölfræði“, og fyrir þessa vefsíðu hér: <a href="#" data-analytics-opt-out>hætta að telja heimsóknir mínar</a> eða <a href="#" data-analytics-opt-in>telja heimsóknir mínar aftur</a>.</p>
     <h2>Skilaboð til aðstoðar</h2>
     <p>Ef þú skrifar til okkar í gegnum aðstoðarformið á þessari síðu eða í appinu eru skilaboðin þín, öll skjöl sem þú hengir við og netfangið sem þú gefur upp (ef eitthvað) send með tölvupósti til forritarans svo við getum svarað. Skilaboð úr appinu innihalda einnig útgáfu appsins, gerð tækis, kerfisútgáfu og tungumál, til að hjálpa við vandamál. Ekkert annað er sent.</p>
     <h2>Hrunskýrslur</h2>

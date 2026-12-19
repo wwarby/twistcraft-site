@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>As jy op 'n Apple-toestel by Game Center aangemeld is, word jou Daaglikse Kubus-tye onder jou Game Center-naam na sy ranglys gestuur. Dit word deur Apple hanteer.</p>
     <h2>Anonieme gebruikstellings</h2>
-    <p>{app} gebruik TelemetryDeck om anoniem te tel hoe kenmerke gebruik word (byvoorbeeld hoeveel oplossings begin is). Dit stuur geen persoonlike inligting nie, geen toestelidentifiseerders wat jou kan identifiseer nie, en niks oor jou kubusfoto's nie.</p>
+    <p>{app} en hierdie webwerf tel anoniem hoe funksies en bladsye gebruik word (byvoorbeeld hoeveel oplossings begin is of watter bladsy besoek is), sodat dit verbeter kan word. Geen persoonlike inligting word gestoor nie: geen naam, e-posadres, rekening, advertensie- of toestelidentifiseerder, IP-adres of presiese ligging nie, en niks oor jou kubusfoto's of wat jy tik nie. Jy kan dit in die app onder Instellings, „Deel anonieme gebruiksstatistiek“, afskakel, en vir hierdie webwerf hier: <a href="#" data-analytics-opt-out>hou op om my besoeke te tel</a> of <a href="#" data-analytics-opt-in>tel my besoeke weer</a>.</p>
     <h2>Ondersteuningsboodskappe</h2>
     <p>As jy ons skryf deur die ondersteuningsvorm op hierdie webwerf of in die app, word jou boodskap, enige lêers wat jy aanheg en die e-posadres wat jy gee (indien enige) per e-pos aan die ontwikkelaar gestuur sodat ons kan antwoord. Boodskappe uit die app sluit ook die appweergawe, toestelmodel, stelselweergawe en taal in, om met probleme te help. Niks anders word gestuur nie.</p>
     <h2>Ineenstortingsverslae</h2>

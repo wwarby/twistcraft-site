@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Pokud jste v zařízení Apple přihlášeni ke Game Center, vaše časy z Kostky dne se odesílají do jeho žebříčku pod vaším jménem ve Game Center. Zajišťuje to Apple.</p>
     <h2>Anonymní počty používání</h2>
-    <p>{app} používá TelemetryDeck, aby anonymně počítala, jak se funkce používají (například kolik skládání bylo zahájeno). Neodesílá žádné osobní údaje, žádné identifikátory zařízení, které by vás mohly identifikovat, a nic o fotkách vaší kostky.</p>
+    <p>{app} a tyto webové stránky anonymně počítají, jak se používají funkce a stránky (například kolik řešení bylo zahájeno nebo která stránka byla navštívena), aby mohly být vylepšovány. Neukládají se žádné osobní údaje: žádné jméno, e-mailová adresa, účet, reklamní ani identifikátor zařízení, IP adresa ani přesná poloha a nic o fotografiích kostky nebo o tom, co píšete. Můžete to vypnout v aplikaci v Nastavení, „Sdílet anonymní statistiky používání“, a pro tyto webové stránky zde: <a href="#" data-analytics-opt-out>přestat počítat moje návštěvy</a> nebo <a href="#" data-analytics-opt-in>počítat moje návštěvy znovu</a>.</p>
     <h2>Zprávy podpoře</h2>
     <p>Pokud nám napíšete přes formulář podpory na tomto webu nebo v aplikaci, vaše zpráva, případné přiložené soubory a e-mailová adresa, kterou uvedete (pokud nějakou), se odešlou vývojáři e-mailem, abychom vám mohli odpovědět. Zprávy z aplikace obsahují také verzi aplikace, model zařízení, verzi systému a jazyk, aby se problémy řešily snáz. Nic dalšího se neodesílá.</p>
     <h2>Zprávy o pádech</h2>

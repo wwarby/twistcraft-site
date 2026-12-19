@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Če ste v napravi Apple prijavljeni v Game Center, se vaši časi Kocke dneva pošljejo na njegovo lestvico pod vašim imenom v Game Center. To ureja Apple.</p>
     <h2>Anonimna štetja uporabe</h2>
-    <p>{app} uporablja TelemetryDeck, da anonimno šteje, kako se uporabljajo funkcije (na primer koliko reševanj se je začelo). Ne pošilja nobenih osebnih podatkov, nobenih identifikatorjev naprave, ki bi vas lahko identificirali, in ničesar o fotografijah vaše kocke.</p>
+    <p>{app} in ta spletno mesto anonimno štejeta, kako se uporabljajo funkcije in strani (na primer koliko reševanj je bilo začetih ali katera stran je bila obiskana), da ju je mogoče izboljšati. Osebnih podatkov ne shranjujemo: ne imena, e-poštnega naslova, računa, oglaševalskega ali napravnega identifikatorja, IP-naslova ali natančne lokacije, prav tako ne ničesar o fotografijah vaše kocke ali o tem, kar vtipkate. To lahko izklopite v aplikaciji pod Nastavitve, »Deli anonimno statistiko uporabe«, za to spletno mesto pa tukaj: <a href="#" data-analytics-opt-out>preneha šteti moje obiske</a> ali <a href="#" data-analytics-opt-in>znova šteti moje obiske</a>.</p>
     <h2>Sporočila podpori</h2>
     <p>Če nam pišete prek obrazca za podporo na tem spletnem mestu ali v aplikaciji, se vaše sporočilo, vse priložene datoteke in e-poštni naslov, ki ga navedete (če sploh), po e-pošti pošljejo razvijalcu, da vam lahko odgovorimo. Sporočila iz aplikacije vsebujejo tudi različico aplikacije, model naprave, različico sistema in jezik, kar pomaga pri težavah. Nič drugega se ne pošlje.</p>
     <h2>Poročila o zrušitvah</h2>

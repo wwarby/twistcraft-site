@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Si has iniciat la sessió a Game Center en un dispositiu Apple, els temps del Cub diari s'envien a la seva classificació amb el teu nom de Game Center. Això ho gestiona Apple.</p>
     <h2>Recomptes d'ús anònims</h2>
-    <p>{app} fa servir TelemetryDeck per comptar, de manera anònima, com s'utilitzen les funcions (per exemple, quantes resolucions s'han iniciat). No envia cap informació personal, cap identificador de dispositiu que et pugui identificar ni res de les fotos del teu cub.</p>
+    <p>{app} i aquest lloc web compten, de manera anònima, com s'utilitzen les funcions i les pàgines (per exemple, quantes resolucions s'han començat o quina pàgina s'ha visitat), per poder-les millorar. No s'emmagatzema cap informació personal: ni nom, adreça de correu electrònic, compte, identificador publicitari o del dispositiu, adreça IP o ubicació precisa, ni res sobre les fotos del cub o el que escriviu. Ho podeu desactivar a l'aplicació, a Configuració, «Comparteix estadístiques d'ús anònimes», i per a aquest lloc web aquí: <a href="#" data-analytics-opt-out>deixa de comptar les meves visites</a> o <a href="#" data-analytics-opt-in>torna a comptar les meves visites</a>.</p>
     <h2>Missatges d'assistència</h2>
     <p>Si ens escrius amb el formulari d'assistència d'aquest lloc o de l'app, el teu missatge, els fitxers que adjuntis i l'adreça electrònica que ens donis (si és el cas) s'envien per correu al desenvolupador perquè et puguem respondre. Els missatges de l'app també inclouen la versió de l'app, el model del dispositiu, la versió del sistema i l'idioma, per ajudar a resoldre problemes. No s'envia res més.</p>
     <h2>Informes d'error</h2>

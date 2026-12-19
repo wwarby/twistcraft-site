@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Ja Apple ierīcē esat pierakstījies Game Center, jūsu Dienas kuba laiki tiek nosūtīti uz tā līderu tabulu ar jūsu Game Center vārdu. To nodrošina Apple.</p>
     <h2>Anonīmi lietojuma skaitītāji</h2>
-    <p>{app} izmanto TelemetryDeck, lai anonīmi uzskaitītu, kā tiek lietotas funkcijas (piemēram, cik risinājumu tika sākts). Tā nesūta nekādu personas informāciju, nekādus ierīces identifikatorus, pēc kuriem jūs varētu identificēt, un neko par jūsu kuba fotogrāfijām.</p>
+    <p>{app} un šī vietne anonīmi skaita, kā tiek izmantotas funkcijas un lapas (piemēram, cik risinājumu ir sākts vai kura lapa ir apskatīta), lai tās varētu uzlabot. Personas dati netiek glabāti: nekāds vārds, e-pasta adrese, konts, reklāmas vai ierīces identifikators, IP adrese vai precīza atrašanās vieta, un nekas par jūsu kuba fotogrāfijām vai to, ko ierakstāt. To var izslēgt lietotnē sadaļā Iestatījumi, „Kopīgot anonīmu lietojuma statistiku”, bet šai vietnei – šeit: <a href="#" data-analytics-opt-out>pārtraukt skaitīt manus apmeklējumus</a> vai <a href="#" data-analytics-opt-in>skaitīt manus apmeklējumus vēlreiz</a>.</p>
     <h2>Atbalsta ziņojumi</h2>
     <p>Ja rakstāt mums, izmantojot atbalsta veidlapu šajā vietnē vai lietotnē, jūsu ziņojums, pievienotie faili un norādītā e-pasta adrese (ja tāda ir) tiek nosūtīti izstrādātājam pa e-pastu, lai mēs varētu atbildēt. Ziņojumos no lietotnes ir arī lietotnes versija, ierīces modelis, sistēmas versija un valoda, lai palīdzētu risināt problēmas. Nekas cits netiek sūtīts.</p>
     <h2>Avāriju pārskati</h2>

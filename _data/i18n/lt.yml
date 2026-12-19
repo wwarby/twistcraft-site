@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Jei Apple įrenginyje esate prisijungę prie Game Center, jūsų Dienos kubo laikai siunčiami į jo lyderių lentelę su jūsų Game Center vardu. Tuo rūpinasi Apple.</p>
     <h2>Anoniminiai naudojimo skaičiai</h2>
-    <p>{app} naudoja TelemetryDeck, kad anonimiškai suskaičiuotų, kaip naudojamos funkcijos (pavyzdžiui, kiek sprendimų buvo pradėta). Ji nesiunčia jokios asmeninės informacijos, jokių įrenginio identifikatorių, pagal kuriuos galėtumėte būti atpažinti, ir nieko apie jūsų kubo nuotraukas.</p>
+    <p>{app} ir ši svetainė anonimiškai skaičiuoja, kaip naudojamos funkcijos ir puslapiai (pavyzdžiui, kiek sprendimų pradėta ar kuris puslapis aplankytas), kad juos būtų galima tobulinti. Asmeninė informacija nesaugoma: jokio vardo, el. pašto adreso, paskyros, reklamos ar įrenginio identifikatoriaus, IP adreso ar tikslios vietos, taip pat nieko apie jūsų kubo nuotraukas ar tai, ką įvedate. Tai galite išjungti programėlės nustatymuose, „Bendrinti anonimišką naudojimo statistiką“, o šiai svetainei – čia: <a href="#" data-analytics-opt-out>nebeskaičiuoti mano apsilankymų</a> arba <a href="#" data-analytics-opt-in>vėl skaičiuoti mano apsilankymus</a>.</p>
     <h2>Pagalbos žinutės</h2>
     <p>Jei rašote mums per pagalbos formą šioje svetainėje ar programėlėje, jūsų žinutė, prisegti failai ir nurodytas el. pašto adresas (jei nurodote) siunčiami kūrėjui el. paštu, kad galėtume atsakyti. Žinutėse iš programėlės taip pat yra programėlės versija, įrenginio modelis, sistemos versija ir kalba, kad padėtų spręsti problemas. Daugiau nieko nesiunčiama.</p>
     <h2>Strigčių ataskaitos</h2>

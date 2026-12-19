@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Dacă ești conectat la Game Center pe un dispozitiv Apple, timpii tăi la Cubul zilei sunt trimiși în clasamentul acestuia, sub numele tău din Game Center. Acest lucru este gestionat de Apple.</p>
     <h2>Statistici anonime de utilizare</h2>
-    <p>{app} folosește TelemetryDeck pentru a număra, anonim, cum sunt folosite funcțiile (de exemplu, câte rezolvări au fost începute). Nu trimite informații personale, identificatori de dispozitiv care te-ar putea identifica și nimic despre fotografiile cubului tău.</p>
+    <p>{app} și acest site web numără anonim modul în care sunt folosite funcțiile și paginile (de exemplu, câte rezolvări au fost începute sau ce pagină a fost vizitată), pentru a putea fi îmbunătățite. Nu se stochează informații personale: niciun nume, adresă de e-mail, cont, identificator publicitar sau al dispozitivului, adresă IP sau locație precisă și nimic despre fotografiile cubului sau despre ce tastezi. Poți dezactiva opțiunea în aplicație, la Setări, „Trimite statistici de utilizare anonime”, iar pentru acest site web aici: <a href="#" data-analytics-opt-out>oprește numărarea vizitelor mele</a> sau <a href="#" data-analytics-opt-in>numără din nou vizitele mele</a>.</p>
     <h2>Mesaje către asistență</h2>
     <p>Dacă ne scrii prin formularul de asistență de pe acest site sau din aplicație, mesajul tău, fișierele atașate și adresa de email pe care o dai (dacă o dai) sunt trimise prin email dezvoltatorului, ca să-ți putem răspunde. Mesajele din aplicație includ și versiunea aplicației, modelul dispozitivului, versiunea sistemului și limba, pentru a ajuta la rezolvarea problemelor. Nimic altceva nu este trimis.</p>
     <h2>Rapoarte de blocare</h2>

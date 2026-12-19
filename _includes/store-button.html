@@ -4,7 +4,10 @@
 {%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
 {%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- endfor -%}
 <span class="store-badges">
-  <a class="store-badge" href="{{ site.store.url }}" rel="noopener" data-store-link>
+  {%- assign placement = include.placement | default: 'hero' -%}
+  {%- assign campaign = 'ct=twistcraft-site-' | append: placement -%}
+  {%- if site.store.provider_token %}{% assign campaign = 'pt=' | append: site.store.provider_token | append: '&ct=twistcraft-site-' | append: placement %}{% endif -%}
+  <a class="store-badge" href="{{ site.store.url }}?{{ campaign }}" rel="noopener" data-store-link data-placement="{{ placement }}">
     <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" width="168" height="56">
   </a>
 </span>

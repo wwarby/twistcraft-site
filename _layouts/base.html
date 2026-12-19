@@ -49,6 +49,7 @@ layout: null
   <link rel="preload" href="/assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
   {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+  {%- if page.analytics_page %}<meta name="analytics-page" content="{{ page.analytics_page }}">{% endif %}
 </head>
 <body class="page-{{ page.key }}">
   <a class="skip" href="#main">{{ t.nav.skip }}</a>
@@ -99,6 +100,9 @@ layout: null
   </footer>
 
   {%- include sentry.html %}
+  {%- if jekyll.environment == 'production' %}
+  <script defer src="https://i.wwarby.com/s.js" data-site="twistcraft-site"></script>
+  {%- endif %}
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.key == 'home' %}
   <script src="/assets/js/cube3d.js?v={{ site.time | date: '%s' }}" defer></script>

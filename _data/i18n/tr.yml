@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Bir Apple cihazında Game Center'da oturum açtıysanız, Günün Küpü süreleriniz Game Center adınızla lider tablosuna gönderilir. Bunu Apple yönetir.</p>
     <h2>Anonim kullanım sayıları</h2>
-    <p>{app}, özelliklerin nasıl kullanıldığını (örneğin kaç çözümün başlatıldığını) anonim olarak saymak için TelemetryDeck kullanır. Kişisel bilgi, sizi tanımlayabilecek cihaz kimlikleri ve küp fotoğraflarınızla ilgili hiçbir şey göndermez.</p>
+    <p>{app} ve bu web sitesi, özelliklerin ve sayfaların nasıl kullanıldığını (örneğin kaç çözümün başlatıldığını veya hangi sayfanın ziyaret edildiğini) anonim olarak sayar; böylece geliştirilebilirler. Kişisel bilgi saklanmaz: ad, e-posta adresi, hesap, reklam veya cihaz tanımlayıcısı, IP adresi ya da kesin konum yoktur; küp fotoğraflarınız ya da yazdıklarınız hakkında da hiçbir şey saklanmaz. Bunu uygulamada Ayarlar altındaki „Anonim kullanım istatistiklerini paylaş“ seçeneğinden kapatabilirsiniz; bu web sitesi için ise buradan: <a href="#" data-analytics-opt-out>ziyaretlerimi saymayı durdur</a> veya <a href="#" data-analytics-opt-in>ziyaretlerimi yeniden say</a>.</p>
     <h2>Destek mesajları</h2>
     <p>Bu sitedeki ya da uygulamadaki destek formu aracılığıyla bize yazarsanız, mesajınız, eklediğiniz dosyalar ve verdiğiniz e-posta adresi (varsa) yanıt verebilmemiz için geliştiriciye e-postayla iletilir. Uygulamadan gelen mesajlar, sorunlara yardımcı olmak için uygulama sürümünü, cihaz modelini, sistem sürümünü ve dili de içerir. Başka hiçbir şey gönderilmez.</p>
     <h2>Çökme raporları</h2>

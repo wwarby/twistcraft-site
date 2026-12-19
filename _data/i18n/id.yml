@@ -266,7 +266,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Jika Anda masuk ke Game Center di perangkat Apple, waktu Kubus Harian Anda dikirim ke papan peringkatnya dengan nama Game Center Anda. Itu ditangani oleh Apple.</p>
     <h2>Penghitungan penggunaan anonim</h2>
-    <p>{app} memakai TelemetryDeck untuk menghitung secara anonim bagaimana fitur digunakan (misalnya, berapa banyak penyelesaian yang dimulai). Aplikasi ini tidak mengirim informasi pribadi, tidak ada pengenal perangkat yang dapat mengidentifikasi Anda, dan tidak ada apa pun tentang foto kubus Anda.</p>
+    <p>{app} dan situs web ini menghitung secara anonim bagaimana fitur dan halaman digunakan (misalnya, berapa banyak penyelesaian yang dimulai atau halaman mana yang dikunjungi), agar keduanya bisa ditingkatkan. Tidak ada informasi pribadi yang disimpan: tidak ada nama, alamat email, akun, pengidentifikasi iklan atau perangkat, alamat IP, atau lokasi yang tepat, dan tidak ada apa pun tentang foto kubus Anda atau apa yang Anda ketik. Anda dapat menonaktifkannya di aplikasi pada Pengaturan, “Bagikan statistik penggunaan anonim”, dan untuk situs web ini di sini: <a href="#" data-analytics-opt-out>berhenti menghitung kunjungan saya</a> atau <a href="#" data-analytics-opt-in>hitung kembali kunjungan saya</a>.</p>
     <h2>Pesan dukungan</h2>
     <p>Jika Anda menulis kepada kami melalui formulir dukungan di situs ini atau di aplikasi, pesan Anda, file yang Anda lampirkan, dan alamat email yang Anda berikan (jika ada) dikirim lewat email kepada pengembang agar kami bisa membalas. Pesan dari aplikasi juga menyertakan versi aplikasi, model perangkat, versi sistem, dan bahasa, untuk membantu mengatasi masalah. Tidak ada yang lain yang dikirim.</p>
     <h2>Laporan error</h2>

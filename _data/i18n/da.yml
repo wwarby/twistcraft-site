@@ -264,7 +264,7 @@ privacy:
     <h2>Game Center</h2>
     <p>Hvis du er logget ind på Game Center på en Apple-enhed, sendes dine tider fra Dagens terning til ranglisten under dit Game Center-navn. Det håndteres af Apple.</p>
     <h2>Anonyme brugstællinger</h2>
-    <p>{app} bruger TelemetryDeck til anonymt at tælle, hvordan funktioner bruges (for eksempel hvor mange løsninger der er startet). Den sender ingen personlige oplysninger, ingen enhedsidentifikatorer, der kan identificere dig, og intet om dine terningfotos.</p>
+    <p>{app} og denne hjemmeside tæller anonymt, hvordan funktioner og sider bruges (for eksempel hvor mange løsninger der er startet, eller hvilken side der er besøgt), så de kan forbedres. Der gemmes ingen personlige oplysninger: intet navn, ingen e-mailadresse, ingen konto, reklame- eller enhedsidentifikator, IP-adresse eller præcis placering, og intet om dine terningbilleder eller det, du skriver. Du kan slå dette fra i appen under Indstillinger, „Del anonym brugsstatistik“, og for denne hjemmeside her: <a href="#" data-analytics-opt-out>stop med at tælle mine besøg</a> eller <a href="#" data-analytics-opt-in>tæl mine besøg igen</a>.</p>
     <h2>Supportbeskeder</h2>
     <p>Hvis du skriver til os via supportformularen på dette websted eller i appen, bliver din besked, eventuelle vedhæftede filer og den e-mailadresse, du angiver (hvis du angiver en), sendt med mail til udvikleren, så vi kan svare. Beskeder fra appen indeholder også appversion, enhedsmodel, systemversion og sprog som hjælp til problemer. Intet andet sendes.</p>
     <h2>Nedbrudsrapporter</h2>

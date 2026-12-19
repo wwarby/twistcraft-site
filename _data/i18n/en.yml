@@ -273,7 +273,7 @@ privacy:
     <h2>Game Center</h2>
     <p>If you are signed in to Game Center on an Apple device, your Daily Cube times are sent to its leaderboard under your Game Center name. That is handled by Apple.</p>
     <h2>Anonymous usage counts</h2>
-    <p>{app} uses TelemetryDeck to count, anonymously, how features are used (for example, how many solves were started). It sends no personal information, no device identifiers that could identify you, and nothing about your cube photos.</p>
+    <p>{app} and this website count, anonymously, how features and pages are used (for example, how many solves were started or which page was visited), so they can be improved. No personal information is stored: no name, email address, account, advertising or device identifier, IP address or precise location, and nothing about your cube photos or what you type. You can turn this off in the app under Settings, "Share anonymous usage statistics", and for this website here: <a href="#" data-analytics-opt-out>stop counting my visits</a> or <a href="#" data-analytics-opt-in>count my visits again</a>.</p>
     <h2>Support messages</h2>
     <p>If you write to us through the support form on this site or in the app, your message, any files you attach and the email address you give (if any) are emailed to the developer so we can reply. Messages from the app also include the app version, device model, system version and language, to help with problems. Nothing else is sent.</p>
     <h2>Crash reports</h2>

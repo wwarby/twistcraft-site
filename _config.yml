@@ -43,9 +43,3 @@ exclude:
 defaults:
   - scope: { path: "" }
     values: { lang: en }
-
-# Error reporting: Sentry project twistcraft-site. The loader key is the
-# project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
-sentry:
-  project: twistcraft-site
-  loader_key: 2d7b4462f2f6f0bdcc8ab801d224db66

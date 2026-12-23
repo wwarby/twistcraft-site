@@ -20,7 +20,7 @@ store:
   url: https://apps.apple.com/app/id6845022178
   app_id:
   # Apple provider token for campaign links (pt=); fill it to make App Store Connect group site installs.
-  provider_token:
+  provider_token: "16016"
   currency: USD
 
 # Pro prices shown on the pricing card ({pro_price} launch, {pro_price_later} after).

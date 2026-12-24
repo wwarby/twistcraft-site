@@ -298,8 +298,9 @@ button { font: inherit; color: inherit; }
 @media (max-width: 640px) { .footer__inner { grid-template-columns: 1fr; } }
 .lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--hairline); }
 .lang--nav { margin-inline-start: 6px; padding: 5px 10px; }
-.lang select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; font-size: .9rem; cursor: pointer; }
+.lang select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .9rem; cursor: pointer; }
 .lang option { background: var(--night-2); color: var(--text); }
+/* The picker lists 60 native names in 10 scripts: in the page's web fonts they pulled five unused font files onto the first paint, so it uses the system font. */
 
 /* Documents */
 .doc { position: relative; padding-block: clamp(40px, 7vw, 80px) 40px; isolation: isolate; }

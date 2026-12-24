@@ -1,8 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { test, expect, noProblems } from '../support/fixtures.mjs';
 
-const WIDTHS = [320, 375, 768, 1024, 1440, 1920];
-for (const path of ['/', '/privacy/', '/support/', '/ar/', '/de/']) {
+const WIDTHS = [320, 375, 768, 925, 1024, 1180, 1440, 1920];
+for (const path of ['/', '/privacy/', '/support/', '/ar/', '/de/', '/ru/', '/fi/', '/el/']) {
   test(`${path}: no sideways scroll or clipped content from 320 to 1920 px`, async ({ page, problems }) => {
     for (const w of WIDTHS) {
       await page.setViewportSize({ width: w, height: 800 });

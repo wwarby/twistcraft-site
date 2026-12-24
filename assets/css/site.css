@@ -115,6 +115,7 @@ button { font: inherit; color: inherit; }
 .nav__cta { margin-inline-start: 6px; }
 .page-privacy .nav__cta, .page-support .nav__cta, .page-404 .nav__cta { margin-inline-start: auto; }
 @media (max-width: 920px) { .nav__links { display: none; } .nav__cta { margin-inline-start: auto; } }
+@media (max-width: 1180px) { .nav__inner { gap: 12px; } .nav__links { min-width: 0; } .nav__links a { padding: 8px 8px; font-size: .9rem; } }
 @media (max-width: 400px) { .nav__inner { gap: 10px; } .lang--nav { margin-inline-start: 0; } .nav__cta { margin-inline-start: auto; } }
 
 /* ---------- Hero ---------- */
@@ -396,6 +397,7 @@ button { font: inherit; color: inherit; }
 .look h3 { font-size: 1.1rem; margin-block-end: 4px; }
 .look p { color: var(--text-2); font-size: .94rem; }
 @media (max-width: 860px) { .looks { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 400px) { .looks { grid-template-columns: 1fr; } }
 /* With every language on, the header picker shrinks to its globe on phones: the select covers it, invisible, so a tap opens the native list. */
 .lang select { max-width: 13em; text-overflow: ellipsis; }
 @media (max-width: 600px) { .lang--nav { padding: 8px; } .lang--nav select { position: absolute; inset: 0; width: 100%; opacity: 0; } }

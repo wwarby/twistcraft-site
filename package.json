@@ -1,0 +1,16 @@
+{
+  "name": "twistcraft-site-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bundle exec jekyll build",
+    "test:static": "node --test tests/static/",
+    "test:e2e": "playwright test",
+    "test": "npm run test:static && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "linkedom": "^0.18.15"
+  }
+}

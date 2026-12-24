@@ -7,3 +7,6 @@ vendor/
 .jekyll-metadata
 .bundle/
 scratch/
+node_modules/
+test-results/
+playwright-report/

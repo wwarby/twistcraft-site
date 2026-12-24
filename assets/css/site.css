@@ -115,6 +115,7 @@ button { font: inherit; color: inherit; }
 .nav__cta { margin-inline-start: 6px; }
 .page-privacy .nav__cta, .page-support .nav__cta, .page-404 .nav__cta { margin-inline-start: auto; }
 @media (max-width: 920px) { .nav__links { display: none; } .nav__cta { margin-inline-start: auto; } }
+@media (max-width: 400px) { .nav__inner { gap: 10px; } .lang--nav { margin-inline-start: 0; } .nav__cta { margin-inline-start: auto; } }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; padding-block: clamp(24px, 5vw, 72px) clamp(32px, 5vw, 64px); isolation: isolate; }

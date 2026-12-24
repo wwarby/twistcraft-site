@@ -21,3 +21,20 @@ Yatzy site: one `_data/i18n/<code>.yml` per language, `{app}`-style placeholders
   `TURNSTILE_SECRET` and `RESEND_API_KEY` (`npx wrangler secret put`).
 
 Local preview: `bundle install && bundle exec jekyll serve`.
+
+## Tests
+
+`npm install`, `bundle exec jekyll build`, then:
+
+- `npm run test:static`: reads `_site/` (no browser). All 174 pages: lang/dir, title, description, one h1,
+  canonical, hreflang set and targets, Open Graph, JSON-LD, links, images and alt, ids, labels, no leftover
+  placeholders, no "Rubik"/Claude/"free forever"; sitemap, robots, 404, icons, CSS fonts, image weights.
+- `npm run test:e2e`: Playwright against a local server that behaves like GitHub Pages
+  (`tests/support/server.mjs`); off-site requests are answered locally (analytics, Turnstile stub, contact
+  endpoint). Every page loads with no script, console or network errors; hero and Learn cubes (every method
+  ends solved); tabs and keyboard; language detection and menu; support form (validation, attachments,
+  every server and network failure, no double post); reduced motion, no JavaScript, right-to-left;
+  320-1920 px layout; axe accessibility (WCAG 2.1 AA).
+- Projects: chromium, firefox, webkit, mobile-chrome (Pixel 7), mobile-safari (iPhone 14), tablet (iPad).
+  `PW_ONLY=chromium,mobile-chrome npx playwright test` runs a subset; `npx playwright install` fetches browsers.
+- The full 174-page sweep runs on chromium and mobile-chrome; other browsers sample nine languages.

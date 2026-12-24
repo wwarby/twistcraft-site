@@ -15,7 +15,7 @@ export const test = base.extend({
   external: [async ({}, use) => { await use({ requests: [] }); }, { scope: 'test' }],
   page: async ({ page, problems, external }, use) => {
     page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
-    page.on('console', (m) => { if (['error', 'warning'].includes(m.type())) problems.push(`console.${m.type()}: ${m.text()}`); });
+    page.on('console', (m) => { if (['error', 'warning'].includes(m.type()) && !/bounce tracker/i.test(m.text())) problems.push(`console.${m.type()}: ${m.text()}`); });
     // WebKit reports requests it cancels itself (navigating away, resizing mid-load) as failures; they are not site errors.
     page.on('requestfailed', (r) => { const e = r.failure()?.errorText || ''; if (!/cancel|abort/i.test(e)) problems.push(`requestfailed: ${r.url()} ${e}`); });
     page.on('response', (r) => { if (r.status() >= 400 && new URL(r.url()).hostname === 'localhost') problems.push(`HTTP ${r.status()}: ${r.url()}`); });

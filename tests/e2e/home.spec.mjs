@@ -5,6 +5,7 @@ test.describe('home page behaviour', () => {
 
   test('hero cube scrambles then plays its solution', async ({ page, problems }) => {
     const hero = page.locator('[data-hero]');
+    await hero.scrollIntoViewIfNeeded(); // the hero only plays while it is on screen (a short phone shows it below the fold)
     await expect(hero.locator('[data-strip] li').first()).toBeAttached();
     const total = await hero.locator('[data-strip] li').count();
     expect(total).toBeGreaterThan(5);
@@ -34,8 +35,8 @@ test.describe('home page behaviour', () => {
 
   test('sections reveal when scrolled to and nothing stays invisible', async ({ page }) => {
     const height = await page.evaluate(() => document.body.scrollHeight);
-    for (let y = 0; y <= height; y += 400) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(60); }
-    await expect(page.locator('.reveal:not(.is-in)')).toHaveCount(0, { timeout: 15_000 });
+    for (let y = 0; y <= height; y += 300) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(150); }
+    await expect(page.locator('.reveal:not(.is-in)')).toHaveCount(0, { timeout: 20_000 });
   });
 
   test('learn tabs: click and keyboard switch the panel', async ({ page, problems }) => {

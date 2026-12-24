@@ -25,6 +25,8 @@ for (const path of ['/', '/privacy/', '/support/', '/ar/', '/de/', '/ru/', '/fi/
 
 for (const path of ['/', '/privacy/', '/support/', '/ja/', '/ar/support/']) {
   test(`${path}: no accessibility violations`, async ({ page }) => {
+    // the hero cube's moving glow changes the colours behind the text from frame to frame
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(path);
     // let every scroll-reveal finish its fade, or mid-fade colours read as low contrast
     await page.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => { e.classList.add('is-in'); e.style.transition = 'none'; }));

@@ -1,6 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const PORT = 4173;
+// Not 4173: other projects' test servers use it, and reusing one would test the wrong site.
+const PORT = 4791;
 // `PW_ONLY=chromium,mobile-chrome npx playwright test` runs a subset (CI-less machines may lack Firefox or WebKit).
 const only = process.env.PW_ONLY?.split(',');
 const projects = [
@@ -20,6 +21,6 @@ export default defineConfig({
   retries: 0,
   reporter: [['list']],
   use: { baseURL: `http://localhost:${PORT}`, trace: 'off', serviceWorkers: 'block' },
-  webServer: { command: 'node tests/support/server.mjs', env: { PORT: String(PORT) }, url: `http://localhost:${PORT}/`, reuseExistingServer: true },
+  webServer: { command: 'node tests/support/server.mjs', env: { PORT: String(PORT) }, url: `http://localhost:${PORT}/`, reuseExistingServer: false },
   projects,
 });

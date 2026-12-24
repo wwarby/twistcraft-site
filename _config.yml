@@ -39,6 +39,13 @@ exclude:
   - vendor
   - contact-worker
   - scratch
+  - node_modules
+  - tests
+  - package.json
+  - package-lock.json
+  - playwright.config.mjs
+  - test-results
+  - playwright-report
 
 defaults:
   - scope: { path: "" }

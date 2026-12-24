@@ -142,9 +142,14 @@ function setBusy(busy) {
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
+  if (sendButton.disabled) return; // already sending: Enter or a second press must not post twice
   hideError();
   const data = new FormData(form);
-  for (const field of form.querySelectorAll("[required]")) field.toggleAttribute("aria-invalid", !field.value.trim());
+  // aria-invalid="" reads as valid to screen readers, so the value is always "true"
+  for (const field of form.querySelectorAll("[required]")) {
+    if (field.value.trim()) field.removeAttribute("aria-invalid");
+    else field.setAttribute("aria-invalid", "true");
+  }
   const missing = form.querySelector("[aria-invalid]");
   if (missing) {
     showError("required");

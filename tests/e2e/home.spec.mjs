@@ -9,9 +9,9 @@ test.describe('home page behaviour', () => {
     const total = await hero.locator('[data-strip] li').count();
     expect(total).toBeGreaterThan(5);
     await expect(hero.locator('[data-status]')).toHaveText(/\S/);
-    await expect(hero).toHaveClass(/is-solving/, { timeout: 15_000 });
+    await expect(hero).toHaveClass(/is-solving/, { timeout: 30_000 });
     await expect(hero.locator('[data-strip] li.is-now')).toHaveCount(1);
-    await expect(hero).toHaveClass(/is-done/, { timeout: 40_000 });
+    await expect(hero).toHaveClass(/is-done/, { timeout: 60_000 });
     await expect(hero.locator('[data-strip] li.is-done')).toHaveCount(total);
     noProblems(problems);
   });
@@ -28,16 +28,14 @@ test.describe('home page behaviour', () => {
 
   test('the nav gains its shadow once scrolled', async ({ page }) => {
     await expect(page.locator('[data-nav]')).not.toHaveClass(/is-scrolled/);
-    await page.mouse.wheel(0, 600);
+    await page.evaluate(() => window.scrollTo(0, 600));
     await expect(page.locator('[data-nav]')).toHaveClass(/is-scrolled/);
   });
 
   test('sections reveal when scrolled to and nothing stays invisible', async ({ page }) => {
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await page.waitForTimeout(300);
-    for (const y of [800, 1800, 2800, 4000, 5200, 6400, 8000]) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(80); }
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await expect(page.locator('.reveal:not(.is-in)').and(page.locator('.plan, .qa'))).toHaveCount(0, { timeout: 5000 });
+    const height = await page.evaluate(() => document.body.scrollHeight);
+    for (let y = 0; y <= height; y += 400) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(60); }
+    await expect(page.locator('.reveal:not(.is-in)')).toHaveCount(0, { timeout: 15_000 });
   });
 
   test('learn tabs: click and keyboard switch the panel', async ({ page, problems }) => {

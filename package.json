@@ -12,5 +12,10 @@
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "1.63.0",
     "linkedom": "^0.18.15"
+  },
+  "overrides": {
+    "htmlparser2": {
+      "domutils": "^4.1.0"
+    }
   }
 }

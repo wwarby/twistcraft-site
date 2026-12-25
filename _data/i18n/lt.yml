@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Spręsti
   title: Trumpiausias kelias namo, įrodytas.
-  intro: "Dauguma sprendėjų sustoja ties geru atsakymu. {app} iškart pateikia sprendimą iš 21 ėjimo ar mažiau. Su Pro jis tęsia, kol įrodo, kad trumpesnio nėra."
+  intro: "Dauguma sprendėjų sustoja ties geru atsakymu. {app} iškart pateikia sprendimą iš 21 ėjimo ar mažiau. Su Pro vienas bakstelėjimas priverčia jį tęsti, kol įrodys, kad trumpesnio nėra."
   near_label: Beveik optimalus
   near_detail: "Randamas maždaug per 20 milisekundžių"
   optimal_label: Įrodytai optimalus
@@ -94,7 +94,8 @@ solve:
     - "Groti, pristabdyti, žengti po žingsnį ir vartyti, nuo lėto perėjimo iki šešis kartus greitesnio tempo"
     - "Posūkiai išlieka sklandūs bet kokiu greičiu: lėčiau reiškia tik ilgesnes pauzes tarp ėjimų"
     - "Laikymo vadovas: kuri spalva atsukta į jus ir kuri viršuje"
-    - "Spręskite etapais Beginner, CFOP, Roux ar ZZ metodu su Pro"
+    - "Kiekvienas ėjimas paprastais žodžiais, kai tik pradedate: „Dešinė pusė, pasukite aukštyn“"
+    - "Spręskite etapais nemokamai pagal Beginner metodą arba su Pro pagal CFOP, Roux ar ZZ metodą"
     - "Pasidalykite sprendimu su draugu vienu palietimu"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Laikmatis, jūsų pažanga ir treniruotės, viskas vienoje vietoje."
   streak: "12 dienų serija"
   items:
-    - { title: "Varžybų laikmatis", body: "Laikykite, paleiskite, spręskite. Pasirenkama 15 sekundžių apžiūra su automatiniu +2 ir DNF, o veikia ir tarpo klavišas." }
-    - { title: "Serijos ir asmeniniai rekordai", body: "Ao5, Ao12 ir jūsų rekordai, treniruočių serija, kuri atleidžia vieną praleistą dieną per savaitę, ir pasiekimai nuo pirmo išdėliojimo iki mažiau nei 20 sekundžių." }
-    - { title: "Atsitiktinės būsenos maišymai", body: "Sąžiningi maišymai kaip varžybose, naujas po kiekvieno išdėliojimo." }
+    - { title: "Varžybų laikmatis", body: "Laikykite, paleiskite, spręskite, su sąžiningais atsitiktinės būsenos maišymais kaip varžybose. Pasirenkama 15 sekundžių apžiūra su automatiniu +2 ir DNF, o veikia ir tarpo klavišas." }
+    - { title: "Serijos ir asmeniniai rekordai", body: "Ao5, Ao12 ir jūsų rekordai, tikslinis laikas, į kurį siekti, treniruočių serija, kuri atleidžia vieną praleistą dieną per savaitę, ir pasiekimai nuo pirmo išdėliojimo iki mažiau nei 20 sekundžių." }
+    - { title: "Kiekvienas išdėliojimas išsaugotas", body: "Jūsų laikai diena po dienos. Ištrinkite klaidą arba pridėkite +2 ar DNF, o vidurkiai ir rekordai atitinkamai pasikeis." }
     - { title: "Dienos kubas", body: "Kiekvieną dieną vienas maišymas visiems. Pamatuokite laiką ir pažiūrėkite, kur esate Game Center lyderių lentelėje." }
     - { title: "Algoritmų treniruoklis", body: "Kiekvieną atvejį pažiūrėkite vieną kartą, tada prisiminkite jį su vis mažiau užuominų. Klaidingi atvejai grįžta greičiau." }
     - { title: "Atpažinkite atvejį", body: "Pažiūrėkite į paskutinį sluoksnį, įvardykite atvejį. Greitas atpažinimas sutaupo daugiau laiko nei greitos rankos." }
@@ -204,7 +205,7 @@ pricing:
     - "Visos Pro funkcijos nemokamai pirmas 7 dienas"
     - "Nuskaitykite arba nuspalvinkite 2 kubus per dieną ir pamatykite juos išspręstus 3D"
     - "Bet kokį įvestą maišymą, išsprendžiamą per 21 ėjimą ar mažiau"
-    - "Dėliokime kartu ir Beginner kursas"
+    - "Dėliokime kartu, Beginner kursas ir žingsnis po žingsnio Beginner sprendimai"
     - "Visa algoritmų biblioteka ir dviejų žvilgsnių treniruokliai"
     - "Laikmatis, Dienos kubas, serijos, pasiekimai ir tikslai"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Kiekvienas nuskaitytas ar nuspalvintas kubas išsprendžiamas be dienos ribos"
     - "Įrodytai optimalūs sprendimai"
-    - "Spręskite etapais Beginner, CFOP, Roux ar ZZ metodu"
+    - "Spręskite etapais CFOP, Roux ar ZZ metodu"
     - "CFOP, Roux ir ZZ kursai bei visi treniruokliai"
     - "Diagramos, savaitės pažanga ir Dienos kubo istorija"
     - "2x2, 4x4, 5x5, Pyraminx ir Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone ir iPad su iOS 18 ar naujesne, Mac su macOS 15 ar naujesne. Mac ar iPad programėlė išdėstyta dideliam ekranui, su šonine juosta, meniu ir spartiaisiais klavišais. Nusipirkite Pro vieną kartą App Store, ir jis veiks jūsų iPhone, iPad ir Mac."
     - q: "Ar tai mane moko, ar tiesiog išsprendžia už mane?"
       a: "Abu. Sprendimo režimas parodo trumpą kelią. Dėliokime kartu žingsnis po žingsnio veda per jūsų pačių kubą. Kursai moko Beginner, CFOP, Roux ir ZZ 3D, o Patikrinti mano kubą pasako, kur esate savo išdėliojime."
+    - q: "Niekada nesu išdėliojęs kubo. Ar tai man?"
+      a: "Taip. Pirmą kartą atidarius {app} paklausia, kiek jūs žinote. Pasirinkite Beginner, ir kiekvienas ekranas išliks paprastas: kiekvienas ėjimas paaiškintas paprastais žodžiais, o pradedančiųjų metodas nemokamas. Pasirinkite Tobulėjantis arba Ekspertas, ir metodai, pratimai bei statistika taps svarbesni. Lygį galite bet kada pakeisti nustatymuose."
 
 cta:
   title: Pasiimkite savo kubą.

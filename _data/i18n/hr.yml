@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Rješavanje
   title: Najkraći put do cilja, s dokazom.
-  intro: "Većina rješavača stane na dobrom odgovoru. {app} ti odmah daje rješenje od 21 poteza ili manje. S Pro verzijom traži dalje dok ne dokaže da kraćeg nema."
+  intro: "Većina rješavača stane na dobrom odgovoru. {app} ti odmah daje rješenje od 21 poteza ili manje. S Pro verzijom jedan dodir ga tjera da traži dalje dok ne dokaže da kraćeg nema."
   near_label: Gotovo optimalno
   near_detail: "Pronađeno za otprilike 20 milisekundi"
   optimal_label: Dokazano optimalno
@@ -96,7 +96,8 @@ solve:
     - "Reprodukcija, pauza, korak i premotavanje, od sporog vođenja do šest puta brže"
     - "Okreti ostaju glatki pri svakoj brzini: sporije znači samo dulje stanke između poteza"
     - "Vodič za držanje: koja je boja okrenuta prema tebi, a koja je gore"
-    - "S Pro verzijom slaži fazu po fazu metodom Beginner, CFOP, Roux ili ZZ"
+    - "Svaki potez običnim riječima kad počneš: „Desna strana, okreni gore“"
+    - "Slaži fazu po fazu besplatno metodom Beginner ili s Pro verzijom metodom CFOP, Roux ili ZZ"
     - "Podijeli rješenje s prijateljem jednim dodirom"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Mjerač vremena, tvoj napredak i vježbe na jednom mjestu."
   streak: "Niz od 12 dana"
   items:
-    - { title: "Natjecateljski mjerač vremena", body: "Drži, pusti, slaži. Neobavezna 15-sekundna inspekcija s automatskim +2 i DNF, a radi i razmaknica." }
-    - { title: "Nizovi i osobni rekordi", body: "Ao5, Ao12 i tvoji najbolji rezultati, niz vježbanja koji oprašta jedan propušteni dan tjedno te postignuća od prvog slaganja do ispod 20 sekundi." }
-    - { title: "Miješanja nasumičnog stanja", body: "Poštena miješanja kakva se koriste na natjecanjima, novo nakon svakog slaganja." }
+    - { title: "Natjecateljski mjerač vremena", body: "Drži, pusti, složi, s poštenim nasumičnim miješanjima kakva se koriste na natjecanjima. Izborno 15-sekundno pregledavanje s automatskim +2 i DNF, a radi i razmaknica." }
+    - { title: "Nizovi i osobni rekordi", body: "Ao5, Ao12 i tvoji najbolji rezultati, ciljno vrijeme kojem težiš, niz vježbanja koji oprašta jedan propušteni dan u tjednu i postignuća od prvog slaganja do ispod 20 sekundi." }
+    - { title: "Svako slaganje, sačuvano", body: "Tvoji rezultati dan po dan. Obriši pogrešku ili dodaj +2 ili DNF, a tvoji prosjeci i rekordi se prilagode." }
     - { title: "Kocka dana", body: "Svaki dan jedno miješanje za sve. Izmjeri vrijeme pa vidi gdje si na ljestvici Game Centera." }
     - { title: "Trener algoritama", body: "Pogledaj svaki slučaj jednom, a zatim ga prizivaj uz sve manje savjeta. Slučajevi koje promašiš vraćaju se prije." }
     - { title: "Prepoznaj slučaj", body: "Vidiš zadnji sloj, imenuj slučaj. Brzo prepoznavanje štedi više vremena od brzih ruku." }
@@ -206,7 +207,7 @@ pricing:
     - "Svaka Pro značajka besplatno tijekom prvih 7 dana"
     - "Skeniraj ili oboji 2 kocke dnevno i pogledaj ih složene u 3D"
     - "Svako miješanje koje upišeš, složeno u 21 potez ili manje"
-    - "Složi je sa mnom i tečaj Beginner"
+    - "Složi ga sa mnom, Beginner tečaj i Beginner rješenja korak po korak"
     - "Cijela knjižnica algoritama i treneri za dva pogleda"
     - "Mjerač vremena, Kocka dana, nizovi, postignuća i ciljevi"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Svaka kocka koju skeniraš ili oslikaš, složena bez dnevnog ograničenja"
     - "Dokazano optimalna rješenja"
-    - "Slaganje fazu po fazu metodom Beginner, CFOP, Roux ili ZZ"
+    - "Slaži fazu po fazu metodom CFOP, Roux ili ZZ"
     - "Tečajevi CFOP, Roux i ZZ te svi treneri"
     - "Grafikoni, tjedni napredak i povijest tvoje Kocke dana"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "Na iPhoneu i iPadu s iOS-om 18 ili novijim te na Macovima s macOS-om 15 ili novijim. Na Macu ili iPadu prilagođena je velikom zaslonu, s bočnom trakom, izbornicima i tipkovnim prečacima. Pro kupiš jednom u trgovini App Store i radi na tvom iPhoneu, iPadu i Macu."
     - q: "Uči li me ili je samo složi umjesto mene?"
       a: "Oboje. Način rješavanja pokazuje kratak put. Složi je sa mnom vodi te korak po korak kroz tvoju kocku. Tečajevi uče Beginner, CFOP, Roux i ZZ u 3D, a Provjeri moju kocku kaže ti gdje si u svom slaganju."
+    - q: "Nikad nisam složio kocku. Je li ovo za mene?"
+      a: "Jest. Kad je prvi put otvoriš, {app} pita koliko znaš. Odaberi Beginner pa svaki zaslon ostaje jednostavan, svaki potez objašnjen je običnim riječima, a metoda za početnike besplatna. Odaberi Napredni ili Stručnjak pa metode, vježbe i statistika dolaze u prvi plan. To možeš promijeniti u bilo kojem trenutku u postavkama."
 
 cta:
   title: Uzmi kocku u ruke.

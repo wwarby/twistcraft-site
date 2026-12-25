@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Lös
   title: Den kortaste vägen hem, bevisad.
-  intro: "De flesta kublösare nöjer sig med ett bra svar. {app} ger dig direkt en lösning på 21 drag eller färre. Med Pro fortsätter den tills den kan bevisa att ingenting kortare finns."
+  intro: "De flesta kublösare nöjer sig med ett bra svar. {app} ger dig direkt en lösning på 21 drag eller färre. Med Pro räcker en tryckning för att den ska fortsätta tills den kan bevisa att ingenting kortare finns."
   near_label: Nästan optimalt
   near_detail: "Hittad på cirka 20 millisekunder"
   optimal_label: Bevisat optimal
@@ -94,7 +94,8 @@ solve:
     - "Spela, pausa, stega och dra i tidslinjen, från en lugn genomgång till sex gånger snabbare"
     - "Vridningarna förblir mjuka i alla hastigheter: långsammare betyder bara längre pauser mellan dragen"
     - "En greppguide: vilken färg som vetter mot dig och vilken som är överst"
-    - "Lös steg för steg på Nybörjar-, CFOP-, Roux- eller ZZ-vis, med Pro"
+    - "Varje drag med enkla ord när du börjar: ”Höger sida, vrid uppåt”"
+    - "Lös steg för steg på Nybörjar-vis gratis, eller på CFOP-, Roux- eller ZZ-vis med Pro"
     - "Dela lösningen med en vän med ett tryck"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Timern, dina framsteg och övningarna, allt på ett ställe."
   streak: "12 dagar i rad"
   items:
-    - { title: "Tävlingstimer", body: "Håll nere, släpp, lös. Valfri inspektion på 15 sekunder med automatiskt +2 och DNF, och mellanslag fungerar också." }
-    - { title: "Serier och personbästa", body: "Ao5, Ao12 och dina bästa tider, en träningsserie som förlåter en missad dag i veckan och prestationer från första lösningen till under 20 sekunder." }
-    - { title: "Scrambles med slumpat läge", body: "Rättvisa scrambles som på tävlingar, en ny efter varje lösning." }
+    - { title: "Tävlingstimer", body: "Håll nere, släpp, lös, med rättvisa scrambles i slumpat läge som de på tävlingar. Valfri inspektion på 15 sekunder med automatiskt +2 och DNF, och mellanslag fungerar också." }
+    - { title: "Serier och personbästa", body: "Ao5, Ao12 och dina bästa tider, ett tidsmål att sikta mot, en träningsserie som förlåter en missad dag i veckan och prestationer från första lösningen till sub-20." }
+    - { title: "Varje lösning, sparad", body: "Dina tider dag för dag. Ta bort en miss, eller lägg till +2 eller DNF, så följer dina medelvärden och bästa tider med." }
     - { title: "Dagens kub", body: "En scramble för alla, varje dag. Ta tid och se var du ligger på topplistan i Game Center." }
     - { title: "Algoritmtränare", body: "Se varje fall en gång och minns det sedan med färre ledtrådar för varje gång. Fall du missar kommer tillbaka snabbare." }
     - { title: "Känn igen fallet", body: "Se ett sista lager och namnge fallet. Snabb igenkänning sparar mer tid än snabba händer." }
@@ -204,7 +205,7 @@ pricing:
     - "Alla Pro-funktioner gratis de första 7 dagarna"
     - "Skanna eller måla 2 kuber per dag och se dem lösta i 3D"
     - "Varje blandning du skriver in, löst på 21 drag eller färre"
-    - "Lös den med mig och nybörjarkursen"
+    - "Lös den med mig, nybörjarkursen och lösningar för nybörjare steg för steg"
     - "Hela algoritmbiblioteket och 2-look-tränarna"
     - "Timer, Dagens kub, serier, prestationer och mål"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Varje skannad eller målad kub löst, utan daglig gräns"
     - "Bevisat optimala lösningar"
-    - "Lös steg för steg med Nybörjare, CFOP, Roux eller ZZ"
+    - "Lös steg för steg med CFOP, Roux eller ZZ"
     - "Kurser i CFOP, Roux och ZZ, och alla tränare"
     - "Diagram, veckoframsteg och din historik från Dagens kub"
     - "2x2, 4x4, 5x5, Pyraminx och Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone och iPad med iOS 18 eller senare, och Mac-datorer med macOS 15 eller senare. På en Mac eller iPad är den upplagd för stor skärm, med sidofält, menyer och kortkommandon. Köp Pro en gång i App Store så fungerar det på din iPhone, iPad och Mac."
     - q: "Lär den mig, eller löser den bara åt mig?"
       a: "Båda. Lösningsläget visar en kort väg. Lös den med mig guidar dig genom din egen kub, steg för steg. Kurserna lär ut Nybörjare, CFOP, Roux och ZZ i 3D, och Kontrollera min kub talar om var du är i din egen lösning."
+    - q: "Jag har aldrig löst en kub. Är den här till för mig?"
+      a: "Ja. När du öppnar {app} för första gången frågar den hur mycket du kan. Välj Nybörjare så håller alla skärmar det enkelt, med varje drag i enkla ord och nybörjarmetoden gratis. Välj Förbättrar eller Expert så träder metoder, övningar och statistik fram. Du kan ändra det när du vill under Inställningar."
 
 cta:
   title: Ta fram din kub.

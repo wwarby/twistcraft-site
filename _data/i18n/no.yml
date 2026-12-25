@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Løs
   title: Den korteste veien hjem, bevist.
-  intro: "De fleste løsere stopper ved et godt svar. {app} gir deg med én gang en løsning på 21 trekk eller færre. Med Pro fortsetter den til den kan bevise at ingenting kortere finnes."
+  intro: "De fleste løsere stopper ved et godt svar. {app} gir deg med én gang en løsning på 21 trekk eller færre. Med Pro holder ett trykk den i gang til den kan bevise at ingenting kortere finnes."
   near_label: Nesten optimal
   near_detail: "Funnet på rundt 20 millisekunder"
   optimal_label: Bevist optimal
@@ -94,7 +94,8 @@ solve:
     - "Spill av, pause, gå steg for steg og dra i tidslinjen, fra en rolig gjennomgang til seks ganger raskere"
     - "Vridene holder seg myke i alle hastigheter: tregere betyr bare lengre pauser mellom trekkene"
     - "En holdeguide: hvilken farge som vender mot deg og hvilken som er øverst"
-    - "Løs steg for steg på Nybegynner-, CFOP-, Roux- eller ZZ-måten, med Pro"
+    - "Hvert trekk med enkle ord når du begynner: «Høyre side, vend opp»"
+    - "Løs steg for steg med Nybegynner-metoden gratis, eller med CFOP-, Roux- eller ZZ-metoden med Pro"
     - "Del løsningen med en venn med ett trykk"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Timeren, fremgangen din og øvelsene, alt på ett sted."
   streak: "12 dager på rad"
   items:
-    - { title: "Konkurransetimer", body: "Hold inne, slipp, løs. Valgfri inspeksjon på 15 sekunder med automatisk +2 og DNF, og mellomromstasten fungerer også." }
-    - { title: "Rekker og personlige rekorder", body: "Ao5, Ao12 og dine beste, en treningsrekke som tilgir én glemt dag i uken, og prestasjoner fra første løsning til under 20 sekunder." }
-    - { title: "Scrambles med tilfeldig stilling", body: "Rettferdige scrambles som de på konkurranser, en ny etter hver løsning." }
+    - { title: "Konkurransetimer", body: "Hold inne, slipp, løs, med rettferdige scrambles i tilfeldig stilling som på konkurranser. Valgfri inspeksjon på 15 sekunder med automatisk +2 og DNF, og mellomromstasten fungerer også." }
+    - { title: "Rekker og personlige rekorder", body: "Ao5, Ao12 og dine beste, et måltempo å sikte mot, en treningsrekke som tilgir én glemt dag i uken, og prestasjoner fra første løsning til under 20 sekunder." }
+    - { title: "Hver løsning, lagret", body: "Tidene dine dag for dag. Slett en feil, eller legg til +2 eller DNF, så følger gjennomsnittene og rekordene med." }
     - { title: "Dagens kube", body: "Én scramble til alle, hver dag. Ta tiden og se hvor du ligger på Game Center-topplisten." }
     - { title: "Algoritmetrener", body: "Se hvert tilfelle én gang, og husk det så med færre hint for hver gang. Tilfeller du bommer på, kommer raskere tilbake." }
     - { title: "Kjenn igjen tilfellet", body: "Se et siste lag og si hvilket tilfelle det er. Rask gjenkjenning sparer mer tid enn raske hender." }
@@ -204,7 +205,7 @@ pricing:
     - "Alle Pro-funksjoner gratis de første 7 dagene"
     - "Skann eller mal 2 kuber om dagen og se dem løst i 3D"
     - "Enhver miks du skriver inn, løst på 21 trekk eller færre"
-    - "Løs den med meg og nybegynnerkurset"
+    - "Løs den med meg, nybegynnerkurset og trinnvise løsninger for nybegynnere"
     - "Hele algoritmebiblioteket og 2-look-trenerne"
     - "Timer, Dagens kube, rekker, prestasjoner og mål"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Alle kuber du skanner eller maler, løst uten daglig grense"
     - "Bevist optimale løsninger"
-    - "Løs steg for steg med Nybegynner, CFOP, Roux eller ZZ"
+    - "Løs steg for steg med CFOP, Roux eller ZZ"
     - "CFOP-, Roux- og ZZ-kurs og alle trenerne"
     - "Diagrammer, ukentlig fremgang og historikken din fra Dagens kube"
     - "2x2, 4x4, 5x5, Pyraminx og Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone og iPad med iOS 18 eller nyere, og Mac med macOS 15 eller nyere. På en Mac eller iPad er den lagt opp for stor skjerm, med sidepanel, menyer og hurtigtaster. Kjøp Pro én gang i App Store, så fungerer det på iPhone, iPad og Mac."
     - q: "Lærer den meg det, eller løser den det bare for meg?"
       a: "Begge deler. Løsemodusen viser en kort vei. Løs den med meg tar deg gjennom din egen kube steg for steg. Kursene lærer bort Nybegynner, CFOP, Roux og ZZ i 3D, og Sjekk kuben min forteller deg hvor du er i din egen løsning."
+    - q: "Jeg har aldri løst en kube. Er den for meg?"
+      a: "Ja. Når du åpner den første gang, spør {app} hvor mye du kan. Velg Nybegynner, så holder hver skjerm det enkelt, med hvert trekk i enkle ord og nybegynnermetoden gratis. Velg Forbedrer deg eller Ekspert, så kommer metodene, øvelsene og statistikken frem. Du kan endre det når som helst i Innstillinger."
 
 cta:
   title: Ta fram kuben din.

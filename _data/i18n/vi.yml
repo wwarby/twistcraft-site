@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Giải
   title: Con đường ngắn nhất, có chứng minh.
-  intro: "Hầu hết các bộ giải dừng lại ở một đáp án tốt. {app} đưa ngay lời giải từ 21 nước trở xuống. Với Pro, nó tiếp tục tìm cho đến khi chứng minh được không còn lời giải nào ngắn hơn."
+  intro: "Hầu hết các bộ giải dừng lại ở một đáp án tốt. {app} đưa ngay lời giải từ 21 nước trở xuống. Với Pro, chỉ một chạm là nó tiếp tục tìm cho đến khi chứng minh được không còn lời giải nào ngắn hơn."
   near_label: Gần tối ưu
   near_detail: "Tìm thấy trong khoảng 20 mili giây"
   optimal_label: Đã chứng minh tối ưu
@@ -94,7 +94,8 @@ solve:
     - "Phát, tạm dừng, đi từng nước và tua, từ nhịp chậm rãi đến nhanh gấp sáu lần"
     - "Chuyển động luôn mượt ở mọi tốc độ: chậm hơn chỉ nghĩa là nghỉ lâu hơn giữa các nước"
     - "Hướng dẫn cách cầm: màu nào hướng về phía bạn và màu nào ở trên"
-    - "Giải từng giai đoạn theo cách của phương pháp cho người mới, CFOP, Roux hoặc ZZ, với Pro"
+    - "Mỗi nước đi bằng lời đơn giản khi bạn mới bắt đầu: “Mặt phải, xoay lên”"
+    - "Giải từng giai đoạn miễn phí theo cách Beginner, hoặc theo cách CFOP, Roux hay ZZ với Pro"
     - "Chia sẻ lời giải với bạn bè chỉ bằng một chạm"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Đồng hồ bấm giờ, tiến độ của bạn và các bài luyện, tất cả ở một nơi."
   streak: "Chuỗi 12 ngày"
   items:
-    - { title: "Đồng hồ thi đấu", body: "Giữ, thả, giải. Có thể bật 15 giây quan sát, tự động tính +2 và DNF, và phím cách cũng dùng được." }
-    - { title: "Chuỗi luyện tập và kỷ lục cá nhân", body: "Ao5, Ao12 và kỷ lục của bạn, chuỗi luyện tập bỏ lỡ một ngày mỗi tuần vẫn được giữ, cùng các thành tích từ lần giải đầu tiên đến dưới 20 giây." }
-    - { title: "Scramble ngẫu nhiên theo trạng thái", body: "Scramble công bằng như trong các giải đấu, mới sau mỗi lần giải." }
+    - { title: "Đồng hồ thi đấu", body: "Giữ, thả, giải, với scramble ngẫu nhiên theo trạng thái công bằng như trong các giải đấu. Có thể bật 15 giây quan sát, tự động tính +2 và DNF, và phím cách cũng dùng được." }
+    - { title: "Chuỗi luyện tập và kỷ lục cá nhân", body: "Ao5, Ao12 và kỷ lục của bạn, một mốc thời gian để phấn đấu, chuỗi luyện tập bỏ lỡ một ngày mỗi tuần vẫn được giữ, cùng các thành tích từ lần giải đầu tiên đến dưới 20 giây." }
+    - { title: "Mọi lần giải đều được lưu", body: "Thời gian của bạn theo từng ngày. Xóa một lần sai, hoặc thêm +2 hay DNF, và trung bình cùng kỷ lục sẽ cập nhật theo." }
     - { title: "Khối mỗi ngày", body: "Mỗi ngày một scramble chung cho mọi người. Bấm giờ, rồi xem bạn đứng ở đâu trên bảng xếp hạng Game Center." }
     - { title: "Học thuật toán", body: "Xem mỗi trường hợp một lần, rồi nhớ lại với ít gợi ý hơn mỗi lần. Trường hợp bạn quên sẽ quay lại sớm hơn." }
     - { title: "Nhận diện trường hợp", body: "Nhìn tầng cuối, gọi tên trường hợp. Nhận diện nhanh tiết kiệm thời gian hơn đôi tay nhanh." }
@@ -204,7 +205,7 @@ pricing:
     - "Mọi tính năng Pro miễn phí trong 7 ngày đầu"
     - "Quét hoặc tô màu 2 khối mỗi ngày và xem chúng được giải bằng 3D"
     - "Mọi xáo trộn bạn nhập, được giải trong 21 nước trở xuống"
-    - "Giải cùng tôi và khóa học Beginner"
+    - "Giải cùng tôi, khóa học Beginner và lời giải Beginner từng bước"
     - "Toàn bộ thư viện thuật toán và bài luyện two-look"
     - "Đồng hồ, Khối mỗi ngày, chuỗi luyện tập, thành tích và mục tiêu"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Mọi khối bạn quét hoặc tô màu đều được giải, không giới hạn mỗi ngày"
     - "Lời giải đã chứng minh là tối ưu"
-    - "Giải từng bước với Beginner, CFOP, Roux hoặc ZZ"
+    - "Giải từng bước với CFOP, Roux hoặc ZZ"
     - "Các khóa học CFOP, Roux, ZZ và mọi bài luyện"
     - "Biểu đồ, tiến độ hằng tuần và lịch sử Khối mỗi ngày"
     - "2x2, 4x4, 5x5, Pyraminx và Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone và iPad chạy iOS 18 trở lên, và máy Mac chạy macOS 15 trở lên. Trên Mac hay iPad, ứng dụng được bố trí cho màn hình lớn, với thanh bên, menu và phím tắt. Mua Pro một lần trên App Store là dùng được trên iPhone, iPad và Mac của bạn."
     - q: "Nó dạy tôi, hay chỉ giải hộ?"
       a: "Cả hai. Chế độ giải cho bạn thấy một lối đi ngắn. Giải cùng tôi dẫn bạn đi qua khối của chính mình từng bước. Các khóa học dạy phương pháp cho người mới, CFOP, Roux và ZZ bằng 3D, còn Kiểm tra khối của tôi cho bạn biết mình đang ở đâu trong lần giải của mình."
+    - q: "Tôi chưa bao giờ giải khối lập phương. Ứng dụng này có dành cho tôi không?"
+      a: "Có. Lần đầu mở, {app} sẽ hỏi bạn biết đến đâu. Chọn Beginner thì mọi màn hình vẫn đơn giản, mỗi nước đi được giải thích bằng lời dễ hiểu, và phương pháp cho người mới miễn phí. Chọn Đang tiến bộ hoặc Chuyên gia thì các phương pháp, bài tập và thống kê sẽ hiện lên trước. Bạn có thể đổi bất cứ lúc nào trong Cài đặt."
 
 cta:
   title: Cầm khối của bạn lên nào.

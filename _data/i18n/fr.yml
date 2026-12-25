@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Résoudre
   title: Le chemin le plus court, prouvé.
-  intro: "La plupart des résolveurs se contentent d'une bonne réponse. {app} vous en donne tout de suite une de 21 mouvements ou moins. Avec Pro, il continue jusqu'à prouver qu'il n'en existe aucune plus courte."
+  intro: "La plupart des résolveurs se contentent d'une bonne réponse. {app} vous en donne tout de suite une de 21 mouvements ou moins. Avec Pro, un seul geste le fait continuer jusqu'à prouver qu'il n'en existe aucune plus courte."
   near_label: Quasi optimale
   near_detail: "Trouvée en 20 millisecondes environ"
   optimal_label: Optimale prouvée
@@ -96,7 +96,8 @@ solve:
     - "Lecture, pause, pas à pas et défilement, d'une visite au ralenti jusqu'à six fois plus vite"
     - "Les rotations restent fluides à toute vitesse : plus lent, c'est simplement plus de pause entre les mouvements"
     - "Un guide de tenue : quelle couleur est face à vous et laquelle est dessus"
-    - "Résolvez étape par étape selon la méthode Débutant, CFOP, Roux ou ZZ, avec Pro"
+    - "Chaque mouvement en termes simples pour débuter : « Côté droit, tourner vers le haut »"
+    - "Résolvez étape par étape avec la méthode Débutant gratuitement, ou avec les méthodes CFOP, Roux ou ZZ avec Pro"
     - "Partagez la solution avec un ami d'un seul geste"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Le chrono, vos progrès et les exercices, au même endroit."
   streak: "Série de 12 jours"
   items:
-    - { title: "Chrono de compétition", body: "Maintenez, relâchez, résolvez. Inspection de 15 secondes en option, avec +2 et DNF automatiques, et la barre d'espace fonctionne aussi." }
-    - { title: "Séries et records personnels", body: "Ao5, Ao12 et vos meilleurs temps, une série d'entraînement qui pardonne un jour manqué par semaine, et des succès de votre première résolution jusqu'à moins de 20 secondes." }
-    - { title: "Mélanges à état aléatoire", body: "Des mélanges équitables comme en compétition, un nouveau après chaque résolution." }
+    - { title: "Chrono de compétition", body: "Maintenez, relâchez, résolvez, avec des mélanges équitables à état aléatoire comme en compétition. Inspection de 15 secondes en option, avec +2 et DNF automatiques, et la barre d'espace fonctionne aussi." }
+    - { title: "Séries et records personnels", body: "Ao5, Ao12 et vos meilleurs temps, un temps cible à atteindre, une série d'entraînement qui pardonne un jour manqué par semaine, et des succès de votre première résolution jusqu'à moins de 20 secondes." }
+    - { title: "Chaque résolution, conservée", body: "Vos temps jour après jour. Supprimez une erreur, ou ajoutez +2 ou DNF, et vos moyennes et records suivent." }
     - { title: "Cube du jour", body: "Un mélange pour tout le monde, chaque jour. Chronométrez-le, puis voyez votre place au classement Game Center." }
     - { title: "Apprendre des algorithmes", body: "Regardez chaque cas une fois, puis retrouvez-le avec de moins en moins d'indices. Les cas ratés reviennent plus vite." }
     - { title: "Reconnaître le cas", body: "Voyez une dernière couche, nommez le cas. Reconnaître vite fait gagner plus de temps que des mains rapides." }
@@ -206,7 +207,7 @@ pricing:
     - "Toutes les fonctions Pro gratuites pendant vos 7 premiers jours"
     - "Scannez ou peignez 2 cubes par jour et voyez-les résolus en 3D"
     - "Tout mélange que vous saisissez, résolu en 21 mouvements ou moins"
-    - "Résolvons-le ensemble et le cours Débutant"
+    - "Résolvons-le ensemble, le cours Débutant et des solutions Débutant pas à pas"
     - "Toute la bibliothèque d'algorithmes et les entraîneurs en deux temps"
     - "Chrono, Cube du jour, séries, réussites et objectifs"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Chaque cube scanné ou peint, résolu sans limite quotidienne"
     - "Solutions optimales prouvées"
-    - "Résolution étape par étape avec Débutant, CFOP, Roux ou ZZ"
+    - "Résolution étape par étape avec CFOP, Roux ou ZZ"
     - "Cours CFOP, Roux et ZZ, et tous les entraîneurs"
     - "Graphiques, progrès hebdomadaire et historique de votre Cube du jour"
     - "2x2, 4x4, 5x5, Pyraminx et Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone et iPad sous iOS 18 ou ultérieur, et Mac sous macOS 15 ou ultérieur. Sur Mac ou iPad, il est organisé pour le grand écran, avec une barre latérale, des menus et des raccourcis clavier. Achetez Pro une fois sur l'App Store et il fonctionne sur votre iPhone, votre iPad et votre Mac."
     - q: "Est-ce qu'il m'apprend, ou il résout juste à ma place ?"
       a: "Les deux. Le mode Résoudre montre un chemin court. Résolvons-le ensemble vous guide pas à pas sur votre propre cube. Les cours enseignent Débutant, CFOP, Roux et ZZ en 3D, et Vérifier mon cube vous dit où vous en êtes dans votre propre résolution."
+    - q: "Je n'ai jamais résolu de cube. Est-ce pour moi ?"
+      a: "Oui. À la première ouverture, {app} vous demande ce que vous savez déjà. Choisissez Débutant : chaque écran reste simple, avec chaque mouvement expliqué en mots simples et la méthode Débutant gratuite. Choisissez En progression ou Expert, et les méthodes, exercices et statistiques passent au premier plan. Vous pouvez changer à tout moment dans Réglages."
 
 cta:
   title: Prenez votre cube.

@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Rozwiąż
   title: Najkrótsza droga do celu, udowodniona.
-  intro: "Większość solverów poprzestaje na dobrej odpowiedzi. {app} od razu podaje rozwiązanie w 21 ruchach lub mniej. W wersji Pro szuka dalej, aż udowodni, że nie istnieje krótsze."
+  intro: "Większość solverów poprzestaje na dobrej odpowiedzi. {app} od razu podaje rozwiązanie w 21 ruchach lub mniej. W wersji Pro wystarczy jedno dotknięcie, a szukanie trwa, aż udowodni, że nie istnieje krótsze."
   near_label: Prawie optymalne
   near_detail: "Znalezione w około 20 milisekund"
   optimal_label: Udowodnione jako optymalne
@@ -94,7 +94,8 @@ solve:
     - "Odtwarzaj, pauzuj, przechodź krok po kroku i przewijaj, od powolnego przejścia po tempo sześć razy szybsze"
     - "Obroty pozostają płynne przy każdej prędkości: wolniej oznacza po prostu dłuższe przerwy między ruchami"
     - "Podpowiedź chwytu: który kolor jest zwrócony ku tobie, a który na górze"
-    - "Układaj etap po etapie metodą Beginner, CFOP, Roux lub ZZ z wersją Pro"
+    - "Każdy ruch prostymi słowami, kiedy zaczynasz: „Prawa strona, obróć w górę”"
+    - "Układaj etap po etapie metodą Beginner za darmo albo metodą CFOP, Roux lub ZZ w wersji Pro"
     - "Udostępnij rozwiązanie znajomemu jednym stuknięciem"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Stoper, twoje postępy i ćwiczenia w jednym miejscu."
   streak: "Seria 12 dni"
   items:
-    - { title: "Stoper jak na zawodach", body: "Przytrzymaj, puść, układaj. Opcjonalna inspekcja 15 sekund z automatycznym +2 i DNF, a działa też spacja." }
-    - { title: "Serie i rekordy życiowe", body: "Ao5, Ao12 i twoje rekordy, seria treningowa, która wybacza jeden opuszczony dzień w tygodniu, i osiągnięcia od pierwszego ułożenia do wyniku poniżej 20 sekund." }
-    - { title: "Mieszania z losowego stanu", body: "Uczciwe mieszania jak na zawodach, nowe po każdym ułożeniu." }
+    - { title: "Stoper jak na zawodach", body: "Przytrzymaj, puść, ułóż, z uczciwymi mieszaniami z losowego stanu, jak na zawodach. Opcjonalna inspekcja 15 sekund z automatycznym +2 i DNF, a działa też spacja." }
+    - { title: "Serie i rekordy życiowe", body: "Ao5, Ao12 i twoje rekordy, docelowy czas do pobicia, seria treningowa, która wybacza jeden opuszczony dzień w tygodniu, oraz osiągnięcia od pierwszego ułożenia do wyniku poniżej 20 sekund." }
+    - { title: "Każde ułożenie zapisane", body: "Twoje czasy dzień po dniu. Usuń pomyłkę albo dodaj +2 lub DNF, a średnie i rekordy się dostosują." }
     - { title: "Kostka dnia", body: "Jedno mieszanie dla wszystkich każdego dnia. Zmierz czas i zobacz, na którym miejscu jesteś w rankingu Game Center." }
     - { title: "Trener algorytmów", body: "Obejrzyj każdy przypadek raz, a potem przypominaj go sobie z coraz mniejszą liczbą podpowiedzi. Przypadki, w których się mylisz, wracają szybciej." }
     - { title: "Rozpoznaj przypadek", body: "Zobacz ostatnią warstwę, nazwij przypadek. Szybkie rozpoznawanie oszczędza więcej czasu niż szybkie ręce." }
@@ -204,7 +205,7 @@ pricing:
     - "Wszystkie funkcje Pro za darmo przez pierwsze 7 dni"
     - "Skanuj lub maluj 2 kostki dziennie i zobacz je ułożone w 3D"
     - "Dowolny wpisany scramble, ułożony w 21 ruchach lub mniej"
-    - "Ułóż ją ze mną i kurs Beginner"
+    - "Ułóż ją ze mną, kurs Beginner i rozwiązania Beginner krok po kroku"
     - "Pełna biblioteka algorytmów i trenerzy dwuetapowi"
     - "Stoper, Kostka dnia, serie, osiągnięcia i cele"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Każda zeskanowana lub pomalowana kostka ułożona, bez dziennego limitu"
     - "Udowodnione optymalne rozwiązania"
-    - "Układanie etap po etapie metodą Beginner, CFOP, Roux lub ZZ"
+    - "Układanie etap po etapie metodą CFOP, Roux lub ZZ"
     - "Kursy CFOP, Roux i ZZ oraz wszyscy trenerzy"
     - "Wykresy, tygodniowe postępy i historia Kostki dnia"
     - "2x2, 4x4, 5x5, Pyraminx i Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone i iPad z iOS 18 lub nowszym oraz Maki z macOS 15 lub nowszym. Na Macu i iPadzie układ jest dopasowany do dużego ekranu, z paskiem bocznym, menu i skrótami klawiszowymi. Kup Pro raz w App Store, a zadziała na twoim iPhonie, iPadzie i Macu."
     - q: "Czy mnie uczy, czy tylko układa za mnie?"
       a: "Jedno i drugie. Tryb rozwiązywania pokazuje krótką drogę. Ułóż ją ze mną prowadzi cię krok po kroku przez twoją własną kostkę. Kursy uczą metod Beginner, CFOP, Roux i ZZ w 3D, a Sprawdź moją kostkę mówi, w którym miejscu jesteś w swoim układaniu."
+    - q: "Nigdy nie układałem kostki. Czy to dla mnie?"
+      a: "Tak. Przy pierwszym otwarciu {app} pyta, ile wiesz. Wybierz Beginner, a każdy ekran pozostanie prosty: każdy ruch opisany prostymi słowami, a metoda dla początkujących za darmo. Wybierz Doskonalący się lub Ekspert, a metody, ćwiczenia i statystyki wysuną się na pierwszy plan. Możesz to zmienić w dowolnej chwili w Ustawieniach."
 
 cta:
   title: Weź kostkę do ręki.

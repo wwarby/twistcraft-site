@@ -83,7 +83,7 @@ scan:
 solve:
   eyebrow: Los op
   title: Die kortste pad huis toe, bewys.
-  intro: "Meeste oplossers stop by 'n goeie antwoord. {app} gee jou dadelik een van 21 draaie of minder. Met Pro gaan dit voort totdat dit kan bewys dat niks korter bestaan nie."
+  intro: "Meeste oplossers stop by 'n goeie antwoord. {app} gee jou dadelik een van 21 draaie of minder. Met Pro hou een tik dit aan die gang totdat dit kan bewys dat niks korter bestaan nie."
   near_label: Byna optimaal
   near_detail: "Gevind in omtrent 20 millisekondes"
   optimal_label: Bewese optimaal
@@ -96,7 +96,8 @@ solve:
     - "Speel, onderbreek, gaan stap vir stap en skuif, van 'n stadige deurloop tot ses keer vinniger"
     - "Draaie bly glad teen elke spoed: stadiger beteken bloot langer pouses tussen draaie"
     - "'n Vashou-gids: watter kleur na jou kyk en watter bo is"
-    - "Los dit stadium vir stadium op met Beginner, CFOP, Roux of ZZ, met Pro"
+    - "Elke skuif in gewone woorde as jy begin: “Regterkant, draai op”"
+    - "Los dit stadium vir stadium op met die Beginner-manier gratis, of met die CFOP-, Roux- of ZZ-manier met Pro"
     - "Deel die oplossing met 'n vriend met een tik"
 
 learn:
@@ -141,9 +142,9 @@ train:
   intro: "Die tydtaker, jou vordering en die drille, alles op een plek."
   streak: "12 dae na mekaar"
   items:
-    - { title: "Kompetisie-tydtaker", body: "Hou, los, los op. Opsionele 15-sekonde-inspeksie met outomatiese +2 en DNF, en die spasiebalk werk ook." }
-    - { title: "Reekse en persoonlike bestes", body: "Ao5, Ao12 en jou bestes, 'n oefenreeks wat een gemiste dag per week vergewe, en prestasies van jou eerste oplossing tot onder 20." }
-    - { title: "Ewekansige-toestand-skommelings", body: "Regverdige skommelings soos dié by kompetisies, 'n nuwe een ná elke oplossing." }
+    - { title: "Kompetisie-tydtaker", body: "Hou, laat los, los op, met regverdige skommelings met ewekansige toestand soos dié by kompetisies. Opsionele 15-sekonde-inspeksie met outomatiese +2 en DNF, en die spasiebalk werk ook." }
+    - { title: "Reekse en persoonlike bestes", body: "Ao5, Ao12 en jou bestes, 'n teiken-tyd om na te mik, 'n oefenreeks wat een gemiste dag per week vergewe, en prestasies van jou eerste oplossing tot onder 20." }
+    - { title: "Elke oplossing, bewaar", body: "Jou tye dag vir dag. Vee 'n fout uit, of voeg +2 of DNF by, en jou gemiddeldes en bestes pas aan." }
     - { title: "Daaglikse Kubus", body: "Een skommeling vir almal elke dag. Tyd dit, en kyk dan waar jy op die Game Center-ranglys staan." }
     - { title: "Algoritme-afrigter", body: "Kyk elke geval een keer, onthou dit dan met elke keer minder wenke. Gevalle wat jy mis, kom gouer terug." }
     - { title: "Herken die geval", body: "Sien 'n laaste laag, noem die geval. Vinnige herkenning spaar meer tyd as vinnige hande." }
@@ -206,7 +207,7 @@ pricing:
     - "Elke Pro-kenmerk gratis vir jou eerste 7 dae"
     - "Skandeer of verf 2 kubusse per dag en sien hulle in 3D opgelos"
     - "Enige skommeling wat jy tik, opgelos in 21 draaie of minder"
-    - "Los dit saam met my op en die Beginner-kursus"
+    - "Los dit saam met my op, die Beginner-kursus en stap-vir-stap Beginner-oplossings"
     - "Die volledige algoritme-biblioteek en twee-kyk-afrigters"
     - "Tydhouer, Daaglikse Kubus, reekse, toekennings en doelwitte"
   pro_name: Pro
@@ -215,7 +216,7 @@ pricing:
   pro_items:
     - "Elke kubus wat jy skandeer of verf, opgelos, sonder daaglikse limiet"
     - "Bewese optimale oplossings"
-    - "Stadium vir stadium oplos met Beginner, CFOP, Roux of ZZ"
+    - "Stadium vir stadium oplos met CFOP, Roux of ZZ"
     - "CFOP-, Roux- en ZZ-kursusse, en elke afrigter"
     - "Grafieke, weeklikse vordering en jou Daaglikse Kubus-geskiedenis"
     - "2x2, 4x4, 5x5, Pyraminx en Skewb"
@@ -240,6 +241,8 @@ faq:
       a: "iPhone en iPad met iOS 18 of nuwer, en Macs met macOS 15 of nuwer. Op 'n Mac of iPad is dit vir die groot skerm uitgelê, met 'n kantbalk, kieslyste en sleutelbordkortpaaie. Koop Pro een keer in die App Store en dit werk op jou iPhone, iPad en Mac."
     - q: "Leer dit my, of los dit net vir my op?"
       a: "Albei. Los-op-modus wys 'n kort pad. Los dit saam met my op lei jou stap vir stap deur jou eie kubus. Die kursusse leer jou Beginner, CFOP, Roux en ZZ in 3D, en Kontroleer my kubus sê vir jou waar jy in jou eie oplossing is."
+    - q: "Ek het nog nooit 'n kubus opgelos nie. Is dit vir my?"
+      a: "Ja. Wanneer jy dit die eerste keer oopmaak, vra {app} hoeveel jy weet. Kies Beginner en elke skerm hou dit eenvoudig, met elke skuif in gewone woorde en die beginnersmetode gratis. Kies Vorderend of Kundig en die metodes, oefeninge en statistiek kom vooraan. Jy kan dit enige tyd in Instellings verander."
 
 cta:
   title: Tel jou kubus op.

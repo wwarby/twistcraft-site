@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Rezolvare
   title: Cel mai scurt drum spre casă, demonstrat.
-  intro: "Majoritatea programelor se opresc la un răspuns bun. {app} îți dă pe loc o soluție de cel mult 21 de mutări. Cu Pro, continuă până demonstrează că nu există una mai scurtă."
+  intro: "Majoritatea programelor se opresc la un răspuns bun. {app} îți dă pe loc o soluție de cel mult 21 de mutări. Cu Pro, o singură atingere îl face să continue până demonstrează că nu există una mai scurtă."
   near_label: Aproape optim
   near_detail: "Găsită în circa 20 de milisecunde"
   optimal_label: Optim demonstrat
@@ -94,7 +94,8 @@ solve:
     - "Redare, pauză, pas și derulare: de la o parcurgere lentă până la de șase ori mai repede"
     - "Rotirile rămân fluide la orice viteză: mai încet înseamnă doar pauze mai lungi între mutări"
     - "Un ghid de ținere: ce culoare e spre tine și care e deasupra"
-    - "Rezolvă-l etapă cu etapă după metoda Beginner, CFOP, Roux sau ZZ, cu Pro"
+    - "Fiecare mutare în cuvinte simple când începi: «Partea dreaptă, rotește în sus»"
+    - "Rezolvă-l etapă cu etapă gratuit după metoda Beginner sau după metoda CFOP, Roux ori ZZ, cu Pro"
     - "Trimite soluția unui prieten dintr-o atingere"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Cronometrul, progresul tău și exercițiile, toate într-un singur loc."
   streak: "Serie de 12 zile"
   items:
-    - { title: "Cronometru de concurs", body: "Ține apăsat, dă drumul, rezolvă. Inspecție opțională de 15 secunde cu +2 și DNF automate, iar bara de spațiu funcționează și ea." }
-    - { title: "Serii și recorduri personale", body: "Ao5, Ao12 și cele mai bune timpuri, o serie de exerciții care iartă o zi ratată pe săptămână și realizări de la prima rezolvare până la sub-20." }
-    - { title: "Amestecuri cu stare aleatorie", body: "Amestecuri corecte, ca la competiții, unul nou după fiecare rezolvare." }
+    - { title: "Cronometru de concurs", body: "Ține apăsat, dă drumul, rezolvă, cu amestecuri corecte cu stare aleatorie, ca la competiții. Inspecție opțională de 15 secunde cu +2 și DNF automate, iar bara de spațiu funcționează și ea." }
+    - { title: "Serii și recorduri personale", body: "Ao5, Ao12 și cele mai bune timpuri, un timp țintă spre care să tinzi, o serie de exerciții care iartă o zi ratată pe săptămână și realizări de la prima rezolvare până la sub-20." }
+    - { title: "Fiecare rezolvare, păstrată", body: "Timpii tăi zi de zi. Șterge o greșeală sau adaugă +2 ori DNF, iar mediile și recordurile se ajustează." }
     - { title: "Cubul zilei", body: "Un singur amestec pentru toți, în fiecare zi. Cronometrează-l, apoi vezi unde ești în clasamentul Game Center." }
     - { title: "Antrenor de algoritmi", body: "Privește fiecare caz o dată, apoi amintește-ți-l cu tot mai puține indicii. Cazurile pe care le ratezi revin mai devreme." }
     - { title: "Recunoaște cazul", body: "Vezi un ultim strat, spune numele cazului. Recunoașterea rapidă câștigă mai mult timp decât mâinile rapide." }
@@ -204,7 +205,7 @@ pricing:
     - "Toate funcțiile Pro gratuite în primele 7 zile"
     - "Scanează sau colorează 2 cuburi pe zi și vezi-le rezolvate în 3D"
     - "Orice amestec pe care îl introduci, rezolvat în cel mult 21 de mutări"
-    - "Rezolvă-l cu mine și cursul Beginner"
+    - "Rezolvă-l cu mine, cursul Beginner și soluțiile Beginner pas cu pas"
     - "Biblioteca completă de algoritmi și antrenorii 2-look"
     - "Cronometru, Cubul zilei, serii, realizări și obiective"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Fiecare cub scanat sau colorat, rezolvat fără limită zilnică"
     - "Soluții optime demonstrate"
-    - "Rezolvare etapă cu etapă cu Beginner, CFOP, Roux sau ZZ"
+    - "Rezolvare etapă cu etapă cu CFOP, Roux sau ZZ"
     - "Cursurile CFOP, Roux și ZZ și toți antrenorii"
     - "Grafice, progres săptămânal și istoricul Cubului zilei"
     - "2x2, 4x4, 5x5, Pyraminx și Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone și iPad cu iOS 18 sau mai nou, și Mac-uri cu macOS 15 sau mai nou. Pe Mac sau iPad e organizat pentru ecranul mare, cu bară laterală, meniuri și scurtături de tastatură. Cumperi Pro o singură dată din App Store și funcționează pe iPhone, iPad și Mac."
     - q: "Mă învață sau doar îl rezolvă în locul meu?"
       a: "Ambele. Modul de rezolvare arată un drum scurt. «Rezolvă-l cu mine» te conduce pas cu pas pe propriul tău cub. Cursurile predau Beginner, CFOP, Roux și ZZ în 3D, iar «Verifică-mi cubul» îți spune unde ești în propria rezolvare."
+    - q: "N-am rezolvat niciodată un cub. Este pentru mine?"
+      a: "Da. Când îl deschizi prima dată, {app} întreabă cât știi. Alege Beginner și fiecare ecran rămâne simplu, cu fiecare mutare în cuvinte clare și metoda pentru începători gratuită. Alege Avansat sau Expert și metodele, exercițiile și statisticile trec în prim-plan. Poți schimba oricând în Setări."
 
 cta:
   title: Ia-ți cubul în mână.

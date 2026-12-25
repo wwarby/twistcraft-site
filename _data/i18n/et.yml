@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Lahenda
   title: Lühim tee koju, tõestatud.
-  intro: "Enamik lahendajaid peatub heal vastusel. {app} annab sulle kohe kuni 21-käigulise lahenduse. Prooga jätkab see, kuni suudab tõestada, et lühemat pole."
+  intro: "Enamik lahendajaid peatub heal vastusel. {app} annab sulle kohe kuni 21-käigulise lahenduse. Prooga piisab ühest puudutusest, et see jätkaks otsimist, kuni suudab tõestada, et lühemat pole."
   near_label: Peaaegu optimaalne
   near_detail: "Leitud umbes 20 millisekundiga"
   optimal_label: Tõestatult optimaalne
@@ -94,7 +94,8 @@ solve:
     - "Mängi, peata, astu ja kerri, aeglasest läbikäimisest kuus korda kiiremini"
     - "Pöörded jäävad sujuvaks igal kiirusel: aeglasem tähendab lihtsalt pikemaid pause käikude vahel"
     - "Hoidmisjuhis: milline värv on sinu poole ja milline peal"
-    - "Lahenda etapi kaupa Beginner-, CFOP-, Roux- või ZZ-meetodil, Proga"
+    - "Iga käik lihtsates sõnades, kui alustad: „Parem külg, keera üles“"
+    - "Lahenda etapi kaupa Beginner-meetodil tasuta või CFOP-, Roux- või ZZ-meetodil Proga"
     - "Jaga lahendust sõbraga ühe puudutusega"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Taimer, sinu edusammud ja harjutused, kõik ühes kohas."
   streak: "12 päeva järjest"
   items:
-    - { title: "Võistlustaimer", body: "Hoia, lase lahti, lahenda. Valikuline 15-sekundiline ülevaatus automaatse +2 ja DNF-iga ning tühikuklahv töötab samuti." }
-    - { title: "Seeriad ja isiklikud rekordid", body: "Ao5, Ao12 ja sinu rekordid, treeningseeria, mis annab nädalas andeks ühe vahele jäänud päeva, ning saavutused esimesest lahendusest alla 20 sekundini." }
-    - { title: "Juhuseisu segamised", body: "Ausad segamised nagu võistlustel, uus iga lahenduse järel." }
+    - { title: "Võistlustaimer", body: "Hoia, lase lahti, lahenda, võistlustel kasutatavate sarnaste õiglaste juhuseisu segamistega. Valikuline 15-sekundiline ülevaatus automaatse +2 ja DNF-iga ning tühikuklahv töötab samuti." }
+    - { title: "Seeriad ja isiklikud rekordid", body: "Ao5, Ao12 ja sinu rekordid, sihtaeg, mille poole püüelda, treeningseeria, mis annab nädalas andeks ühe vahele jäänud päeva, ning saavutused esimesest lahendusest alla 20 sekundini." }
+    - { title: "Iga lahendus, alles", body: "Sinu ajad päev-päevalt. Kustuta viga või lisa +2 või DNF, ning su keskmised ja rekordid järgnevad." }
     - { title: "Päeva kuubik", body: "Üks segamine kõigile iga päev. Võta aega ja vaata, kus oled Game Centeri edetabelis." }
     - { title: "Algoritmitreener", body: "Vaata iga juhtumit korra ja meenuta see siis iga kord vähemate vihjetega. Juhtumid, mis läksid mööda, tulevad varem tagasi." }
     - { title: "Tunne juhtum ära", body: "Vaata viimast kihti, nimeta juhtum. Kiire äratundmine säästab rohkem aega kui kiired käed." }
@@ -204,7 +205,7 @@ pricing:
     - "Kõik Pro funktsioonid tasuta esimese 7 päeva jooksul"
     - "Skaneeri või värvi 2 kuubikut päevas ja vaata neid 3D-s lahendatuna"
     - "Iga sisestatud segamine lahendatud 21 käigu või vähemaga"
-    - "Lahenda koos minuga ja Beginner-kursus"
+    - "Lahenda koos minuga, Beginner-kursus ja samm-sammulised Beginner-lahendused"
     - "Kogu algoritmiraamatukogu ja kahe pilguga treenerid"
     - "Taimer, Päeva kuubik, seeriad, saavutused ja eesmärgid"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Iga skannitud või värvitud kuubik lahendatud, ilma päevase piirita"
     - "Tõestatult optimaalsed lahendused"
-    - "Lahenda etapi kaupa Beginner-, CFOP-, Roux- või ZZ-meetodil"
+    - "Lahenda etapi kaupa CFOP-, Roux- või ZZ-meetodil"
     - "CFOP-, Roux- ja ZZ-kursused ning kõik treenerid"
     - "Graafikud, nädala edenemine ja sinu Päeva kuubiku ajalugu"
     - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone'is ja iPadis, kus on iOS 18 või uuem, ning Macis, kus on macOS 15 või uuem. Macis või iPadis on see kujundatud suurele ekraanile, külgriba, menüüde ja klaviatuuri otseteedega. Osta Pro üks kord App Store'ist ja see töötab sinu iPhone'is, iPadis ja Macis."
     - q: "Kas see õpetab mind või lahendab lihtsalt minu eest?"
       a: "Mõlemat. Lahendusrežiim näitab lühikest teed. Lahenda koos minuga juhatab sind samm-sammult läbi sinu enda kuubiku. Kursused õpetavad Beginner-, CFOP-, Roux- ja ZZ-meetodit 3D-s ning Kontrolli minu kuubikut ütleb, kus sa oma lahendusega oled."
+    - q: "Ma pole kunagi kuubikut lahendanud. Kas see on minu jaoks?"
+      a: "Jah. Kui avad selle esimest korda, küsib {app}, kui palju sa tead. Vali Beginner ja iga ekraan jääb lihtsaks, iga käik on lihtsates sõnades ja Beginner-meetod on tasuta. Vali Edenev või Ekspert ja meetodid, harjutused ning statistika tulevad esile. Seda saad igal ajal seadetes muuta."
 
 cta:
   title: Võta kuubik kätte.

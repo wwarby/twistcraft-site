@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Ratkaisu
   title: Lyhin tie kotiin, todistettu.
-  intro: "Useimmat ratkaisijat tyytyvät hyvään vastaukseen. {app} antaa heti enintään 21 siirron ratkaisun. Prolla se jatkaa, kunnes voi todistaa, ettei lyhyempää ole."
+  intro: "Useimmat ratkaisijat tyytyvät hyvään vastaukseen. {app} antaa heti enintään 21 siirron ratkaisun. Prolla yksi napautus saa sen jatkamaan, kunnes se voi todistaa, ettei lyhyempää ole."
   near_label: Lähes optimaalinen
   near_detail: "Löytyy noin 20 millisekunnissa"
   optimal_label: Todistetusti optimaalinen
@@ -94,7 +94,8 @@ solve:
     - "Toista, tauota, askella ja selaa, hitaasta läpikäynnistä kuusi kertaa nopeampaan"
     - "Käännöt pysyvät sulavina joka nopeudella: hitaampi tarkoittaa vain pidempiä taukoja siirtojen välillä"
     - "Pitoapu: mikä väri on sinua kohti ja mikä päällä"
-    - "Ratkaise vaihe vaiheelta Beginner-, CFOP-, Roux- tai ZZ-tyylillä Prolla"
+    - "Jokainen siirto selkokielellä, kun aloitat: ”Oikea sivu, käännä ylös”"
+    - "Ratkaise vaihe vaiheelta ilmaiseksi Beginner-tavalla tai Prolla CFOP-, Roux- tai ZZ-tavalla"
     - "Jaa ratkaisu ystävälle yhdellä napautuksella"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Ajastin, edistymisesi ja harjoitukset samassa paikassa."
   streak: "12 päivän putki"
   items:
-    - { title: "Kisaajastin", body: "Pidä, päästä irti, ratkaise. Valinnainen 15 sekunnin tarkastus, jossa +2 ja DNF tulevat automaattisesti, ja myös välilyönti toimii." }
-    - { title: "Putket ja ennätykset", body: "Ao5, Ao12 ja ennätyksesi, harjoitusputki, joka antaa anteeksi yhden väliin jääneen päivän viikossa, ja saavutuksia ensimmäisestä ratkaisusta alle 20 sekuntiin." }
-    - { title: "Satunnaistilan sekoitukset", body: "Reiluja sekoituksia, kuten kilpailuissa, uusi jokaisen ratkaisun jälkeen." }
+    - { title: "Kisaajastin", body: "Pidä, päästä irti, ratkaise, reiluilla satunnaistilan sekoituksilla kuten kilpailuissa. Valinnainen 15 sekunnin tarkastus, jossa +2 ja DNF tulevat automaattisesti, ja myös välilyönti toimii." }
+    - { title: "Putket ja ennätykset", body: "Ao5, Ao12 ja ennätyksesi, tavoiteaika, johon pyrkiä, harjoitusputki, joka antaa anteeksi yhden väliin jääneen päivän viikossa, ja saavutuksia ensimmäisestä ratkaisusta alle 20 sekuntiin." }
+    - { title: "Jokainen ratkaisu talteen", body: "Ajat päivä kerrallaan. Poista lipsahdus tai lisää +2 tai DNF, ja keskiarvot ja ennätykset päivittyvät perässä." }
     - { title: "Päivän kuutio", body: "Päivittäin yksi sekoitus kaikille. Ota aika ja katso sijasi Game Centerin tulostaulussa." }
     - { title: "Algoritmiharjoittelija", body: "Katso jokainen tapaus kerran ja palauta se mieleen joka kerta vähemmillä vihjeillä. Missatut tapaukset palaavat pian." }
     - { title: "Tunnista tapaus", body: "Katso viimeistä kerrosta ja nimeä tapaus. Nopea tunnistaminen säästää enemmän aikaa kuin nopeat kädet." }
@@ -204,7 +205,7 @@ pricing:
     - "Kaikki Pro-ominaisuudet ilmaiseksi ensimmäiset 7 päivää"
     - "Skannaa tai väritä 2 kuutiota päivässä ja katso ne ratkaistuina 3D:nä"
     - "Jokainen kirjoittamasi sekoitus ratkaistuna 21 siirrolla tai vähemmällä"
-    - "Ratkaise se kanssani ja Beginner-kurssi"
+    - "Ratkaise se kanssani, Beginner-kurssi ja vaihe vaiheelta -ratkaisut"
     - "Koko algoritmikirjasto ja kahden katsauksen harjoittelijat"
     - "Ajastin, Päivän kuutio, putket, saavutukset ja tavoitteet"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Jokainen skannattu tai väritetty kuutio ratkaistuna ilman päivärajaa"
     - "Todistetusti optimaaliset ratkaisut"
-    - "Ratkaisu vaihe vaiheelta Beginner-, CFOP-, Roux- tai ZZ-menetelmällä"
+    - "Ratkaise vaihe vaiheelta CFOP-, Roux- tai ZZ-menetelmällä"
     - "CFOP-, Roux- ja ZZ-kurssit sekä kaikki harjoittelijat"
     - "Kaaviot, viikkoedistyminen ja Päivän kuution historia"
     - "2x2, 4x4, 5x5, Pyraminx ja Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhonella ja iPadilla, joissa on iOS 18 tai uudempi, ja Macilla, jossa on macOS 15 tai uudempi. Macilla ja iPadilla se on aseteltu isolle näytölle, ja siinä on sivupalkki, valikot ja pikanäppäimet. Osta Pro kerran App Storesta, niin se toimii iPhonella, iPadilla ja Macilla."
     - q: "Opettaako se vai ratkaiseeko se vain puolestani?"
       a: "Molempia. Ratkaisutila näyttää lyhyen reitin. Ratkaise se kanssani opastaa sinua oman kuutiosi kanssa askel askeleelta. Kurssit opettavat Beginner-, CFOP-, Roux- ja ZZ-menetelmät 3D:nä, ja Tarkista kuutioni kertoo, missä olet omassa ratkaisussasi."
+    - q: "En ole koskaan ratkaissut kuutiota. Sopiiko tämä minulle?"
+      a: "Sopii. Kun avaat {app}-sovelluksen ensimmäisen kerran, se kysyy, kuinka paljon tiedät. Valitse Beginner, niin jokainen näkymä pysyy yksinkertaisena, siirrot selitetään selkokielellä ja aloittelijan menetelmä on ilmainen. Valitse Kehittyvä tai Asiantuntija, niin menetelmät, harjoitukset ja tilastot tulevat esille. Voit vaihtaa tasoa milloin tahansa asetuksissa."
 
 cta:
   title: Tartu kuutioosi.

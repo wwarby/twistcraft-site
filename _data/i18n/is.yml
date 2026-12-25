@@ -81,7 +81,7 @@ scan:
 solve:
   eyebrow: Leysa
   title: Stysta leiðin heim, sönnuð.
-  intro: "Flestir leysarar láta gott svar nægja. {app} gefur þér strax lausn á 21 hreyfingu eða færri. Með Pro heldur hann áfram þar til hann getur sannað að engin styttri sé til."
+  intro: "Flestir leysarar láta gott svar nægja. {app} gefur þér strax lausn á 21 hreyfingu eða færri. Með Pro dugar einn smellur til að hann haldi áfram þar til hann getur sannað að engin styttri sé til."
   near_label: Næstum bestun
   near_detail: "Fundin á um 20 millisekúndum"
   optimal_label: Sannanlega best
@@ -94,7 +94,8 @@ solve:
     - "Spila, gera hlé, stíga og skruna, frá hægri yfirferð upp í sexfaldan hraða"
     - "Snúningar haldast mjúkir á öllum hraða: hægara þýðir einfaldlega lengri hlé milli hreyfinga"
     - "Haldleiðbeining: hvaða litur snýr að þér og hver er efst"
-    - "Leystu stig fyrir stig með Beginner, CFOP, Roux eða ZZ, með Pro"
+    - "Hver hreyfing í einföldum orðum þegar þú byrjar: „Hægri hliðin, snúðu upp“"
+    - "Leystu stig fyrir stig ókeypis með Beginner-aðferðinni, eða með CFOP, Roux eða ZZ og Pro"
     - "Deildu lausninni með vini með einu pikki"
 
 learn:
@@ -139,9 +140,9 @@ train:
   intro: "Skeiðklukkan, framfarirnar og æfingarnar, allt á einum stað."
   streak: "12 daga runa"
   items:
-    - { title: "Keppnisklukka", body: "Haltu, slepptu, leystu. Valfrjáls 15 sekúndna skoðun með sjálfvirku +2 og DNF, og bilstöngin virkar líka." }
-    - { title: "Runur og persónuleg met", body: "Ao5, Ao12 og metin þín, æfingaruna sem fyrirgefur einn dag sem þú missir úr í viku, og afrek frá fyrstu lausn niður fyrir 20 sekúndur." }
-    - { title: "Ruglanir með slembistöðu", body: "Sanngjarnar ruglanir eins og í keppnum, ný eftir hverja lausn." }
+    - { title: "Keppnisklukka", body: "Haltu, slepptu, leystu, með sanngjörnum ruglunum með slembistöðu eins og í keppnum. Valfrjáls 15 sekúndna skoðun með sjálfvirku +2 og DNF, og bilstöngin virkar líka." }
+    - { title: "Runur og persónuleg met", body: "Ao5, Ao12 og metin þín, markmiðstími til að stefna að, æfingarun sem fyrirgefur einn dag sem þú missir úr í viku, og afrek frá fyrstu lausn niður fyrir 20 sekúndur." }
+    - { title: "Hver lausn vistuð", body: "Tímarnir þínir dag frá degi. Eyddu mistökum eða bættu við +2 eða DNF, og meðaltöl og met fylgja á eftir." }
     - { title: "Kubbur dagsins", body: "Ein rugling fyrir alla á hverjum degi. Taktu tímann og sjáðu hvar þú stendur á stigatöflu Game Center." }
     - { title: "Reikniritaþjálfi", body: "Horfðu á hvert tilvik einu sinni og rifjaðu það svo upp með færri vísbendingum í hvert skipti. Tilvik sem þú klikkar á koma fyrr aftur." }
     - { title: "Þekktu tilvikið", body: "Sjáðu síðasta lag, nefndu tilvikið. Hröð greining sparar meiri tíma en fljótar hendur." }
@@ -204,7 +205,7 @@ pricing:
     - "Allir Pro-eiginleikar frítt fyrstu 7 dagana"
     - "Skannaðu eða litaðu 2 kubba á dag og sjáðu þá leysta í 3D"
     - "Sérhver ruglun sem þú slærð inn, leyst í 21 hreyfingu eða færri"
-    - "Leystu hann með mér og Beginner-námskeiðið"
+    - "Leystu hann með mér, Beginner-námskeiðið og lausnir Beginner skref fyrir skref"
     - "Allt reikniritasafnið og tveggja þrepa þjálfarar"
     - "Skeiðklukka, Kubbur dagsins, runur, afrek og markmið"
   pro_name: Pro
@@ -213,7 +214,7 @@ pricing:
   pro_items:
     - "Sérhver kubbur sem þú skannar eða litar, leystur án daglegs marks"
     - "Sannanlega bestu lausnir"
-    - "Leystu stig fyrir stig með Beginner, CFOP, Roux eða ZZ"
+    - "Leystu stig fyrir stig með CFOP, Roux eða ZZ"
     - "CFOP-, Roux- og ZZ-námskeið og allir þjálfarar"
     - "Línurit, vikuframfarir og saga Kubbs dagsins"
     - "2x2, 4x4, 5x5, Pyraminx og Skewb"
@@ -238,6 +239,8 @@ faq:
       a: "iPhone og iPad með iOS 18 eða nýrra og Mac með macOS 15 eða nýrra. Á Mac eða iPad er það sett upp fyrir stóra skjáinn, með hliðarstiku, valmyndum og flýtilyklum. Keyptu Pro einu sinni í App Store og það virkar á iPhone, iPad og Mac."
     - q: "Kennir það mér eða leysir það bara fyrir mig?"
       a: "Hvort tveggja. Lausnarhamurinn sýnir stutta leið. Leystu hann með mér leiðir þig skref fyrir skref í gegnum þinn eigin kubb. Námskeiðin kenna Beginner, CFOP, Roux og ZZ í 3D og Athuga kubbinn minn segir þér hvar þú ert í þinni eigin lausn."
+    - q: "Ég hef aldrei leyst kubb. Er þetta fyrir mig?"
+      a: "Já. Þegar þú opnar {app} í fyrsta sinn spyr það hversu mikið þú kannt. Veldu Beginner og allir skjáir haldast einfaldir, með hverri hreyfingu í einföldum orðum og aðferðinni fyrir byrjendur ókeypis. Veldu Lengra kominn eða Sérfræðingur og aðferðir, æfingar og tölfræði koma fram. Þú getur breytt þessu hvenær sem er í stillingum."
 
 cta:
   title: Taktu upp kubbinn.
